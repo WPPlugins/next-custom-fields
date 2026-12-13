@@ -1,0 +1,335 @@
+/*
+ * Next Custom Fields theme: field inputs (post, term, user, options page screens and the
+ * plugin's own screens). Scoped to body.ncf-inputs; colours come from --ncf-* tokens.
+ */
+
+/* Labels & instructions */
+body.ncf-inputs .next-custom-fields-field .next-custom-fields-label label {
+	color: var(--ncf-heading);
+	font-weight: 600;
+}
+
+body.ncf-inputs .next-custom-fields-field .next-custom-fields-label p.description,
+body.ncf-inputs .next-custom-fields-field p.description {
+	color: var(--ncf-muted);
+}
+
+body.ncf-inputs .next-custom-fields-field .next-custom-fields-required {
+	color: var(--ncf-danger);
+}
+
+/* Text-like inputs */
+body.ncf-inputs .next-custom-fields-field input[type="text"],
+body.ncf-inputs .next-custom-fields-field input[type="password"],
+body.ncf-inputs .next-custom-fields-field input[type="date"],
+body.ncf-inputs .next-custom-fields-field input[type="datetime"],
+body.ncf-inputs .next-custom-fields-field input[type="datetime-local"],
+body.ncf-inputs .next-custom-fields-field input[type="email"],
+body.ncf-inputs .next-custom-fields-field input[type="month"],
+body.ncf-inputs .next-custom-fields-field input[type="number"],
+body.ncf-inputs .next-custom-fields-field input[type="search"],
+body.ncf-inputs .next-custom-fields-field input[type="tel"],
+body.ncf-inputs .next-custom-fields-field input[type="time"],
+body.ncf-inputs .next-custom-fields-field input[type="url"],
+body.ncf-inputs .next-custom-fields-field input[type="week"],
+body.ncf-inputs .next-custom-fields-field textarea,
+body.ncf-inputs .next-custom-fields-field select {
+	border-radius: 8px;
+	border-color: var(--ncf-border-strong);
+	transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+body.ncf-inputs .next-custom-fields-field input:focus,
+body.ncf-inputs .next-custom-fields-field textarea:focus,
+body.ncf-inputs .next-custom-fields-field select:focus {
+	border-color: var(--ncf-accent);
+	box-shadow: 0 0 0 3px var(--ncf-accent-100);
+	outline: none;
+}
+
+/* Prepend / append */
+body.ncf-inputs .next-custom-fields-input-prepend,
+body.ncf-inputs .next-custom-fields-input-append {
+	background: var(--ncf-surface-3);
+	border-color: var(--ncf-border-strong);
+	color: var(--ncf-muted);
+}
+
+body.ncf-inputs .next-custom-fields-input-prepend {
+	border-radius: 8px 0 0 8px;
+}
+
+body.ncf-inputs .next-custom-fields-input-append {
+	border-radius: 0 8px 8px 0;
+}
+
+/* Select2 */
+body.ncf-inputs .next-custom-fields-field .select2-container .select2-selection {
+	border-radius: 8px;
+	border-color: var(--ncf-border-strong);
+}
+
+body.ncf-inputs .next-custom-fields-field .select2-container--focus .select2-selection,
+body.ncf-inputs .next-custom-fields-field .select2-container--open .select2-selection {
+	border-color: var(--ncf-accent);
+	box-shadow: 0 0 0 3px var(--ncf-accent-100);
+}
+
+body.ncf-inputs .select2-container--default .select2-results__option--highlighted[aria-selected],
+body.ncf-inputs .select2-container--default .select2-results__option--highlighted[data-selected] {
+	background-color: var(--ncf-accent);
+}
+
+body.ncf-inputs .next-custom-fields-field .select2-selection--multiple .select2-selection__choice {
+	border-radius: 999px;
+	border-color: var(--ncf-accent-100);
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent-700);
+}
+
+/* True / false switch */
+body.ncf-inputs .next-custom-fields-switch {
+	border-radius: 999px;
+}
+
+body.ncf-inputs .next-custom-fields-switch.-on {
+	background: var(--ncf-accent);
+	border-color: var(--ncf-accent);
+}
+
+body.ncf-inputs .next-custom-fields-switch .next-custom-fields-switch-slider {
+	border-radius: 999px;
+}
+
+/* Button group */
+body.ncf-inputs .next-custom-fields-button-group {
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+body.ncf-inputs .next-custom-fields-button-group label.selected {
+	background: var(--ncf-accent);
+	border-color: var(--ncf-accent);
+	color: #fff;
+}
+
+/* Tabs & accordions inside field groups */
+body.ncf-inputs .next-custom-fields-tab-wrap .next-custom-fields-tab-group li.active a {
+	color: var(--ncf-accent-600);
+}
+
+body.ncf-inputs .next-custom-fields-field-accordion .next-custom-fields-accordion-title:hover {
+	background: var(--ncf-accent-50);
+}
+
+/* Validation */
+body.ncf-inputs .next-custom-fields-notice.-error {
+	border-radius: 8px;
+}
+
+body.ncf-inputs .next-custom-fields-field.next-custom-fields-error .next-custom-fields-input input,
+body.ncf-inputs .next-custom-fields-field.next-custom-fields-error .next-custom-fields-input textarea {
+	border-color: var(--ncf-danger);
+}
+
+/* Repeater / flexible / gallery containers */
+body.ncf-inputs .next-custom-fields-repeater,
+body.ncf-inputs .next-custom-fields-flexible-content,
+body.ncf-inputs .next-custom-fields-gallery {
+	border-radius: 10px;
+}
+
+body.ncf-inputs .next-custom-fields-repeater .next-custom-fields-table,
+body.ncf-inputs .next-custom-fields-table {
+	border-radius: 10px;
+	overflow: hidden;
+	border-color: var(--ncf-border);
+}
+
+body.ncf-inputs .next-custom-fields-table > thead > tr > th {
+	background: var(--ncf-surface-2);
+	color: var(--ncf-text-2);
+}
+
+/* Field group boxes on edit screens */
+body.ncf-inputs .postbox.next-custom-fields-postbox {
+	border-radius: var(--ncf-radius);
+	border-color: var(--ncf-border);
+	box-shadow: var(--ncf-shadow);
+}
+
+body.ncf-inputs .postbox.next-custom-fields-postbox > .postbox-header {
+	border-radius: var(--ncf-radius) var(--ncf-radius) 0 0;
+}
+
+body.ncf-inputs .postbox.next-custom-fields-postbox .postbox-header .next-custom-fields-hndle-cog {
+	color: var(--ncf-muted);
+}
+
+/* Buttons inside fields (Add Image, Add row, Add layout...) */
+body.ncf-inputs .next-custom-fields-field .button {
+	border-radius: 8px;
+}
+
+body.ncf-inputs .next-custom-fields-field .button-primary {
+	background: var(--ncf-accent);
+	border-color: var(--ncf-accent);
+	color: #fff;
+}
+
+body.ncf-inputs .next-custom-fields-field .button-primary:hover,
+body.ncf-inputs .next-custom-fields-field .button-primary:focus {
+	background: var(--ncf-accent-600);
+	border-color: var(--ncf-accent-600);
+	color: #fff;
+}
+
+body.ncf-inputs .next-custom-fields-field .button:not(.button-primary):not(.button-link) {
+	border-color: var(--ncf-accent-200);
+	color: var(--ncf-accent-600);
+}
+
+body.ncf-inputs .next-custom-fields-field .button:not(.button-primary):not(.button-link):hover {
+	background: var(--ncf-accent-50);
+	border-color: var(--ncf-accent);
+	color: var(--ncf-accent-700);
+}
+
+body.ncf-inputs .next-custom-fields-field .button:focus {
+	box-shadow: 0 0 0 3px var(--ncf-accent-100);
+}
+
+/* ------------------------------------------------------------------ Code dialog (plugin screens and options pages) */
+body.ncf-inputs .ncf-dialog {
+	position: fixed;
+	inset: 0;
+	z-index: 100100;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+body.ncf-inputs .ncf-dialog[hidden] {
+	display: none;
+}
+
+body.ncf-inputs .ncf-dialog-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(21, 18, 48, 0.5);
+	backdrop-filter: blur(3px);
+}
+
+body.ncf-inputs .ncf-dialog-panel {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	width: min(760px, 100%);
+	max-height: calc(100vh - 48px);
+	background: var(--ncf-card);
+	border-radius: 18px;
+	box-shadow: var(--ncf-shadow-lg);
+	overflow: hidden;
+}
+
+body.ncf-inputs .ncf-dialog-panel > header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 20px 22px 14px;
+	border-bottom: 1px solid var(--ncf-border);
+}
+
+body.ncf-inputs .ncf-dialog-panel h2 {
+	margin: 2px 0 0;
+	padding: 0;
+	font-size: 19px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	color: var(--ncf-heading);
+}
+
+body.ncf-inputs .ncf-dialog-kicker {
+	display: block;
+	color: var(--ncf-accent-600);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+body.ncf-inputs .ncf-dialog-note {
+	margin: 14px 22px 0;
+	padding: 10px 12px;
+	border-radius: 10px;
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent-700);
+	font-size: 13px;
+}
+
+body.ncf-inputs .ncf-code {
+	margin: 14px 22px 0;
+	padding: 16px 18px;
+	overflow: auto;
+	border-radius: 12px;
+	background: #14162b;
+	color: #e7e9ff;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12.5px;
+	line-height: 1.65;
+	tab-size: 4;
+	white-space: pre;
+}
+
+body.ncf-inputs .ncf-code code {
+	padding: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+}
+
+body.ncf-inputs .ncf-dialog-panel > footer {
+	display: flex;
+	justify-content: flex-end;
+	padding: 14px 22px 20px;
+}
+
+body.ncf-inputs .ncf-icon-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	padding: 0;
+	border: 0;
+	border-radius: 10px;
+	background: transparent;
+	color: var(--ncf-muted);
+	cursor: pointer;
+}
+
+body.ncf-inputs .ncf-icon-btn:hover,
+body.ncf-inputs .ncf-icon-btn:focus-visible {
+	background: var(--ncf-surface-3);
+	color: var(--ncf-heading);
+	outline: none;
+}
+
+/* Options pages (the plugin screens style it as a plugin button). */
+body.ncf-inputs:not(.ncf-ui) .ncf-dialog .ncf-copy {
+	padding: 6px 16px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--ncf-accent);
+	color: #fff;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+body.ncf-inputs:not(.ncf-ui) .ncf-dialog .ncf-copy:hover,
+body.ncf-inputs:not(.ncf-ui) .ncf-dialog .ncf-copy:focus-visible {
+	background: var(--ncf-accent-600);
+	color: #fff;
+}

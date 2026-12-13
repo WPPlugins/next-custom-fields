@@ -1,0 +1,28 @@
+{
+	"name": "next/next-custom-fields",
+	"description": "Next Custom Fields (based on Advanced Custom Fields 6.7.0)",
+	"type": "wordpress-plugin",
+	"license": "GPLv2 or later",
+	"autoload": {
+		"psr-4": {
+			"NextCF\\": "src/"
+		}
+	},
+	"authors": [
+		{
+			"name": "WP Engine (Advanced Custom Fields)"
+		},
+		{
+			"name": "Next"
+		}
+	],
+	"config": {
+		"optimize-autoloader": true
+	},
+	"scripts": {
+		"post-autoload-dump": [
+			"sed -i.bak \"/InstalledVersions.php/d\" vendor/composer/autoload_static.php && rm -f vendor/composer/autoload_static.php.bak"
+		]
+	},
+	"require": {}
+}

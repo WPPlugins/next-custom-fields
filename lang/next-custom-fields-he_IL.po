@@ -1,0 +1,613 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "שדות מיוחדים מתקדמים פרו"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "ערך %s נדרש"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "Settings"
+msgid "%s settings"
+msgstr "הגדרות"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options"
+msgstr "אפשרויות"
+
+msgid "Update"
+msgstr "עדכון"
+
+msgid "Options Updated"
+msgstr "האפשרויות עודכנו"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>"
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"כדי לאפשר עדכונים, בבקשה הקלד את מפתח הרשיון שלך בדף <a href=\"%s\">העדכונים</a>. אם אין לך מפתח רשיון, בבקשה עבור לדף <a href=\"%s\">פרטים ומחירים</a>"
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "‏<b>שגיאה</b>. החיבור לשרת העדכון נכשל"
+
+msgid "Check Again"
+msgstr "בדיקה חוזרת"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "‏<b>שגיאה</b>. החיבור לשרת העדכון נכשל"
+
+msgid "Publish"
+msgstr "פורסם"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"אף קבוצת שדות לא נמצאה בפח. <a href=\"%s\">יצירת קבוצת שדות מיוחדים</a>"
+
+msgid "Edit field group"
+msgstr ""
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "‏<b>שגיאה</b>. החיבור לשרת העדכון נכשל"
+
+msgid "Updates"
+msgstr "עדכונים"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+
+msgctxt "noun"
+msgid "Clone"
+msgstr ""
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Fields"
+msgstr "שדות"
+
+msgid "Select one or more fields you wish to clone"
+msgstr ""
+
+msgid "Display"
+msgstr "תצוגה"
+
+msgid "Specify the style used to render the clone field"
+msgstr ""
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr ""
+
+msgid "Layout"
+msgstr "פריסת תוכן"
+
+msgid "Specify the style used to render the selected fields"
+msgstr ""
+
+msgid "Block"
+msgstr "בלוק"
+
+msgid "Table"
+msgstr "טבלה"
+
+msgid "Row"
+msgstr "שורה"
+
+msgid "Labels will be displayed as %s"
+msgstr ""
+
+msgid "Prefix Field Labels"
+msgstr ""
+
+msgid "Values will be saved as %s"
+msgstr ""
+
+msgid "Prefix Field Names"
+msgstr ""
+
+msgid "Unknown field"
+msgstr ""
+
+msgid "(no title)"
+msgstr "(אין כותרת)"
+
+msgid "Unknown field group"
+msgstr ""
+
+msgid "All fields from %s field group"
+msgstr ""
+
+msgid "Flexible Content"
+msgstr "תוכן גמיש"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid "Add Row"
+msgstr "הוספת שורה חדשה"
+
+#, fuzzy
+#| msgid "layout"
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "פריסה"
+msgstr[1] "פריסה"
+
+msgid "layouts"
+msgstr "פריסות"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "שדה זה דורש לפחות {min} {label} {identifier}"
+
+#, fuzzy
+#| msgid "This field has a limit of {max} {identifier}"
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "לשדה זה יש מגבלה של  {max} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "‏{available} {label} {identifier} זמינים (מקסימום {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "‏{required} {label} {identifier} נדרש (מינימום {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "דרושה לפחות פריסה אחת לתוכן הגמיש"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "לחצו על כפתור \"%s\" שלמטה כדי להתחיל ביצירת הפריסה"
+
+msgid "Drag to reorder"
+msgstr "גרור ושחרר לסידור מחדש"
+
+msgid "Add layout"
+msgstr "הוספת פריסה"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "שכפול פריסת תוכן"
+
+msgid "Remove layout"
+msgstr "הסרת פריסה"
+
+msgid "Click to toggle"
+msgstr ""
+
+msgid "Delete Layout"
+msgstr "מחיקת פריסת תוכן"
+
+msgid "Duplicate Layout"
+msgstr "שכפול פריסת תוכן"
+
+msgid "Add New Layout"
+msgstr "הוספת פריסת תוכן חדשה"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "הוספת פריסה"
+
+msgid "Label"
+msgstr "תווית"
+
+msgid "Name"
+msgstr "שם"
+
+msgid "Min"
+msgstr "מינימום"
+
+msgid "Max"
+msgstr "מקסימום"
+
+msgid "Minimum Layouts"
+msgstr "מינימום פריסות"
+
+msgid "Maximum Layouts"
+msgstr "מקסימום פריסות"
+
+msgid "Button Label"
+msgstr "תווית כפתור"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Gallery"
+msgstr "גלריה"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "הוספת תמונה לגלריה"
+
+msgid "Maximum selection reached"
+msgstr "הגעתם למקסימום בחירה"
+
+msgid "Length"
+msgstr "אורך"
+
+msgid "Edit"
+msgstr "עריכה"
+
+msgid "Remove"
+msgstr "הסר"
+
+msgid "Title"
+msgstr "כותרת"
+
+msgid "Caption"
+msgstr ""
+
+msgid "Alt Text"
+msgstr ""
+
+msgid "Description"
+msgstr "תיאור"
+
+msgid "Add to gallery"
+msgstr "הוספה לגלריה"
+
+msgid "Bulk actions"
+msgstr "עריכה קבוצתית"
+
+msgid "Sort by date uploaded"
+msgstr "מיון לפי תאריך העלאה"
+
+msgid "Sort by date modified"
+msgstr "מיון לפי תאריך שינוי"
+
+msgid "Sort by title"
+msgstr "מיון לפי כותרת"
+
+msgid "Reverse current order"
+msgstr "הפוך סדר נוכחי"
+
+msgid "Close"
+msgstr "סגור"
+
+msgid "Return Format"
+msgstr "פורמט חוזר"
+
+msgid "Image Array"
+msgstr "מערך תמונות"
+
+msgid "Image URL"
+msgstr "כתובת אינטרנט של התמונה"
+
+msgid "Image ID"
+msgstr "מזהה ייחודי של תמונה"
+
+msgid "Library"
+msgstr "ספריה"
+
+msgid "Limit the media library choice"
+msgstr "הגבלת אפשרויות ספריית המדיה"
+
+msgid "All"
+msgstr "הכל"
+
+msgid "Uploaded to post"
+msgstr "הועלה לפוסט"
+
+msgid "Minimum Selection"
+msgstr "מינימום בחירה"
+
+msgid "Maximum Selection"
+msgstr "מקסימום בחירה"
+
+msgid "Minimum"
+msgstr ""
+
+msgid "Restrict which images can be uploaded"
+msgstr ""
+
+msgid "Width"
+msgstr ""
+
+msgid "Height"
+msgstr "גובה"
+
+msgid "File size"
+msgstr ""
+
+msgid "Maximum"
+msgstr ""
+
+msgid "Allowed file types"
+msgstr ""
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr ""
+
+msgid "Insert"
+msgstr ""
+
+msgid "Specify where new attachments are added"
+msgstr ""
+
+msgid "Append to the end"
+msgstr ""
+
+msgid "Prepend to the beginning"
+msgstr ""
+
+msgid "Preview Size"
+msgstr "גודל תצוגה"
+
+#, fuzzy
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s מחייב לפחות בחירה %s"
+msgstr[1] "%s מחייב לפחות בחירה %s"
+
+msgid "Repeater"
+msgstr "שדה חזרה"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "הגעתם למינימום שורות האפשרי ({min} שורות)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "הגעתם למקסימום שורות האפשרי ({max} שורות)"
+
+#, fuzzy
+#| msgid "Error validating request"
+msgid "Error loading page"
+msgstr "שגיאה בבקשת האימות"
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Sub Fields"
+msgstr "שדות משנה"
+
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "מיקום"
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "עמוד פוסטים"
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "מינימום שורות"
+
+msgid "Maximum Rows"
+msgstr "מקסימום שורות"
+
+msgid "Collapsed"
+msgstr ""
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr ""
+
+msgid "Invalid nonce."
+msgstr ""
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "גרור ושחרר לסידור מחדש"
+
+msgid "Add row"
+msgstr "הוספת שורה"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "שיכפול"
+
+msgid "Remove row"
+msgstr "הסרת שורה"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Current Page"
+msgstr "עמוד ראשי"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "עמוד ראשי"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "עמוד פוסטים"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "עמוד ראשי"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "עמוד פוסטים"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "לא קיים דף אפשרויות"
+
+msgid "Options Page"
+msgstr "עמוד אפשרויות"
+
+msgid "No options pages exist"
+msgstr "לא קיים דף אפשרויות"
+
+msgid "Deactivate License"
+msgstr "ביטול הפעלת רשיון"
+
+msgid "Activate License"
+msgstr "הפעל את הרשיון"
+
+msgid "License Information"
+msgstr ""
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+
+msgid "License Key"
+msgstr "מפתח רשיון"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "אימות נתונים משופר"
+
+msgid "Update Information"
+msgstr "מידע על העדכון"
+
+msgid "Current Version"
+msgstr "גרסה נוכחית"
+
+msgid "Latest Version"
+msgstr "גרסה אחרונה"
+
+msgid "Update Available"
+msgstr "יש עדכון זמין"
+
+msgid "No"
+msgstr "לא"
+
+msgid "Yes"
+msgstr "כן"
+
+msgid "Upgrade Notice"
+msgstr "הודעת שדרוג"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "הקלד בבקשה את מפתח הרשיון שלך לעיל כדי לשחרר את נעילת העדכונים"
+
+msgid "Update Plugin"
+msgstr "עדכון התוסף"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "הקלד בבקשה את מפתח הרשיון שלך לעיל כדי לשחרר את נעילת העדכונים"

@@ -1,0 +1,5999 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Edit image"
+msgstr ""
+
+msgid "Selected image. Press tab to access image options."
+msgstr ""
+
+msgid "Remove file"
+msgstr ""
+
+msgid "Edit file"
+msgstr ""
+
+msgid "Selected file. Press tab to access file options."
+msgstr ""
+
+msgid "Show Color Wheel"
+msgstr ""
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+
+msgid "Custom Palette"
+msgstr ""
+
+msgid "Use colors from theme.json"
+msgstr ""
+
+msgid "Specify custom colors"
+msgstr ""
+
+msgid "Custom Palette Source"
+msgstr ""
+
+msgid "Show Custom Palette"
+msgstr ""
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+
+msgid "Display Title"
+msgstr ""
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+
+msgid "Select JSON File"
+msgstr ""
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+
+msgid "Use the current date as the default value for this field."
+msgstr ""
+
+msgid "Default to the current date"
+msgstr ""
+
+msgid "Toggle panel"
+msgstr ""
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+
+msgid "Save Options"
+msgstr ""
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+
+msgid "Create Options"
+msgstr ""
+
+msgid "Edit Next Fields Field Groups"
+msgstr ""
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr ""
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr ""
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr ""
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr ""
+
+msgid "All Location Rules"
+msgstr ""
+
+msgid "Learn more"
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr ""
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr ""
+
+msgid "Update Source"
+msgstr ""
+
+msgid "By default only admin users can edit this setting."
+msgstr ""
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+
+msgid "Close and Add Field"
+msgstr ""
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid "wordpress.org"
+msgstr ""
+
+msgid "Allow Access to Value in Editor UI"
+msgstr ""
+
+msgid "Learn more."
+msgstr ""
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr ""
+"[Next Fields kısa kodu herkese açık olmayan gönderilerdeki alanları görüntüleyemez]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[Next Fields kısa kodu bu sitede devre dışı bırakılmıştır]"
+
+msgid "Businessman Icon"
+msgstr "İş insanı simgesi"
+
+msgid "Forums Icon"
+msgstr "Forumlar simgesi"
+
+msgid "YouTube Icon"
+msgstr "YouTube simgesi"
+
+msgid "Yes (alt) Icon"
+msgstr "Evet (alt) simgesi"
+
+msgid "Xing Icon"
+msgstr "Xing simgesi"
+
+msgid "WordPress (alt) Icon"
+msgstr "WordPress (alt) simgesi"
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp simgesi"
+
+msgid "Write Blog Icon"
+msgstr "Blog yaz simgesi"
+
+msgid "Widgets Menus Icon"
+msgstr "Widget menüleri simgesi"
+
+msgid "View Site Icon"
+msgstr "Siteyi görüntüle simgesi"
+
+msgid "Learn More Icon"
+msgstr "Daha fazla öğren simgesi"
+
+msgid "Add Page Icon"
+msgstr "Sayfa ekle simgesi"
+
+msgid "Video (alt3) Icon"
+msgstr "Video (alt3) simgesi"
+
+msgid "Video (alt2) Icon"
+msgstr "Video (alt2) simgesi"
+
+msgid "Video (alt) Icon"
+msgstr "Video (alt) simgesi"
+
+msgid "Update (alt) Icon"
+msgstr "Güncelle (alt) simgesi"
+
+msgid "Universal Access (alt) Icon"
+msgstr "Evrensel erişim (alt) simgesi"
+
+msgid "Twitter (alt) Icon"
+msgstr "Twitter (alt) simgesi"
+
+msgid "Twitch Icon"
+msgstr "Twitch simgesi"
+
+msgid "Tide Icon"
+msgstr "Tide simgesi"
+
+msgid "Tickets (alt) Icon"
+msgstr "Biletler (alt) simgesi"
+
+msgid "Text Page Icon"
+msgstr "Metin sayfası simgesi"
+
+msgid "Table Row Delete Icon"
+msgstr "Tablo satırı silme simgesi"
+
+msgid "Table Row Before Icon"
+msgstr "Tablo satırı önceki simgesi"
+
+msgid "Table Row After Icon"
+msgstr "Tablo satırı sonraki simgesi"
+
+msgid "Table Col Delete Icon"
+msgstr "Tablo sütunu silme simgesi"
+
+msgid "Table Col Before Icon"
+msgstr "Tablo sütunu önceki simgesi"
+
+msgid "Table Col After Icon"
+msgstr "Tablo sütunu sonraki simgesi"
+
+msgid "Superhero (alt) Icon"
+msgstr "Süper kahraman (alt) simgesi"
+
+msgid "Superhero Icon"
+msgstr "Süper kahraman simgesi"
+
+msgid "Spotify Icon"
+msgstr "Spotify simgesi"
+
+msgid "Shortcode Icon"
+msgstr "Kısa kod simgesi"
+
+msgid "Shield (alt) Icon"
+msgstr "Kalkan (alt) simgesi"
+
+msgid "Share (alt2) Icon"
+msgstr "Paylaş (alt2) simgesi"
+
+msgid "Share (alt) Icon"
+msgstr "Paylaş (alt) simgesi"
+
+msgid "Saved Icon"
+msgstr "Kaydedildi simgesi"
+
+msgid "RSS Icon"
+msgstr "RSS simgesi"
+
+msgid "REST API Icon"
+msgstr "REST API simgesi"
+
+msgid "Remove Icon"
+msgstr "Kaldır simgesi"
+
+msgid "Reddit Icon"
+msgstr "Reddit simgesi"
+
+msgid "Privacy Icon"
+msgstr "Gizlilik simgesi"
+
+msgid "Printer Icon"
+msgstr "Yazıcı simgesi"
+
+msgid "Podio Icon"
+msgstr "Podio simgesi"
+
+msgid "Plus (alt2) Icon"
+msgstr "Artı (alt2) simgesi"
+
+msgid "Plus (alt) Icon"
+msgstr "Artı (alt) simgesi"
+
+msgid "Plugins Checked Icon"
+msgstr "Eklentiler kontrol edildi simgesi"
+
+msgid "Pinterest Icon"
+msgstr "Pinterest simgesi"
+
+msgid "Pets Icon"
+msgstr "Evcil hayvanlar simgesi"
+
+msgid "PDF Icon"
+msgstr "PDF simgesi"
+
+msgid "Palm Tree Icon"
+msgstr "Palmiye ağacı simgesi"
+
+msgid "Open Folder Icon"
+msgstr "Açık klasör simgesi"
+
+msgid "No (alt) Icon"
+msgstr "Hayır (alt) simgesi"
+
+msgid "Money (alt) Icon"
+msgstr "Para (alt) simgesi"
+
+msgid "Menu (alt3) Icon"
+msgstr "Menü (alt3) simgesi"
+
+msgid "Menu (alt2) Icon"
+msgstr "Menü (alt2) simgesi"
+
+msgid "Menu (alt) Icon"
+msgstr "Menü (alt) simgesi"
+
+msgid "Spreadsheet Icon"
+msgstr "Elektronik tablo simgesi"
+
+msgid "Interactive Icon"
+msgstr "İnteraktif simgesi"
+
+msgid "Document Icon"
+msgstr "Belge simgesi"
+
+msgid "Default Icon"
+msgstr "Varsayılan simgesi"
+
+msgid "Location (alt) Icon"
+msgstr "Konum (alt) simgesi"
+
+msgid "LinkedIn Icon"
+msgstr "LinkedIn simgesi"
+
+msgid "Instagram Icon"
+msgstr "Instagram simgesi"
+
+msgid "Insert Before Icon"
+msgstr "Öncesine ekle simgesi"
+
+msgid "Insert After Icon"
+msgstr "Sonrasına ekle simgesi"
+
+msgid "Insert Icon"
+msgstr "Ekle simgesi"
+
+msgid "Info Outline Icon"
+msgstr "Bilgi anahat simgesi"
+
+msgid "Images (alt2) Icon"
+msgstr "Görseller (alt2) simgesi"
+
+msgid "Images (alt) Icon"
+msgstr "Görseller (alt) simgesi"
+
+msgid "Rotate Right Icon"
+msgstr "Sağa döndür simgesi"
+
+msgid "Rotate Left Icon"
+msgstr "Sola döndür simgesi"
+
+msgid "Rotate Icon"
+msgstr "Döndürme simgesi"
+
+msgid "Flip Vertical Icon"
+msgstr "Dikey çevirme simgesi"
+
+msgid "Flip Horizontal Icon"
+msgstr "Yatay çevirme simgesi"
+
+msgid "Crop Icon"
+msgstr "Kırpma simgesi"
+
+msgid "ID (alt) Icon"
+msgstr ""
+
+msgid "HTML Icon"
+msgstr "HTML simgesi"
+
+msgid "Hourglass Icon"
+msgstr "Kum saati simgesi"
+
+msgid "Heading Icon"
+msgstr "Başlık simgesi"
+
+msgid "Google Icon"
+msgstr "Google simgesi"
+
+msgid "Games Icon"
+msgstr "Oyunlar simgesi"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "Tam ekran çıkış (alt) simgesi"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "Tam ekran (alt) simgesi"
+
+msgid "Status Icon"
+msgstr "Durum simgesi"
+
+msgid "Image Icon"
+msgstr "Görsel simgesi"
+
+msgid "Gallery Icon"
+msgstr "Galeri simgesi"
+
+msgid "Chat Icon"
+msgstr "Sohbet simgesi"
+
+msgid "Audio Icon"
+msgstr "Ses simgesi"
+
+msgid "Aside Icon"
+msgstr "Kenar simgesi"
+
+msgid "Food Icon"
+msgstr "Yemek simgesi"
+
+msgid "Exit Icon"
+msgstr "Çıkış simgesi"
+
+msgid "Excerpt View Icon"
+msgstr "Özet görünümü simgesi"
+
+msgid "Embed Video Icon"
+msgstr "Video gömme simgesi"
+
+msgid "Embed Post Icon"
+msgstr "Yazı gömme simgesi"
+
+msgid "Embed Photo Icon"
+msgstr "Fotoğraf gömme simgesi"
+
+msgid "Embed Generic Icon"
+msgstr "Jenerik gömme simgesi"
+
+msgid "Embed Audio Icon"
+msgstr "Ses gömme simgesi"
+
+msgid "Email (alt2) Icon"
+msgstr "E-posta (alt2) simgesi"
+
+msgid "Ellipsis Icon"
+msgstr "Elips simgesi"
+
+msgid "Unordered List Icon"
+msgstr "Sırasız liste simgesi"
+
+msgid "RTL Icon"
+msgstr "RTL simgesi"
+
+msgid "Ordered List RTL Icon"
+msgstr "Sıralı liste RTL simgesi"
+
+msgid "Ordered List Icon"
+msgstr "Sıralı liste simgesi"
+
+msgid "LTR Icon"
+msgstr "LTR simgesi"
+
+msgid "Custom Character Icon"
+msgstr "Özel karakter simgesi"
+
+msgid "Edit Page Icon"
+msgstr "Sayfayı düzenle simgesi"
+
+msgid "Edit Large Icon"
+msgstr "Büyük düzenle simgesi"
+
+msgid "Drumstick Icon"
+msgstr "Baget simgesi"
+
+msgid "Database View Icon"
+msgstr "Veritabanı görünümü simgesi"
+
+msgid "Database Remove Icon"
+msgstr "Veritabanı kaldırma simgesi"
+
+msgid "Database Import Icon"
+msgstr "Veritabanı içe aktarma simgesi"
+
+msgid "Database Export Icon"
+msgstr "Veritabanı dışa aktarma simgesi"
+
+msgid "Database Add Icon"
+msgstr "Veritabanı ekleme simgesi"
+
+msgid "Database Icon"
+msgstr "Veritabanı simgesi"
+
+msgid "Cover Image Icon"
+msgstr "Kapak görseli simgesi"
+
+msgid "Volume On Icon"
+msgstr "Ses açık simgesi"
+
+msgid "Volume Off Icon"
+msgstr "Ses kapalı simgesi"
+
+msgid "Skip Forward Icon"
+msgstr "İleri atla simgesi"
+
+msgid "Skip Back Icon"
+msgstr "Geri atla simgesi"
+
+msgid "Repeat Icon"
+msgstr "Tekrarla simgesi"
+
+msgid "Play Icon"
+msgstr "Oynat simgesi"
+
+msgid "Pause Icon"
+msgstr "Duraklat simgesi"
+
+msgid "Forward Icon"
+msgstr "İleri simgesi"
+
+msgid "Back Icon"
+msgstr "Geri simgesi"
+
+msgid "Columns Icon"
+msgstr "Sütunlar simgesi"
+
+msgid "Color Picker Icon"
+msgstr "Renk seçici simgesi"
+
+msgid "Coffee Icon"
+msgstr "Kahve simgesi"
+
+msgid "Code Standards Icon"
+msgstr "Kod standartları simgesi"
+
+msgid "Cloud Upload Icon"
+msgstr "Bulut yükleme simgesi"
+
+msgid "Cloud Saved Icon"
+msgstr "Bulut kaydedildi simgesi"
+
+msgid "Car Icon"
+msgstr "Araba simgesi"
+
+msgid "Camera (alt) Icon"
+msgstr "Kamera (alt) simgesi"
+
+msgid "Calculator Icon"
+msgstr "Hesap makinesi simgesi"
+
+msgid "Button Icon"
+msgstr "Düğme simgesi"
+
+msgid "Businessperson Icon"
+msgstr "İş i̇nsanı i̇konu"
+
+msgid "Tracking Icon"
+msgstr "İzleme simgesi"
+
+msgid "Topics Icon"
+msgstr "Konular simge"
+
+msgid "Replies Icon"
+msgstr "Yanıtlar simgesi"
+
+msgid "PM Icon"
+msgstr ""
+
+msgid "Friends Icon"
+msgstr "Arkadaşlar simgesi"
+
+msgid "Community Icon"
+msgstr "Topluluk simgesi"
+
+msgid "BuddyPress Icon"
+msgstr "BuddyPress simgesi"
+
+msgid "bbPress Icon"
+msgstr ""
+
+msgid "Activity Icon"
+msgstr "Etkinlik simgesi"
+
+msgid "Book (alt) Icon"
+msgstr "Kitap (alt) simgesi"
+
+msgid "Block Default Icon"
+msgstr "Blok varsayılan simgesi"
+
+msgid "Bell Icon"
+msgstr "Çan simgesi"
+
+msgid "Beer Icon"
+msgstr "Bira simgesi"
+
+msgid "Bank Icon"
+msgstr "Banka simgesi"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "Yukarı ok (alt2) simgesi"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "Yukarı ok (alt) simgesi"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "Sağ ok (alt2) simgesi"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "Sağ ok (alt) simgesi"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "Sol ok (alt2) simgesi"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "Sol ok (alt) simgesi"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "Aşağı ok (alt2) simgesi"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "Aşağı ok (alt) simgesi"
+
+msgid "Amazon Icon"
+msgstr "Amazon simgesi"
+
+msgid "Align Wide Icon"
+msgstr "Geniş hizala simgesi"
+
+msgid "Align Pull Right Icon"
+msgstr "Sağa çek hizala simgesi"
+
+msgid "Align Pull Left Icon"
+msgstr "Sola çek hizala simgesi"
+
+msgid "Align Full Width Icon"
+msgstr "Tam genişlikte hizala simgesi"
+
+msgid "Airplane Icon"
+msgstr "Uçak simgesi"
+
+msgid "Site (alt3) Icon"
+msgstr "Site (alt3) simgesi"
+
+msgid "Site (alt2) Icon"
+msgstr "Site (alt2) simgesi"
+
+msgid "Site (alt) Icon"
+msgstr "Site (alt) simgesi"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr ""
+"Sadece birkaç tıklamayla seçenek sayfaları oluşturmak için Next Fields'ya yükseltin"
+
+msgid "Invalid request args."
+msgstr "Geçersiz istek argümanları."
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "Üzgünüm, bunu yapmak için izniniz yok."
+
+msgid "Blocks Using Post Meta"
+msgstr "Yazı metası kullanan bloklar"
+
+msgid "Next Fields PRO logo"
+msgstr "Next Fields logosu"
+
+msgid "Next Fields PRO Logo"
+msgstr "Next Fields Logosu"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr ""
+"Tip media_library olarak ayarlandığında %s geçerli bir ek kimliği gerektirir."
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s nextcf'nin gerekli bir özelliğidir."
+
+msgid "The value of icon to save."
+msgstr "Kaydedilecek simgenin değeri."
+
+msgid "The type of icon to save."
+msgstr "Kaydedilecek simgenin türü."
+
+msgid "Yes Icon"
+msgstr "Evet simgesi"
+
+msgid "WordPress Icon"
+msgstr "WordPress simgesi"
+
+msgid "Warning Icon"
+msgstr "Uyarı simgesi"
+
+msgid "Visibility Icon"
+msgstr "Görünürlük simgesi"
+
+msgid "Vault Icon"
+msgstr "Kasa simgesi"
+
+msgid "Upload Icon"
+msgstr "Yükleme simgesi"
+
+msgid "Update Icon"
+msgstr "Güncelleme simgesi"
+
+msgid "Unlock Icon"
+msgstr "Kilit açma simgesi"
+
+msgid "Universal Access Icon"
+msgstr "Evrensel erişim simgesi"
+
+msgid "Undo Icon"
+msgstr "Geri al simgesi"
+
+msgid "Twitter Icon"
+msgstr "Twitter simgesi"
+
+msgid "Trash Icon"
+msgstr "Çöp kutusu simgesi"
+
+msgid "Translation Icon"
+msgstr "Çeviri simgesi"
+
+msgid "Tickets Icon"
+msgstr "Bilet simgesi"
+
+msgid "Thumbs Up Icon"
+msgstr "Başparmak yukarı simgesi"
+
+msgid "Thumbs Down Icon"
+msgstr "Başparmak aşağı simgesi"
+
+msgid "Text Icon"
+msgstr "Metin simgesi"
+
+msgid "Testimonial Icon"
+msgstr "Referans simgesi"
+
+msgid "Tagcloud Icon"
+msgstr "Etiket bulutu simgesi"
+
+msgid "Tag Icon"
+msgstr "Etiket simgesi"
+
+msgid "Tablet Icon"
+msgstr "Tablet simgesi"
+
+msgid "Store Icon"
+msgstr "Mağaza simgesi"
+
+msgid "Sticky Icon"
+msgstr "Yapışkan simge"
+
+msgid "Star Half Icon"
+msgstr "Yıldız-yarım simgesi"
+
+msgid "Star Filled Icon"
+msgstr "Yıldız dolu simge"
+
+msgid "Star Empty Icon"
+msgstr "Yıldız-boş simgesi"
+
+msgid "Sos Icon"
+msgstr "Sos simgesi"
+
+msgid "Sort Icon"
+msgstr "Sıralama simgesi"
+
+msgid "Smiley Icon"
+msgstr "Gülen yüz simgesi"
+
+msgid "Smartphone Icon"
+msgstr "Akıllı telefon simgesi"
+
+msgid "Slides Icon"
+msgstr "Slaytlar simgesi"
+
+msgid "Shield Icon"
+msgstr "Kalkan Simgesi"
+
+msgid "Share Icon"
+msgstr "Paylaş simgesi"
+
+msgid "Search Icon"
+msgstr "Arama simgesi"
+
+msgid "Screen Options Icon"
+msgstr "Ekran ayarları simgesi"
+
+msgid "Schedule Icon"
+msgstr "Zamanlama simgesi"
+
+msgid "Redo Icon"
+msgstr "İleri al simgesi"
+
+msgid "Randomize Icon"
+msgstr "Rastgele simgesi"
+
+msgid "Products Icon"
+msgstr "Ürünler simgesi"
+
+msgid "Pressthis Icon"
+msgstr "Pressthis simgesi"
+
+msgid "Post Status Icon"
+msgstr "Yazı-durumu simgesi"
+
+msgid "Portfolio Icon"
+msgstr "Portföy simgesi"
+
+msgid "Plus Icon"
+msgstr "Artı simgesi"
+
+msgid "Playlist Video Icon"
+msgstr "Oynatma listesi-video simgesi"
+
+msgid "Playlist Audio Icon"
+msgstr "Oynatma listesi-ses simgesi"
+
+msgid "Phone Icon"
+msgstr "Telefon simgesi"
+
+msgid "Performance Icon"
+msgstr "Performans simgesi"
+
+msgid "Paperclip Icon"
+msgstr "Ataç simgesi"
+
+msgid "No Icon"
+msgstr "Hayır simgesi"
+
+msgid "Networking Icon"
+msgstr "Ağ simgesi"
+
+msgid "Nametag Icon"
+msgstr "İsim etiketi simgesi"
+
+msgid "Move Icon"
+msgstr "Taşıma simgesi"
+
+msgid "Money Icon"
+msgstr "Para simgesi"
+
+msgid "Minus Icon"
+msgstr "Eksi simgesi"
+
+msgid "Migrate Icon"
+msgstr "Aktarma simgesi"
+
+msgid "Microphone Icon"
+msgstr "Mikrofon simgesi"
+
+msgid "Megaphone Icon"
+msgstr "Megafon simgesi"
+
+msgid "Marker Icon"
+msgstr "İşaret simgesi"
+
+msgid "Lock Icon"
+msgstr "Kilit simgesi"
+
+msgid "Location Icon"
+msgstr "Konum simgesi"
+
+msgid "List View Icon"
+msgstr "Liste-görünümü simgesi"
+
+msgid "Lightbulb Icon"
+msgstr "Ampul simgesi"
+
+msgid "Left Right Icon"
+msgstr "Sol-sağ simgesi"
+
+msgid "Layout Icon"
+msgstr "Düzen simgesi"
+
+msgid "Laptop Icon"
+msgstr "Dizüstü bilgisayar simgesi"
+
+msgid "Info Icon"
+msgstr "Bilgi simgesi"
+
+msgid "Index Card Icon"
+msgstr "Dizin-kartı simgesi"
+
+msgid "ID Icon"
+msgstr ""
+
+msgid "Hidden Icon"
+msgstr "Gizli simgesi"
+
+msgid "Heart Icon"
+msgstr "Kalp Simgesi"
+
+msgid "Hammer Icon"
+msgstr "Çekiç simgesi"
+
+msgid "Groups Icon"
+msgstr "Gruplar simgesi"
+
+msgid "Grid View Icon"
+msgstr "Izgara-görünümü simgesi"
+
+msgid "Forms Icon"
+msgstr "Formlar simgesi"
+
+msgid "Flag Icon"
+msgstr "Bayrak simgesi"
+
+msgid "Filter Icon"
+msgstr "Filtre simgesi"
+
+msgid "Feedback Icon"
+msgstr "Geri bildirim simgesi"
+
+msgid "Facebook (alt) Icon"
+msgstr "Facebook alt simgesi"
+
+msgid "Facebook Icon"
+msgstr "Facebook simgesi"
+
+msgid "External Icon"
+msgstr "Harici simgesi"
+
+msgid "Email (alt) Icon"
+msgstr "E-posta alt simgesi"
+
+msgid "Email Icon"
+msgstr "E-posta simgesi"
+
+msgid "Video Icon"
+msgstr "Video simgesi"
+
+msgid "Unlink Icon"
+msgstr "Bağlantıyı kaldır simgesi"
+
+msgid "Underline Icon"
+msgstr "Altı çizili simgesi"
+
+msgid "Text Color Icon"
+msgstr "Metin rengi simgesi"
+
+msgid "Table Icon"
+msgstr "Tablo simgesi"
+
+msgid "Strikethrough Icon"
+msgstr "Üstü çizili simgesi"
+
+msgid "Spellcheck Icon"
+msgstr "Yazım denetimi simgesi"
+
+msgid "Remove Formatting Icon"
+msgstr "Biçimlendirme kaldır simgesi"
+
+msgid "Quote Icon"
+msgstr "Alıntı simgesi"
+
+msgid "Paste Word Icon"
+msgstr "Kelime yapıştır simgesi"
+
+msgid "Paste Text Icon"
+msgstr "Metin yapıştır simgesi"
+
+msgid "Paragraph Icon"
+msgstr "Paragraf simgesi"
+
+msgid "Outdent Icon"
+msgstr "Dışarı it simgesi"
+
+msgid "Kitchen Sink Icon"
+msgstr "Mutfak lavabosu simgesi"
+
+msgid "Justify Icon"
+msgstr "İki yana yasla simgesi"
+
+msgid "Italic Icon"
+msgstr "Eğik simgesi"
+
+msgid "Insert More Icon"
+msgstr "Daha fazla ekle simgesi"
+
+msgid "Indent Icon"
+msgstr "Girinti simgesi"
+
+msgid "Help Icon"
+msgstr "Yardım simgesi"
+
+msgid "Expand Icon"
+msgstr "Genişletme simgesi"
+
+msgid "Contract Icon"
+msgstr "Sözleşme simgesi"
+
+msgid "Code Icon"
+msgstr "Kod simgesi"
+
+msgid "Break Icon"
+msgstr "Mola simgesi"
+
+msgid "Bold Icon"
+msgstr "Kalın simgesi"
+
+msgid "Edit Icon"
+msgstr "Düzenle simgesi"
+
+msgid "Download Icon"
+msgstr "İndirme simgesi"
+
+msgid "Dismiss Icon"
+msgstr "Kapat simgesi"
+
+msgid "Desktop Icon"
+msgstr "Masaüstü simgesi"
+
+msgid "Dashboard Icon"
+msgstr "Pano simgesi"
+
+msgid "Cloud Icon"
+msgstr "Bulut simgesi"
+
+msgid "Clock Icon"
+msgstr "Saat simgesi"
+
+msgid "Clipboard Icon"
+msgstr "Pano simgesi"
+
+msgid "Chart Pie Icon"
+msgstr "Pasta grafiği simgesi"
+
+msgid "Chart Line Icon"
+msgstr "Grafik çizgisi simgesi"
+
+msgid "Chart Bar Icon"
+msgstr "Grafik çubuğu simgesi"
+
+msgid "Chart Area Icon"
+msgstr "Grafik alanı simgesi"
+
+msgid "Category Icon"
+msgstr "Kategori simgesi"
+
+msgid "Cart Icon"
+msgstr "Sepet simgesi"
+
+msgid "Carrot Icon"
+msgstr "Havuç simgesi"
+
+msgid "Camera Icon"
+msgstr "Kamera simgesi"
+
+msgid "Calendar (alt) Icon"
+msgstr "Takvim alt simgesi"
+
+msgid "Calendar Icon"
+msgstr "Takvim simgesi"
+
+msgid "Businesswoman Icon"
+msgstr "İş adamı simgesi"
+
+msgid "Building Icon"
+msgstr "Bina simgesi"
+
+msgid "Book Icon"
+msgstr "Kitap simgesi"
+
+msgid "Backup Icon"
+msgstr "Yedekleme simgesi"
+
+msgid "Awards Icon"
+msgstr "Ödül simgesi"
+
+msgid "Art Icon"
+msgstr "Sanat simgesi"
+
+msgid "Arrow Up Icon"
+msgstr "Yukarı ok simgesi"
+
+msgid "Arrow Right Icon"
+msgstr "Sağ ok simgesi"
+
+msgid "Arrow Left Icon"
+msgstr "Sol ok simgesi"
+
+msgid "Arrow Down Icon"
+msgstr "Aşağı ok simgesi"
+
+msgid "Archive Icon"
+msgstr "Arşiv simgesi"
+
+msgid "Analytics Icon"
+msgstr "Analitik simgesi"
+
+msgid "Align Right Icon"
+msgstr "Hizalama-sağ simgesi"
+
+msgid "Align None Icon"
+msgstr "Hizalama-yok simgesi"
+
+msgid "Align Left Icon"
+msgstr "Hizalama-sol simgesi"
+
+msgid "Align Center Icon"
+msgstr "Hizalama-ortala simgesi"
+
+msgid "Album Icon"
+msgstr "Albüm simgesi"
+
+msgid "Users Icon"
+msgstr "Kullanıcı simgesi"
+
+msgid "Tools Icon"
+msgstr "Araçlar simgesi"
+
+msgid "Site Icon"
+msgstr "Site simgesi"
+
+msgid "Settings Icon"
+msgstr "Ayarlar simgesi"
+
+msgid "Post Icon"
+msgstr "Yazı simgesi"
+
+msgid "Plugins Icon"
+msgstr "Eklentiler simgesi"
+
+msgid "Page Icon"
+msgstr "Sayfa simgesi"
+
+msgid "Network Icon"
+msgstr "Ağ simgesi"
+
+msgid "Multisite Icon"
+msgstr "Çoklu site simgesi"
+
+msgid "Media Icon"
+msgstr "Ortam simgesi"
+
+msgid "Links Icon"
+msgstr "Bağlantılar simgesi"
+
+msgid "Home Icon"
+msgstr "Ana sayfa simgesi"
+
+msgid "Customizer Icon"
+msgstr "Özelleştirici simgesi"
+
+msgid "Comments Icon"
+msgstr "Yorumlar simgesi"
+
+msgid "Collapse Icon"
+msgstr "Daraltma simgesi"
+
+msgid "Appearance Icon"
+msgstr "Görünüm simgesi"
+
+msgid "Generic Icon"
+msgstr "Jenerik simgesi"
+
+msgid "Icon picker requires a value."
+msgstr "Simge seçici bir değer gerektirir."
+
+msgid "Icon picker requires an icon type."
+msgstr "Simge seçici bir simge türü gerektirir."
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+"Arama sorgunuzla eşleşen mevcut simgeler aşağıdaki simge seçicide güncellenmiştir."
+
+msgid "No results found for that search term"
+msgstr "Bu arama terimi için sonuç bulunamadı"
+
+msgid "Array"
+msgstr "Dizi"
+
+msgid "String"
+msgstr "Dize"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "Simge için dönüş biçimini belirtin. %s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr "İçerik editörlerinin simgeyi nereden seçebileceğini seçin."
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr "Kullanmak istediğiniz simgenin web adresi veya Veri adresi olarak svg"
+
+msgid "Browse Media Library"
+msgstr "Ortam kütüphanesine göz at"
+
+msgid "The currently selected image preview"
+msgstr "Seçili görselin önizlemesi"
+
+msgid "Click to change the icon in the Media Library"
+msgstr "Ortam kütüphanesinnde simgeyi değiştirmek için tıklayın"
+
+msgid "Search icons..."
+msgstr "Arama simgeleri..."
+
+msgid "Media Library"
+msgstr "Ortam kütüphanesi"
+
+msgid "Dashicons"
+msgstr "Panel simgeleri"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+"Bir simge seçmek için etkileşimli bir kullanıcı arayüzü. Dashicons, ortam kütüphanesi veya bağımsız bir adres girişi arasından seçim yapın."
+
+msgid "Icon Picker"
+msgstr "Simge seçici"
+
+msgid "JSON Load Paths"
+msgstr "JSON yükleme yolları"
+
+msgid "JSON Save Paths"
+msgstr "JSON kaydetme yolları"
+
+msgid "Registered Next Fields Forms"
+msgstr "Kayıtlı Next Fields formları"
+
+msgid "Shortcode Enabled"
+msgstr "Kısa kod etkin"
+
+msgid "Field Settings Tabs Enabled"
+msgstr "Saha ayarları sekmeleri etkin"
+
+msgid "Field Type Modal Enabled"
+msgstr "Alan türü modali etkin"
+
+msgid "Admin UI Enabled"
+msgstr "Yönetici kullanıcı arayüzü etkin"
+
+msgid "Block Preloading Enabled"
+msgstr "Blok ön yükleme etkin"
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr "Her bir Next Fields blok sürümü için bloklar"
+
+msgid "Blocks Per API Version"
+msgstr "Her bir API sürümü için bloklar"
+
+msgid "Registered Next Fields Blocks"
+msgstr "Kayıtlı Next Fields blokları"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Standard"
+msgstr "Standart"
+
+msgid "REST API Format"
+msgstr "REST API biçimi"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "Kayıtlı seçenekler sayfaları (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "Kayıtlı seçenekler sayfaları (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "Kayıtlı seçenekler sayfaları (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr "Seçenekler sayfaları UI etkin"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "Kayıtlı taksonomiler (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "Kayıtlı taksonomiler (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "Kayıtlı yazı tipleri (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "Kayıtlı yazı tipleri (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "Yazı tipleri ve taksonomiler etkinleştirildi"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr "Alan türüne göre üçüncü taraf alanlarının sayısı"
+
+msgid "Number of Fields by Field Type"
+msgstr "Alan türüne göre alan sayısı"
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "GraphQL için alan grupları etkinleştirildi"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "REST API için alan grupları etkinleştirildi"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "Kayıtlı alan grupları (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "Kayıtlı alan grupları (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "Kayıtlı alan grupları (UI)"
+
+msgid "Active Plugins"
+msgstr "Etkin eklentiler"
+
+msgid "Parent Theme"
+msgstr "Ebeveyn tema"
+
+msgid "Active Theme"
+msgstr "Etkin tema"
+
+msgid "Is Multisite"
+msgstr "Çoklu site mi"
+
+msgid "MySQL Version"
+msgstr "MySQL sürümü"
+
+msgid "WordPress Version"
+msgstr "WordPress Sürümü"
+
+msgid "Subscription Expiry Date"
+msgstr "Abonelik sona erme tarihi"
+
+msgid "License Status"
+msgstr "Lisans durumu"
+
+msgid "License Type"
+msgstr "Lisans türü"
+
+msgid "Licensed URL"
+msgstr "Lisanslanan web adresi"
+
+msgid "License Activated"
+msgstr "Lisans etkinleştirildi"
+
+msgid "Free"
+msgstr "Ücretsiz"
+
+msgid "Plugin Type"
+msgstr "Eklenti tipi"
+
+msgid "Plugin Version"
+msgstr "Eklenti sürümü"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+"Bu bölüm, Next Fields yapılandırmanız hakkında destek ekibine sağlamak için yararlı olabilecek hata ayıklama bilgilerini içerir."
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr ""
+"Kaydetmeden önce bu sayfadaki bir Next Fields Bloğuna dikkat edilmesi gerekiyor."
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+"Bu veriler, çıktı sırasında değiştirilen değerleri tespit ettiğimizde günlüğe kaydedilir. Kodunuzdaki değerleri temizledikten sonra %1$sgünlüğü temizleyin ve kapatın%2$s. Değişen değerleri tekrar tespit edersek bildirim yeniden görünecektir."
+
+msgid "Dismiss permanently"
+msgstr "Kalıcı olarak kapat"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr "İçerik düzenleyicileri için talimatlar. Veri gönderirken gösterilir."
+
+msgid "Has no term selected"
+msgstr "Seçilmiş bir terim yok"
+
+msgid "Has any term selected"
+msgstr "Seçilmiş herhangi bir terim"
+
+msgid "Terms do not contain"
+msgstr "Terimler şunları içermez"
+
+msgid "Terms contain"
+msgstr "Terimler şunları içerir"
+
+msgid "Term is not equal to"
+msgstr "Terim şuna eşit değildir"
+
+msgid "Term is equal to"
+msgstr "Terim şuna eşittir"
+
+msgid "Has no user selected"
+msgstr "Seçili kullanıcı yok"
+
+msgid "Has any user selected"
+msgstr "Herhangi bir kullanıcı"
+
+msgid "Users do not contain"
+msgstr "Şunları içermeyen kullanıcılar"
+
+msgid "Users contain"
+msgstr "Şunları içeren kullanıcılar"
+
+msgid "User is not equal to"
+msgstr "Şuna eşit olmayan kullanıcı"
+
+msgid "User is equal to"
+msgstr "Şuna eşit olan kullanıcı"
+
+msgid "Has no page selected"
+msgstr "Seçili sayfa yok"
+
+msgid "Has any page selected"
+msgstr "Seçili herhangi bir sayfa"
+
+msgid "Pages do not contain"
+msgstr "Şunu içermeyen sayfalar"
+
+msgid "Pages contain"
+msgstr "Şunu içeren sayfalar"
+
+msgid "Page is not equal to"
+msgstr "Şuna eşit olmayan sayfa"
+
+msgid "Page is equal to"
+msgstr "Şuna eşit olan sayfa"
+
+msgid "Has no relationship selected"
+msgstr "Seçili llişkisi olmayan"
+
+msgid "Has any relationship selected"
+msgstr "Herhangi bir ilişki seçilmiş olan"
+
+msgid "Has no post selected"
+msgstr "Seçili hiç bir yazısı olmayan"
+
+msgid "Has any post selected"
+msgstr "Seçili herhangi bir yazısı olan"
+
+msgid "Posts do not contain"
+msgstr "Şunu içermeyen yazı"
+
+msgid "Posts contain"
+msgstr "Şunu içeren yazı"
+
+msgid "Post is not equal to"
+msgstr "Şuna eşit olmayan yazı"
+
+msgid "Post is equal to"
+msgstr "Şuna eşit olan yazı"
+
+msgid "Relationships do not contain"
+msgstr "Şunu içermeyen ilişliler"
+
+msgid "Relationships contain"
+msgstr "Şunu içeren ilişliler"
+
+msgid "Relationship is not equal to"
+msgstr "Şuna eşit olmayan ilişkiler"
+
+msgid "Relationship is equal to"
+msgstr "Şuna eşit olan ilişkiler"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Next Fields alanları"
+
+msgid "Next Fields PRO Feature"
+msgstr "Next Fields Özelliği"
+
+msgid "Renew PRO to Unlock"
+msgstr "Kilidi açmak için PRO'yu yenileyin"
+
+msgid "Renew PRO License"
+msgstr "PRO lisansını yenile"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "PRO alanları etkin bir lisans olmadan düzenlenemez."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Bir Next Fields bloğuna atanan alan gruplarını düzenlemek için lütfen Next Fields lisansınızı etkinleştirin."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr ""
+"Bu seçenekler sayfasını düzenlemek için lütfen Next Fields lisansınızı etkinleştirin."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"Temizlenmiş HTML değerlerinin döndürülmesi yalnızca format_value da true olduğunda mümkündür. Alan değerleri güvenlik için döndürülmemiştir."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"Temizlenmiş bir HTML değerinin döndürülmesi yalnızca format_value da true olduğunda mümkündür. Alan değeri güvenlik için döndürülmemiştir."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+"%1$s Next Fields artık <code>the_field</code> veya Next Fields kısa kodu tarafından işlendiğinde güvenli olmayan HTML’i otomatik olarak temizliyor. Bazı alanlarınızın çıktısının bu değişiklikle değiştirildiğini tespit ettik, ancak bu kritik bir değişiklik olmayabilir. %2$s."
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Daha fazla ayrıntı için lütfen site yöneticinize veya geliştiricinize başvurun."
+
+msgid "Learn&nbsp;more"
+msgstr "Daha&nbsp;fazlasını&nbsp;öğren"
+
+msgid "Hide&nbsp;details"
+msgstr "Ayrıntıları&nbsp;gizle"
+
+msgid "Show&nbsp;details"
+msgstr "Detayları&nbsp;göster"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - %3$s aracılığıyla işlenir"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Next Fields lisansını yenile"
+
+msgid "Renew License"
+msgstr "Lisansı yenile"
+
+msgid "Manage License"
+msgstr "Lisansı yönet"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "'Yüksek' konum blok düzenleyicide desteklenmiyor"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Next Fields'ya yükseltin"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+"Next Fields <a href=\"%s\" target=\"_blank\">seçenek sayfaları</a>, alanlar aracılığıyla genel ayarları yönetmeye yönelik özel yönetici sayfalarıdır. Birden fazla sayfa ve alt sayfa oluşturabilirsiniz."
+
+msgid "Add Options Page"
+msgstr "Seçenekler sayfası ekle"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "Editörde başlığın yer tutucusu olarak kullanılır."
+
+msgid "Title Placeholder"
+msgstr "Başlık yer tutucusu"
+
+msgid "4 Months Free"
+msgstr "4 Ay ücretsiz"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(%s öğesinden çoğaltıldı)"
+
+msgid "Select Options Pages"
+msgstr "Seçenekler sayfalarını seçin"
+
+msgid "Duplicate taxonomy"
+msgstr "Taksonomiyi çoğalt"
+
+msgid "Create taxonomy"
+msgstr "Taksonomi oluştur"
+
+msgid "Duplicate post type"
+msgstr "Yazı tipini çoğalt"
+
+msgid "Create post type"
+msgstr "Yazı tipi oluştur"
+
+msgid "Link field groups"
+msgstr "Alan gruplarını bağla"
+
+msgid "Add fields"
+msgstr "Alan ekle"
+
+msgid "This Field"
+msgstr "Bu alan"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields"
+
+msgid "Feedback"
+msgstr "Geri bildirim"
+
+msgid "Support"
+msgstr "Destek"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "geliştiren ve devam ettiren"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr "Bu %s öğesini seçilen alan gruplarının konum kurallarına ekleyin."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+"Çift yönlü ayarın etkinleştirilmesi, güncellenen öğenin Posta Kimliğini, Sınıflandırma Kimliğini veya Kullanıcı Kimliğini ekleyerek veya kaldırarak, bu alan için seçilen her değer için hedef alanlardaki bir değeri güncellemenize olanak tanır. Daha fazla bilgi için lütfen <a href=\"%s\" target=\"_blank\">belgeleri</a> okuyun."
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"Referansı güncellenmekte olan öğeye geri depolamak için alanları seçin. Bu alanı seçebilirsiniz. Hedef alanlar bu alanın görüntülendiği yerle uyumlu olmalıdır. Örneğin, bu alan bir Taksonomide görüntüleniyorsa, hedef alanınız Taksonomi türünde olmalıdır"
+
+msgid "Target Field"
+msgstr "Hedef alan"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr "Seçilen değerlerdeki bir alanı bu kimliğe referans vererek güncelleyin"
+
+msgid "Bidirectional"
+msgstr "Çift yönlü"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "%s alanı"
+
+msgid "Select Multiple"
+msgstr "Birden çok seçin"
+
+msgid "WP Engine logo"
+msgstr "WP Engine logosu"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr ""
+"Yalnızca küçük harfler, alt çizgiler ve kısa çizgiler, en fazla 32 karakter."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "Bu sınıflandırmanın terimlerini atamak için kullanılan yetenek adı."
+
+msgid "Assign Terms Capability"
+msgstr "Terim yeteneği ata"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "Bu sınıflandırmanın terimlerini silmeye yönelik yetenek adı."
+
+msgid "Delete Terms Capability"
+msgstr "Terim yeteneği sil"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "Bu sınıflandırmanın terimlerini düzenlemeye yönelik yetenek adı."
+
+msgid "Edit Terms Capability"
+msgstr "Terim yeteneği düzenle"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "Bu sınıflandırmanın terimlerini yönetmeye yönelik yetenek adı."
+
+msgid "Manage Terms Capability"
+msgstr "Terim yeteneği yönet"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Yazıların arama sonuçlarından ve sınıflandırma arşivi sayfalarından hariç tutulup tutulmayacağını ayarlar."
+
+msgid "More Tools from WP Engine"
+msgstr "WP Engine'den daha fazla araç"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "WordPress ile geliştirenler için, %s ekibi tarafından oluşturuldu"
+
+msgid "View Pricing & Upgrade"
+msgstr "Fiyatlandırmayı görüntüle ve yükselt"
+
+msgid "Learn More"
+msgstr "Daha fazla bilgi"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+"Next Fields blokları ve seçenek sayfaları gibi özelliklerin yanı sıra tekrarlayıcı, esnek içerik, klonlama ve galeri gibi gelişmiş alan türleriyle iş akışınızı hızlandırın ve daha iyi web siteleri geliştirin."
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr ""
+"Next Fields ile gelişmiş özelliklerin kilidini açın ve daha fazlasını oluşturun"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s alanları"
+
+msgid "No terms"
+msgstr "Terim yok"
+
+msgid "No post types"
+msgstr "Yazı tipi yok"
+
+msgid "No posts"
+msgstr "Yazı yok"
+
+msgid "No taxonomies"
+msgstr "Taksonomi yok"
+
+msgid "No field groups"
+msgstr "Alan grubu yok"
+
+msgid "No fields"
+msgstr "Alan yok"
+
+msgid "No description"
+msgstr "Açıklama yok"
+
+msgid "Any post status"
+msgstr "Herhangi bir yazı durumu"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Bu taksonomi anahtarı, Next Fields dışında kayıtlı başka bir taksonomi tarafından zaten kullanılıyor ve kullanılamaz."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Bu taksonomi anahtarı Next Fields'deki başka bir taksonomi tarafından zaten kullanılıyor ve kullanılamaz."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Taksonomi anahtarı yalnızca küçük harf alfasayısal karakterler, alt çizgiler veya kısa çizgiler içermelidir."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "Taksonomi anahtarı 32 karakterden kısa olmalıdır."
+
+msgid "No Taxonomies found in Trash"
+msgstr "Çöp kutusunda taksonomi bulunamadı"
+
+msgid "No Taxonomies found"
+msgstr "Taksonomi bulunamadı"
+
+msgid "Search Taxonomies"
+msgstr "Taksonomilerde ara"
+
+msgid "View Taxonomy"
+msgstr "Taksonomi görüntüle"
+
+msgid "New Taxonomy"
+msgstr "Yeni taksonomi"
+
+msgid "Edit Taxonomy"
+msgstr "Taksonomi düzenle"
+
+msgid "Add New Taxonomy"
+msgstr "Yeni taksonomi ekle"
+
+msgid "No Post Types found in Trash"
+msgstr "Çöp kutusunda yazı tipi bulunamadı"
+
+msgid "No Post Types found"
+msgstr "Yazı tipi bulunamadı"
+
+msgid "Search Post Types"
+msgstr "Yazı tiplerinde ara"
+
+msgid "View Post Type"
+msgstr "Yazı tipini görüntüle"
+
+msgid "New Post Type"
+msgstr "Yeni yazı tipi"
+
+msgid "Edit Post Type"
+msgstr "Yazı tipini düzenle"
+
+msgid "Add New Post Type"
+msgstr "Yeni yazı tipi ekle"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Bu yazı tipi anahtarı, Next Fields dışında kayıtlı başka bir yazı tipi tarafından zaten kullanılıyor ve kullanılamaz."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Bu yazı tipi anahtarı, Next Fields'deki başka bir yazı tipi tarafından zaten kullanılıyor ve kullanılamaz."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Bu alan, WordPress'e <a href=\"%s\" target=\"_blank\">ayrılmış bir terim</a> olmamalıdır."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Yazı tipi anahtarı yalnızca küçük harf alfasayısal karakterler, alt çizgiler veya kısa çizgiler içermelidir."
+
+msgid "The post type key must be under 20 characters."
+msgstr "Yazı tipi anahtarı 20 karakterin altında olmalıdır."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Bu alanın Next Fields bloklarında kullanılmasını önermiyoruz."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"WordPress WYSIWYG düzenleyicisini yazılar ve sayfalarda görüldüğü gibi görüntüler ve multimedya içeriğine de olanak tanıyan zengin bir metin düzenleme deneyimi sunar."
+
+msgid "WYSIWYG Editor"
+msgstr "WYSIWYG düzenleyicisi"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Veri nesneleri arasında ilişkiler oluşturmak için kullanılabilecek bir veya daha fazla kullanıcının seçilmesine olanak tanır."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr ""
+"Web adreslerini depolamak için özel olarak tasarlanmış bir metin girişi."
+
+msgid "URL"
+msgstr "Web adresi"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"1 veya 0 değerini seçmenizi sağlayan bir geçiş (açık veya kapalı, doğru veya yanlış vb.). Stilize edilmiş bir anahtar veya onay kutusu olarak sunulabilir."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Zaman seçmek için etkileşimli bir kullanıcı arayüzü. Saat formatı alan ayarları kullanılarak özelleştirilebilir."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "Metin paragraflarını depolamak için temel bir metin alanı girişi."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr ""
+"Tek dize değerlerini depolamak için kullanışlı olan temel bir metin girişi."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Alan ayarlarında belirtilen kriterlere ve seçeneklere göre bir veya daha fazla sınıflandırma teriminin seçilmesine olanak tanır."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"Düzenleme ekranında alanları sekmeli bölümler halinde gruplandırmanıza olanak tanır. Alanları düzenli ve yapılandırılmış tutmak için kullanışlıdır."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "Belirttiğiniz seçeneklerin yer aldığı açılır liste."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"Şu anda düzenlemekte olduğunuz öğeyle bir ilişki oluşturmak amacıyla bir veya daha fazla gönderiyi, sayfayı veya özel gönderi türü öğesini seçmek için çift sütunlu bir arayüz. Arama ve filtreleme seçeneklerini içerir."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"Bir aralık kaydırıcı öğesi kullanılarak belirli bir aralıktaki sayısal bir değerin seçilmesine yönelik bir giriş."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"Kullanıcının belirttiğiniz değerlerden tek bir seçim yapmasına olanak tanıyan bir grup radyo düğmesi girişi."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Bir veya daha fazla yazıyı, sayfayı veya yazı tipi öğesini arama seçeneğiyle birlikte seçmek için etkileşimli ve özelleştirilebilir bir kullanıcı arayüzü. "
+
+msgid "An input for providing a password using a masked field."
+msgstr "Maskelenmiş bir alan kullanarak parola sağlamaya yönelik bir giriş."
+
+msgid "Filter by Post Status"
+msgstr "Yazı durumuna göre filtrele"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"Arama seçeneğiyle birlikte bir veya daha fazla yazıyı, sayfayı, özel yazı tipi ögesini veya arşiv adresini seçmek için etkileşimli bir açılır menü."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"Yerel WordPress oEmbed işlevselliğini kullanarak video, resim, tweet, ses ve diğer içerikleri gömmek için etkileşimli bir bileşen."
+
+msgid "An input limited to numerical values."
+msgstr "Sayısal değerlerle sınırlı bir giriş."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"Diğer alanların yanında editörlere bir mesaj görüntülemek için kullanılır. Alanlarınızla ilgili ek bağlam veya talimatlar sağlamak için kullanışlıdır."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"WordPress yerel bağlantı seçiciyi kullanarak bir bağlantıyı ve onun başlık ve hedef gibi özelliklerini belirtmenize olanak tanır."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr ""
+"Görselleri yüklemek veya seçmek için yerel WordPress ortam seçicisini kullanır."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Verileri ve düzenleme ekranını daha iyi organize etmek için alanları gruplar halinde yapılandırmanın bir yolunu sağlar."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Google Haritalar'ı kullanarak konum seçmek için etkileşimli bir kullanıcı arayüzü. Doğru şekilde görüntülenmesi için bir Google Haritalar API anahtarı ve ek yapılandırma gerekir."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr ""
+"Dosyaları yüklemek veya seçmek için yerel WordPress ortam seçicisini kullanır."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr ""
+"E-posta adreslerini saklamak için özel olarak tasarlanmış bir metin girişi."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Tarih ve saat seçmek için etkileşimli bir kullanıcı arayüzü. Tarih dönüş biçimi alan ayarları kullanılarak özelleştirilebilir."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Tarih seçmek için etkileşimli bir kullanıcı arayüzü. Tarih dönüş biçimi alan ayarları kullanılarak özelleştirilebilir."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr ""
+"Bir renk seçmek veya Hex değerini belirtmek için etkileşimli bir kullanıcı arayüzü."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"Kullanıcının belirttiğiniz bir veya daha fazla değeri seçmesine olanak tanıyan bir grup onay kutusu girişi."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"Belirlediğiniz değerlere sahip bir grup düğme, kullanıcılar sağlanan değerlerden bir seçeneği seçebilir."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"Özel alanları, içeriği düzenlerken gösterilen daraltılabilir paneller halinde gruplandırmanıza ve düzenlemenize olanak tanır. Büyük veri kümelerini düzenli tutmak için kullanışlıdır."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"Bu, tekrar tekrar tekrarlanabilecek bir dizi alt alanın üst öğesi olarak hareket ederek slaytlar, ekip üyeleri ve harekete geçirici mesaj parçaları gibi yinelenen içeriklere yönelik bir çözüm sağlar."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"Bu, bir ek koleksiyonunu yönetmek için etkileşimli bir arayüz sağlar. Çoğu ayar görsel alanı türüne benzer. Ek ayarlar, galeride yeni eklerin nereye ekleneceğini ve izin verilen minimum/maksimum ek sayısını belirtmenize olanak tanır."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"Bu, basit, yapılandırılmış, yerleşim tabanlı bir düzenleyici sağlar. Esnek içerik alanı, mevcut blokları tasarlamak için yerleşimleri ve alt alanları kullanarak içeriği tam kontrolle tanımlamanıza, oluşturmanıza ve yönetmenize olanak tanır."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"Bu, mevcut alanları seçmenize ve görüntülemenize olanak tanır. Veritabanındaki hiçbir alanı çoğaltmaz, ancak seçilen alanları çalışma zamanında yükler ve görüntüler. Klon alanı kendisini seçilen alanlarla değiştirebilir veya seçilen alanları bir alt alan grubu olarak görüntüleyebilir."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Çoğalt"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+msgid "JSON (newer)"
+msgstr "JSON (daha yeni)"
+
+msgid "Original"
+msgstr "Orijinal"
+
+msgid "Invalid post ID."
+msgstr "Geçersiz yazı kimliği."
+
+msgid "Invalid post type selected for review."
+msgstr "İnceleme için geçersiz yazı tipi seçildi."
+
+msgid "More"
+msgstr "Daha fazlası"
+
+msgid "Tutorial"
+msgstr "Başlangıç Kılavuzu"
+
+msgid "Select Field"
+msgstr "Alan seç"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Farklı bir arama terimi deneyin veya %s göz atın"
+
+msgid "Popular fields"
+msgstr "Popüler alanlar"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "'%s' sorgusu için arama sonucu yok"
+
+msgid "Search fields..."
+msgstr "Arama alanları..."
+
+msgid "Select Field Type"
+msgstr "Alan tipi seçin"
+
+msgid "Popular"
+msgstr "Popüler"
+
+msgid "Add Taxonomy"
+msgstr "Sınıflandırma ekle"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr ""
+"Yazı tipi içeriğini sınıflandırmak için özel sınıflandırmalar oluşturun"
+
+msgid "Add Your First Taxonomy"
+msgstr "İlk sınıflandırmanızı ekleyin"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "Hiyerarşik taksonomilerin alt ögeleri (kategoriler gibi) olabilir."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr ""
+"Ön uçta ve yönetici kontrol panelinde bir sınıflandırmayı görünür hale getirir."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr ""
+"Bu sınıflandırmayla sınıflandırılabilecek bir veya daha fazla yazı tipi."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "tür"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Tür"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Türler"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"'WP_REST_Terms_Controller' yerine kullanılacak isteğe bağlı özel denetleyici."
+
+msgid "Expose this post type in the REST API."
+msgstr "Bu yazı tipini REST API'sinde gösterin."
+
+msgid "Customize the query variable name"
+msgstr "Sorgu değişkeni adını özelleştirin"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Terimlere, güzel olmayan kalıcı bağlantı kullanılarak erişilebilir, örneğin, {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Hiyerarşik sınıflandırmalar için web adreslerindeki üst-alt terimler."
+
+msgid "Customize the slug used in the URL"
+msgstr "Adreste kullanılan kısa ismi özelleştir"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Bu sınıflandırmaya ilişkin kalıcı bağlantılar devre dışı bırakıldı."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+"Kısa isim olarak sınıflandırma anahtarını kullanarak adresi yeniden yazın. Kalıcı bağlantı yapınız şöyle olacak"
+
+msgid "Taxonomy Key"
+msgstr "Sınıflandırma anahtarı"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "Bu sınıflandırma için kullanılacak kalıcı bağlantı türünü seçin."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr ""
+"Yazı tipi listeleme ekranlarında sınıflandırma için bir sütun görüntüleyin."
+
+msgid "Show Admin Column"
+msgstr "Yönetici sütununu göster"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Hızlı/toplu düzenleme panelinde sınıflandırmayı göster."
+
+msgid "Quick Edit"
+msgstr "Hızlı düzenle"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "Etiket bulutu gereç kontrollerindeki sınıflandırmayı listele."
+
+msgid "Tag Cloud"
+msgstr "Etiket bulutu"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"Bir meta kutusundan kaydedilen sınıflandırma verilerinin temizlenmesi için çağrılacak bir PHP işlev adı."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Meta kutusu temizleme geri çağrısı"
+
+msgid "Register Meta Box Callback"
+msgstr "Meta kutusu geri çağrısını kaydet"
+
+msgid "No Meta Box"
+msgstr "Meta mutusu yok"
+
+msgid "Custom Meta Box"
+msgstr "Özel meta kutusu"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"İçerik düzenleyici ekranındaki meta kutusunu kontrol eder. Varsayılan olarak, hiyerarşik sınıflandırmalar için Kategoriler meta kutusu gösterilir ve hiyerarşik olmayan sınıflandırmalar için Etiketler meta kutusu gösterilir."
+
+msgid "Meta Box"
+msgstr "Meta kutusu"
+
+msgid "Categories Meta Box"
+msgstr "Kategoriler meta kutusu"
+
+msgid "Tags Meta Box"
+msgstr "Etiketler meta kutusu"
+
+msgid "A link to a tag"
+msgstr "Bir etikete bağlantı"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+"Blok düzenleyicide kullanılan bir gezinme bağlantısı bloğu varyasyonunu açıklar."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "Bir %s bağlantısı"
+
+msgid "Tag Link"
+msgstr "Etiket bağlantısı"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+"Blok düzenleyicide kullanılan gezinme bağlantısı blok varyasyonu için bir başlık atar."
+
+msgid "← Go to tags"
+msgstr "← Etiketlere git"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"Bir terimi güncelleştirdikten sonra ana dizine geri bağlanmak için kullanılan metni atar."
+
+msgid "Back To Items"
+msgstr "Öğelere geri dön"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← %s git"
+
+msgid "Tags list"
+msgstr "Etiket listesi"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "Tablonun gizli başlığına metin atası yapar."
+
+msgid "Tags list navigation"
+msgstr "Etiket listesi dolaşımı"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "Tablo sayfalandırma gizli başlığına metin ataması yapar."
+
+msgid "Filter by category"
+msgstr "Kategoriye göre filtrele"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "Yazı listeleri tablosundaki filtre düğmesine metin ataması yapar."
+
+msgid "Filter By Item"
+msgstr "Ögeye göre filtrele"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "%s ile filtrele"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Tanım bölümü varsayılan olarak ön planda değildir, yine de bazı temalar bu bölümü gösterebilir."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "Etiketleri düzenle ekranındaki açıklama alanını tanımlar."
+
+msgid "Description Field Description"
+msgstr "Açıklama alanı tanımı"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"Hiyerarşi oluşturmak için bir üst terim atayın. Örneğin Jazz terimi Bebop ve Big Band'in üst öğesi olacaktır"
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "Etiketleri düzenle ekranındaki ana alanı açıklar."
+
+msgid "Parent Field Description"
+msgstr "Ana alan açıklaması"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"\"Kısa isim\", adın web adresi dostu sürümüdür. Genellikle tamamı küçük harftir ve yalnızca harf, sayı ve kısa çizgi içerir."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Etiketleri düzenle ekranındaki kısa isim alanını tanımlar."
+
+msgid "Slug Field Description"
+msgstr "Kısa isim alanı açıklaması"
+
+msgid "The name is how it appears on your site"
+msgstr "Ad, sitenizde nasıl göründüğüdür"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Etiketleri düzenle ekranındaki ad alanını açıklar."
+
+msgid "Name Field Description"
+msgstr "Ad alan açıklaması"
+
+msgid "No tags"
+msgstr "Etiket yok"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"Hiçbir etiket veya kategori bulunmadığında gönderilerde ve ortam listesi tablolarında görüntülenen metni atar."
+
+msgid "No Terms"
+msgstr "Terim yok"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "%s yok"
+
+msgid "No tags found"
+msgstr "Etiket bulunamadı"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"Hiçbir etiket mevcut olmadığında sınıflandırma meta kutusundaki 'en çok kullanılanlardan seç' metnine tıklandığında görüntülenen metnin atamasını yapar ve bir sınıflandırma için hiçbir öge olmadığında terimler listesi tablosunda kullanılan metnin atamasını yapar."
+
+msgid "Not Found"
+msgstr "Bulunamadı"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "En Çok Kullanılan sekmesinin başlık alanına metin atar."
+
+msgid "Most Used"
+msgstr "En çok kullanılan"
+
+msgid "Choose from the most used tags"
+msgstr "En çok kullanılan etiketler arasından seç"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"JavaScript devre dışı bırakıldığında meta kutusunda kullanılan 'en çok kullanılandan seç' metninin atamasını yapar. Yalnızca hiyerarşik olmayan sınıflandırmalarda kullanılır."
+
+msgid "Choose From Most Used"
+msgstr "En çok kullanılanlardan seç"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "En çok kullanılan %s arasından seçim yapın"
+
+msgid "Add or remove tags"
+msgstr "Etiket ekle ya da kaldır"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"JavaScript devre dışı olduğunda meta kutusunda kullanılan öğe ekleme veya kaldırma metninin atamasını yapar. Sadece hiyerarşik olmayan sınıflandırmalarda kullanılır."
+
+msgid "Add Or Remove Items"
+msgstr "Öğeleri ekle veya kaldır"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "%s ekle veya kaldır"
+
+msgid "Separate tags with commas"
+msgstr "Etiketleri virgül ile ayırın"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"Ayrı öğeyi sınıflandırma meta kutusunda kullanılan virgül metniyle atar. Yalnızca hiyerarşik olmayan sınıflandırmalarda kullanılır."
+
+msgid "Separate Items With Commas"
+msgstr "Ögeleri virgülle ayırın"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "%s içeriklerini virgülle ayırın"
+
+msgid "Popular Tags"
+msgstr "Popüler etiketler"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+"Popüler ögeler metninin atamasını yapar. Yalnızca hiyerarşik olmayan sınıflandırmalar için kullanılır."
+
+msgid "Popular Items"
+msgstr "Popüler ögeler"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "Popüler %s"
+
+msgid "Search Tags"
+msgstr "Etiketlerde ara"
+
+msgid "Assigns search items text."
+msgstr "Arama öğeleri metninin atamasını yapar."
+
+msgid "Parent Category:"
+msgstr "Üst kategori:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr ""
+"Üst öğe metninin atamasını yapar ancak sonuna iki nokta üst üste (:) eklenir."
+
+msgid "Parent Item With Colon"
+msgstr "İki nokta üst üste ile ana öğe"
+
+msgid "Parent Category"
+msgstr "Üst kategori"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+"Üst öğe metnini belirler. Sadece hiyerarşik sınıflandırmalarda kullanılır."
+
+msgid "Parent Item"
+msgstr "Ana öge"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "Ebeveyn %s"
+
+msgid "New Tag Name"
+msgstr "Yeni etiket ismi"
+
+msgid "Assigns the new item name text."
+msgstr "Yeni öğe adı metninin atamasını yapar."
+
+msgid "New Item Name"
+msgstr "Yeni öge adı"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Yeni %s adı"
+
+msgid "Add New Tag"
+msgstr "Yeni etiket ekle"
+
+msgid "Assigns the add new item text."
+msgstr "Yeni öğe ekleme metninin atamasını yapar."
+
+msgid "Update Tag"
+msgstr "Etiketi güncelle"
+
+msgid "Assigns the update item text."
+msgstr "Güncelleme öğesi metninin atamasını yapar."
+
+msgid "Update Item"
+msgstr "Öğeyi güncelle"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "%s güncelle"
+
+msgid "View Tag"
+msgstr "Etiketi görüntüle"
+
+msgid "In the admin bar to view term during editing."
+msgstr "Düzenleme sırasında terimi görüntülemek için yönetici çubuğunda."
+
+msgid "Edit Tag"
+msgstr "Etiketi düzenle"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "Bir terimi düzenlerken editör ekranının üst kısmında."
+
+msgid "All Tags"
+msgstr "Tüm etiketler"
+
+msgid "Assigns the all items text."
+msgstr "Tüm öğelerin metninin atamasını yapar."
+
+msgid "Assigns the menu name text."
+msgstr "Menü adı metninin atamasını yapar."
+
+msgid "Menu Label"
+msgstr "Menü etiketi"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Aktif sınıflandırmalar WordPress'te etkinleştirilir ve kaydedilir."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "Sınıflandırmanın açıklayıcı bir özeti."
+
+msgid "A descriptive summary of the term."
+msgstr "Terimin açıklayıcı bir özeti."
+
+msgid "Term Description"
+msgstr "Terim açıklaması"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr "Tek kelime, boşluksuz. Alt çizgi ve tireye izin var"
+
+msgid "Term Slug"
+msgstr "Terim kısa adı"
+
+msgid "The name of the default term."
+msgstr "Varsayılan terimin adı."
+
+msgid "Term Name"
+msgstr "Terim adı"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"Sınıflandırma için silinemeyecek bir terim oluşturun. Varsayılan olarak yazılar için seçilmeyecektir."
+
+msgid "Default Term"
+msgstr "Varsayılan terim"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"Bu sınıflandırmadaki terimlerin `wp_set_object_terms()` işlevine sağlandıkları sıraya göre sıralanıp sıralanmayacağı."
+
+msgid "Sort Terms"
+msgstr "Terimleri sırala"
+
+msgid "Add Post Type"
+msgstr "Yazı tipi ekle"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Özel yazı türleri ile WordPress'in işlevselliğini standart yazılar ve sayfaların ötesine genişletin."
+
+msgid "Add Your First Post Type"
+msgstr "İlk yazı türünüzü ekleyin"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Ne yaptığımı biliyorum, baba tüm seçenekleri göster."
+
+msgid "Advanced Configuration"
+msgstr "Gelişmiş yapılandırma"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "Hiyerarşik yazı türleri, alt öğelere (sayfalar gibi) sahip olabilir."
+
+msgid "Hierarchical"
+msgstr "Hiyerarşik"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Kulanıcı görünümü ve yönetim panelinde görünür."
+
+msgid "Public"
+msgstr "Herkese açık"
+
+#. translators: example post type
+msgid "movie"
+msgstr "film"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr "Sadece küçük harfler, alt çizgi ve tireler, En fazla 20 karakter."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Film"
+
+msgid "Singular Label"
+msgstr "Tekil etiket"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Filmler"
+
+msgid "Plural Label"
+msgstr "Çoğul etiket"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"`WP_REST_Posts_Controller` yerine kullanılacak isteğe bağlı özel denetleyici."
+
+msgid "Controller Class"
+msgstr "Denetleyici sınıfı"
+
+msgid "The namespace part of the REST API URL."
+msgstr "REST API adresinin ad alanı bölümü."
+
+msgid "Namespace Route"
+msgstr "Ad alanı yolu"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "Yazı tipi REST API adresleri için temel web adresi."
+
+msgid "Base URL"
+msgstr "Temel web adresi"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Bu yazı türünü REST API'de görünür hale getirir. Blok düzenleyiciyi kullanmak için gereklidir."
+
+msgid "Show In REST API"
+msgstr "REST API'de göster"
+
+msgid "Customize the query variable name."
+msgstr "Sorgu değişken adını özelleştir."
+
+msgid "Query Variable"
+msgstr "Sorgu değişkeni"
+
+msgid "No Query Variable Support"
+msgstr "Sorgu değişkeni desteği yok"
+
+msgid "Custom Query Variable"
+msgstr "Özel sorgu değişkeni"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Ögelere güzel olmayan kalıcı bağlantı kullanılarak erişilebilir, örn. {post_type}={post_slug}."
+
+msgid "Query Variable Support"
+msgstr "Sorgu değişken desteği"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr "Bir öğe ve öğeler için adreslere bir sorgu dizesi ile erişilebilir."
+
+msgid "Publicly Queryable"
+msgstr "Herkese açık olarak sorgulanabilir"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Arşiv adresi için özel kısa isim"
+
+msgid "Archive Slug"
+msgstr "Arşiv kısa ismi"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+"Temanızdaki bir arşiv şablon dosyası ile özelleştirilebilen bir öğe arşivine sahiptir."
+
+msgid "Archive"
+msgstr "Arşiv"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr "Arşivler gibi öğe adresleri için sayfalama desteği."
+
+msgid "Pagination"
+msgstr "Sayfalama"
+
+msgid "RSS feed URL for the post type items."
+msgstr "Yazı türü öğeleri için RSS akış adresi."
+
+msgid "Feed URL"
+msgstr "Akış adresi"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+"Adreslere WP_Rewrite::$front önekini eklemek için kalıcı bağlantı yapısını değiştirir."
+
+msgid "Front URL Prefix"
+msgstr "Ön adres öneki"
+
+msgid "Customize the slug used in the URL."
+msgstr "Adreste kullanılan kısa ismi özelleştirin."
+
+msgid "URL Slug"
+msgstr "Adres kısa adı"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Bu yazı türü için kalıcı bağlantılar devre dışı bırakıldı."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"Aşağıdaki girişte tanımlanan özel kısa ismi kullanarak adresi yeniden yazın. Kalıcı bağlantı yapınız şu şekilde olacaktır"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "Kalıcı bağlantı yok (URL biçimlendirmeyi önle)"
+
+msgid "Custom Permalink"
+msgstr "Özel kalıcı bağlantı"
+
+msgid "Post Type Key"
+msgstr "Yazı türü anahtarı"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+"Yazı türü anahtarını kısa isim olarak kullanarak adresi yeniden yazın. Kalıcı bağlantı yapınız şu şekilde olacaktır"
+
+msgid "Permalink Rewrite"
+msgstr "Kalıcı bağlantı yeniden yazım"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr "Bir kullanıcı silindiğinde öğelerini sil."
+
+msgid "Delete With User"
+msgstr "Kullanıcı ile sil."
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr ""
+"Yazı türünün 'Araçlar' > 'Dışa Aktar' kısmından dışa aktarılmasına izin verir."
+
+msgid "Can Export"
+msgstr "Dışarı aktarılabilir"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr "Yetkinliklerde kullanılacak bir çoğul ad sağlayın (isteğe bağlı)."
+
+msgid "Plural Capability Name"
+msgstr "Çoğul yetkinlik adı"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Bu yazı türü için yeteneklerin temel alınacağı başka bir yazı türü seçin."
+
+msgid "Singular Capability Name"
+msgstr "Tekil yetkinlik adı"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"Varsayılan olarak, yazı türünün yetenekleri 'Yazı' yetenek isimlerini devralacaktır, örneğin edit_post, delete_posts. Yazı türüne özgü yetenekleri kullanmak için etkinleştirin, örneğin edit_{singular}, delete_{plural}."
+
+msgid "Rename Capabilities"
+msgstr "Yetkinlikleri yeniden adlandır"
+
+msgid "Exclude From Search"
+msgstr "Aramadan hariç tut"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Öğelerin 'Görünüm' > 'Menüler' ekranında menülere eklenmesine izin verin. 'Ekran seçenekleri'nde etkinleştirilmesi gerekir."
+
+msgid "Appearance Menus Support"
+msgstr "Görünüm menüleri desteği"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Yönetim çubuğundaki 'Yeni' menüsünde bir öğe olarak görünür."
+
+msgid "Show In Admin Bar"
+msgstr "Yönetici araç çubuğunda göster"
+
+msgid "Custom Meta Box Callback"
+msgstr "Özel meta kutusu geri çağrısı"
+
+msgid "Menu Icon"
+msgstr "Menü Simgesi"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "Yönetim panosundaki kenar çubuğu menüsündeki konum."
+
+msgid "Menu Position"
+msgstr "Menü pozisyonu"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"Varsayılan olarak, yazı türü yönetim menüsünde yeni bir üst düzey öğe olarak görünecektir. Buraya mevcut bir üst düzey öğe sağlanırsa, yazı türü onun alt menü öğesi olarak eklenir."
+
+msgid "Admin Menu Parent"
+msgstr "Admin menüsü üst ögesi"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "Kenar çubuğu menüsünde yönetici editörü dolaşımı."
+
+msgid "Show In Admin Menu"
+msgstr "Admin menüsünde göster"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "Öğeler yönetim panelinde düzenlenebilir ve yönetilebilir."
+
+msgid "Show In UI"
+msgstr "Kullanıcı arayüzünde göster"
+
+msgid "A link to a post."
+msgstr "Yazıya bir bağlantı."
+
+msgid "Description for a navigation link block variation."
+msgstr "Bir gezinme bağlantısı blok varyasyonu için açıklama."
+
+msgid "Item Link Description"
+msgstr "Öğe listesi açıklaması"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "%s yazı türüne bir bağlantı."
+
+msgid "Post Link"
+msgstr "Yazı bağlantısı"
+
+msgid "Title for a navigation link block variation."
+msgstr "Bir gezinme bağlantısı blok varyasyonu için başlık."
+
+msgid "Item Link"
+msgstr "Öğe bağlantısı"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "%s bağlantısı"
+
+msgid "Post updated."
+msgstr "Yazı güncellendi."
+
+msgid "In the editor notice after an item is updated."
+msgstr "Bir öğe güncellendikten sonra düzenleyici bildiriminde."
+
+msgid "Item Updated"
+msgstr "Öğe güncellendi"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s güncellendi."
+
+msgid "Post scheduled."
+msgstr "Yazı zamanlandı."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "Bir öğe zamanlandıktan sonra düzenleyici bildiriminde."
+
+msgid "Item Scheduled"
+msgstr "Öğe zamanlandı"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s zamanlandı."
+
+msgid "Post reverted to draft."
+msgstr "Yazı taslağa geri dönüştürüldü."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr "Bir öğe taslağa döndürüldükten sonra düzenleyici bildiriminde."
+
+msgid "Item Reverted To Draft"
+msgstr "Öğe taslağa döndürüldü."
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s taslağa çevrildi."
+
+msgid "Post published privately."
+msgstr "Yazı özel olarak yayımlandı."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "Özel bir öğe yayımlandıktan sonra düzenleyici bildiriminde."
+
+msgid "Item Published Privately"
+msgstr "Öğe özel olarak yayımlandı."
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s özel olarak yayımlandı."
+
+msgid "Post published."
+msgstr "Yazı yayınlandı."
+
+msgid "In the editor notice after publishing an item."
+msgstr "Bir öğe yayımlandıktan sonra düzenleyici bildiriminde."
+
+msgid "Item Published"
+msgstr "Öğe yayımlandı."
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s yayımlandı."
+
+msgid "Posts list"
+msgstr "Yazı listesi"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"Yazı türü liste ekranındaki öğeler listesi için ekran okuyucular tarafından kullanılır."
+
+msgid "Items List"
+msgstr "Öğe listesi"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "%s listesi"
+
+msgid "Posts list navigation"
+msgstr "Yazı listesi dolaşımı"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"Yazı türü liste ekranındaki süzme listesi sayfalandırması için ekran okuyucular tarafından kullanılır."
+
+msgid "Items List Navigation"
+msgstr "Öğe listesi gezinmesi"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "%s listesi gezinmesi"
+
+msgid "Filter posts by date"
+msgstr "Yazıları tarihe göre süz"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"Yazı türü liste ekranındaki tarihe göre süzme başlığı için ekran okuyucular tarafından kullanılır."
+
+msgid "Filter Items By Date"
+msgstr "Öğeleri tarihe göre süz"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "%s öğelerini tarihe göre süz"
+
+msgid "Filter posts list"
+msgstr "Yazı listesini filtrele"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"Yazı türü liste ekranındaki süzme bağlantıları başlığı için ekran okuyucular tarafından kullanılır."
+
+msgid "Filter Items List"
+msgstr "Öğe listesini süz"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "%s listesini süz"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+"Bu öğeye yüklenen tüm ortam dosyalraını gösteren ortam açılır ekranında."
+
+msgid "Uploaded To This Item"
+msgstr "Bu öğeye yüklendi"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "Bu %s öğesine yüklendi"
+
+msgid "Insert into post"
+msgstr "Yazıya ekle"
+
+msgid "As the button label when adding media to content."
+msgstr "İçeriğie ortam eklerken düğme etiketi olarak."
+
+msgid "Insert Into Media Button"
+msgstr "Ortam düğmesine ekle"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "%s içine ekle"
+
+msgid "Use as featured image"
+msgstr "Öne çıkan görsel olarak kullan"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr "Bir görseli öne çıkan görsel olarak seçme düğmesi etiketi olarak."
+
+msgid "Use Featured Image"
+msgstr "Öne çıkan görseli kullan"
+
+msgid "Remove featured image"
+msgstr "Öne çıkan görseli kaldır"
+
+msgid "As the button label when removing the featured image."
+msgstr "Öne çıkan görseli kaldırma düğmesi etiketi olarak."
+
+msgid "Remove Featured Image"
+msgstr "Öne çıkarılan görseli kaldır"
+
+msgid "Set featured image"
+msgstr "Öne çıkan görsel seç"
+
+msgid "As the button label when setting the featured image."
+msgstr "Öne çıkan görseli ayarlarken düğme etiketi olarak."
+
+msgid "Set Featured Image"
+msgstr "Öne çıkan görsel belirle"
+
+msgid "Featured image"
+msgstr "Öne çıkan görsel"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr "Öne çıkan görsel meta kutusunun başlığı için düzenleyicide kullanılır."
+
+msgid "Featured Image Meta Box"
+msgstr "Öne çıkan görsel meta kutusu"
+
+msgid "Post Attributes"
+msgstr "Yazı özellikleri"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr ""
+"Yazı öznitelikleri meta kutusunun başlığı için kullanılan düzenleyicide."
+
+msgid "Attributes Meta Box"
+msgstr "Öznitelikler meta kutusu"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "%s öznitelikleri"
+
+msgid "Post Archives"
+msgstr "Yazı arşivleri"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Arşivlerin etkin olduğu bir ÖYT'nde mevcut bir menüye öge eklerken gösterilen yazılar listesine bu etikete sahip 'Yazı tipi arşivi' ögelerini ekler. Yalnızca 'Canlı önizleme' modunda menüler düzenlenirken ve özel bir arşiv kısa adı sağlandığında görünür."
+
+msgid "Archives Nav Menu"
+msgstr "Arşivler dolaşım menüsü"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "%s arşivleri"
+
+msgid "No posts found in Trash"
+msgstr "Çöp kutusunda yazı bulunamadı."
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr "Çöp kutusunda yazı olmadığında yazı türü liste ekranının üstünde."
+
+msgid "No Items Found in Trash"
+msgstr "Çöp kutusunda öğe bulunamadı."
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "Çöpte %s bulunamadı"
+
+msgid "No posts found"
+msgstr "Yazı bulunamadı"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr "Gösterilecek yazı olmadığında yazı türü liste ekranının üstünde."
+
+msgid "No Items Found"
+msgstr "Öğe bulunamadı"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "%s bulunamadı"
+
+msgid "Search Posts"
+msgstr "Yazılarda ara"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "Bir öğe ararken öğeler ekranının üstünde."
+
+msgid "Search Items"
+msgstr "Öğeleri ara"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "Ara %s"
+
+msgid "Parent Page:"
+msgstr "Ebeveyn sayfa:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "Hiyerarşik türler için yazı türü liste ekranında."
+
+msgid "Parent Item Prefix"
+msgstr "Üst öğe ön eki"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "Ebeveyn %s:"
+
+msgid "New Post"
+msgstr "Yeni yazı"
+
+msgid "New Item"
+msgstr "Yeni öğe"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "Yeni %s"
+
+msgid "Add New Post"
+msgstr "Yeni yazı ekle"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "Yeni bir öğe eklerken düzenleyici ekranının üstünde."
+
+msgid "Add New Item"
+msgstr "Yeni öğe ekle"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Yeni %s ekle"
+
+msgid "View Posts"
+msgstr "Yazıları görüntüle"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Yazı türü arşivleri destekliyorsa ve ana sayfa o yazı türünün bir arşivi değilse yönetim çubuğunda 'Tüm Yazılar' görünümünde görünür."
+
+msgid "View Items"
+msgstr "Öğeleri göster"
+
+msgid "View Post"
+msgstr "Yazıyı görüntüle"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "Öğeyi düzenlerken görüntülemek için yönetim çubuğunda."
+
+msgid "View Item"
+msgstr "Öğeyi göster"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "%s görüntüle"
+
+msgid "Edit Post"
+msgstr "Yazıyı düzenle"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "Bir öğeyi düzenlerken düzenleyici ekranının üstünde."
+
+msgid "Edit Item"
+msgstr "Öğeyi düzenle"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "%s düzenle"
+
+msgid "All Posts"
+msgstr "Tüm yazılar"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "Başlangıç ekranında yazı türü alt menüsünde."
+
+msgid "All Items"
+msgstr "Tüm öğeler"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Tüm %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Yazı türü için yönetici menüsü adı."
+
+msgid "Menu Name"
+msgstr "Menü ismi"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr "Tekil ve Çoğul etiketleri kullanarak tüm etiketleri yeniden oluşturun."
+
+msgid "Regenerate"
+msgstr "Yeniden oluştur"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "Aktif yazı türleri etkinleştirilmiş ve WordPress'e kaydedilmiştir."
+
+msgid "A descriptive summary of the post type."
+msgstr "Yazı türünün açıklayıcı bir özeti."
+
+msgid "Add Custom"
+msgstr "Özel ekle"
+
+msgid "Enable various features in the content editor."
+msgstr "İçerik düzenleyicide çeşitli özellikleri etkinleştirin."
+
+msgid "Post Formats"
+msgstr "Yazı biçimleri"
+
+msgid "Editor"
+msgstr "Editör"
+
+msgid "Trackbacks"
+msgstr "Geri izlemeler"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr ""
+"Yazı türü öğelerini sınıflandırmak için mevcut sınıflandırmalardan seçin."
+
+msgid "Browse Fields"
+msgstr "Alanlara Göz At"
+
+msgid "Nothing to import"
+msgstr "İçeri aktarılacak bir şey yok"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ". Custom Post Type UI eklentisi etkisizleştirilebilir."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "Custom Post Type UI'dan %d öğe içe aktarıldı -"
+msgstr[1] "Custom Post Type UI'dan %d öğe içe aktarıldı -"
+
+msgid "Failed to import taxonomies."
+msgstr "Sınıflandırmalar içeri aktarılamadı."
+
+msgid "Failed to import post types."
+msgstr "Yazı türleri içeri aktarılamadı."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr ""
+"Custom Post Type UI eklentisinden içe aktarmak için hiçbir şey seçilmedi."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "Bir öğe içeri aktarıldı"
+msgstr[1] "%s öğe içeri aktarıldı"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"Aynı anahtara sahip bir yazı türü veya sınıflandırmayı içe aktarmak, içe aktarılanın ayarlarının mevcut yazı türü veya sınıflandırma ayarlarının üzerine yazılmasına neden olacaktır."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Custom Post Type UI'dan İçe Aktar"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"Aşağıdaki kod, seçilen öğelerin yerel bir sürümünü kaydetmek için kullanılabilir. Alan gruplarını, yazı türlerini veya sınıflandırmaları yerel olarak depolamak, daha hızlı yükleme süreleri, sürüm kontrolü ve dinamik alanlar/ayarlar gibi birçok avantaj sağlayabilir. Aşağıdaki kodu temanızın functions.php dosyasına kopyalayıp yapıştırmanız veya harici bir dosya içinde dahil etmeniz yeterlidir, ardından Next Fields yönetim panelinden öğeleri devre dışı bırakın veya silin."
+
+msgid "Export - Generate PHP"
+msgstr "Dışa Aktar - PHP Oluştur"
+
+msgid "Export"
+msgstr "Dışa aktar"
+
+msgid "Select Taxonomies"
+msgstr "Sınıflandırmaları seç"
+
+msgid "Select Post Types"
+msgstr "Yazı türlerini seç"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "Bir öğe dışa aktarıldı."
+msgstr[1] "%s öğe dışa aktarıldı."
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Tag"
+msgstr "Etiket"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "%s taksonomisi oluşturuldu"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "%s taksonomisi güncellendi"
+
+msgid "Taxonomy draft updated."
+msgstr "Taksonomi taslağı güncellendi."
+
+msgid "Taxonomy scheduled for."
+msgstr "Taksonomi planlandı."
+
+msgid "Taxonomy submitted."
+msgstr "Sınıflandırma gönderildi."
+
+msgid "Taxonomy saved."
+msgstr "Sınıflandırma kaydedildi."
+
+msgid "Taxonomy deleted."
+msgstr "Sınıflandırma silindi."
+
+msgid "Taxonomy updated."
+msgstr "Sınıflandırma güncellendi."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Bu sınıflandırma kaydedilemedi çünkü anahtarı başka bir eklenti veya tema tarafından kaydedilen başka bir sınıflandırma tarafından kullanılıyor."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Taksonomi senkronize edildi."
+msgstr[1] "%s taksonomi senkronize edildi."
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Taksonomi çoğaltıldı."
+msgstr[1] "%s taksonomi çoğaltıldı."
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Sınıflandırma devre dışı bırakıldı."
+msgstr[1] "%s sınıflandırma devre dışı bırakıldı."
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Taksonomi etkinleştirildi."
+msgstr[1] "%s aksonomi etkinleştirildi."
+
+msgid "Terms"
+msgstr "Terimler"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Yazı türü senkronize edildi."
+msgstr[1] "%s yazı türü senkronize edildi."
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Yazı türü çoğaltıldı."
+msgstr[1] "%s yazı türü çoğaltıldı."
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Yazı türü etkisizleştirildi."
+msgstr[1] "%s yazı türü etkisizleştirildi."
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Yazı türü etkinleştirildi."
+msgstr[1] "%s yazı türü etkinleştirildi."
+
+msgid "Post Types"
+msgstr "Yazı tipleri"
+
+msgid "Advanced Settings"
+msgstr "Gelişmiş ayarlar"
+
+msgid "Basic Settings"
+msgstr "Temel ayarlar"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Bu yazı türü kaydedilemedi çünkü anahtarı başka bir eklenti veya tema tarafından kaydedilen başka bir yazı türü tarafından kullanılıyor."
+
+msgid "Pages"
+msgstr "Sayfalar"
+
+msgid "Link Existing Field Groups"
+msgstr "Mevcut alan gruplarını bağlayın"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "%s yazı tipi oluşturuldu"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "%s taksonomisine alan ekle"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "%s yazı tipi güncellendi"
+
+msgid "Post type draft updated."
+msgstr "Yazı türü taslağı güncellendi."
+
+msgid "Post type scheduled for."
+msgstr "Yazı türü zamanlandı."
+
+msgid "Post type submitted."
+msgstr "Yazı türü gönderildi."
+
+msgid "Post type saved."
+msgstr "Yazı türü kaydedildi"
+
+msgid "Post type updated."
+msgstr "Yazı türü güncellendi."
+
+msgid "Post type deleted."
+msgstr "Yazı türü silindi"
+
+msgid "Type to search..."
+msgstr "Aramak için yazın..."
+
+msgid "PRO Only"
+msgstr "Sadece PRO'da"
+
+msgid "Field groups linked successfully."
+msgstr "Alan grubu başarıyla bağlandı."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Custom Post Type UI ile kaydedilen yazı türleri ve sınıflandırmaları içeri aktarın ve Next Fields ile yönetin. <a href=\"%s\">Başlayın</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "taksonomi"
+
+msgid "post type"
+msgstr "yazı tipi"
+
+msgid "Done"
+msgstr "Tamamlandı"
+
+msgid "Field Group(s)"
+msgstr "Alan grup(lar)ı"
+
+msgid "Select one or many field groups..."
+msgstr "Bir veya daha fazla alan grubu seçin..."
+
+msgid "Please select the field groups to link."
+msgstr "Lütfen bağlanacak alan gruplarını seçin."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Alan grubu başarıyla bağlandı."
+msgstr[1] "Alan grubu başarıyla bağlandı."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Kayıt başarısız"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Bu öğe kaydedilemedi çünkü anahtarı başka bir eklenti veya tema tarafından kaydedilen başka bir öğe tarafından kullanılıyor."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Permissions"
+msgstr "İzinler"
+
+msgid "URLs"
+msgstr "URL'ler"
+
+msgid "Visibility"
+msgstr "Görünürlük"
+
+msgid "Labels"
+msgstr "Etiketler"
+
+msgid "Field Settings Tabs"
+msgstr "Alan ayarı sekmeleri"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Next Fields kısa kod değeri ön izleme için devre dışı bırakıldı]"
+
+msgid "Close Modal"
+msgstr "Pencereyi kapat"
+
+msgid "Field moved to other group"
+msgstr "Alan başka bir gruba taşındı."
+
+msgid "Close modal"
+msgstr "Modalı kapat"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Bu sekmede yeni bir sekme grubu başlatın."
+
+msgid "New Tab Group"
+msgstr "Yeni sekme grubu"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Select2 kullanarak biçimlendirilmiş bir seçim kutusu kullan"
+
+msgid "Save Other Choice"
+msgstr "Diğer seçeneğini kaydet"
+
+msgid "Allow Other Choice"
+msgstr "Diğer seçeneğine izin ver"
+
+msgid "Add Toggle All"
+msgstr "Tümünü aç/kapat ekle"
+
+msgid "Save Custom Values"
+msgstr "Özel değerleri kaydet"
+
+msgid "Allow Custom Values"
+msgstr "Özel değerlere izin ver"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Onay kutusu özel değerleri boş olamaz. Boş değerlerin seçimini kaldırın."
+
+msgid "Updates"
+msgstr "Güncellemeler"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Next Custom Fields logosu"
+
+msgid "Save Changes"
+msgstr "Değişiklikleri kaydet"
+
+msgid "Field Group Title"
+msgstr "Alan grubu başlığı"
+
+msgid "Add title"
+msgstr "Başlık ekle"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Next Fields'de yeni misiniz? <a href=\"%s\" target=\"_blank\">başlangıç kılavuzumuza</a> göz atın."
+
+msgid "Add Field Group"
+msgstr "Alan grubu ekle"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields, özel alanları bir araya toplamak için <a href=\"%s\" target=\"_blank\">alan gruplarını</a> kullanır ve akabinde bu alanları düzenleme ekranlarına ekler."
+
+msgid "Add Your First Field Group"
+msgstr "İlk alan grubunuzu ekleyin"
+
+msgid "Options Pages"
+msgstr "Seçenekler sayfası"
+
+msgid "Next Fields Blocks"
+msgstr "Next Fields blokları"
+
+msgid "Gallery Field"
+msgstr "Galeri alanı"
+
+msgid "Flexible Content Field"
+msgstr "Esnek içerik alanı"
+
+msgid "Repeater Field"
+msgstr "Tekrarlayıcı alanı"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Next Fields ile ek özelikler açın"
+
+msgid "Delete Field Group"
+msgstr "Alan grubunu sil"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "%1$s tarihinde %2$s saatinde oluşturuldu"
+
+msgid "Group Settings"
+msgstr "Grup ayarları"
+
+msgid "Location Rules"
+msgstr "Konum kuralları"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"30'dan fazla alan türünden seçim yapın. <a href=\"%s\" target=\"_blank\">Daha fazla bilgi edinin</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Yazılarınız, sayfalarınız, özel yazı tipleriniz ve diğer WordPress içerikleriniz için yeni özel alanlar oluşturmaya başlayın."
+
+msgid "Add Your First Field"
+msgstr "İlk alanınızı ekleyin"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Alan ekle"
+
+msgid "Presentation"
+msgstr "Sunum"
+
+msgid "Validation"
+msgstr "Doğrulama"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Import JSON"
+msgstr "JSON'u içe aktar"
+
+msgid "Export As JSON"
+msgstr "JSON olarak dışa aktar"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "Alan grubu silindi."
+msgstr[1] "%s alan grubu silindi."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "Alan grubu kaydedildi."
+msgstr[1] "%s alan grubu kaydedildi."
+
+msgid "Deactivate"
+msgstr "Devre dışı bırak"
+
+msgid "Deactivate this item"
+msgstr "Bu öğeyi devre dışı bırak"
+
+msgid "Activate"
+msgstr "Etkinleştir"
+
+msgid "Activate this item"
+msgstr "Bu öğeyi etkinleştir"
+
+msgid "Move field group to trash?"
+msgstr "Alan grubu çöp kutusuna taşınsın mı?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Devre dışı"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Next Custom Fields ve Next Custom Fields aynı anda etkin olmamalıdır. Next Custom Fields eklentisini otomatik olarak devre dışı bıraktık."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Next Custom Fields ve Next Custom Fields aynı anda etkin olmamalıdır. Next Custom Fields eklentisini otomatik olarak devre dışı bıraktık."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s %2$s rolüne sahip bir kullanıcıya sahip olmalıdır."
+msgstr[1] "%1$s şu rollerden birine ait bir kullanıcıya sahip olmalıdır: %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s geçerli bir kullanıcı kimliğine sahip olmalıdır."
+
+msgid "Invalid request."
+msgstr "Geçersiz istek."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s bir %2$s değil"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s %2$s terimine sahip olmalı."
+msgstr[1] "%1$s şu terimlerden biri olmalı: %2$s"
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s %2$s yazı tipinde olmalıdır."
+msgstr[1] "%1$s şu yazı tiplerinden birinde olmalıdır: %2$s"
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s geçerli bir yazı kimliği olmalıdır."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s geçerli bir ek kimliği gerektirir."
+
+msgid "Show in REST API"
+msgstr "REST API'da göster"
+
+msgid "Enable Transparency"
+msgstr "Saydamlığı etkinleştir"
+
+msgid "RGBA Array"
+msgstr "RGBA dizisi"
+
+msgid "RGBA String"
+msgstr "RGBA metni"
+
+msgid "Hex String"
+msgstr "Hex metin"
+
+msgid "Upgrade to PRO"
+msgstr "Pro sürüme yükselt"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Etkin"
+
+msgid "'%s' is not a valid email address"
+msgstr "'%s' geçerli bir e-posta adresi değil"
+
+msgid "Color value"
+msgstr "Renk değeri"
+
+msgid "Select default color"
+msgstr "Varsayılan rengi seç"
+
+msgid "Clear color"
+msgstr "Rengi temizle"
+
+msgid "Blocks"
+msgstr "Bloklar"
+
+msgid "Options"
+msgstr "Ayarlar"
+
+msgid "Users"
+msgstr "Kullanıcılar"
+
+msgid "Menu items"
+msgstr "Menü ögeleri"
+
+msgid "Widgets"
+msgstr "Bileşenler"
+
+msgid "Attachments"
+msgstr "Dosya ekleri"
+
+msgid "Taxonomies"
+msgstr "Taksonomiler"
+
+msgid "Posts"
+msgstr "İletiler"
+
+msgid "Last updated: %s"
+msgstr "Son güncellenme: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr "Üzgünüz, bu alan grubu fark karşılaştırma için uygun değil."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Geçersiz alan grubu parametresi/leri."
+
+msgid "Awaiting save"
+msgstr "Kayıt edilmeyi bekliyor"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid "Import"
+msgstr "İçe aktar"
+
+msgid "Review changes"
+msgstr "Değişiklikleri incele"
+
+msgid "Located in: %s"
+msgstr "Konumu: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Eklenti içinde konumlu: %s"
+
+msgid "Located in theme: %s"
+msgstr "Tema içinde konumlu: %s"
+
+msgid "Various"
+msgstr "Çeşitli"
+
+msgid "Sync changes"
+msgstr "Değişiklikleri eşitle"
+
+msgid "Loading diff"
+msgstr "Fark yükleniyor"
+
+msgid "Review local JSON changes"
+msgstr "Yerel JSON değişikliklerini incele"
+
+msgid "Visit website"
+msgstr "Web sitesini ziyaret et"
+
+msgid "View details"
+msgstr "Ayrıntıları görüntüle"
+
+msgid "Version %s"
+msgstr "Sürüm %s"
+
+msgid "Information"
+msgstr "Bilgi"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Yardım masası</a>. Yardım masamızdaki profesyonel destek çalışanlarımızı daha derin, teknik sorunların üstesinden gelmenize yardımcı olabilirler."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Tartışmalar</a>. Topluluk forumlarımızda etkin ve dost canlısı bir topluluğumuz var, sizi Next Fields dünyasının 'nasıl yaparım'ları ile ilgili yardımcı olabilirler."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Belgeler</a>. Karşınıza çıkabilecek bir çok konu hakkında geniş içerikli belgelerimize baş vurabilirsiniz."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Destek konusunu çok ciddiye alıyoruz ve size Next Fields ile sitenizde en iyi çözümlere ulaşmanızı istiyoruz. Eğer bir sorunla karşılaşırsanız yardım alabileceğiniz bir kaç yer var:"
+
+msgid "Help & Support"
+msgstr "Yardım ve destek"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"İşin içinden çıkamadığınızda lütfen Yardım ve destek sekmesinden irtibata geçin."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"İlk alan grubunuzu oluşturmadan önce <a href=\"%s\" target=\"_blank\">Başlarken</a> rehberimize okumanızı öneririz, bu sayede eklentinin filozofisini daha iyi anlayabilir ve en iyi çözümleri öğrenebilirsiniz."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"The Next Custom Fields eklentisi bir görsel form oluşturucu ile WordPress düzenleme ekranlarını ek alanlarla özelleştirme imkanı sağlıyor, ve sezgisel API ile her türlü tema şablon dosyasında bu özel alanlar gösterilebiliyor."
+
+msgid "Overview"
+msgstr "Genel görünüm"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "Konum türü \"%s\" zaten kayıtlı."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "\"%s\" sınıfı mevcut değil."
+
+msgid "Invalid nonce."
+msgstr "Geçersiz nonce."
+
+msgid "Error loading field."
+msgstr "Alan yükleme sırasında hata."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Hata</strong>: %s"
+
+msgid "Widget"
+msgstr "Bileşen"
+
+msgid "User Role"
+msgstr "Kullanıcı rolü"
+
+msgid "Comment"
+msgstr "Yorum"
+
+msgid "Post Format"
+msgstr "Yazı biçimi"
+
+msgid "Menu Item"
+msgstr "Menü ögesi"
+
+msgid "Post Status"
+msgstr "Yazı durumu"
+
+msgid "Menus"
+msgstr "Menüler"
+
+msgid "Menu Locations"
+msgstr "Menü konumları"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Post Taxonomy"
+msgstr "Yazı taksonomisi"
+
+msgid "Child Page (has parent)"
+msgstr "Alt sayfa (ebeveyni olan)"
+
+msgid "Parent Page (has children)"
+msgstr "Üst sayfa (alt sayfası olan)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Üst düzey sayfa (ebeveynsiz)"
+
+msgid "Posts Page"
+msgstr "Yazılar sayfası"
+
+msgid "Front Page"
+msgstr "Ön Sayfa"
+
+msgid "Page Type"
+msgstr "Sayfa tipi"
+
+msgid "Viewing back end"
+msgstr "Arka yüz görüntüleniyor"
+
+msgid "Viewing front end"
+msgstr "Ön yüz görüntüleniyor"
+
+msgid "Logged in"
+msgstr "Giriş yapıldı"
+
+msgid "Current User"
+msgstr "Şu anki kullanıcı"
+
+msgid "Page Template"
+msgstr "Sayfa şablonu"
+
+msgid "Register"
+msgstr "Kayıt ol"
+
+msgid "Add / Edit"
+msgstr "Ekle / düzenle"
+
+msgid "User Form"
+msgstr "Kullanıcı formu"
+
+msgid "Page Parent"
+msgstr "Sayfa ebeveyni"
+
+msgid "Super Admin"
+msgstr "Süper yönetici"
+
+msgid "Current User Role"
+msgstr "Şu anki kullanıcı rolü"
+
+msgid "Default Template"
+msgstr "Varsayılan şablon"
+
+msgid "Post Template"
+msgstr "Yazı şablonu"
+
+msgid "Post Category"
+msgstr "Yazı kategorisi"
+
+msgid "All %s formats"
+msgstr "Tüm %s biçimleri"
+
+msgid "Attachment"
+msgstr "Eklenti"
+
+msgid "%s value is required"
+msgstr "%s değeri gerekli"
+
+msgid "Show this field if"
+msgstr "Alanı bu şart gerçekleşirse göster"
+
+msgid "Conditional Logic"
+msgstr "Koşullu mantık"
+
+msgid "and"
+msgstr "ve"
+
+msgid "Local JSON"
+msgstr "Yerel JSON"
+
+msgid "Clone Field"
+msgstr "Çoğaltma alanı"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Lütfen ayrıca premium eklentilerin de (%s) en üst sürüme güncellendiğinden emin olun."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+"Bu sürüm veritabanınız için iyileştirmeler içeriyor ve yükseltme gerektiriyor."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "%1$s v%2$s sürümüne güncellediğiniz için teşekkür ederiz!"
+
+msgid "Database Upgrade Required"
+msgstr "Veritabanı yükseltmesi gerekiyor"
+
+msgid "Options Page"
+msgstr "Seçenekler sayfası"
+
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid "Flexible Content"
+msgstr "Esnek içerik"
+
+msgid "Repeater"
+msgstr "Tekrarlayıcı"
+
+msgid "Back to all tools"
+msgstr "Tüm araçlara geri dön"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Eğer düzenleme ekranında birden çok alan grubu ortaya çıkarsa, ilk alan grubunun seçenekleri kullanılır (en düşük sıralama numarasına sahip olan)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr "Düzenleme ekranından <b>gizlemek</b> istediğiniz ögeleri <b>seçin</b>."
+
+msgid "Hide on screen"
+msgstr "Ekranda gizle"
+
+msgid "Send Trackbacks"
+msgstr "Geri izlemeleri gönder"
+
+msgid "Tags"
+msgstr "Etiketler"
+
+msgid "Categories"
+msgstr "Kategoriler"
+
+msgid "Page Attributes"
+msgstr "Sayfa özellikleri"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "Author"
+msgstr "Yazar"
+
+msgid "Slug"
+msgstr "Kısa isim"
+
+msgid "Revisions"
+msgstr "Sürümler"
+
+msgid "Comments"
+msgstr "Yorumlar"
+
+msgid "Discussion"
+msgstr "Tartışma"
+
+msgid "Excerpt"
+msgstr "Özet"
+
+msgid "Content Editor"
+msgstr "İçerik düzenleyici"
+
+msgid "Permalink"
+msgstr "Kalıcı bağlantı"
+
+msgid "Shown in field group list"
+msgstr "Alan grubu listesinde görüntülenir"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Daha düşük sıralamaya sahip alan grupları daha önce görünür"
+
+msgid "Order No."
+msgstr "Sipariş No."
+
+msgid "Below fields"
+msgstr "Alanlarının altında"
+
+msgid "Below labels"
+msgstr "Etiketlerin altında"
+
+msgid "Instruction Placement"
+msgstr "Yönerge yerleştirme"
+
+msgid "Label Placement"
+msgstr "Etiket yerleştirme"
+
+msgid "Side"
+msgstr "Yan"
+
+msgid "Normal (after content)"
+msgstr "Normal (içerikten sonra)"
+
+msgid "High (after title)"
+msgstr "Yüksek (başlıktan sonra)"
+
+msgid "Position"
+msgstr "Konum"
+
+msgid "Seamless (no metabox)"
+msgstr "Pürüzsüz (metabox yok)"
+
+msgid "Standard (WP metabox)"
+msgstr "Standart (WP metabox)"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Type"
+msgstr "Tür"
+
+msgid "Key"
+msgstr "Anahtar"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Düzen"
+
+msgid "Close Field"
+msgstr "Alanı kapat"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "sınıf"
+
+msgid "width"
+msgstr "genişlik"
+
+msgid "Wrapper Attributes"
+msgstr "Kapsayıcı öznitelikleri"
+
+msgid "Required"
+msgstr "Gerekli"
+
+msgid "Instructions"
+msgstr "Yönergeler"
+
+msgid "Field Type"
+msgstr "Alan tipi"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr "Tek kelime, boşluksuz. Alt çizgi ve tireye izin var"
+
+msgid "Field Name"
+msgstr "Alan adı"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Bu isim DÜZENLEME sayfasında görüntülenecek isimdir"
+
+msgid "Field Label"
+msgstr "Alan etiketi"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete field"
+msgstr "Sil alanı"
+
+msgid "Move"
+msgstr "Taşı"
+
+msgid "Move field to another group"
+msgstr "Alanı başka gruba taşı"
+
+msgid "Duplicate field"
+msgstr "Alanı çoğalt"
+
+msgid "Edit field"
+msgstr "Alanı düzenle"
+
+msgid "Drag to reorder"
+msgstr "Yeniden düzenlemek için sürükleyin"
+
+msgid "Show this field group if"
+msgstr "Bu alan grubunu şu koşulda göster"
+
+msgid "No updates available."
+msgstr "Güncelleme yok."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr "Veritabanı yükseltme tamamlandı. <a href=\"%s\">Yenilikler </a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "Yükseltme görevlerini okuyor..."
+
+msgid "Upgrade failed."
+msgstr "Yükseltme başarısız oldu."
+
+msgid "Upgrade complete."
+msgstr "Yükseltme başarılı."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "Veri %s sürümüne yükseltiliyor"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"Devam etmeden önce veritabanınızı yedeklemeniz önemle önerilir. Güncelleştiriciyi şimdi çalıştırmak istediğinizden emin misiniz?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Lütfen yükseltmek için en az site seçin."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr ""
+"Veritabanı güncellemesi tamamlandı. <a href=\"%s\">Ağ panosuna geri dön</a>"
+
+msgid "Site is up to date"
+msgstr "Site güncel"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "Site %1$s sürümünden %2$s sürümüne veritabanı yükseltmesi gerektiriyor"
+
+msgid "Site"
+msgstr "Site"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Siteleri yükselt"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"Şu siteler için VT güncellemesi gerekiyor. Güncellemek istediklerinizi işaretleyin ve %s tuşuna basın."
+
+msgid "Add rule group"
+msgstr "Kural grubu ekle"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Bu gelişmiş özel alanları hangi düzenleme ekranlarının kullanacağını belirlemek için bir kural seti oluşturun"
+
+msgid "Rules"
+msgstr "Kurallar"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Copy to clipboard"
+msgstr "Panoya kopyala"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Dışa aktarma ve sonra dışa aktarma yöntemini seçtikten sonra alan gruplarını seçin. Sonra başka bir Next Fields yükleme içe bir .json dosyaya vermek için indirme düğmesini kullanın. Tema yerleştirebilirsiniz PHP kodu aktarma düğmesini kullanın."
+
+msgid "Select Field Groups"
+msgstr "Alan gruplarını seç"
+
+msgid "No field groups selected"
+msgstr "Hiç alan grubu seçilmemiş"
+
+msgid "Generate PHP"
+msgstr "PHP oluştur"
+
+msgid "Export Field Groups"
+msgstr "Alan gruplarını dışarı aktar"
+
+msgid "Import file empty"
+msgstr "İçe aktarılan dosya boş"
+
+msgid "Incorrect file type"
+msgstr "Geçersiz dosya tipi"
+
+msgid "Error uploading file. Please try again"
+msgstr "Dosya yüklenirken hata oluştu. Lütfen tekrar deneyin"
+
+msgid "Import Field Groups"
+msgstr "Alan gruplarını içeri aktar"
+
+msgid "Sync"
+msgstr "Eşitle"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "Seç %s"
+
+msgid "Duplicate"
+msgstr "Çoğalt"
+
+msgid "Duplicate this item"
+msgstr "Bu ögeyi çoğalt"
+
+msgid "Supports"
+msgstr "Destek"
+
+msgid "Documentation"
+msgstr "Belgeler"
+
+msgid "Description"
+msgstr "Açıklama"
+
+msgid "Sync available"
+msgstr "Eşitleme mevcut"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "Alan grubu eşitlendi."
+msgstr[1] "%s alan grubu eşitlendi."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "Alan grubu çoğaltıldı."
+msgstr[1] "%s alan grubu çoğaltıldı."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Etkin <span class=\"count\">(%s)</span>"
+msgstr[1] "Etkin <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Siteleri incele ve güncelle"
+
+msgid "Upgrade Database"
+msgstr "Veritabanını güncelle"
+
+msgid "Custom Fields"
+msgstr "Ek alanlar"
+
+msgid "Move Field"
+msgstr "Alanı taşı"
+
+msgid "Please select the destination for this field"
+msgstr "Lütfen bu alan için bir hedef seçin"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "%1$s alanı artık %2$s alan grubunda bulunabilir"
+
+msgid "Move Complete."
+msgstr "Taşıma tamamlandı."
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "Field Keys"
+msgstr "Alan anahtarları"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Location"
+msgstr "Konum"
+
+msgid "Null"
+msgstr "Boş"
+
+msgid "copy"
+msgstr "kopyala"
+
+msgid "(this field)"
+msgstr "(bu alan)"
+
+msgid "Checked"
+msgstr "İşaretlendi"
+
+msgid "Move Custom Field"
+msgstr "Özel alanı taşı"
+
+msgid "No toggle fields available"
+msgstr "Kullanılabilir aç-kapa alan yok"
+
+msgid "Field group title is required"
+msgstr "Alan grubu başlığı gerekli"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr "Bu alan, üzerinde yapılan değişiklikler kaydedilene kadar taşınamaz"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "Artık alan isimlerinin başlangıcında “field_” kullanılmayacak"
+
+msgid "Field group draft updated."
+msgstr "Alan grubu taslağı güncellendi."
+
+msgid "Field group scheduled for."
+msgstr "Alan grubu zamanlandı."
+
+msgid "Field group submitted."
+msgstr "Alan grubu gönderildi."
+
+msgid "Field group saved."
+msgstr "Alan grubu kaydedildi."
+
+msgid "Field group published."
+msgstr "Alan grubu yayımlandı."
+
+msgid "Field group deleted."
+msgstr "Alan grubu silindi."
+
+msgid "Field group updated."
+msgstr "Alan grubu güncellendi."
+
+msgid "Tools"
+msgstr "Araçlar"
+
+msgid "is not equal to"
+msgstr "eşit değilse"
+
+msgid "is equal to"
+msgstr "eşitse"
+
+msgid "Forms"
+msgstr "Formlar"
+
+msgid "Page"
+msgstr "Sayfa"
+
+msgid "Post"
+msgstr "Yazı"
+
+msgid "Relational"
+msgstr "İlişkisel"
+
+msgid "Choice"
+msgstr "Seçim"
+
+msgid "Basic"
+msgstr "Basit"
+
+msgid "Unknown"
+msgstr "Bilinmeyen"
+
+msgid "Field type does not exist"
+msgstr "Var olmayan alan tipi"
+
+msgid "Spam Detected"
+msgstr "İstenmeyen tespit edildi"
+
+msgid "Post updated"
+msgstr "Yazı güncellendi"
+
+msgid "Update"
+msgstr "Güncelleme"
+
+msgid "Validate Email"
+msgstr "E-postayı doğrula"
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Edit field group"
+msgstr "Alan grubunu düzenle"
+
+msgid "Selection is less than"
+msgstr "Seçim daha az"
+
+msgid "Selection is greater than"
+msgstr "Seçin daha büyük"
+
+msgid "Value is less than"
+msgstr "Değer daha az"
+
+msgid "Value is greater than"
+msgstr "Değer daha büyük"
+
+msgid "Value contains"
+msgstr "Değer içeriyor"
+
+msgid "Value matches pattern"
+msgstr "Değer bir desenle eşleşir"
+
+msgid "Value is not equal to"
+msgstr "Değer eşit değilse"
+
+msgid "Value is equal to"
+msgstr "Değer eşitse"
+
+msgid "Has no value"
+msgstr "Hiçbir değer"
+
+msgid "Has any value"
+msgstr "Herhangi bir değer"
+
+msgid "Cancel"
+msgstr "Vazgeç"
+
+msgid "Are you sure?"
+msgstr "Emin misiniz?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d alan dikkatinizi gerektiriyor"
+
+msgid "1 field requires attention"
+msgstr "1 alan dikkatinizi gerektiriyor"
+
+msgid "Validation failed"
+msgstr "Doğrulama başarısız"
+
+msgid "Validation successful"
+msgstr "Doğrulama başarılı"
+
+msgid "Restricted"
+msgstr "Kısıtlı"
+
+msgid "Collapse Details"
+msgstr "Detayları daralt"
+
+msgid "Expand Details"
+msgstr "Ayrıntıları genişlet"
+
+msgid "Uploaded to this post"
+msgstr "Bu yazıya yüklenmiş"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Güncelleme"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr ""
+"Bu sayfadan başka bir sayfaya geçerseniz yaptığınız değişiklikler kaybolacak"
+
+msgid "File type must be %s."
+msgstr "Dosya tipi %s olmalı."
+
+msgid "or"
+msgstr "veya"
+
+msgid "File size must not exceed %s."
+msgstr "Dosya boyutu %s boyutunu geçmemeli."
+
+msgid "File size must be at least %s."
+msgstr "Dosya boyutu en az %s olmalı."
+
+msgid "Image height must not exceed %dpx."
+msgstr "Görsel yüksekliği %dpx değerini geçmemeli."
+
+msgid "Image height must be at least %dpx."
+msgstr "Görsel yüksekliği en az %dpx olmalı."
+
+msgid "Image width must not exceed %dpx."
+msgstr "Görsel genişliği %dpx değerini geçmemeli."
+
+msgid "Image width must be at least %dpx."
+msgstr "Görsel genişliği en az %dpx olmalı."
+
+msgid "(no title)"
+msgstr "(başlık yok)"
+
+msgid "Full Size"
+msgstr "Tam boyut"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Thumbnail"
+msgstr "Küçük resim"
+
+msgid "(no label)"
+msgstr "(etiket yok)"
+
+msgid "Sets the textarea height"
+msgstr "Metin alanı yüksekliğini ayarla"
+
+msgid "Rows"
+msgstr "Satırlar"
+
+msgid "Text Area"
+msgstr "Metin alanı"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr ""
+"En başa tüm seçimleri tersine çevirmek için ekstra bir seçim kutusu ekle"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "‘Özel’ değerleri alanın seçenekleri arasına kaydet"
+
+msgid "Allow 'custom' values to be added"
+msgstr "‘Özel’ alanların eklenebilmesine izin ver"
+
+msgid "Add new choice"
+msgstr "Yeni seçenek ekle"
+
+msgid "Toggle All"
+msgstr "Tümünü aç/kapat"
+
+msgid "Allow Archives URLs"
+msgstr "Arşivler adresine izin ver"
+
+msgid "Archives"
+msgstr "Arşivler"
+
+msgid "Page Link"
+msgstr "Sayfa bağlantısı"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Name"
+msgstr "Bağlantı ismi"
+
+msgid "%s added"
+msgstr "%s eklendi"
+
+msgid "%s already exists"
+msgstr "%s zaten mevcut"
+
+msgid "User unable to add new %s"
+msgstr "Kullanıcı yeni %s ekleyemiyor"
+
+msgid "Term ID"
+msgstr "Terim no"
+
+msgid "Term Object"
+msgstr "Terim nesnesi"
+
+msgid "Load value from posts terms"
+msgstr "Yazının terimlerinden değerleri yükle"
+
+msgid "Load Terms"
+msgstr "Terimleri yükle"
+
+msgid "Connect selected terms to the post"
+msgstr "Seçilmiş terimleri yazıya bağla"
+
+msgid "Save Terms"
+msgstr "Terimleri kaydet"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Düzenlenirken yeni terimlerin oluşabilmesine izin ver"
+
+msgid "Create Terms"
+msgstr "Terimleri oluştur"
+
+msgid "Radio Buttons"
+msgstr "Tekli seçim"
+
+msgid "Single Value"
+msgstr "Tek değer"
+
+msgid "Multi Select"
+msgstr "Çoklu seçim"
+
+msgid "Checkbox"
+msgstr "İşaret kutusu"
+
+msgid "Multiple Values"
+msgstr "Çoklu değer"
+
+msgid "Select the appearance of this field"
+msgstr "Bu alanın görünümünü seçin"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Görüntülenecek taksonomiyi seçin"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "%s yok"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "Değer %d değerine eşit ya da daha küçük olmalı"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "Değer %d değerine eşit ya da daha büyük olmalı"
+
+msgid "Value must be a number"
+msgstr "Değer bir sayı olmalı"
+
+msgid "Number"
+msgstr "Numara"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "‘Diğer’ değerlerini alanın seçenekleri arasına kaydet"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "Özel değerlere izin vermek için 'diğer' seçeneği ekle"
+
+msgid "Other"
+msgstr "Diğer"
+
+msgid "Radio Button"
+msgstr "Radyo düğmesi"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Önceki akordeonun durması için bir son nokta tanımlayın. Bu akordeon görüntülenmeyecek."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Bu akordeonun diğerlerini kapatmadan açılmasını sağla."
+
+msgid "Multi-Expand"
+msgstr "Çoklu genişletme"
+
+msgid "Display this accordion as open on page load."
+msgstr "Sayfa yüklemesi sırasında bu akordeonu açık olarak görüntüle."
+
+msgid "Open"
+msgstr "Açık"
+
+msgid "Accordion"
+msgstr "Akordiyon"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Yüklenebilecek dosyaları sınırlandırın"
+
+msgid "File ID"
+msgstr "Dosya no"
+
+msgid "File URL"
+msgstr "Dosya adresi"
+
+msgid "File Array"
+msgstr "Dosya dizisi"
+
+msgid "Add File"
+msgstr "Dosya Ekle"
+
+msgid "No file selected"
+msgstr "Dosya seçilmedi"
+
+msgid "File name"
+msgstr "Dosya adı"
+
+msgid "Update File"
+msgstr "Dosyayı güncelle"
+
+msgid "Edit File"
+msgstr "Dosya düzenle"
+
+msgid "Select File"
+msgstr "Dosya seç"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "Password"
+msgstr "Parola"
+
+msgid "Specify the value returned"
+msgstr "Dönecek değeri belirt"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "Seçimlerin tembel yüklenmesi için AJAX kullanılsın mı?"
+
+msgid "Enter each default value on a new line"
+msgstr "Her satıra bir değer girin"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Seçim"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "Yükleme başarısız oldu"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "Aranıyor&hellip;"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "Daha fazla sonuç yükleniyor&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Sadece %d öge seçebilirsiniz"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Sadece 1 öge seçebilirsiniz"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Lütfen %d karakter silin"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Lütfen 1 karakter silin"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Lütfen %d veya daha fazla karakter girin"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Lütfen 1 veya daha fazla karakter girin"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "Eşleşme yok"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr "%d sonuç bulundu. Dolaşmak için yukarı ve aşağı okları kullanın."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Bir sonuç bulundu, seçmek için enter tuşuna basın."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Seçim"
+
+msgid "User ID"
+msgstr "Kullanıcı No"
+
+msgid "User Object"
+msgstr "Kullanıcı nesnesi"
+
+msgid "User Array"
+msgstr "Kullanıcı dizisi"
+
+msgid "All user roles"
+msgstr "Bütün kullanıcı rolleri"
+
+msgid "Filter by Role"
+msgstr "Role göre filtrele"
+
+msgid "User"
+msgstr "Kullanıcı"
+
+msgid "Separator"
+msgstr "Ayırıcı"
+
+msgid "Select Color"
+msgstr "Renk seç"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Color Picker"
+msgstr "Renk seçici"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Seçim"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Bitti"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Şimdi"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Zaman dilimi"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Mikrosaniye"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Milisaniye"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "İkinci"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Dakika"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Saat"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Zaman"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Zamanı se"
+
+msgid "Date Time Picker"
+msgstr "Tarih zaman seçici"
+
+msgid "Endpoint"
+msgstr "Uç nokta"
+
+msgid "Left aligned"
+msgstr "Sola hizalı"
+
+msgid "Top aligned"
+msgstr "Üste hizalı"
+
+msgid "Placement"
+msgstr "Konumlandırma"
+
+msgid "Tab"
+msgstr "Sekme"
+
+msgid "Value must be a valid URL"
+msgstr "Değer geçerli bir web adresi olmalı"
+
+msgid "Link URL"
+msgstr "Bağlantı adresi"
+
+msgid "Link Array"
+msgstr "Bağlantı dizisi"
+
+msgid "Opens in a new window/tab"
+msgstr "Yeni pencerede/sekmede açılır"
+
+msgid "Select Link"
+msgstr "Bağlantı seç"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Email"
+msgstr "EPosta"
+
+msgid "Step Size"
+msgstr "Adım boyutu"
+
+msgid "Maximum Value"
+msgstr "En fazla değer"
+
+msgid "Minimum Value"
+msgstr "En az değer"
+
+msgid "Range"
+msgstr "Aralık"
+
+msgid "Both (Array)"
+msgstr "İkisi de (Dizi)"
+
+msgid "Label"
+msgstr "Etiket"
+
+msgid "Value"
+msgstr "Değer"
+
+msgid "Vertical"
+msgstr "Dikey"
+
+msgid "Horizontal"
+msgstr "Yatay"
+
+msgid "red : Red"
+msgstr "kirmizi : Kırmızı"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"Daha fazla kontrol için, hem bir değeri hem de bir etiketi şu şekilde belirtebilirsiniz:"
+
+msgid "Enter each choice on a new line."
+msgstr "Her seçeneği yeni bir satıra girin."
+
+msgid "Choices"
+msgstr "Seçimler"
+
+msgid "Button Group"
+msgstr "Tuş grubu"
+
+msgid "Allow Null"
+msgstr "Null değere izin ver"
+
+msgid "Parent"
+msgstr "Ana"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "Alan tıklanana kadar TinyMCE hazırlanmayacaktır"
+
+msgid "Delay Initialization"
+msgstr "Hazırlık geciktirme"
+
+msgid "Show Media Upload Buttons"
+msgstr "Ortam yükleme tuşları gösterilsin"
+
+msgid "Toolbar"
+msgstr "Araç çubuğu"
+
+msgid "Text Only"
+msgstr "Sadece Metin"
+
+msgid "Visual Only"
+msgstr "Sadece görsel"
+
+msgid "Visual & Text"
+msgstr "Görsel ve metin"
+
+msgid "Tabs"
+msgstr "Seklemeler"
+
+msgid "Click to initialize TinyMCE"
+msgstr "TinyMCE hazırlamak için tıklayın"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Metin"
+
+msgid "Visual"
+msgstr "Görsel"
+
+msgid "Value must not exceed %d characters"
+msgstr "Değer %d karakteri geçmemelidir"
+
+msgid "Leave blank for no limit"
+msgstr "Limit olmaması için boş bırakın"
+
+msgid "Character Limit"
+msgstr "Karakter limiti"
+
+msgid "Appears after the input"
+msgstr "Girdi alanından sonra görünür"
+
+msgid "Append"
+msgstr "Sonuna ekle"
+
+msgid "Appears before the input"
+msgstr "Girdi alanından önce görünür"
+
+msgid "Prepend"
+msgstr "Önüne ekle"
+
+msgid "Appears within the input"
+msgstr "Girdi alanının içinde görünür"
+
+msgid "Placeholder Text"
+msgstr "Yer tutucu metin"
+
+msgid "Appears when creating a new post"
+msgstr "Yeni bir yazı oluştururken görünür"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s en az %2$s seçim gerektirir"
+msgstr[1] "%1$s en az %2$s seçim gerektirir"
+
+msgid "Post ID"
+msgstr "Yazı ID"
+
+msgid "Post Object"
+msgstr "Yazı nesnesi"
+
+msgid "Maximum Posts"
+msgstr "En fazla yazı"
+
+msgid "Minimum Posts"
+msgstr "En az gönderi"
+
+msgid "Featured Image"
+msgstr "Öne çıkan görsel"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Her sonuç içinde seçilmiş elemanlar görüntülenir"
+
+msgid "Elements"
+msgstr "Elemanlar"
+
+msgid "Taxonomy"
+msgstr "Etiketleme"
+
+msgid "Post Type"
+msgstr "Yazı tipi"
+
+msgid "Filters"
+msgstr "Filtreler"
+
+msgid "All taxonomies"
+msgstr "Tüm taksonomiler"
+
+msgid "Filter by Taxonomy"
+msgstr "Taksonomiye göre filtre"
+
+msgid "All post types"
+msgstr "Tüm yazı tipleri"
+
+msgid "Filter by Post Type"
+msgstr "Yazı tipine göre filtre"
+
+msgid "Search..."
+msgstr "Ara..."
+
+msgid "Select taxonomy"
+msgstr "Taksonomi seç"
+
+msgid "Select post type"
+msgstr "Yazı tipi seç"
+
+msgid "No matches found"
+msgstr "Eşleşme yok"
+
+msgid "Loading"
+msgstr "Yükleniyor"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "En yüksek değerlere ulaşıldı ({max} değerleri)"
+
+msgid "Relationship"
+msgstr "İlişkili"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Virgül ile ayrılmış liste. Tüm tipler için boş bırakın"
+
+msgid "Allowed File Types"
+msgstr "İzin verilen dosya tipleri"
+
+msgid "Maximum"
+msgstr "En fazla"
+
+msgid "File size"
+msgstr "Dosya boyutu"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Hangi görsellerin yüklenebileceğini sınırlandırın"
+
+msgid "Minimum"
+msgstr "En az"
+
+msgid "Uploaded to post"
+msgstr "Yazıya yüklendi"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Limit the media library choice"
+msgstr "Ortam kitaplığı seçimini sınırlayın"
+
+msgid "Library"
+msgstr "Kitaplık"
+
+msgid "Preview Size"
+msgstr "Önizleme boyutu"
+
+msgid "Image ID"
+msgstr "Görsel no"
+
+msgid "Image URL"
+msgstr "Resim Adresi"
+
+msgid "Image Array"
+msgstr "Görsel dizisi"
+
+msgid "Specify the returned value on front end"
+msgstr "Ön yüzden dönecek değeri belirleyin"
+
+msgid "Return Value"
+msgstr "Dönüş değeri"
+
+msgid "Add Image"
+msgstr "Görsel ekle"
+
+msgid "No image selected"
+msgstr "Resim seçilmedi"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "All images"
+msgstr "Tüm görseller"
+
+msgid "Update Image"
+msgstr "Görseli güncelle"
+
+msgid "Edit Image"
+msgstr "Resmi düzenle"
+
+msgid "Select Image"
+msgstr "Resim Seç"
+
+msgid "Image"
+msgstr "Görsel"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr "Görünür metin olarak HTML kodlamasının görüntülenmesine izin ver"
+
+msgid "Escape HTML"
+msgstr "HTML’i güvenli hale getir"
+
+msgid "No Formatting"
+msgstr "Biçimlendirme yok"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Otomatik ekle &lt;br&gt;"
+
+msgid "Automatically add paragraphs"
+msgstr "Otomatik paragraf ekle"
+
+msgid "Controls how new lines are rendered"
+msgstr "Yeni satırların nasıl görüntüleneceğini denetler"
+
+msgid "New Lines"
+msgstr "Yeni satırlar"
+
+msgid "Week Starts On"
+msgstr "Hafta başlangıcı"
+
+msgid "The format used when saving a value"
+msgstr "Bir değer kaydedilirken kullanılacak biçim"
+
+msgid "Save Format"
+msgstr "Biçimi kaydet"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Hf"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Önceki"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Sonraki"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "Bugün"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Date Picker"
+msgstr "Tarih seçici"
+
+msgid "Width"
+msgstr "Genişlik"
+
+msgid "Embed Size"
+msgstr "Gömme boyutu"
+
+msgid "Enter URL"
+msgstr "Adres girin"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "Etkin değilken görüntülenen metin"
+
+msgid "Off Text"
+msgstr "Kapalı metni"
+
+msgid "Text shown when active"
+msgstr "Etkinken görüntülenen metin"
+
+msgid "On Text"
+msgstr "Açık metni"
+
+msgid "Stylized UI"
+msgstr "Stilize edilmiş kullanıcı arabirimi"
+
+msgid "Default Value"
+msgstr "Varsayılan değer"
+
+msgid "Displays text alongside the checkbox"
+msgstr "İşaret kutusunun yanında görüntülenen metin"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "True / False"
+msgstr "Doğru / yanlış"
+
+msgid "Row"
+msgstr "Satır"
+
+msgid "Table"
+msgstr "Tablo"
+
+msgid "Block"
+msgstr "Blok"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Seçili alanları görüntülemek için kullanılacak stili belirtin"
+
+msgid "Layout"
+msgstr "Yerleşim"
+
+msgid "Sub Fields"
+msgstr "Alt alanlar"
+
+msgid "Group"
+msgstr "Grup"
+
+msgid "Customize the map height"
+msgstr "Harita yüksekliğini özelleştir"
+
+msgid "Height"
+msgstr "Ağırlık"
+
+msgid "Set the initial zoom level"
+msgstr "Temel yaklaşma seviyesini belirle"
+
+msgid "Zoom"
+msgstr "Yakınlaşma"
+
+msgid "Center the initial map"
+msgstr "Haritayı ortala"
+
+msgid "Center"
+msgstr "Merkez"
+
+msgid "Search for address..."
+msgstr "Adres arayın…"
+
+msgid "Find current location"
+msgstr "Şu anki konumu bul"
+
+msgid "Clear location"
+msgstr "Konumu temizle"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Üzgünüz, bu tarayıcı konumlandırma desteklemiyor"
+
+msgid "Google Map"
+msgstr "Google haritası"
+
+msgid "The format returned via template functions"
+msgstr "Tema işlevlerinden dönen biçim"
+
+msgid "Return Format"
+msgstr "Dönüş biçimi"
+
+msgid "Custom:"
+msgstr "Özel:"
+
+msgid "The format displayed when editing a post"
+msgstr "Bir yazı düzenlenirken görüntülenecek biçim"
+
+msgid "Display Format"
+msgstr "Gösterim biçimi"
+
+msgid "Time Picker"
+msgstr "Zaman seçici"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "Devre dışı <span class=\"count\">(%s)</span>"
+msgstr[1] "Devre dışı <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "Çöpte alan bulunamadı"
+
+msgid "No Fields found"
+msgstr "Hiç alan bulunamadı"
+
+msgid "Search Fields"
+msgstr "Alanlarda ara"
+
+msgid "View Field"
+msgstr "Alanı görüntüle"
+
+msgid "New Field"
+msgstr "Yeni alan"
+
+msgid "Edit Field"
+msgstr "Alanı düzenle"
+
+msgid "Add New Field"
+msgstr "Yeni elan ekle"
+
+msgid "Field"
+msgstr "Alan"
+
+msgid "Fields"
+msgstr "Alanlar"
+
+msgid "No Field Groups found in Trash"
+msgstr "Çöpte alan grubu bulunamadı"
+
+msgid "No Field Groups found"
+msgstr "Hiç alan grubu bulunamadı"
+
+msgid "Search Field Groups"
+msgstr "Alan gruplarında ara"
+
+msgid "View Field Group"
+msgstr "Alan grubunu görüntüle"
+
+msgid "New Field Group"
+msgstr "Yeni alan grubu"
+
+msgid "Edit Field Group"
+msgstr "Alan grubunu düzenle"
+
+msgid "Add New Field Group"
+msgstr "Yeni alan grubu ekle"
+
+msgid "Add New"
+msgstr "Yeni ekle"
+
+msgid "Field Group"
+msgstr "Alan grubu"
+
+msgid "Field Groups"
+msgstr "Alan grupları"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr "Güçlü, profesyonel ve sezgisel alanlar ile WordPress'i özelleştirin."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+msgid "Block type name is required."
+msgstr "Blok türü adı gereklidir."
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr "Blok türü \"%s\" zaten kayıtlı."
+
+msgid "Switch to Edit"
+msgstr "Düzenlemeye geç"
+
+msgid "Switch to Preview"
+msgstr "Önizlemeye geç"
+
+msgid "Change content alignment"
+msgstr "İçerik hizalamasını değiştir"
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr "%s ayarları"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "Seçenekler güncellendi"
+
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Güncellemeleri etkinleştirmek için lütfen <a href=\"%1$s\">Güncellemeler</a> sayfasında lisans anahtarınızı girin. Eğer bir lisans anahtarınız yoksa lütfen <a href=\"%2$s\">detaylar ve fiyatlama</a> sayfasına bakın."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+"<b>Next Fields etkinleştirme hatası</b>. Tanımlı lisans anahtarınız değişti, ancak eski lisansınızı devre dışı bırakırken bir hata oluştu"
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+"<b>Next Fields etkinleştirme hatası</b>. Tanımlı lisans anahtarınız değişti, ancak etkinleştirme sunucusuna bağlanırken bir hata oluştu"
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr "<b>Next Fields etkinleştirme hatası</b>"
+
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr ""
+"<b>Next Fields etkinleştirme hatası</b>. Etkinleştirme sunucusuna bağlanırken bir hata oluştu"
+
+msgid "Check Again"
+msgstr "Tekrar kontrol et"
+
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr ""
+"<b>Next Fields etkinleştirme hatası</b>. Etkinleştirme sunucusu ile bağlantı kurulamadı"
+
+msgid "Publish"
+msgstr "Yayımla"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Bu seçenekler sayfası için hiç özel alan grubu bulunamadı. <a href=\"%s\">Bir özel alan grubu oluştur</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b> Hata</b>. Güncelleme sunucusu ile bağlantı kurulamadı"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Hata</b>. Güncelleme paketi için kimlik doğrulaması yapılamadı. Lütfen Next Fields lisansınızı kontrol edin ya da lisansınızı etkisizleştirip, tekrar etkinleştirin."
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Hata</b>. Bu sitenin lisansının süresi dolmuş veya devre dışı bırakılmış. Lütfen Next Fields lisansınızı yeniden etkinleştirin."
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Çoğaltmak için bir ya da daha fazla alan seçin"
+
+msgid "Display"
+msgstr "Görüntüle"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Çoğaltılacak alanın görünümü için stili belirleyin"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "Grup (bu alanın içinde seçili alanları grup olarak gösterir)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Pürüzsüz (bu alanı seçişmiş olan alanlarla değiştirir)"
+
+msgid "Labels will be displayed as %s"
+msgstr "Etiketler %s olarak görüntülenir"
+
+msgid "Prefix Field Labels"
+msgstr "Alan etiketlerine ön ek ekle"
+
+msgid "Values will be saved as %s"
+msgstr "Değerler %s olarak kaydedilecek"
+
+msgid "Prefix Field Names"
+msgstr "Alan isimlerine ön ek ekle"
+
+msgid "Unknown field"
+msgstr "Bilinmeyen alan"
+
+msgid "Unknown field group"
+msgstr "Bilinmeyen alan grubu"
+
+msgid "All fields from %s field group"
+msgstr "%s alan grubundaki tüm alanlar"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Satır ekle"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "yerleşim"
+msgstr[1] "yerleşimler"
+
+msgid "layouts"
+msgstr "yerleşimler"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Bu alan için en az gereken {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Bu alan için sınır {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} kullanılabilir (en fazla {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} gerekli (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Esnek içerik, en az 1 yerleşim gerektirir"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr ""
+"Kendi yerleşiminizi oluşturmaya başlamak için aşağıdaki \"%s \" tuşuna tıklayın"
+
+msgid "Add layout"
+msgstr "Yerleşim ekle"
+
+msgid "Duplicate layout"
+msgstr "Düzeni çoğalt"
+
+msgid "Remove layout"
+msgstr "Yerleşimi çıkar"
+
+msgid "Click to toggle"
+msgstr "Geçiş yapmak için tıklayın"
+
+msgid "Delete Layout"
+msgstr "Yerleşimi sil"
+
+msgid "Duplicate Layout"
+msgstr "Yerleşimi çoğalt"
+
+msgid "Add New Layout"
+msgstr "Yeni yerleşim ekle"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Yerleşim ekle"
+
+msgid "Min"
+msgstr "En düşük"
+
+msgid "Max"
+msgstr "En yüksek"
+
+msgid "Minimum Layouts"
+msgstr "En az yerleşim"
+
+msgid "Maximum Layouts"
+msgstr "En fazla yerleşim"
+
+msgid "Button Label"
+msgstr "Tuş etiketi"
+
+msgid "%s must be of type array or null."
+msgstr "%s dizi veya null türünde olmalıdır."
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] "%1$s en az %2$s %3$s düzen içermelidir."
+msgstr[1] "%1$s en az %2$s %3$s düzen içermelidir."
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] "%1$s en fazla %2$s %3$s düzeni içermelidir."
+msgstr[1] "%1$s en fazla %2$s %3$s düzeni içermelidir."
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Galeriye görsel ekle"
+
+msgid "Maximum selection reached"
+msgstr "En fazla seçim aşıldı"
+
+msgid "Length"
+msgstr "Uzunluk"
+
+msgid "Caption"
+msgstr "Başlık"
+
+msgid "Alt Text"
+msgstr "Alternatif metin"
+
+msgid "Add to gallery"
+msgstr "Galeriye ekle"
+
+msgid "Bulk actions"
+msgstr "Toplu eylemler"
+
+msgid "Sort by date uploaded"
+msgstr "Yüklenme tarihine göre sırala"
+
+msgid "Sort by date modified"
+msgstr "Değiştirme tarihine göre sırala"
+
+msgid "Sort by title"
+msgstr "Başlığa göre sırala"
+
+msgid "Reverse current order"
+msgstr "Sıralamayı ters çevir"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Minimum Selection"
+msgstr "En az seçim"
+
+msgid "Maximum Selection"
+msgstr "En fazla seçim"
+
+msgid "Allowed file types"
+msgstr "İzin verilen dosya tipleri"
+
+msgid "Insert"
+msgstr "Ekle"
+
+msgid "Specify where new attachments are added"
+msgstr "Yeni eklerin nereye ekleneceğini belirtin"
+
+msgid "Append to the end"
+msgstr "Sona ekle"
+
+msgid "Prepend to the beginning"
+msgstr "En başa ekleyin"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "En az satır sayısına ulaşıldı ({min} satır)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "En fazla satır değerine ulaşıldı ({max} satır)"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+msgid "Rows Per Page"
+msgstr ""
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "En az satır"
+
+msgid "Maximum Rows"
+msgstr "En fazla satır"
+
+msgid "Collapsed"
+msgstr "Daraltılmış"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Satır toparlandığında görüntülenecek alt alanı seçin"
+
+#, fuzzy
+#| msgid "Invalid field group ID."
+msgid "Invalid field key or name."
+msgstr "Geçersiz alan grup no."
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Yeniden düzenlemek için sürükleyin"
+
+msgid "Add row"
+msgstr "Satır ekle"
+
+msgid "Duplicate row"
+msgstr "Satırı çoğalt"
+
+msgid "Remove row"
+msgstr "Satır çıkar"
+
+msgid "Current Page"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Ön sayfa"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Yazılar sayfası"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Ön sayfa"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Yazılar sayfası"
+
+msgid "No block types exist"
+msgstr "Hiç blok tipi yok"
+
+msgid "No options pages exist"
+msgstr "Seçenekler sayfayı mevcut değil"
+
+msgid "Deactivate License"
+msgstr "Lisansı devre dışı bırak"
+
+msgid "Activate License"
+msgstr "Lisansı etkinleştir"
+
+msgid "License Information"
+msgstr "Lisans bilgisi"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Güncellemeleri açmak için lisans anahtarınızı aşağıya girin. Eğer bir lisans anahtarınız yoksa lütfen <a href=\"%s\" target=“_blank”>detaylar ve fiyatlama</a> sayfasına bakın."
+
+msgid "License Key"
+msgstr "Lisans anahtarı"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr "Lisans anahtarınız wp-config.php içinde tanımlanmış."
+
+msgid "Retry Activation"
+msgstr "Etkinleştirmeyi yeniden dene"
+
+msgid "Update Information"
+msgstr "Güncelleme bilgisi"
+
+msgid "Current Version"
+msgstr "Mevcut sürüm"
+
+msgid "Latest Version"
+msgstr "En son sürüm"
+
+msgid "Update Available"
+msgstr "Güncelleme mevcut"
+
+msgid "Upgrade Notice"
+msgstr "Yükseltme bildirimi"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr ""
+"Güncelleştirmelerin kilidini açmak için yukardaki alana lisans anahtarını girin"
+
+msgid "Update Plugin"
+msgstr "Eklentiyi güncelle"
+
+msgid "Please reactivate your license to unlock updates"
+msgstr ""
+"Güncellemelerin kilidini açmak için lütfen lisansınızı yeniden etkinleştirin"

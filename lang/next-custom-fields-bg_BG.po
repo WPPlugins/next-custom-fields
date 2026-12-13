@@ -1,0 +1,574 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+msgid "Block type name is required."
+msgstr "Името за типа блок е задължително."
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr "Типа блок \"%s\" е вече регистриран."
+
+msgid "Switch to Edit"
+msgstr "Отидете на Редакция"
+
+msgid "Switch to Preview"
+msgstr "Отидете на Преглед"
+
+msgid "Change content alignment"
+msgstr "Промяна подравняването на съдържанието."
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr "%s настройки"
+
+msgid "This block contains no editable fields."
+msgstr "Този блок не съдържа полета, които могат да се променят."
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+"Задайте <a href=\"%s\" target=\"_blank\">група от полета</a> за да добавите полета към този блок."
+
+msgid "Options"
+msgstr "Опции"
+
+msgid "Update"
+msgstr "Обновяване"
+
+msgid "Options Updated"
+msgstr "Опциите бяха актуализирани"
+
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"За да включите обновяванията, моля въведете вашия ключ за лиценз на страницата за <a href=\"%s\">Актуализации</a>. Ако нямате ключ за лиценз, моля посетете <a href=\"%s\">детайли и цени</a>"
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+"<b>Грешка при активацията на Next Fields</b>. Вашият ключ е променен, но има грешка при деактивирането на вашия стар лиценз."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+"<b>Грешка при активацията на Next Fields</b>. Вашият ключ е променен, но има грешка при свързването със сървъра."
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr "<b>Грешка при активацията на Next Fields</b>"
+
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr ""
+"<b>Грешка при активацията на Next Fields</b>. Грешка при свързането със сървъра"
+
+msgid "Check Again"
+msgstr "Проверка"
+
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Грешка при активацията на Next Fields</b>. Не може да се свърже със сървъра"
+
+msgid "Publish"
+msgstr "Публикуване"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Няма намерени групи полета за тази страница с опции. <a href=\"%s\">Създаване на група полета</a>"
+
+msgid "Edit field group"
+msgstr "Редактиране на група полета"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Грешка</b>. Неуспешно свързване със сървъра"
+
+msgid "Updates"
+msgstr "Актуализации"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Грешка</b>. Не може да се удостовери ъпдейт пакета. Моля проверете отново или активирайте наново вашия Next Fields лиценз."
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Грешка</b>. Вашият лиценз за този сайт е изтекъл или е бил деактивиран. Моля активирайте наново вашият Next Fields лиценз."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Клонирай"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+"Позволява ви да избирате и показвате съществуващи полета. Не дублира полета в базата с данни, но зарежда и показва избраните полета по време на изпълнение. \"Клонирай\" полето може да замени себе си със избраните полета или да покаже избраните полета като група от подполета."
+
+msgid "Fields"
+msgstr "Полета"
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Изберете едно или повече полета, които искате да клонирате"
+
+msgid "Display"
+msgstr "Покажи"
+
+msgid "Specify the style used to render the clone field"
+msgstr ""
+"Посочете стила, който да се използва при показването на клонираното поле"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "Група (показва избраните полета в група в това поле)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Безпроблемно (заменя това поле с избраните полета)"
+
+msgid "Layout"
+msgstr "Шаблон"
+
+msgid "Specify the style used to render the selected fields"
+msgstr ""
+"Посочете стила, който да се използва при показването на клонираните полета"
+
+msgid "Block"
+msgstr "Блок"
+
+msgid "Table"
+msgstr "Таблица"
+
+msgid "Row"
+msgstr "Ред"
+
+msgid "Labels will be displayed as %s"
+msgstr "Етикетите ще бъдат показани като %s"
+
+msgid "Prefix Field Labels"
+msgstr "Добавете в началото етикет на полето"
+
+msgid "Values will be saved as %s"
+msgstr "Стойностите ще бъдат запазени като %s"
+
+msgid "Prefix Field Names"
+msgstr "Добавете в началото име на полето"
+
+msgid "Unknown field"
+msgstr "Непознато поле"
+
+msgid "(no title)"
+msgstr "(без заглавие)"
+
+msgid "Unknown field group"
+msgstr "Непозната групата полета"
+
+msgid "All fields from %s field group"
+msgstr "Всички полета от %s група"
+
+msgid "Flexible Content"
+msgstr "Гъвкаво съдържание"
+
+# subfield translation as подполе may not be accurate.
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+"Позволява ви да дефинирате, създавате и управлявате съдържание като създавате шаблони, които съдържат допълнителни подполета, от които редакторите на съдържанието могат да избират."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Ние не препоръчваме използването на това поле в Next Fields Blocks."
+
+msgid "Add Row"
+msgstr "Добавяне на ред"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "шаблон"
+msgstr[1] "шаблони"
+
+msgid "layouts"
+msgstr "шаблони"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Това поле изисква поне {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Това поле има лимит от {max} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} налични  (максимум  {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} задължителни (минимум {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Полето за гъвкаво съдържание изисква поне 1 шаблон полета"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Натиснете бутона \"%s\" за да започнете да създавате вашия шаблон"
+
+msgid "Drag to reorder"
+msgstr "Плъзнете, за да пренаредите"
+
+msgid "Add layout"
+msgstr "Създаване на шаблон"
+
+msgid "Duplicate layout"
+msgstr "Дублиране на шаблон"
+
+msgid "Remove layout"
+msgstr "Премахване на шаблон"
+
+msgid "Click to toggle"
+msgstr "Кликнете за да превключите"
+
+msgid "Delete Layout"
+msgstr "Изтриване на шаблон"
+
+msgid "Duplicate Layout"
+msgstr "Дублиране на шаблон"
+
+msgid "Add New Layout"
+msgstr "Добавяне на нов шаблон"
+
+msgid "Add Layout"
+msgstr "Създаване на шаблон"
+
+msgid "Label"
+msgstr "Етикет"
+
+msgid "Name"
+msgstr "Име"
+
+msgid "Min"
+msgstr "Минимум"
+
+msgid "Max"
+msgstr "Максимум"
+
+msgid "Minimum Layouts"
+msgstr "Минимален брой шаблони"
+
+msgid "Maximum Layouts"
+msgstr "Максимален брой шаблони"
+
+msgid "Button Label"
+msgstr "Етикет на бутона"
+
+msgid "%s must be of type array or null."
+msgstr "%s трябва да бъдат от тип array или null."
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] "%1$s трябва да съдържа не повече от %2$s %3$s шаблон."
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] "%1$s трябва да съдържа не повече от %2$s %3$s шаблона."
+msgstr[1] "%1$s трябва да съдържа не повече от %2$s %3$s шаблонa."
+
+msgid "Gallery"
+msgstr "Галерия"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+"Интерактивен интерфейс за управление на колекция от прикачени файлове, като изображения."
+
+msgid "Add Image to Gallery"
+msgstr "Добавяне на изображение към галерия"
+
+msgid "Maximum selection reached"
+msgstr "Максималния брой избори бе достигнат"
+
+msgid "Length"
+msgstr "Размер"
+
+msgid "Edit"
+msgstr "Редактиране"
+
+msgid "Remove"
+msgstr "Премахване"
+
+msgid "Title"
+msgstr "Заглавие"
+
+msgid "Caption"
+msgstr "Описание"
+
+msgid "Alt Text"
+msgstr "Допълнителен Текст"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Add to gallery"
+msgstr "Добавяне към галерия"
+
+msgid "Bulk actions"
+msgstr "Групови действия"
+
+msgid "Sort by date uploaded"
+msgstr "Сортиране по дата на качване"
+
+msgid "Sort by date modified"
+msgstr "Сортиране по дата на последна промяна"
+
+msgid "Sort by title"
+msgstr "Сортиране по заглавие"
+
+msgid "Reverse current order"
+msgstr "Обръщане на текущия ред"
+
+msgid "Close"
+msgstr "Затваряне"
+
+msgid "Return Format"
+msgstr "Формат на върнатите данни"
+
+msgid "Image Array"
+msgstr "Масив от изображения"
+
+msgid "Image URL"
+msgstr "URL на изображението"
+
+msgid "Image ID"
+msgstr "ID на изображението"
+
+msgid "Library"
+msgstr "Библиотека"
+
+msgid "Limit the media library choice"
+msgstr "Ограничаване на избора на файлове"
+
+msgid "All"
+msgstr "Всички"
+
+msgid "Uploaded to post"
+msgstr "Прикачени към публикация"
+
+msgid "Minimum Selection"
+msgstr "Минимална селекция"
+
+msgid "Maximum Selection"
+msgstr "Максимална селекция"
+
+msgid "Minimum"
+msgstr "Минимум"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Ограничаване какви изображения могат да бъдат качени"
+
+msgid "Width"
+msgstr "Ширина"
+
+msgid "Height"
+msgstr "Височина"
+
+msgid "File size"
+msgstr "Размер на файла"
+
+msgid "Maximum"
+msgstr "Максимум"
+
+msgid "Allowed file types"
+msgstr "Позволени файлови типове"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Списък, разделен със запетаи. Оставете празно за всички типове"
+
+msgid "Insert"
+msgstr "Вмъкнете"
+
+msgid "Specify where new attachments are added"
+msgstr "Посочете къде да се добавят прикачените файлове"
+
+msgid "Append to the end"
+msgstr "Добави в края"
+
+msgid "Prepend to the beginning"
+msgstr "Добави в началото"
+
+msgid "Preview Size"
+msgstr "Размер на визуализация"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s изисква поне %s избор"
+msgstr[1] "%s изисква поне %s избора"
+
+msgid "Repeater"
+msgstr "Повторител"
+
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Минималния брой редове не е достигнат ({min} реда)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Максималния брой редове бе достигнат ({max} реда)"
+
+msgid "Error loading page"
+msgstr "Грешка при зареждането на страницата"
+
+msgid "Order will be assigned upon save"
+msgstr "Реда на подреждане ще бъде създаден при запазване."
+
+msgid "Sub Fields"
+msgstr "Вложени полета"
+
+msgid "Pagination"
+msgstr "Страници"
+
+msgid "Useful for fields with a large number of rows."
+msgstr "Полезно за полета с голям брой редове."
+
+msgid "Rows Per Page"
+msgstr "Редове На Страница"
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr "Задайте номер редове, които да се показват на страница"
+
+msgid "Minimum Rows"
+msgstr "Минимален брой редове"
+
+msgid "Maximum Rows"
+msgstr "Максимален брой редове"
+
+msgid "Collapsed"
+msgstr "Свит"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Изберете вложено поле, което да се показва когато реда е свит"
+
+msgid "Invalid nonce."
+msgstr ""
+
+msgid "Invalid field key or name."
+msgstr "Невалиден ключ или име."
+
+msgid "There was an error retrieving the field."
+msgstr "Има грешка при взимането на полето."
+
+msgid "Click to reorder"
+msgstr "Плъзнете за да пренаредите"
+
+msgid "Add row"
+msgstr "Добавяне на ред"
+
+msgid "Duplicate row"
+msgstr "Дублиране на ред"
+
+msgid "Remove row"
+msgstr "Премахване на ред"
+
+msgid "Current Page"
+msgstr "Текуща страница"
+
+msgid "First Page"
+msgstr "Първа страница"
+
+msgid "Previous Page"
+msgstr "Предишна страница"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr "%1$s от %2$s"
+
+msgid "Next Page"
+msgstr "Следваща страница"
+
+msgid "Last Page"
+msgstr "Последна страница"
+
+msgid "No block types exist"
+msgstr "Не съществуват блокове от този тип"
+
+msgid "Options Page"
+msgstr "Страница с опции"
+
+msgid "No options pages exist"
+msgstr "Няма създадени страници с опции"
+
+msgid "Deactivate License"
+msgstr "Деактивиране на лиценз"
+
+msgid "Activate License"
+msgstr "Активиране на лиценз"
+
+msgid "License Information"
+msgstr "Информация за лиценза"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"За да включите обновяванията, моля въведете вашия ключ за лиценз долу. Ако нямате ключ за лиценз, моля посетете <a href=\"%s\" target=\"_blank\">детайли и цени</a>"
+
+msgid "License Key"
+msgstr "Лицензионен ключ"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr "Вашият ключ за лиценза е дефиниран в wp-config.php."
+
+msgid "Retry Activation"
+msgstr "Активация наново"
+
+msgid "Update Information"
+msgstr "Информация за обновяването"
+
+msgid "Current Version"
+msgstr "Текуща версия"
+
+msgid "Latest Version"
+msgstr "Последна версия"
+
+msgid "Update Available"
+msgstr "Налице е обновяване"
+
+msgid "No"
+msgstr "Не"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "Upgrade Notice"
+msgstr "Забележки за обновяването"
+
+msgid "Check For Updates"
+msgstr "Проверка за обновявания."
+
+msgid "Enter your license key to unlock updates"
+msgstr "Моля въведете вашия ключ за лиценза за да отключите обновяванията"
+
+msgid "Update Plugin"
+msgstr "Обновяване"
+
+msgid "Please reactivate your license to unlock updates"
+msgstr "Моля активирайте наново вашия лиценз за да отключите обновяванията"

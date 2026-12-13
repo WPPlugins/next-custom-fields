@@ -1,0 +1,5871 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-03T15:31:58+00:00\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Edit image"
+msgstr ""
+
+msgid "Selected image. Press tab to access image options."
+msgstr ""
+
+msgid "Remove file"
+msgstr ""
+
+msgid "Edit file"
+msgstr ""
+
+msgid "Selected file. Press tab to access file options."
+msgstr ""
+
+msgid "Show Color Wheel"
+msgstr ""
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+
+msgid "Custom Palette"
+msgstr ""
+
+msgid "Use colors from theme.json"
+msgstr ""
+
+msgid "Specify custom colors"
+msgstr ""
+
+msgid "Custom Palette Source"
+msgstr ""
+
+msgid "Show Custom Palette"
+msgstr ""
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+
+msgid "Display Title"
+msgstr ""
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+
+msgid "Select JSON File"
+msgstr ""
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+
+msgid "Use the current date as the default value for this field."
+msgstr ""
+
+msgid "Default to the current date"
+msgstr ""
+
+msgid "Toggle panel"
+msgstr ""
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+
+msgid "Save Options"
+msgstr ""
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+
+msgid "Create Options"
+msgstr ""
+
+msgid "Edit Next Fields Field Groups"
+msgstr ""
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr ""
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr ""
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr ""
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr ""
+
+msgid "All Location Rules"
+msgstr ""
+
+msgid "Learn more"
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr ""
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr ""
+
+msgid "Update Source"
+msgstr ""
+
+msgid "By default only admin users can edit this setting."
+msgstr ""
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+
+msgid "Close and Add Field"
+msgstr ""
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid "wordpress.org"
+msgstr "WordPress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr "允許存取編輯器使用者介面中的值"
+
+msgid "Learn more."
+msgstr "進一步了解"
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+"允許內容編輯使用區塊繫結或 Next Fields 短代碼存取並顯示編輯器使用者介面中的欄位值。%s"
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr ""
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr ""
+
+msgid "Businessman Icon"
+msgstr "男性商務人士圖示"
+
+msgid "Forums Icon"
+msgstr "論壇圖示"
+
+msgid "YouTube Icon"
+msgstr "YouTube 圖示"
+
+msgid "Yes (alt) Icon"
+msgstr "確認 (替代) 圖示"
+
+msgid "Xing Icon"
+msgstr "Xing 圖示"
+
+msgid "WordPress (alt) Icon"
+msgstr "WordPress (替代) 圖示"
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp 圖示"
+
+msgid "Write Blog Icon"
+msgstr "撰寫部落格圖示"
+
+msgid "Widgets Menus Icon"
+msgstr "小工具選單圖示"
+
+msgid "View Site Icon"
+msgstr "檢視網站圖示"
+
+msgid "Learn More Icon"
+msgstr "進一步了解圖示"
+
+msgid "Add Page Icon"
+msgstr "新增頁面圖示"
+
+msgid "Video (alt3) Icon"
+msgstr "視訊 (替代 3) 圖示"
+
+msgid "Video (alt2) Icon"
+msgstr "視訊 (替代 2) 圖示"
+
+msgid "Video (alt) Icon"
+msgstr "視訊 (替代) 圖示"
+
+msgid "Update (alt) Icon"
+msgstr "更新 (替代) 圖示"
+
+msgid "Universal Access (alt) Icon"
+msgstr "通用無障礙圖示 (替代) 圖示"
+
+msgid "Twitter (alt) Icon"
+msgstr "Twitter (替代) Icon"
+
+msgid "Twitch Icon"
+msgstr "Twitch 圖示"
+
+msgid "Tide Icon"
+msgstr "Tide 圖示"
+
+msgid "Tickets (alt) Icon"
+msgstr "門票 (替代) 圖示"
+
+msgid "Text Page Icon"
+msgstr "文字頁面圖示"
+
+msgid "Table Row Delete Icon"
+msgstr "刪除表格資料列圖示"
+
+msgid "Table Row Before Icon"
+msgstr "在表格資料列上方插入圖示"
+
+msgid "Table Row After Icon"
+msgstr "在表格資料列下方插入圖示"
+
+msgid "Table Col Delete Icon"
+msgstr "刪除表格資料行圖示"
+
+msgid "Table Col Before Icon"
+msgstr "在表格資料行前方插入圖示"
+
+msgid "Table Col After Icon"
+msgstr "在表格資料行後方插入圖示"
+
+msgid "Superhero (alt) Icon"
+msgstr "超級英雄 (替代) 圖示"
+
+msgid "Superhero Icon"
+msgstr "超級英雄圖示"
+
+msgid "Spotify Icon"
+msgstr "Spotify 圖示"
+
+msgid "Shortcode Icon"
+msgstr "短代碼圖示"
+
+msgid "Shield (alt) Icon"
+msgstr "盾牌 (替代) 圖示"
+
+msgid "Share (alt2) Icon"
+msgstr "分享 (替代 2) 圖示"
+
+msgid "Share (alt) Icon"
+msgstr "分享 (替代) 圖示"
+
+msgid "Saved Icon"
+msgstr "已儲存圖示"
+
+msgid "RSS Icon"
+msgstr "RSS 圖示"
+
+msgid "REST API Icon"
+msgstr "REST API 圖示"
+
+msgid "Remove Icon"
+msgstr "移除圖示"
+
+msgid "Reddit Icon"
+msgstr "Reddit 圖示"
+
+msgid "Privacy Icon"
+msgstr "隱私權圖示"
+
+msgid "Printer Icon"
+msgstr "印表機圖示"
+
+msgid "Podio Icon"
+msgstr "Podio 圖示"
+
+msgid "Plus (alt2) Icon"
+msgstr "加號 (替代 2) 圖示"
+
+msgid "Plus (alt) Icon"
+msgstr "加號 (替代) 圖示"
+
+msgid "Plugins Checked Icon"
+msgstr "外掛通過審閱圖示"
+
+msgid "Pinterest Icon"
+msgstr "Pinterest 圖示"
+
+msgid "Pets Icon"
+msgstr "寵物圖示"
+
+msgid "PDF Icon"
+msgstr "PDF 圖示"
+
+msgid "Palm Tree Icon"
+msgstr "棕櫚樹圖示"
+
+msgid "Open Folder Icon"
+msgstr "開啟資料夾圖示"
+
+msgid "No (alt) Icon"
+msgstr "否定 (替代) 圖示"
+
+msgid "Money (alt) Icon"
+msgstr "財經 (替代) 圖示"
+
+msgid "Menu (alt3) Icon"
+msgstr "選單 (替代 3) 圖示"
+
+msgid "Menu (alt2) Icon"
+msgstr "選單 (替代 2) 圖示"
+
+msgid "Menu (alt) Icon"
+msgstr "選單 (替代) 圖示"
+
+msgid "Spreadsheet Icon"
+msgstr "試算表圖示"
+
+msgid "Interactive Icon"
+msgstr "互動圖示"
+
+msgid "Document Icon"
+msgstr "文件圖示"
+
+msgid "Default Icon"
+msgstr "預設圖示"
+
+msgid "Location (alt) Icon"
+msgstr "位置 (替代) 圖示"
+
+msgid "LinkedIn Icon"
+msgstr "LinkedIn 圖示"
+
+msgid "Instagram Icon"
+msgstr "Instagram 圖示"
+
+msgid "Insert Before Icon"
+msgstr "在前方插入圖示"
+
+msgid "Insert After Icon"
+msgstr "在後方插入圖示"
+
+msgid "Insert Icon"
+msgstr "插入圖示"
+
+msgid "Info Outline Icon"
+msgstr "資訊大綱圖示"
+
+msgid "Images (alt2) Icon"
+msgstr "圖片 (替代 2) 圖示"
+
+msgid "Images (alt) Icon"
+msgstr "圖片 (替代) 圖示"
+
+msgid "Rotate Right Icon"
+msgstr "向右旋轉圖示"
+
+msgid "Rotate Left Icon"
+msgstr "向左旋轉圖示"
+
+msgid "Rotate Icon"
+msgstr "旋轉圖示"
+
+msgid "Flip Vertical Icon"
+msgstr "垂直翻轉圖示"
+
+msgid "Flip Horizontal Icon"
+msgstr "水平翻轉圖示"
+
+msgid "Crop Icon"
+msgstr "裁剪圖示"
+
+msgid "ID (alt) Icon"
+msgstr "識別證 (替代) 圖示"
+
+msgid "HTML Icon"
+msgstr "HTML 圖示"
+
+msgid "Hourglass Icon"
+msgstr "沙漏圖示"
+
+msgid "Heading Icon"
+msgstr "標題圖示"
+
+msgid "Google Icon"
+msgstr "Google 圖示"
+
+msgid "Games Icon"
+msgstr "遊戲圖示"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "離開全螢幕模式 (替代) 圖示"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "全螢幕模式 (替代) 圖示"
+
+msgid "Status Icon"
+msgstr "狀態圖示"
+
+msgid "Image Icon"
+msgstr "圖片圖示"
+
+msgid "Gallery Icon"
+msgstr "圖庫圖示"
+
+msgid "Chat Icon"
+msgstr "交談記錄圖示"
+
+msgid "Audio Icon"
+msgstr "音訊圖示"
+
+msgid "Aside Icon"
+msgstr "記事圖示"
+
+msgid "Food Icon"
+msgstr "食物圖示"
+
+msgid "Exit Icon"
+msgstr "離開圖示"
+
+msgid "Excerpt View Icon"
+msgstr "內容摘要檢視圖示"
+
+msgid "Embed Video Icon"
+msgstr "視訊嵌入圖示"
+
+msgid "Embed Post Icon"
+msgstr "文章嵌入圖示"
+
+msgid "Embed Photo Icon"
+msgstr "相片嵌入圖示"
+
+msgid "Embed Generic Icon"
+msgstr "通用項目嵌入圖示"
+
+msgid "Embed Audio Icon"
+msgstr "音訊嵌入圖示"
+
+msgid "Email (alt2) Icon"
+msgstr "電子郵件 (替代 2) 圖示"
+
+msgid "Ellipsis Icon"
+msgstr "省略符號圖示"
+
+msgid "Unordered List Icon"
+msgstr "不排序清單圖示"
+
+msgid "RTL Icon"
+msgstr "文字從右至左圖示"
+
+msgid "Ordered List RTL Icon"
+msgstr "排序清單文字從右至左圖示"
+
+msgid "Ordered List Icon"
+msgstr "排序清單圖示"
+
+msgid "LTR Icon"
+msgstr "文字從左至右圖示"
+
+msgid "Custom Character Icon"
+msgstr "自訂字元圖示"
+
+msgid "Edit Page Icon"
+msgstr "編輯頁面圖示"
+
+msgid "Edit Large Icon"
+msgstr "大型編輯圖示"
+
+msgid "Drumstick Icon"
+msgstr "棒腿圖示"
+
+msgid "Database View Icon"
+msgstr "檢視資料庫圖示"
+
+msgid "Database Remove Icon"
+msgstr "移除資料庫圖示"
+
+msgid "Database Import Icon"
+msgstr "匯入資料庫圖示"
+
+msgid "Database Export Icon"
+msgstr "匯出資料庫圖示"
+
+msgid "Database Add Icon"
+msgstr "新增資料庫圖示"
+
+msgid "Database Icon"
+msgstr "資料庫圖示"
+
+msgid "Cover Image Icon"
+msgstr "封面圖片圖示"
+
+msgid "Volume On Icon"
+msgstr "音量開啟圖示"
+
+msgid "Volume Off Icon"
+msgstr "音量關閉圖示"
+
+msgid "Skip Forward Icon"
+msgstr "播放下一個圖示"
+
+msgid "Skip Back Icon"
+msgstr "播放上一個圖示"
+
+msgid "Repeat Icon"
+msgstr "重複播放圖示"
+
+msgid "Play Icon"
+msgstr "播放圖示"
+
+msgid "Pause Icon"
+msgstr "暫停圖示"
+
+msgid "Forward Icon"
+msgstr "向前播放圖示"
+
+msgid "Back Icon"
+msgstr "向後播放圖示"
+
+msgid "Columns Icon"
+msgstr "音量圖示"
+
+msgid "Color Picker Icon"
+msgstr "色彩選擇器圖示"
+
+msgid "Coffee Icon"
+msgstr "咖啡圖示"
+
+msgid "Code Standards Icon"
+msgstr "程式碼標準圖示"
+
+msgid "Cloud Upload Icon"
+msgstr "雲端上傳圖示"
+
+msgid "Cloud Saved Icon"
+msgstr "雲端儲存圖示"
+
+msgid "Car Icon"
+msgstr "汽車圖示"
+
+msgid "Camera (alt) Icon"
+msgstr "相機 (替代) 圖示"
+
+msgid "Calculator Icon"
+msgstr "計算機圖示"
+
+msgid "Button Icon"
+msgstr "按鈕圖示"
+
+msgid "Businessperson Icon"
+msgstr "商務人士圖示"
+
+msgid "Tracking Icon"
+msgstr "追蹤圖示"
+
+msgid "Topics Icon"
+msgstr "主題圖示"
+
+msgid "Replies Icon"
+msgstr "回覆圖示"
+
+msgid "PM Icon"
+msgstr "私訊圖示"
+
+msgid "Friends Icon"
+msgstr "朋友圖示"
+
+msgid "Community Icon"
+msgstr "社群圖示"
+
+msgid "BuddyPress Icon"
+msgstr "BuddyPress 圖示"
+
+msgid "bbPress Icon"
+msgstr "bbPress 圖示"
+
+msgid "Activity Icon"
+msgstr "活動圖示"
+
+msgid "Book (alt) Icon"
+msgstr "書籍 (替代) 圖示"
+
+msgid "Block Default Icon"
+msgstr "區塊預設圖示"
+
+msgid "Bell Icon"
+msgstr "鈴鐺圖示"
+
+msgid "Beer Icon"
+msgstr "啤酒圖示"
+
+msgid "Bank Icon"
+msgstr "銀行圖示"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "向上箭號 (替代 2) 圖示"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "向上箭號 (替代) 圖示"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "向右箭號 (替代 2) 圖示"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "向右箭號 (替代) 圖示"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "向左箭號 (替代 2) 圖示"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "向左箭號 (替代) 圖示"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "向下箭號 (替代 2) 圖示"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "向下箭號 (替代) 圖示"
+
+msgid "Amazon Icon"
+msgstr "Amazon 圖示"
+
+msgid "Align Wide Icon"
+msgstr "寬度對齊圖示"
+
+msgid "Align Pull Right Icon"
+msgstr "浮動靠右對齊圖示"
+
+msgid "Align Pull Left Icon"
+msgstr "浮動靠左對齊圖示"
+
+msgid "Align Full Width Icon"
+msgstr "全幅寬度對齊圖示"
+
+msgid "Airplane Icon"
+msgstr "飛機圖示"
+
+msgid "Site (alt3) Icon"
+msgstr "網站 (替代 3) 圖示"
+
+msgid "Site (alt2) Icon"
+msgstr "網站 (替代 2) 圖示"
+
+msgid "Site (alt) Icon"
+msgstr "網站 (替代) 圖示"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr "升級至 Next Fields Pro 以建立設定頁面僅需僅個點擊"
+
+msgid "Invalid request args."
+msgstr "無效的要求引數。"
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "很抱歉，目前的登入身分沒有進行這項操作的權限。"
+
+msgid "Blocks Using Post Meta"
+msgstr "使用文章中繼資料的區塊"
+
+msgid "Next Fields PRO logo"
+msgstr "Next Fields Pro 圖示"
+
+msgid "Next Fields PRO Logo"
+msgstr ""
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr ""
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s 是 Next Fields 的必要屬性。"
+
+msgid "The value of icon to save."
+msgstr "要儲存的圖示值。"
+
+msgid "The type of icon to save."
+msgstr "要儲存的圖示類型。"
+
+msgid "Yes Icon"
+msgstr "確認圖示"
+
+msgid "WordPress Icon"
+msgstr "WordPress 圖示"
+
+msgid "Warning Icon"
+msgstr "警告圖示"
+
+msgid "Visibility Icon"
+msgstr "可見度圖示"
+
+msgid "Vault Icon"
+msgstr "金庫圖示"
+
+msgid "Upload Icon"
+msgstr "上傳圖示"
+
+msgid "Update Icon"
+msgstr "更新圖示"
+
+msgid "Unlock Icon"
+msgstr "解除鎖定圖示"
+
+msgid "Universal Access Icon"
+msgstr "通用無障礙圖示"
+
+msgid "Undo Icon"
+msgstr "復原圖示"
+
+msgid "Twitter Icon"
+msgstr "Twitter 圖示"
+
+msgid "Trash Icon"
+msgstr "回收桶圖示"
+
+msgid "Translation Icon"
+msgstr "翻譯圖示"
+
+msgid "Tickets Icon"
+msgstr "門票圖示"
+
+msgid "Thumbs Up Icon"
+msgstr "讚許圖示"
+
+msgid "Thumbs Down Icon"
+msgstr "倒讚圖示"
+
+msgid "Text Icon"
+msgstr "文字圖示"
+
+msgid "Testimonial Icon"
+msgstr "證言圖示"
+
+msgid "Tagcloud Icon"
+msgstr "標籤雲圖示"
+
+msgid "Tag Icon"
+msgstr "標籤圖示"
+
+msgid "Tablet Icon"
+msgstr "平板裝置圖示"
+
+msgid "Store Icon"
+msgstr "商店圖示"
+
+msgid "Sticky Icon"
+msgstr "固定圖示"
+
+msgid "Star Half Icon"
+msgstr "半星圖示"
+
+msgid "Star Filled Icon"
+msgstr "全星圖示"
+
+msgid "Star Empty Icon"
+msgstr "空星圖示"
+
+msgid "Sos Icon"
+msgstr "SOS 圖示"
+
+msgid "Sort Icon"
+msgstr "排序圖示"
+
+msgid "Smiley Icon"
+msgstr "笑臉圖示"
+
+msgid "Smartphone Icon"
+msgstr "行動裝置圖示"
+
+msgid "Slides Icon"
+msgstr "投影片圖示"
+
+msgid "Shield Icon"
+msgstr "盾牌說明"
+
+msgid "Share Icon"
+msgstr "分享圖示"
+
+msgid "Search Icon"
+msgstr "搜尋圖示"
+
+msgid "Screen Options Icon"
+msgstr "顯示項目設定圖示"
+
+msgid "Schedule Icon"
+msgstr "排程圖示"
+
+msgid "Redo Icon"
+msgstr "取消復原圖示"
+
+msgid "Randomize Icon"
+msgstr "隨機化圖示"
+
+msgid "Products Icon"
+msgstr "商品圖示"
+
+msgid "Pressthis Icon"
+msgstr "發佈至網站圖示"
+
+msgid "Post Status Icon"
+msgstr "文章狀態圖示"
+
+msgid "Portfolio Icon"
+msgstr "作品集圖示"
+
+msgid "Plus Icon"
+msgstr "加號圖示"
+
+msgid "Playlist Video Icon"
+msgstr "視訊播放清單圖示"
+
+msgid "Playlist Audio Icon"
+msgstr "音訊播放清單圖示"
+
+msgid "Phone Icon"
+msgstr "電話圖示"
+
+msgid "Performance Icon"
+msgstr "效能圖示"
+
+msgid "Paperclip Icon"
+msgstr "迴紋針圖示"
+
+msgid "No Icon"
+msgstr "否定圖示"
+
+msgid "Networking Icon"
+msgstr "關係圖示"
+
+msgid "Nametag Icon"
+msgstr "名牌圖示"
+
+msgid "Move Icon"
+msgstr "移動圖示"
+
+msgid "Money Icon"
+msgstr "財經圖示"
+
+msgid "Minus Icon"
+msgstr "減號圖示"
+
+msgid "Migrate Icon"
+msgstr "移轉圖示"
+
+msgid "Microphone Icon"
+msgstr "麥克風圖示"
+
+msgid "Megaphone Icon"
+msgstr "擴音器圖示"
+
+msgid "Marker Icon"
+msgstr "標記圖示"
+
+msgid "Lock Icon"
+msgstr "鎖定圖示"
+
+msgid "Location Icon"
+msgstr "位置圖示"
+
+msgid "List View Icon"
+msgstr "清單檢視圖示"
+
+msgid "Lightbulb Icon"
+msgstr "燈泡圖示"
+
+msgid "Left Right Icon"
+msgstr "向左向右圖示"
+
+msgid "Layout Icon"
+msgstr "版面配置圖示"
+
+msgid "Laptop Icon"
+msgstr "筆記型電腦圖示"
+
+msgid "Info Icon"
+msgstr "資訊圖示"
+
+msgid "Index Card Icon"
+msgstr "索引卡圖示"
+
+msgid "ID Icon"
+msgstr "識別證圖示"
+
+msgid "Hidden Icon"
+msgstr "隱藏圖示"
+
+msgid "Heart Icon"
+msgstr "心型圖示"
+
+msgid "Hammer Icon"
+msgstr "槌子圖示"
+
+msgid "Groups Icon"
+msgstr "群組圖示"
+
+msgid "Grid View Icon"
+msgstr "格狀檢視圖示"
+
+msgid "Forms Icon"
+msgstr "表單圖示"
+
+msgid "Flag Icon"
+msgstr "旗幟圖示"
+
+msgid "Filter Icon"
+msgstr "篩選圖示"
+
+msgid "Feedback Icon"
+msgstr "意見反應圖示"
+
+msgid "Facebook (alt) Icon"
+msgstr "Facebook (替代) 圖示"
+
+msgid "Facebook Icon"
+msgstr "Facebook 圖示"
+
+msgid "External Icon"
+msgstr "外部圖示"
+
+msgid "Email (alt) Icon"
+msgstr "電子郵件 (替代) 圖示"
+
+msgid "Email Icon"
+msgstr "電子郵件圖示"
+
+msgid "Video Icon"
+msgstr "視訊圖示"
+
+msgid "Unlink Icon"
+msgstr "解除連結圖示"
+
+msgid "Underline Icon"
+msgstr "底線圖示"
+
+msgid "Text Color Icon"
+msgstr "文字色彩圖示"
+
+msgid "Table Icon"
+msgstr "表格圖示"
+
+msgid "Strikethrough Icon"
+msgstr "刪除線圖示"
+
+msgid "Spellcheck Icon"
+msgstr "拼字檢查圖示"
+
+msgid "Remove Formatting Icon"
+msgstr "移除格式化圖示"
+
+msgid "Quote Icon"
+msgstr "引文圖示"
+
+msgid "Paste Word Icon"
+msgstr "貼上字詞圖示"
+
+msgid "Paste Text Icon"
+msgstr "貼上文字圖示"
+
+msgid "Paragraph Icon"
+msgstr "段落圖示"
+
+msgid "Outdent Icon"
+msgstr "凸排圖示"
+
+msgid "Kitchen Sink Icon"
+msgstr "廚房水槽圖示"
+
+msgid "Justify Icon"
+msgstr "分散對齊圖示"
+
+msgid "Italic Icon"
+msgstr "斜體圖示"
+
+msgid "Insert More Icon"
+msgstr "插入更多圖示"
+
+msgid "Indent Icon"
+msgstr "縮排圖示"
+
+msgid "Help Icon"
+msgstr "使用說明圖示"
+
+msgid "Expand Icon"
+msgstr "放大圖示"
+
+msgid "Contract Icon"
+msgstr "縮小圖示"
+
+msgid "Code Icon"
+msgstr "程式碼圖示"
+
+msgid "Break Icon"
+msgstr "分行圖示"
+
+msgid "Bold Icon"
+msgstr "粗體圖示"
+
+msgid "Edit Icon"
+msgstr "編輯圖示"
+
+msgid "Download Icon"
+msgstr "下載圖示"
+
+msgid "Dismiss Icon"
+msgstr "關閉圖示"
+
+msgid "Desktop Icon"
+msgstr "桌面裝置圖示"
+
+msgid "Dashboard Icon"
+msgstr "控制台圖示"
+
+msgid "Cloud Icon"
+msgstr "雲端圖示"
+
+msgid "Clock Icon"
+msgstr "時鐘圖示"
+
+msgid "Clipboard Icon"
+msgstr "剪貼簿圖示"
+
+msgid "Chart Pie Icon"
+msgstr "圓形圖圖示"
+
+msgid "Chart Line Icon"
+msgstr "折線圖圖示"
+
+msgid "Chart Bar Icon"
+msgstr "橫條圖圖示"
+
+msgid "Chart Area Icon"
+msgstr "區域圖圖示"
+
+msgid "Category Icon"
+msgstr "分類圖示"
+
+msgid "Cart Icon"
+msgstr "購物車圖示"
+
+msgid "Carrot Icon"
+msgstr "胡蘿蔔圖示"
+
+msgid "Camera Icon"
+msgstr "相機圖示"
+
+msgid "Calendar (alt) Icon"
+msgstr "日曆 (替代) 圖示"
+
+msgid "Calendar Icon"
+msgstr "日曆圖示"
+
+msgid "Businesswoman Icon"
+msgstr "女性商務人士圖示"
+
+msgid "Building Icon"
+msgstr "建築物圖示"
+
+msgid "Book Icon"
+msgstr "書籍圖示"
+
+msgid "Backup Icon"
+msgstr "備份圖示"
+
+msgid "Awards Icon"
+msgstr "獎牌圖示"
+
+msgid "Art Icon"
+msgstr "調色盤圖示"
+
+msgid "Arrow Up Icon"
+msgstr "向上箭號圖示"
+
+msgid "Arrow Right Icon"
+msgstr "向右箭號圖示"
+
+msgid "Arrow Left Icon"
+msgstr "向左箭號圖示"
+
+msgid "Arrow Down Icon"
+msgstr "向下箭號圖示"
+
+msgid "Archive Icon"
+msgstr "彙整圖示"
+
+msgid "Analytics Icon"
+msgstr "分析圖示"
+
+msgid "Align Right Icon"
+msgstr "靠右對齊圖示"
+
+msgid "Align None Icon"
+msgstr "無對齊圖示"
+
+msgid "Align Left Icon"
+msgstr "靠左對齊圖示"
+
+msgid "Align Center Icon"
+msgstr "置中對齊圖示"
+
+msgid "Album Icon"
+msgstr "相簿圖示"
+
+msgid "Users Icon"
+msgstr "使用者圖示"
+
+msgid "Tools Icon"
+msgstr "工具圖示"
+
+msgid "Site Icon"
+msgstr "網站圖示"
+
+msgid "Settings Icon"
+msgstr "設定圖示"
+
+msgid "Post Icon"
+msgstr "文章圖示"
+
+msgid "Plugins Icon"
+msgstr "外掛圖示"
+
+msgid "Page Icon"
+msgstr "頁面圖示"
+
+msgid "Network Icon"
+msgstr "網路圖示"
+
+msgid "Multisite Icon"
+msgstr "多站網路圖示"
+
+msgid "Media Icon"
+msgstr "媒體圖示"
+
+msgid "Links Icon"
+msgstr "連結圖示"
+
+msgid "Home Icon"
+msgstr "房屋圖示"
+
+msgid "Customizer Icon"
+msgstr "外觀自訂器圖示"
+
+msgid "Comments Icon"
+msgstr "留言圖示"
+
+msgid "Collapse Icon"
+msgstr "收合圖示"
+
+msgid "Appearance Icon"
+msgstr "外觀圖示"
+
+msgid "Generic Icon"
+msgstr "通用項目圖示"
+
+msgid "Icon picker requires a value."
+msgstr "圖示選擇器需要有值。"
+
+msgid "Icon picker requires an icon type."
+msgstr "圖示選擇器需要圖示類型。"
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+
+msgid "No results found for that search term"
+msgstr ""
+
+msgid "Array"
+msgstr "陣列"
+
+msgid "String"
+msgstr "字串"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "指定傳回的圖示格式。%s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr ""
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr ""
+
+msgid "Browse Media Library"
+msgstr "瀏覽媒體庫"
+
+msgid "The currently selected image preview"
+msgstr ""
+
+msgid "Click to change the icon in the Media Library"
+msgstr ""
+
+msgid "Search icons..."
+msgstr "搜尋圖示..."
+
+msgid "Media Library"
+msgstr "媒體庫"
+
+msgid "Dashicons"
+msgstr "Dashicons 圖示"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+
+msgid "Icon Picker"
+msgstr "圖示選擇器"
+
+msgid "JSON Load Paths"
+msgstr "JSON 載入路徑"
+
+msgid "JSON Save Paths"
+msgstr "JSON 儲存路徑"
+
+msgid "Registered Next Fields Forms"
+msgstr "已註冊的 Next Fields 表單"
+
+msgid "Shortcode Enabled"
+msgstr ""
+
+msgid "Field Settings Tabs Enabled"
+msgstr "欄位設定分頁已啟用"
+
+msgid "Field Type Modal Enabled"
+msgstr ""
+
+msgid "Admin UI Enabled"
+msgstr ""
+
+msgid "Block Preloading Enabled"
+msgstr ""
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr ""
+
+msgid "Blocks Per API Version"
+msgstr ""
+
+msgid "Registered Next Fields Blocks"
+msgstr "已註冊的 Next Fields 區塊"
+
+msgid "Light"
+msgstr "精簡"
+
+msgid "Standard"
+msgstr "標準"
+
+msgid "REST API Format"
+msgstr "REST API 格式"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "已註冊的設定頁面 (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "已註冊的設定頁面 (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "已註冊的設定頁面 (使用者介面)"
+
+msgid "Options Pages UI Enabled"
+msgstr "設定頁面使用者介面已啟用"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "已註冊的分類法 (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "已註冊的分類法 (使用者介面)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "已註冊的內容類型 (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "已註冊的內容類型 (使用者介面)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "內容類型及分類法已啟用"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr ""
+
+msgid "Number of Fields by Field Type"
+msgstr ""
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "已為 GraphQL 啟用欄位群組"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "已為 REST API 啟用欄位群組"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "已註冊的欄位群組 (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "已註冊的欄位群組 (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "已註冊的欄位群組 (使用者介面)"
+
+msgid "Active Plugins"
+msgstr "已啟用的外掛"
+
+msgid "Parent Theme"
+msgstr "上層佈景主題"
+
+msgid "Active Theme"
+msgstr "目前使用的佈景主題"
+
+msgid "Is Multisite"
+msgstr "是多站網路"
+
+msgid "MySQL Version"
+msgstr "MySQL 版本"
+
+msgid "WordPress Version"
+msgstr "WordPress 版本"
+
+msgid "Subscription Expiry Date"
+msgstr ""
+
+msgid "License Status"
+msgstr ""
+
+msgid "License Type"
+msgstr ""
+
+msgid "Licensed URL"
+msgstr ""
+
+msgid "License Activated"
+msgstr ""
+
+msgid "Free"
+msgstr "免費版"
+
+msgid "Plugin Type"
+msgstr "外掛類型"
+
+msgid "Plugin Version"
+msgstr "外掛版本"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr ""
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+
+msgid "Dismiss permanently"
+msgstr "永久關閉"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr "提供給內容編輯的操作說明，提交資料時顯示。"
+
+msgid "Has no term selected"
+msgstr ""
+
+msgid "Has any term selected"
+msgstr ""
+
+msgid "Terms do not contain"
+msgstr ""
+
+msgid "Terms contain"
+msgstr ""
+
+msgid "Term is not equal to"
+msgstr ""
+
+msgid "Term is equal to"
+msgstr ""
+
+msgid "Has no user selected"
+msgstr ""
+
+msgid "Has any user selected"
+msgstr ""
+
+msgid "Users do not contain"
+msgstr ""
+
+msgid "Users contain"
+msgstr ""
+
+msgid "User is not equal to"
+msgstr "不等於使用者不等於"
+
+msgid "User is equal to"
+msgstr "等於使用者等於"
+
+msgid "Has no page selected"
+msgstr ""
+
+msgid "Has any page selected"
+msgstr ""
+
+msgid "Pages do not contain"
+msgstr ""
+
+msgid "Pages contain"
+msgstr "頁面包含"
+
+msgid "Page is not equal to"
+msgstr "頁面不等於"
+
+msgid "Page is equal to"
+msgstr "等於頁面等於"
+
+msgid "Has no relationship selected"
+msgstr ""
+
+msgid "Has any relationship selected"
+msgstr ""
+
+msgid "Has no post selected"
+msgstr ""
+
+msgid "Has any post selected"
+msgstr ""
+
+msgid "Posts do not contain"
+msgstr ""
+
+msgid "Posts contain"
+msgstr "文章包含"
+
+msgid "Post is not equal to"
+msgstr "文章不等於"
+
+msgid "Post is equal to"
+msgstr "文章等於"
+
+msgid "Relationships do not contain"
+msgstr "關聯內容不包含"
+
+msgid "Relationships contain"
+msgstr "關聯內容包含"
+
+msgid "Relationship is not equal to"
+msgstr "關聯內容不等於"
+
+msgid "Relationship is equal to"
+msgstr "關聯內容等於"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Next Fields 欄位"
+
+msgid "Next Fields PRO Feature"
+msgstr "Next Fields Pro 功能"
+
+msgid "Renew PRO to Unlock"
+msgstr "續訂 Pro 版約期授權以啟用相關功能"
+
+msgid "Renew PRO License"
+msgstr "續訂 Pro 版約期授權"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr ""
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr ""
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+
+msgid "Learn&nbsp;more"
+msgstr "進一步了解"
+
+msgid "Hide&nbsp;details"
+msgstr "隱藏詳細資料"
+
+msgid "Show&nbsp;details"
+msgstr "顯示詳細資料"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - 透過 %3$s 轉譯"
+
+msgid "Renew Next Fields PRO License"
+msgstr ""
+
+msgid "Renew License"
+msgstr "續訂授權"
+
+msgid "Manage License"
+msgstr "管理授權"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr ""
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "升級至 Next Fields Pro"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+
+msgid "Add Options Page"
+msgstr "新增設定頁面"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr ""
+
+msgid "Title Placeholder"
+msgstr "標題預留位置"
+
+msgid "4 Months Free"
+msgstr ""
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(已從 [%s] 再製)"
+
+msgid "Select Options Pages"
+msgstr "選取設定頁面"
+
+msgid "Duplicate taxonomy"
+msgstr "再製分類法"
+
+msgid "Create taxonomy"
+msgstr "建立分類法"
+
+msgid "Duplicate post type"
+msgstr "再製內容類型"
+
+msgid "Create post type"
+msgstr "建立內容類型"
+
+msgid "Link field groups"
+msgstr "連結欄位群組"
+
+msgid "Add fields"
+msgstr "新增欄位"
+
+msgid "This Field"
+msgstr "這個欄位"
+
+msgid "Next Fields PRO"
+msgstr ""
+
+msgid "Feedback"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr ""
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr ""
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+
+msgid "Target Field"
+msgstr "目標欄位"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr ""
+
+msgid "Bidirectional"
+msgstr ""
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "[%s] 欄位"
+
+msgid "Select Multiple"
+msgstr ""
+
+msgid "WP Engine logo"
+msgstr ""
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr ""
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr ""
+
+msgid "Assign Terms Capability"
+msgstr ""
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr ""
+
+msgid "Delete Terms Capability"
+msgstr ""
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr ""
+
+msgid "Edit Terms Capability"
+msgstr ""
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr ""
+
+msgid "Manage Terms Capability"
+msgstr ""
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+
+msgid "More Tools from WP Engine"
+msgstr ""
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr ""
+
+msgid "View Pricing & Upgrade"
+msgstr "檢視價格並升級"
+
+msgid "Learn More"
+msgstr "進一步了解"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr ""
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "[%s] 欄位"
+
+msgid "No terms"
+msgstr "沒有分類法詞彙"
+
+msgid "No post types"
+msgstr "沒有內容類型"
+
+msgid "No posts"
+msgstr "沒有文章"
+
+msgid "No taxonomies"
+msgstr "沒有分類法"
+
+msgid "No field groups"
+msgstr "沒有欄位群組"
+
+msgid "No fields"
+msgstr "沒有欄位"
+
+msgid "No description"
+msgstr "沒有內容說明"
+
+msgid "Any post status"
+msgstr "任何文章狀態"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr ""
+
+msgid "No Taxonomies found in Trash"
+msgstr "在回收桶中找不到符合條件的分類法。"
+
+msgid "No Taxonomies found"
+msgstr "找不到符合條件的分類法。"
+
+msgid "Search Taxonomies"
+msgstr "搜尋分類法"
+
+msgid "View Taxonomy"
+msgstr "檢視分類法"
+
+msgid "New Taxonomy"
+msgstr "新增分類法"
+
+msgid "Edit Taxonomy"
+msgstr "編輯分類法"
+
+msgid "Add New Taxonomy"
+msgstr "新增分類法"
+
+msgid "No Post Types found in Trash"
+msgstr "在回收桶中找不到符合條件的內容類型。"
+
+msgid "No Post Types found"
+msgstr "找不到符合條件的內容類型。"
+
+msgid "Search Post Types"
+msgstr "搜尋內容類型"
+
+msgid "View Post Type"
+msgstr "檢視內容類型"
+
+msgid "New Post Type"
+msgstr "新增內容類型"
+
+msgid "Edit Post Type"
+msgstr "編輯內容類型"
+
+msgid "Add New Post Type"
+msgstr "新增內容類型"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+
+msgid "The post type key must be under 20 characters."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+
+msgid "WYSIWYG Editor"
+msgstr "所見即所得編輯器"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "用於儲存網站網址的文字輸入。"
+
+msgid "URL"
+msgstr "網址"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"讓使用者選取 1 或 0 值的開關 (On 或 Off、True 或 False 等)，可呈現為經過樣式化的開關或核取方塊。"
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "基本文字區域輸入，可用於儲存文字段落。"
+
+msgid "A basic text input, useful for storing single string values."
+msgstr "基本文字輸入，可用於儲存單一字串值。"
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "包含指定選項的下拉式清單。"
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"可選取一或多篇文章、頁面或自訂內容類型項目與使用者目前編輯的項目建立關聯內容的雙欄介面。包含搜尋及篩選功能的選項。"
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"使用互動式、可自訂且具備搜尋選項的使用者介面選取一或多篇文章、頁面或自訂內容類型項目。"
+
+msgid "An input for providing a password using a masked field."
+msgstr ""
+
+msgid "Filter by Post Status"
+msgstr "依據文章狀態篩選"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+
+msgid "An input limited to numerical values."
+msgstr ""
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"讓使用者使用 WordPress 原生連結選擇器指定連結及連結的標題、目標網址等屬性。"
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr "使用原生 WordPress 媒體選擇器以上傳或選取圖片。"
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr "使用原生 WordPress 媒體選擇器以上傳或選取檔案。"
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr "用於儲存電子郵件地址的文字輸入。"
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr ""
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "分身"
+
+msgid "PRO"
+msgstr ""
+
+msgid "Advanced"
+msgstr "進階"
+
+msgid "JSON (newer)"
+msgstr ""
+
+msgid "Original"
+msgstr ""
+
+msgid "Invalid post ID."
+msgstr "無效的文章 ID。"
+
+msgid "Invalid post type selected for review."
+msgstr ""
+
+msgid "More"
+msgstr "更多功能"
+
+msgid "Tutorial"
+msgstr ""
+
+msgid "Select Field"
+msgstr "選取欄位"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr ""
+
+msgid "Popular fields"
+msgstr "常用欄位"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "找不到「%s」的搜尋結果"
+
+msgid "Search fields..."
+msgstr "搜尋欄位..."
+
+msgid "Select Field Type"
+msgstr "選擇欄位類型"
+
+msgid "Popular"
+msgstr "常用"
+
+msgid "Add Taxonomy"
+msgstr "新增分類法"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr "建立自訂分類法便能為內容類型的內容分類。"
+
+msgid "Add Your First Taxonomy"
+msgstr "新增第一個分類法"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "階層式分類法可以有下層項目 (例如核心程式內建的 [分類] 分類法)。"
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr "讓分類法顯示於網站前端及管理後台的控制台。"
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr "一或多個可以使用這個分類法進行分類的內容類型。"
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "genre"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "影音內容類型"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "影音內容類型"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+
+msgid "Expose this post type in the REST API."
+msgstr ""
+
+msgid "Customize the query variable name"
+msgstr ""
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr ""
+
+msgid "Customize the slug used in the URL"
+msgstr ""
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr ""
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+
+msgid "Taxonomy Key"
+msgstr "分類法索引鍵"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr ""
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr ""
+
+msgid "Show Admin Column"
+msgstr ""
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr ""
+
+msgid "Quick Edit"
+msgstr "快速編輯"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "在 [標籤雲] 小工具控制項中列出分類法。"
+
+msgid "Tag Cloud"
+msgstr "標籤雲"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr "清理中繼資料區塊儲存的分類法資料時會呼叫的 PHP 函式名稱。"
+
+msgid "Meta Box Sanitization Callback"
+msgstr ""
+
+msgid "Register Meta Box Callback"
+msgstr ""
+
+msgid "No Meta Box"
+msgstr "沒有中繼資料區塊。"
+
+msgid "Custom Meta Box"
+msgstr "自訂中繼資料區塊"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Meta Box"
+msgstr "中繼資料區塊"
+
+msgid "Categories Meta Box"
+msgstr "分類中繼資料區塊"
+
+msgid "Tags Meta Box"
+msgstr "標籤中繼資料區塊"
+
+msgid "A link to a tag"
+msgstr "標籤的連結"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "[%s] 的連結"
+
+msgid "Tag Link"
+msgstr "標籤連結"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+
+msgid "← Go to tags"
+msgstr ""
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+
+msgid "Back To Items"
+msgstr ""
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr ""
+
+msgid "Tags list"
+msgstr "標籤清單"
+
+msgid "Assigns text to the table hidden heading."
+msgstr ""
+
+msgid "Tags list navigation"
+msgstr "標籤清單導覽"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr ""
+
+msgid "Filter by category"
+msgstr "依據分類篩選"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr ""
+
+msgid "Filter By Item"
+msgstr "依據項目篩選"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "依據 [%s] 篩選"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"[內容說明] 欄位中的資料預設不會顯示，但有些佈景主題在其版面的特定位置會顯示這些資料。"
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr ""
+
+msgid "Description Field Description"
+msgstr ""
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr ""
+
+msgid "Parent Field Description"
+msgstr "上層欄位內容說明"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr ""
+
+msgid "Slug Field Description"
+msgstr "代稱欄位內容說明"
+
+msgid "The name is how it appears on your site"
+msgstr ""
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr ""
+
+msgid "Name Field Description"
+msgstr "名稱欄位內容說明"
+
+msgid "No tags"
+msgstr "沒有標籤"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+
+msgid "No Terms"
+msgstr ""
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "沒有 [%s]"
+
+msgid "No tags found"
+msgstr "找不到符合條件的標籤。"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+
+msgid "Not Found"
+msgstr "找不到"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr ""
+
+msgid "Most Used"
+msgstr "最常使用"
+
+msgid "Choose from the most used tags"
+msgstr "從最常使用的標籤中選取"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Choose From Most Used"
+msgstr ""
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "從最常使用的 [%s] 中選取"
+
+msgid "Add or remove tags"
+msgstr "新增或移除標籤"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+
+msgid "Add Or Remove Items"
+msgstr ""
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr ""
+
+msgid "Separate tags with commas"
+msgstr "請使用逗號分隔多個標籤"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Separate Items With Commas"
+msgstr ""
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr ""
+
+msgid "Popular Tags"
+msgstr "常用標籤"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Popular Items"
+msgstr "常用項目"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "常用 [%s]"
+
+msgid "Search Tags"
+msgstr "搜尋標籤"
+
+msgid "Assigns search items text."
+msgstr ""
+
+msgid "Parent Category:"
+msgstr "上層分類:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr ""
+
+msgid "Parent Item With Colon"
+msgstr ""
+
+msgid "Parent Category"
+msgstr "上層分類"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+
+msgid "Parent Item"
+msgstr "上層項目"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "上層 [%s]"
+
+msgid "New Tag Name"
+msgstr "新增標籤名稱"
+
+msgid "Assigns the new item name text."
+msgstr ""
+
+msgid "New Item Name"
+msgstr "新增項目名稱"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "新增 [%s] 名稱"
+
+msgid "Add New Tag"
+msgstr "新增標籤"
+
+msgid "Assigns the add new item text."
+msgstr ""
+
+msgid "Update Tag"
+msgstr "更新標籤"
+
+msgid "Assigns the update item text."
+msgstr ""
+
+msgid "Update Item"
+msgstr "更新項目"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "更新 [%s]"
+
+msgid "View Tag"
+msgstr "檢視標籤"
+
+msgid "In the admin bar to view term during editing."
+msgstr ""
+
+msgid "Edit Tag"
+msgstr "編輯標籤"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "編輯分類法詞彙時在編輯畫面頂端的功能提示名稱。"
+
+msgid "All Tags"
+msgstr "全部標籤"
+
+msgid "Assigns the all items text."
+msgstr ""
+
+msgid "Assigns the menu name text."
+msgstr ""
+
+msgid "Menu Label"
+msgstr "選單標籤"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr ""
+
+msgid "A descriptive summary of the taxonomy."
+msgstr ""
+
+msgid "A descriptive summary of the term."
+msgstr ""
+
+msgid "Term Description"
+msgstr "分類法詞彙內容說明"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr ""
+"請使用英文及數字字元撰寫單一字組；不可使用空格，但可使用底線 _ 及破折號 -。"
+
+msgid "Term Slug"
+msgstr "分類法詞彙代稱"
+
+msgid "The name of the default term."
+msgstr ""
+
+msgid "Term Name"
+msgstr "分類法詞彙名稱"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+
+msgid "Default Term"
+msgstr "預設分類法詞彙"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+
+msgid "Sort Terms"
+msgstr ""
+
+msgid "Add Post Type"
+msgstr "新增內容類型"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr "使用自訂內容類型便能將 WordPress 的功能擴充至標準文章及頁面之外。"
+
+msgid "Add Your First Post Type"
+msgstr "新增第一個內容類型"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "已了解進階組態的影響，請顯示全部選項。"
+
+msgid "Advanced Configuration"
+msgstr "進階組態"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "階層式內容類型可以有下層項目 (例如核心程式內建的 [頁面] 內容類型)。"
+
+msgid "Hierarchical"
+msgstr "階層式"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "顯示於網站前端及管理後台的控制台。"
+
+msgid "Public"
+msgstr "公開"
+
+#. translators: example post type
+msgid "movie"
+msgstr "movie"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr "僅能使用小寫字母、底線 _ 及破折號 -，最多 20 個字元。"
+
+#. translators: example post type
+msgid "Movie"
+msgstr "電影"
+
+msgid "Singular Label"
+msgstr "單數型標籤"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "電影"
+
+msgid "Plural Label"
+msgstr "複數型標籤 (中文名詞無複數型)"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+
+msgid "Controller Class"
+msgstr ""
+
+msgid "The namespace part of the REST API URL."
+msgstr ""
+
+msgid "Namespace Route"
+msgstr ""
+
+msgid "The base URL for the post type REST API URLs."
+msgstr ""
+
+msgid "Base URL"
+msgstr "起點網址"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+
+msgid "Show In REST API"
+msgstr "在 REST API 中顯示"
+
+msgid "Customize the query variable name."
+msgstr ""
+
+msgid "Query Variable"
+msgstr "查詢變數"
+
+msgid "No Query Variable Support"
+msgstr ""
+
+msgid "Custom Query Variable"
+msgstr ""
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+
+msgid "Query Variable Support"
+msgstr ""
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+
+msgid "Publicly Queryable"
+msgstr ""
+
+msgid "Custom slug for the Archive URL."
+msgstr ""
+
+msgid "Archive Slug"
+msgstr "彙整代稱"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+
+msgid "Archive"
+msgstr ""
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr ""
+
+msgid "Pagination"
+msgstr ""
+
+msgid "RSS feed URL for the post type items."
+msgstr ""
+
+msgid "Feed URL"
+msgstr "資訊提供網址"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+
+msgid "Front URL Prefix"
+msgstr ""
+
+msgid "Customize the slug used in the URL."
+msgstr ""
+
+msgid "URL Slug"
+msgstr "網址代稱"
+
+msgid "Permalinks for this post type are disabled."
+msgstr ""
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr ""
+
+msgid "Custom Permalink"
+msgstr "自訂永久連結"
+
+msgid "Post Type Key"
+msgstr "內容類型索引鍵"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+
+msgid "Permalink Rewrite"
+msgstr "永久連結重寫"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr ""
+
+msgid "Delete With User"
+msgstr "與使用者一併刪除"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr ""
+
+msgid "Can Export"
+msgstr "可以匯出"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr ""
+
+msgid "Plural Capability Name"
+msgstr "複數型權限名稱"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+
+msgid "Singular Capability Name"
+msgstr "單數型權限名稱"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+
+msgid "Rename Capabilities"
+msgstr "重新命名權限"
+
+msgid "Exclude From Search"
+msgstr "從搜尋結果中排除"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+
+msgid "Appearance Menus Support"
+msgstr ""
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr ""
+
+msgid "Show In Admin Bar"
+msgstr "在工具列中顯示"
+
+msgid "Custom Meta Box Callback"
+msgstr "自訂中繼資料回呼"
+
+msgid "Menu Icon"
+msgstr "選單圖示"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr ""
+
+msgid "Menu Position"
+msgstr "選單位置"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+
+msgid "Admin Menu Parent"
+msgstr ""
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr ""
+
+msgid "Show In Admin Menu"
+msgstr "在管理選單中顯示"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr ""
+
+msgid "Show In UI"
+msgstr "在使用者介面中顯示"
+
+msgid "A link to a post."
+msgstr "文章的連結。"
+
+msgid "Description for a navigation link block variation."
+msgstr ""
+
+msgid "Item Link Description"
+msgstr "項目連結內容說明"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "[%s] 的連結。"
+
+msgid "Post Link"
+msgstr "文章連結"
+
+msgid "Title for a navigation link block variation."
+msgstr ""
+
+msgid "Item Link"
+msgstr "項目連結"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "[%s] 連結"
+
+msgid "Post updated."
+msgstr "文章已更新。"
+
+msgid "In the editor notice after an item is updated."
+msgstr ""
+
+msgid "Item Updated"
+msgstr "項目已更新"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "[%s] 已更新。"
+
+msgid "Post scheduled."
+msgstr "文章已排程。"
+
+msgid "In the editor notice after scheduling an item."
+msgstr ""
+
+msgid "Item Scheduled"
+msgstr "項目已排程"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "[%s] 已排程。"
+
+msgid "Post reverted to draft."
+msgstr "文章已還原為草稿。"
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr ""
+
+msgid "Item Reverted To Draft"
+msgstr "項目已還原為草稿"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "[%s] 已還原為草稿。"
+
+msgid "Post published privately."
+msgstr "文章已發佈為私密項目。"
+
+msgid "In the editor notice after publishing a private item."
+msgstr ""
+
+msgid "Item Published Privately"
+msgstr "項目已發佈為私密項目"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "[%s] 已發佈為私密項目。"
+
+msgid "Post published."
+msgstr "文章已發佈。"
+
+msgid "In the editor notice after publishing an item."
+msgstr ""
+
+msgid "Item Published"
+msgstr "項目已發佈"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "[%s] 已發佈。"
+
+msgid "Posts list"
+msgstr "文章清單"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+
+msgid "Items List"
+msgstr "項目清單"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "[%s] 清單"
+
+msgid "Posts list navigation"
+msgstr "文章清單導覽"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+
+msgid "Items List Navigation"
+msgstr "項目清單導覽"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "[%s] 清單導覽"
+
+msgid "Filter posts by date"
+msgstr "依據日期篩選文章"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+
+msgid "Filter Items By Date"
+msgstr "依據日期篩選項目"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "依據日期篩選 [%s]"
+
+msgid "Filter posts list"
+msgstr "篩選文章清單"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+
+msgid "Filter Items List"
+msgstr "篩選項目清單"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "篩選 [%s] 清單"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+
+msgid "Uploaded To This Item"
+msgstr "已關聯至這個項目"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "已關聯至這個 [%s]"
+
+msgid "Insert into post"
+msgstr "插入至文章"
+
+msgid "As the button label when adding media to content."
+msgstr ""
+
+msgid "Insert Into Media Button"
+msgstr ""
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "插入至 [%s]"
+
+msgid "Use as featured image"
+msgstr "設定為精選圖片"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr ""
+
+msgid "Use Featured Image"
+msgstr "設定精選圖片"
+
+msgid "Remove featured image"
+msgstr "移除精選圖片"
+
+msgid "As the button label when removing the featured image."
+msgstr ""
+
+msgid "Remove Featured Image"
+msgstr "移除精選圖片"
+
+msgid "Set featured image"
+msgstr "設定精選圖片"
+
+msgid "As the button label when setting the featured image."
+msgstr ""
+
+msgid "Set Featured Image"
+msgstr "設定精選圖片"
+
+msgid "Featured image"
+msgstr "精選圖片"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr ""
+
+msgid "Featured Image Meta Box"
+msgstr "精選圖片中繼資料區塊"
+
+msgid "Post Attributes"
+msgstr "文章屬性"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr ""
+
+msgid "Attributes Meta Box"
+msgstr "屬性中繼資料區塊"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "[%s] 屬性"
+
+msgid "Post Archives"
+msgstr "文章彙整"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+
+msgid "Archives Nav Menu"
+msgstr "彙整頁面導覽選單"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "[%s] 彙整"
+
+msgid "No posts found in Trash"
+msgstr "在回收桶中找不到符合條件的文章。"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+
+msgid "No Items Found in Trash"
+msgstr "在回收桶中找不到符合條件的項目。"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "在回收桶中找不到符合條件的 [%s]。"
+
+msgid "No posts found"
+msgstr "找不到符合條件的文章。"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+
+msgid "No Items Found"
+msgstr "找不到符合條件的項目。"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "找不到符合條件的 [%s]。"
+
+msgid "Search Posts"
+msgstr "搜尋文章"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr ""
+
+msgid "Search Items"
+msgstr "搜尋項目"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "搜尋 [%s]"
+
+msgid "Parent Page:"
+msgstr "上層頁面:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr ""
+
+msgid "Parent Item Prefix"
+msgstr "上層項目前置詞"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "上層 [%s]:"
+
+msgid "New Post"
+msgstr "新增文章"
+
+msgid "New Item"
+msgstr "新增項目"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "新增 [%s]"
+
+msgid "Add New Post"
+msgstr "新增文章"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "新增項目時在編輯畫面頂端的功能提示名稱。"
+
+msgid "Add New Item"
+msgstr "新增項目"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "新增 [%s]"
+
+msgid "View Posts"
+msgstr "檢視文章"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+
+msgid "View Items"
+msgstr "檢視項目"
+
+msgid "View Post"
+msgstr "檢視文章"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "編輯項目時在工具列上的檢視功能名稱。"
+
+msgid "View Item"
+msgstr "檢視項目"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "檢視 [%s]"
+
+msgid "Edit Post"
+msgstr "編輯文章"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "編輯項目時在編輯畫面頂端的功能提示名稱。"
+
+msgid "Edit Item"
+msgstr "編輯項目"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "編輯 [%s]"
+
+msgid "All Posts"
+msgstr "全部文章"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "內容類型在管理控制台的子選單名稱。"
+
+msgid "All Items"
+msgstr "全部項目"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "全部 [%s]"
+
+msgid "Admin menu name for the post type."
+msgstr "內容類型在管理控制台的選單名稱。"
+
+msgid "Menu Name"
+msgstr "選單名稱"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr ""
+
+msgid "Regenerate"
+msgstr "重新產生"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "在 WordPress 中啟用這個內容類型並完成註冊。"
+
+msgid "A descriptive summary of the post type."
+msgstr "內容類型的說明性摘要。"
+
+msgid "Add Custom"
+msgstr "新增自訂項目"
+
+msgid "Enable various features in the content editor."
+msgstr "啟用內容編輯器中的各種功能。"
+
+msgid "Post Formats"
+msgstr "文章格式"
+
+msgid "Editor"
+msgstr "編輯器"
+
+msgid "Trackbacks"
+msgstr "引用通知"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr "選取現有的分類法為內容類型的項目進行分類。"
+
+msgid "Browse Fields"
+msgstr "瀏覽欄位"
+
+msgid "Nothing to import"
+msgstr ""
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ""
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] ""
+
+msgid "Failed to import taxonomies."
+msgstr ""
+
+msgid "Failed to import post types."
+msgstr "無法匯入內容類型。"
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr ""
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "%s 個項目已匯入。"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+
+msgid "Import from Custom Post Type UI"
+msgstr "從 Custom Post Type UI 匯入"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+
+msgid "Export - Generate PHP"
+msgstr "匯出 - 產生 PHP 程式碼"
+
+msgid "Export"
+msgstr "匯出"
+
+msgid "Select Taxonomies"
+msgstr "選取分類法"
+
+msgid "Select Post Types"
+msgstr "選取內容類型"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "%s 個項目已匯出。"
+
+msgid "Category"
+msgstr "分類"
+
+msgid "Tag"
+msgstr "標籤"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "[%s] 分類法已建立。"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "[%s] 分類法已更新。"
+
+msgid "Taxonomy draft updated."
+msgstr "分類法草稿已更新。"
+
+msgid "Taxonomy scheduled for."
+msgstr "分類法已排程。"
+
+msgid "Taxonomy submitted."
+msgstr "分類法已送交審閱。"
+
+msgid "Taxonomy saved."
+msgstr "分類法已儲存。"
+
+msgid "Taxonomy deleted."
+msgstr "分類法已刪除。"
+
+msgid "Taxonomy updated."
+msgstr "分類法已更新。"
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "%s 個分類法已同步。"
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "%s 個分類法已再製。"
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "%s 個分類法已停用。"
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "%s 個分類法已啟用。"
+
+msgid "Terms"
+msgstr "分類法詞彙"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "%s 個內容類型已同步。"
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "%s 個內容類型已再製。"
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "%s 個內容類型已停用。"
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "%s 個內容類型已啟用。"
+
+msgid "Post Types"
+msgstr "內容類型"
+
+msgid "Advanced Settings"
+msgstr "進階設定"
+
+msgid "Basic Settings"
+msgstr "基本設定"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+
+msgid "Pages"
+msgstr "頁面"
+
+msgid "Link Existing Field Groups"
+msgstr "連結現有的欄位群組"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr ""
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr ""
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "[%s] 內容類型已更新。"
+
+msgid "Post type draft updated."
+msgstr "內容類型草稿已更新。"
+
+msgid "Post type scheduled for."
+msgstr "內容類型已排程。"
+
+msgid "Post type submitted."
+msgstr "內容類型已送交審閱。"
+
+msgid "Post type saved."
+msgstr "內容類型已儲存。"
+
+msgid "Post type updated."
+msgstr "內容類型已更新。"
+
+msgid "Post type deleted."
+msgstr "內容類型已刪除。"
+
+msgid "Type to search..."
+msgstr "輸入以搜尋..."
+
+msgid "PRO Only"
+msgstr "僅供 Pro 版使用"
+
+msgid "Field groups linked successfully."
+msgstr "欄位群組已成功連結。"
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "分類法"
+
+msgid "post type"
+msgstr "內容類型"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Field Group(s)"
+msgstr "欄位群組"
+
+msgid "Select one or many field groups..."
+msgstr "選取一或多個欄位群組..."
+
+msgid "Please select the field groups to link."
+msgstr "選取要連結的欄位群組。"
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "個欄位群組已成功連結。"
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "註冊失敗"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Permissions"
+msgstr "權限"
+
+msgid "URLs"
+msgstr "網址"
+
+msgid "Visibility"
+msgstr "可見度"
+
+msgid "Labels"
+msgstr "標籤"
+
+msgid "Field Settings Tabs"
+msgstr "欄位設定分頁"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[預覽時停用 Next Fields 短代碼值]"
+
+msgid "Close Modal"
+msgstr "關閉對話方塊"
+
+msgid "Field moved to other group"
+msgstr ""
+
+msgid "Close modal"
+msgstr ""
+
+msgid "Start a new group of tabs at this tab."
+msgstr ""
+
+msgid "New Tab Group"
+msgstr "新增標籤群組"
+
+msgid "Use a stylized checkbox using select2"
+msgstr ""
+
+msgid "Save Other Choice"
+msgstr ""
+
+msgid "Allow Other Choice"
+msgstr ""
+
+msgid "Add Toggle All"
+msgstr ""
+
+msgid "Save Custom Values"
+msgstr "儲存自訂值"
+
+msgid "Allow Custom Values"
+msgstr ""
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+
+msgid "Updates"
+msgstr "更新"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Next Custom Fields 標誌"
+
+msgid "Save Changes"
+msgstr "儲存設定"
+
+msgid "Field Group Title"
+msgstr "欄位群組標題"
+
+msgid "Add title"
+msgstr "新增標題"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"如果才剛開始使用 Next Fields，請參考我們的<a href=\"%s\" target=\"_blank\">快速入門指南</a>。"
+
+msgid "Add Field Group"
+msgstr "新增欄位群組"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields 使用<a href=\"%s\" target=\"_blank\">欄位群組</a>將自訂欄位組成群組，然後將這些群組附加至編輯畫面。"
+
+msgid "Add Your First Field Group"
+msgstr "新增第一個欄位群組"
+
+msgid "Options Pages"
+msgstr "設定頁面"
+
+msgid "Next Fields Blocks"
+msgstr "Next Fields 區塊"
+
+msgid "Gallery Field"
+msgstr "圖庫欄位"
+
+msgid "Flexible Content Field"
+msgstr "彈性內容欄位"
+
+msgid "Repeater Field"
+msgstr "重複項欄位"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr ""
+
+msgid "Delete Field Group"
+msgstr "刪除欄位群組"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "建立時間為 %1$s%2$s"
+
+msgid "Group Settings"
+msgstr "群組設定"
+
+msgid "Location Rules"
+msgstr "位置規則"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"目前提供超過 30 種欄位類型可供使用。<a href=\"%s\" target=\"_blank\">進一步了解</a>。"
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+
+msgid "Add Your First Field"
+msgstr "新增第一個欄位"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "新增欄位"
+
+msgid "Presentation"
+msgstr "呈現方式"
+
+msgid "Validation"
+msgstr "驗證"
+
+msgid "General"
+msgstr "一般"
+
+msgid "Import JSON"
+msgstr "匯入 JSON 檔案"
+
+msgid "Export As JSON"
+msgstr "匯出為 JSON 檔案"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "%s 個欄位群組已停用。"
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "%s 個欄位群組已啟用。"
+
+msgid "Deactivate"
+msgstr "停用"
+
+msgid "Deactivate this item"
+msgstr "停用這個項目"
+
+msgid "Activate"
+msgstr "啟用"
+
+msgid "Activate this item"
+msgstr "啟用這個項目"
+
+msgid "Move field group to trash?"
+msgstr "將欄位群組移至回收桶"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr ""
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr ""
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] ""
+
+msgid "%1$s must have a valid user ID."
+msgstr ""
+
+msgid "Invalid request."
+msgstr "無效的要求。"
+
+msgid "%1$s is not one of %2$s"
+msgstr ""
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] ""
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] ""
+
+msgid "%1$s must have a valid post ID."
+msgstr ""
+
+msgid "%s requires a valid attachment ID."
+msgstr ""
+
+msgid "Show in REST API"
+msgstr "在 REST API 中顯示"
+
+msgid "Enable Transparency"
+msgstr ""
+
+msgid "RGBA Array"
+msgstr ""
+
+msgid "RGBA String"
+msgstr ""
+
+msgid "Hex String"
+msgstr ""
+
+msgid "Upgrade to PRO"
+msgstr "升級至 Pro 版"
+
+msgctxt "post status"
+msgid "Active"
+msgstr ""
+
+msgid "'%s' is not a valid email address"
+msgstr ""
+
+msgid "Color value"
+msgstr "色彩值"
+
+msgid "Select default color"
+msgstr "選取預設色彩"
+
+msgid "Clear color"
+msgstr "清除色彩"
+
+msgid "Blocks"
+msgstr "區塊"
+
+msgid "Options"
+msgstr "設定"
+
+msgid "Users"
+msgstr "使用者"
+
+msgid "Menu items"
+msgstr "選單項目"
+
+msgid "Widgets"
+msgstr "小工具"
+
+msgid "Attachments"
+msgstr "附件"
+
+msgid "Taxonomies"
+msgstr "分類法"
+
+msgid "Posts"
+msgstr ""
+
+msgid "Last updated: %s"
+msgstr "最後更新: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr ""
+
+msgid "Invalid field group parameter(s)."
+msgstr ""
+
+msgid "Awaiting save"
+msgstr ""
+
+msgid "Saved"
+msgstr ""
+
+msgid "Import"
+msgstr "匯入"
+
+msgid "Review changes"
+msgstr ""
+
+msgid "Located in: %s"
+msgstr ""
+
+msgid "Located in plugin: %s"
+msgstr ""
+
+msgid "Located in theme: %s"
+msgstr ""
+
+msgid "Various"
+msgstr ""
+
+msgid "Sync changes"
+msgstr ""
+
+msgid "Loading diff"
+msgstr ""
+
+msgid "Review local JSON changes"
+msgstr ""
+
+msgid "Visit website"
+msgstr ""
+
+msgid "View details"
+msgstr ""
+
+msgid "Version %s"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+
+msgid "Help & Support"
+msgstr ""
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr ""
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr ""
+
+msgid "Invalid nonce."
+msgstr "無效的單次有效隨機碼。"
+
+msgid "Error loading field."
+msgstr ""
+
+msgid "<strong>Error</strong>: %s"
+msgstr ""
+
+msgid "Widget"
+msgstr "小工具"
+
+msgid "User Role"
+msgstr "使用者角色"
+
+msgid "Comment"
+msgstr "留言"
+
+msgid "Post Format"
+msgstr "文章格式"
+
+msgid "Menu Item"
+msgstr "選單項目"
+
+msgid "Post Status"
+msgstr "文章狀態"
+
+msgid "Menus"
+msgstr "選單"
+
+msgid "Menu Locations"
+msgstr "選單位置"
+
+msgid "Menu"
+msgstr "選單"
+
+msgid "Post Taxonomy"
+msgstr "文章分類法"
+
+msgid "Child Page (has parent)"
+msgstr "子頁面 (具有上層頁面)"
+
+msgid "Parent Page (has children)"
+msgstr "上層頁面 (含有子頁面)"
+
+msgid "Top Level Page (no parent)"
+msgstr "最上層頁面 (再無上層頁面的頁面)"
+
+msgid "Posts Page"
+msgstr "文章頁面"
+
+msgid "Front Page"
+msgstr "網站首頁"
+
+msgid "Page Type"
+msgstr "頁面類型"
+
+msgid "Viewing back end"
+msgstr ""
+
+msgid "Viewing front end"
+msgstr ""
+
+msgid "Logged in"
+msgstr ""
+
+msgid "Current User"
+msgstr "目前使用者"
+
+msgid "Page Template"
+msgstr "頁面範本"
+
+msgid "Register"
+msgstr "註冊"
+
+msgid "Add / Edit"
+msgstr "新增/編輯"
+
+msgid "User Form"
+msgstr "使用者表單"
+
+msgid "Page Parent"
+msgstr "最上層頁面"
+
+msgid "Super Admin"
+msgstr "多站網路管理員"
+
+msgid "Current User Role"
+msgstr ""
+
+msgid "Default Template"
+msgstr "預設範本"
+
+msgid "Post Template"
+msgstr "文章範本"
+
+msgid "Post Category"
+msgstr "文章分類"
+
+msgid "All %s formats"
+msgstr ""
+
+msgid "Attachment"
+msgstr "附件"
+
+msgid "%s value is required"
+msgstr ""
+
+msgid "Show this field if"
+msgstr "符合下列規則就顯示欄位"
+
+msgid "Conditional Logic"
+msgstr "條件邏輯"
+
+msgid "and"
+msgstr "且"
+
+msgid "Local JSON"
+msgstr ""
+
+msgid "Clone Field"
+msgstr "再製欄位"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "感謝更新至 %1$s %2$s 版！"
+
+msgid "Database Upgrade Required"
+msgstr "資料庫必須進行升級"
+
+msgid "Options Page"
+msgstr "設定頁面"
+
+msgid "Gallery"
+msgstr "圖庫"
+
+msgid "Flexible Content"
+msgstr "彈性內容"
+
+msgid "Repeater"
+msgstr "重複器"
+
+msgid "Back to all tools"
+msgstr ""
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"如果編輯畫面出現多個欄位群組，則會使用第一個欄位群組的設定，亦即 [順序編號] 數值最小的那個欄位群組設定"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr "<b>選取</b>要在編輯畫面<b>隱藏</b>的項目"
+
+msgid "Hide on screen"
+msgstr "需要在編輯畫面隱藏的項目"
+
+msgid "Send Trackbacks"
+msgstr "傳送引用通知"
+
+msgid "Tags"
+msgstr "標籤"
+
+msgid "Categories"
+msgstr "分類"
+
+msgid "Page Attributes"
+msgstr "頁面屬性"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Slug"
+msgstr "代稱"
+
+msgid "Revisions"
+msgstr "內容修訂"
+
+msgid "Comments"
+msgstr "留言"
+
+msgid "Discussion"
+msgstr "討論"
+
+msgid "Excerpt"
+msgstr "內容摘要"
+
+msgid "Content Editor"
+msgstr "內容編輯器"
+
+msgid "Permalink"
+msgstr "永久連結"
+
+msgid "Shown in field group list"
+msgstr "顯示於欄位群組清單的說明內容。"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "順序編號較小的欄位群組會先顯示。"
+
+msgid "Order No."
+msgstr "欄位群組順序編號"
+
+msgid "Below fields"
+msgstr "欄位下方"
+
+msgid "Below labels"
+msgstr "欄位標籤下方"
+
+msgid "Instruction Placement"
+msgstr "操作說明位置"
+
+msgid "Label Placement"
+msgstr "標籤位置"
+
+msgid "Side"
+msgstr "側邊"
+
+msgid "Normal (after content)"
+msgstr "一般 (內容下方)"
+
+msgid "High (after title)"
+msgstr "頂端 (標題下方)"
+
+msgid "Position"
+msgstr "欄位群組位置"
+
+msgid "Seamless (no metabox)"
+msgstr "隨選即用 (沒有中繼資料區塊)"
+
+msgid "Standard (WP metabox)"
+msgstr "標準 (WordPress 中繼資料區塊)"
+
+msgid "Style"
+msgstr "樣式"
+
+msgid "Type"
+msgstr "類型"
+
+msgid "Key"
+msgstr "索引鍵"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "順序編號"
+
+msgid "Close Field"
+msgstr "關閉欄位"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "class"
+
+msgid "width"
+msgstr "width"
+
+msgid "Wrapper Attributes"
+msgstr "包裝函式屬性"
+
+msgid "Required"
+msgstr "必要"
+
+msgid "Instructions"
+msgstr "操作說明"
+
+msgid "Field Type"
+msgstr "欄位類型"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr ""
+"用來呼叫這個欄位的名稱，請使用英文及數字字元撰寫單一字組；不可使用空格，但可使用底線 _ 及破折號 -。"
+
+msgid "Field Name"
+msgstr "欄位名稱"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "顯示於內容編輯頁面、供使用者了解這個欄位用途的名稱。"
+
+msgid "Field Label"
+msgstr "欄位標籤"
+
+msgid "Delete"
+msgstr "刪除"
+
+msgid "Delete field"
+msgstr "刪除欄位"
+
+msgid "Move"
+msgstr "移動"
+
+msgid "Move field to another group"
+msgstr "將這個欄位移至其他群組"
+
+msgid "Duplicate field"
+msgstr "再製這個欄位"
+
+msgid "Edit field"
+msgstr "編輯欄位"
+
+msgid "Drag to reorder"
+msgstr "拖放以重新排序"
+
+msgid "Show this field group if"
+msgstr "符合下列規則就顯示欄位群組"
+
+msgid "No updates available."
+msgstr "沒有可用的更新。"
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr ""
+
+msgid "Reading upgrade tasks..."
+msgstr "正在讀取升級任務..."
+
+msgid "Upgrade failed."
+msgstr "升級失敗。"
+
+msgid "Upgrade complete."
+msgstr "升級完畢。"
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr ""
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr "強烈建議在進行這項操作前，先備份網站的資料庫。確定要執行更新程式嗎？"
+
+msgid "Please select at least one site to upgrade."
+msgstr ""
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr "資料庫已完成升級。<a href=\"%s\">返回多站網路控制台</a>"
+
+msgid "Site is up to date"
+msgstr "網站已更新至最新版"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr ""
+
+msgid "Site"
+msgstr "網站"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "升級網站"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+
+msgid "Add rule group"
+msgstr "新增規則群組"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr "建立一組的規則，符合該組規則時，編輯畫面便會顯示上列進階自訂欄位"
+
+msgid "Rules"
+msgstr "規則"
+
+msgid "Copied"
+msgstr "已複製"
+
+msgid "Copy to clipboard"
+msgstr "複製至剪貼簿"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"選取要匯出的項目，然後選取匯出方式。[匯出為 JSON 檔案] 會將指定項目匯出為 JSON 檔案，這樣便能供安裝 Next Fields 的其他網站匯入。[產生 PHP 程式碼] 會將指定項目匯出為 PHP 程式碼，以便將程式碼插入至網站目前使用的佈景主題。"
+
+msgid "Select Field Groups"
+msgstr "選取欄位群組"
+
+msgid "No field groups selected"
+msgstr "尚未選取欄位群組"
+
+msgid "Generate PHP"
+msgstr "產生 PHP 程式碼"
+
+msgid "Export Field Groups"
+msgstr "匯出欄位群組"
+
+msgid "Import file empty"
+msgstr ""
+
+msgid "Incorrect file type"
+msgstr "錯誤的檔案類型"
+
+msgid "Error uploading file. Please try again"
+msgstr ""
+
+msgid "Import Field Groups"
+msgstr "匯入欄位群組"
+
+msgid "Sync"
+msgstr "同步"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "選取 [%s]"
+
+msgid "Duplicate"
+msgstr "再製"
+
+msgid "Duplicate this item"
+msgstr "再製這個項目"
+
+msgid "Supports"
+msgstr "支援項目"
+
+msgid "Documentation"
+msgstr "線上說明文件"
+
+msgid "Description"
+msgstr "內容說明"
+
+msgid "Sync available"
+msgstr ""
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "%s 個欄位群組已同步。"
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "%s 個欄位群組已再製。"
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "已啟用 <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "檢視網站並升級"
+
+msgid "Upgrade Database"
+msgstr "升級資料庫"
+
+msgid "Custom Fields"
+msgstr "自訂欄位"
+
+msgid "Move Field"
+msgstr "移動欄位"
+
+msgid "Please select the destination for this field"
+msgstr "請為這個欄位選取目標欄位群組以進行移動"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr ""
+
+msgid "Move Complete."
+msgstr ""
+
+msgid "Active"
+msgstr "已啟用"
+
+msgid "Field Keys"
+msgstr "欄位索引鍵"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Location"
+msgstr "位置"
+
+msgid "Null"
+msgstr "空值"
+
+msgid "copy"
+msgstr "再製"
+
+msgid "(this field)"
+msgstr "(這個欄位)"
+
+msgid "Checked"
+msgstr "已檢查"
+
+msgid "Move Custom Field"
+msgstr "移動自訂欄位"
+
+msgid "No toggle fields available"
+msgstr "沒有可供選取的欄位"
+
+msgid "Field group title is required"
+msgstr "欄位群組標題為必填資料"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr "這個欄位的變更完成儲存前，無法進行移動。"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "字串 field_ 不可使用於欄位名稱的起始位置"
+
+msgid "Field group draft updated."
+msgstr "欄位群組草稿已更新。"
+
+msgid "Field group scheduled for."
+msgstr "欄位群組已排程。"
+
+msgid "Field group submitted."
+msgstr "欄位群組已送交審閱。"
+
+msgid "Field group saved."
+msgstr "欄位群組已儲存。"
+
+msgid "Field group published."
+msgstr "欄位群組已發佈。"
+
+msgid "Field group deleted."
+msgstr "欄位群組已刪除。"
+
+msgid "Field group updated."
+msgstr "欄位群組已更新。"
+
+msgid "Tools"
+msgstr "工具"
+
+msgid "is not equal to"
+msgstr "不等於"
+
+msgid "is equal to"
+msgstr "等於"
+
+msgid "Forms"
+msgstr "表單"
+
+msgid "Page"
+msgstr "頁面"
+
+msgid "Post"
+msgstr "文章"
+
+msgid "Relational"
+msgstr "關聯"
+
+msgid "Choice"
+msgstr "選項"
+
+msgid "Basic"
+msgstr "基本"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Field type does not exist"
+msgstr "欄位類型不存在。"
+
+msgid "Spam Detected"
+msgstr ""
+
+msgid "Post updated"
+msgstr "文章已更新。"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Validate Email"
+msgstr ""
+
+msgid "Content"
+msgstr "內容"
+
+msgid "Title"
+msgstr "標題"
+
+msgid "Edit field group"
+msgstr "編輯欄位群組"
+
+msgid "Selection is less than"
+msgstr ""
+
+msgid "Selection is greater than"
+msgstr ""
+
+msgid "Value is less than"
+msgstr ""
+
+msgid "Value is greater than"
+msgstr ""
+
+msgid "Value contains"
+msgstr ""
+
+msgid "Value matches pattern"
+msgstr ""
+
+msgid "Value is not equal to"
+msgstr ""
+
+msgid "Value is equal to"
+msgstr ""
+
+msgid "Has no value"
+msgstr ""
+
+msgid "Has any value"
+msgstr ""
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Are you sure?"
+msgstr "確定要繼續操作嗎？"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr ""
+
+msgid "1 field requires attention"
+msgstr ""
+
+msgid "Validation failed"
+msgstr "驗證失敗"
+
+msgid "Validation successful"
+msgstr "驗證成功"
+
+msgid "Restricted"
+msgstr ""
+
+msgid "Collapse Details"
+msgstr "收合詳細資料"
+
+msgid "Expand Details"
+msgstr "展開詳細資料"
+
+msgid "Uploaded to this post"
+msgstr "已關聯至這篇文章"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "更新"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "編輯"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr ""
+
+msgid "File type must be %s."
+msgstr "檔案類型必須為 %s。"
+
+msgid "or"
+msgstr "或"
+
+msgid "File size must not exceed %s."
+msgstr "檔案大小不得超過 %s。"
+
+msgid "File size must be at least %s."
+msgstr "檔案大小必須至少為 %s。"
+
+msgid "Image height must not exceed %dpx."
+msgstr "圖片高度不得超過 %dpx。"
+
+msgid "Image height must be at least %dpx."
+msgstr "圖片高度必須至少為 %dpx。"
+
+msgid "Image width must not exceed %dpx."
+msgstr "圖片寬度不得超過 %dpx。"
+
+msgid "Image width must be at least %dpx."
+msgstr "圖片寬度必須至少為 %dpx。"
+
+msgid "(no title)"
+msgstr "(無標題)"
+
+msgid "Full Size"
+msgstr "完整尺寸"
+
+msgid "Large"
+msgstr "大型尺寸"
+
+msgid "Medium"
+msgstr "中型尺寸"
+
+msgid "Thumbnail"
+msgstr "縮圖尺寸"
+
+msgid "(no label)"
+msgstr "(無標籤)"
+
+msgid "Sets the textarea height"
+msgstr "設定文字區域高度"
+
+msgid "Rows"
+msgstr "文字列數"
+
+msgid "Text Area"
+msgstr "多行文字"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr ""
+
+msgid "Save 'custom' values to the field's choices"
+msgstr ""
+
+msgid "Allow 'custom' values to be added"
+msgstr ""
+
+msgid "Add new choice"
+msgstr ""
+
+msgid "Toggle All"
+msgstr "選取全部"
+
+msgid "Allow Archives URLs"
+msgstr ""
+
+msgid "Archives"
+msgstr "彙整"
+
+msgid "Page Link"
+msgstr "頁面連結"
+
+msgid "Add"
+msgstr "新增"
+
+msgid "Name"
+msgstr "名稱"
+
+msgid "%s added"
+msgstr "[%s] 已新增。"
+
+msgid "%s already exists"
+msgstr "[%s] 已存在。"
+
+msgid "User unable to add new %s"
+msgstr "使用者無法新增 [%s]。"
+
+msgid "Term ID"
+msgstr "分類法詞彙 ID"
+
+msgid "Term Object"
+msgstr "分類法詞彙物件"
+
+msgid "Load value from posts terms"
+msgstr ""
+
+msgid "Load Terms"
+msgstr ""
+
+msgid "Connect selected terms to the post"
+msgstr ""
+
+msgid "Save Terms"
+msgstr ""
+
+msgid "Allow new terms to be created whilst editing"
+msgstr ""
+
+msgid "Create Terms"
+msgstr ""
+
+msgid "Radio Buttons"
+msgstr "選項按鈕"
+
+msgid "Single Value"
+msgstr "單一值"
+
+msgid "Multi Select"
+msgstr "多重選取"
+
+msgid "Checkbox"
+msgstr "核取方塊"
+
+msgid "Multiple Values"
+msgstr "多個值"
+
+msgid "Select the appearance of this field"
+msgstr ""
+
+msgid "Appearance"
+msgstr "外觀"
+
+msgid "Select the taxonomy to be displayed"
+msgstr ""
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr ""
+
+msgid "Value must be equal to or lower than %d"
+msgstr ""
+
+msgid "Value must be equal to or higher than %d"
+msgstr ""
+
+msgid "Value must be a number"
+msgstr ""
+
+msgid "Number"
+msgstr "數值"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "儲存填入 [其他] 選項中的值，作為這個欄位的選項"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "加入 [其他] 這個選項，讓使用者可輸入自訂值"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Radio Button"
+msgstr "選項按鈕"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+
+msgid "Allow this accordion to open without closing others."
+msgstr ""
+
+msgid "Multi-Expand"
+msgstr ""
+
+msgid "Display this accordion as open on page load."
+msgstr ""
+
+msgid "Open"
+msgstr "開啟"
+
+msgid "Accordion"
+msgstr "開闔式內容"
+
+msgid "Restrict which files can be uploaded"
+msgstr ""
+
+msgid "File ID"
+msgstr "檔案 ID"
+
+msgid "File URL"
+msgstr "檔案網址"
+
+msgid "File Array"
+msgstr "檔案陣列"
+
+msgid "Add File"
+msgstr "新增檔案"
+
+msgid "No file selected"
+msgstr "尚未選取檔案"
+
+msgid "File name"
+msgstr "檔案名稱"
+
+msgid "Update File"
+msgstr "更新檔案"
+
+msgid "Edit File"
+msgstr "編輯檔案"
+
+msgid "Select File"
+msgstr "選取檔案"
+
+msgid "File"
+msgstr "檔案"
+
+msgid "Password"
+msgstr "密碼"
+
+msgid "Specify the value returned"
+msgstr ""
+
+msgid "Use AJAX to lazy load choices?"
+msgstr ""
+
+msgid "Enter each default value on a new line"
+msgstr "每行輸入一個預設選項值 (而非選項標籤)"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "選取"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "無法載入"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "正在搜尋..."
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "正在載入更多結果..."
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "僅能選取 %d 個項目"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "僅能選取 1 個項目"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "請刪除 %d 個字元"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "請刪除 1 個字元"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "請輸入 %d 或多個字元"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "請輸入一或多個字元"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "找不到符合條件的項目"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr ""
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr ""
+
+msgctxt "noun"
+msgid "Select"
+msgstr "選取"
+
+msgid "User ID"
+msgstr "使用者 ID"
+
+msgid "User Object"
+msgstr "使用者物件"
+
+msgid "User Array"
+msgstr "使用者陣列"
+
+msgid "All user roles"
+msgstr "全部使用者角色"
+
+msgid "Filter by Role"
+msgstr "依據使用者角色篩選"
+
+msgid "User"
+msgstr "使用者"
+
+msgid "Separator"
+msgstr "分隔符號"
+
+msgid "Select Color"
+msgstr "選取色彩"
+
+msgid "Default"
+msgstr "預設"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Color Picker"
+msgstr "色彩選擇器"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr ""
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "下午"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr ""
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "上午"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "選取"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "完成"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "現在"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "時區"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "微秒"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "毫秒"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "秒"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "分鐘"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "小時"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "時間"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "選擇時間"
+
+msgid "Date Time Picker"
+msgstr "日期時間選擇器"
+
+msgid "Endpoint"
+msgstr "端點"
+
+msgid "Left aligned"
+msgstr "靠左對齊"
+
+msgid "Top aligned"
+msgstr "靠上對齊"
+
+msgid "Placement"
+msgstr "位置"
+
+msgid "Tab"
+msgstr "分頁"
+
+msgid "Value must be a valid URL"
+msgstr ""
+
+msgid "Link URL"
+msgstr "連結網址"
+
+msgid "Link Array"
+msgstr "網址陣列"
+
+msgid "Opens in a new window/tab"
+msgstr "(在新視窗/分頁中開啟)"
+
+msgid "Select Link"
+msgstr "選取連結"
+
+msgid "Link"
+msgstr "連結"
+
+msgid "Email"
+msgstr "電子郵件地址"
+
+msgid "Step Size"
+msgstr "數值增減幅度"
+
+msgid "Maximum Value"
+msgstr "最大值"
+
+msgid "Minimum Value"
+msgstr "最小值"
+
+msgid "Range"
+msgstr "數值範圍"
+
+msgid "Both (Array)"
+msgstr ""
+
+msgid "Label"
+msgstr "標籤"
+
+msgid "Value"
+msgstr ""
+
+msgid "Vertical"
+msgstr "垂直排列"
+
+msgid "Horizontal"
+msgstr "水平排列"
+
+msgid "red : Red"
+msgstr "red : 紅色"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"為了能對資料有更佳的掌控，可以同時指定如下所示的選項值與選項標籤，格式為「選項值 : 選項標籤」(請使用冒號，並在冒號前後加上空格分隔選項值及選項標籤):"
+
+msgid "Enter each choice on a new line."
+msgstr "每行輸入一個選項。"
+
+msgid "Choices"
+msgstr "選項"
+
+msgid "Button Group"
+msgstr "按鈕群組"
+
+msgid "Allow Null"
+msgstr ""
+
+msgid "Parent"
+msgstr "上層項目"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr ""
+
+msgid "Delay Initialization"
+msgstr "延遲初始化"
+
+msgid "Show Media Upload Buttons"
+msgstr ""
+
+msgid "Toolbar"
+msgstr "工具列"
+
+msgid "Text Only"
+msgstr ""
+
+msgid "Visual Only"
+msgstr ""
+
+msgid "Visual & Text"
+msgstr ""
+
+msgid "Tabs"
+msgstr "分頁"
+
+msgid "Click to initialize TinyMCE"
+msgstr "點擊以初始化 TinyMCE"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "文字"
+
+msgid "Visual"
+msgstr ""
+
+msgid "Value must not exceed %d characters"
+msgstr ""
+
+msgid "Leave blank for no limit"
+msgstr "留空代表不限制字元數"
+
+msgid "Character Limit"
+msgstr "字元數限制"
+
+msgid "Appears after the input"
+msgstr "資料欄位後顯示的文字。"
+
+msgid "Append"
+msgstr "欄位後置文字"
+
+msgid "Appears before the input"
+msgstr "資料欄位前顯示的文字。"
+
+msgid "Prepend"
+msgstr "欄位前置文字"
+
+msgid "Appears within the input"
+msgstr "資料欄位內未填資料前顯示的文字。"
+
+msgid "Placeholder Text"
+msgstr "預留位置文字"
+
+msgid "Appears when creating a new post"
+msgstr "建立新文章後，顯示於這個欄位的預設值。"
+
+msgid "Text"
+msgstr "單行文字"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] ""
+
+msgid "Post ID"
+msgstr "文章 ID"
+
+msgid "Post Object"
+msgstr "文章物件"
+
+msgid "Maximum Posts"
+msgstr ""
+
+msgid "Minimum Posts"
+msgstr ""
+
+msgid "Featured Image"
+msgstr "精選圖片"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "選取的元素會顯示於搜尋結果中"
+
+msgid "Elements"
+msgstr "顯示元素"
+
+msgid "Taxonomy"
+msgstr "分類法"
+
+msgid "Post Type"
+msgstr "內容類型"
+
+msgid "Filters"
+msgstr "外掛內建的篩選條件"
+
+msgid "All taxonomies"
+msgstr ""
+
+msgid "Filter by Taxonomy"
+msgstr ""
+
+msgid "All post types"
+msgstr ""
+
+msgid "Filter by Post Type"
+msgstr ""
+
+msgid "Search..."
+msgstr "搜尋..."
+
+msgid "Select taxonomy"
+msgstr "選取分類法"
+
+msgid "Select post type"
+msgstr "選取內容類型"
+
+msgid "No matches found"
+msgstr "找不到符合條件的項目"
+
+msgid "Loading"
+msgstr "正在載入"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "最大值為 {max} 篇，目前已達最大值"
+
+msgid "Relationship"
+msgstr "關聯內容"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "請以逗號分隔列出。留白表示允許所有類型"
+
+msgid "Allowed File Types"
+msgstr "允許的檔案類型"
+
+msgid "Maximum"
+msgstr "最大值"
+
+msgid "File size"
+msgstr "檔案大小"
+
+msgid "Restrict which images can be uploaded"
+msgstr "限制哪些圖片可以上傳"
+
+msgid "Minimum"
+msgstr "最小值"
+
+msgid "Uploaded to post"
+msgstr "上傳至文章"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Limit the media library choice"
+msgstr "預先設定媒體上傳的位置"
+
+msgid "Library"
+msgstr "媒體庫"
+
+msgid "Preview Size"
+msgstr "預覽尺寸"
+
+msgid "Image ID"
+msgstr "圖片 ID"
+
+msgid "Image URL"
+msgstr "圖片網址"
+
+msgid "Image Array"
+msgstr "圖片陣列"
+
+msgid "Specify the returned value on front end"
+msgstr "指定在網站前端傳回的值"
+
+msgid "Return Value"
+msgstr "傳回值"
+
+msgid "Add Image"
+msgstr "新增圖片"
+
+msgid "No image selected"
+msgstr "尚未選取圖片"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Edit"
+msgstr "編輯"
+
+msgid "All images"
+msgstr "全部圖片"
+
+msgid "Update Image"
+msgstr "更新圖片"
+
+msgid "Edit Image"
+msgstr "編輯圖片"
+
+msgid "Select Image"
+msgstr "選取圖片"
+
+msgid "Image"
+msgstr "圖片"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr ""
+
+msgid "Escape HTML"
+msgstr ""
+
+msgid "No Formatting"
+msgstr ""
+
+msgid "Automatically add &lt;br&gt;"
+msgstr ""
+
+msgid "Automatically add paragraphs"
+msgstr "自動增加段落"
+
+msgid "Controls how new lines are rendered"
+msgstr ""
+
+msgid "New Lines"
+msgstr ""
+
+msgid "Week Starts On"
+msgstr "每週開始於"
+
+msgid "The format used when saving a value"
+msgstr "儲存資料值時使用的格式"
+
+msgid "Save Format"
+msgstr "儲存格式"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr ""
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr ""
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr ""
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "今天"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "完成"
+
+msgid "Date Picker"
+msgstr "日期選擇器"
+
+msgid "Width"
+msgstr "寬度"
+
+msgid "Embed Size"
+msgstr ""
+
+msgid "Enter URL"
+msgstr "輸入網址"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr ""
+
+msgid "Off Text"
+msgstr ""
+
+msgid "Text shown when active"
+msgstr ""
+
+msgid "On Text"
+msgstr ""
+
+msgid "Stylized UI"
+msgstr "樣式化使用者介面"
+
+msgid "Default Value"
+msgstr "預設值"
+
+msgid "Displays text alongside the checkbox"
+msgstr ""
+
+msgid "Message"
+msgstr "訊息"
+
+msgid "No"
+msgstr "否"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "True / False"
+msgstr "True/False"
+
+msgid "Row"
+msgstr "行"
+
+msgid "Table"
+msgstr "表格"
+
+msgid "Block"
+msgstr "區塊"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "指定用於呈現選定欄位的樣式"
+
+msgid "Layout"
+msgstr "版面配置"
+
+msgid "Sub Fields"
+msgstr "子欄位"
+
+msgid "Group"
+msgstr "群組"
+
+msgid "Customize the map height"
+msgstr ""
+
+msgid "Height"
+msgstr "高度"
+
+msgid "Set the initial zoom level"
+msgstr "載入地圖後的初始縮放層級"
+
+msgid "Zoom"
+msgstr "縮放層級"
+
+msgid "Center the initial map"
+msgstr "載入地圖後的初始中心位置，請輸入緯度 (lat) 及經度 (lng)"
+
+msgid "Center"
+msgstr "中心位置"
+
+msgid "Search for address..."
+msgstr "以地址進行搜尋..."
+
+msgid "Find current location"
+msgstr "尋找目前位置"
+
+msgid "Clear location"
+msgstr "清除位置"
+
+msgid "Search"
+msgstr "搜尋"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "很抱歉，使用中的瀏覽器不支援地理位置"
+
+msgid "Google Map"
+msgstr "Google 地圖"
+
+msgid "The format returned via template functions"
+msgstr "範本函式回傳的格式"
+
+msgid "Return Format"
+msgstr "傳回的資料格式"
+
+msgid "Custom:"
+msgstr "自訂:"
+
+msgid "The format displayed when editing a post"
+msgstr "編輯文章時顯示的格式"
+
+msgid "Display Format"
+msgstr "顯示格式"
+
+msgid "Time Picker"
+msgstr "時間選擇器"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "未啟用 <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "在回收桶中找不到符合條件的欄位"
+
+msgid "No Fields found"
+msgstr "找不到符合條件的欄位"
+
+msgid "Search Fields"
+msgstr "搜尋欄位"
+
+msgid "View Field"
+msgstr "檢視欄位"
+
+msgid "New Field"
+msgstr "新欄位"
+
+msgid "Edit Field"
+msgstr "編輯欄位"
+
+msgid "Add New Field"
+msgstr "新增欄位"
+
+msgid "Field"
+msgstr "欄位"
+
+msgid "Fields"
+msgstr "欄位"
+
+msgid "No Field Groups found in Trash"
+msgstr "在回收桶中找不到符合條件的欄位群組"
+
+msgid "No Field Groups found"
+msgstr "找不到符合條件的欄位群組"
+
+msgid "Search Field Groups"
+msgstr "搜尋欄位群組"
+
+msgid "View Field Group"
+msgstr "檢視欄位群組"
+
+msgid "New Field Group"
+msgstr "新增欄位群組"
+
+msgid "Edit Field Group"
+msgstr "編輯欄位群組"
+
+msgid "Add New Field Group"
+msgstr "新增欄位群組"
+
+msgid "Add New"
+msgstr "新增項目"
+
+msgid "Field Group"
+msgstr "欄位群組"
+
+msgid "Field Groups"
+msgstr "欄位群組"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr ""
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "%s 值為必填"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr "切換至編輯"
+
+msgid "Switch to Preview"
+msgstr "切換至預覽"
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "Settings"
+msgid "%s settings"
+msgstr "設定"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "選項已更新"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"要啟用更新，請在<a href=\"%s\">更新</a>頁面上輸入您的授權金鑰。 如果您沒有授權金鑰，請參閱<a href=\"%s\">詳情和定價</a>。"
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>錯誤</b>。 無法連接到更新伺服器"
+
+msgid "Check Again"
+msgstr "再檢查一次"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>錯誤</b>。 無法連接到更新伺服器"
+
+msgid "Publish"
+msgstr "發佈"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr "此設定頁沒有自訂欄位群組。<a href=\"%s\">建立一個自訂欄位群組</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>錯誤</b>。 無法連接到更新伺服器"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>錯誤</b>。無法對更新包進行驗證。請再次檢查或停用並重新啟動您的 Next Fields 授權。"
+
+#, fuzzy
+#| msgid ""
+#| "<b>Error</b>. Could not authenticate update package. Please check again "
+#| "or deactivate and reactivate your Next Fields PRO license."
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>錯誤</b>。無法對更新包進行驗證。請再次檢查或停用並重新啟動您的 Next Fields 授權。"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "選取一或多個你希望複製的欄位"
+
+msgid "Display"
+msgstr "顯示"
+
+msgid "Specify the style used to render the clone field"
+msgstr "指定繪製分身欄位的樣式"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "群組（顯示該欄位內群組中被選定的欄位）"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "無縫（用選定欄位取代此欄位）"
+
+msgid "Labels will be displayed as %s"
+msgstr "標籤將顯示為%s"
+
+msgid "Prefix Field Labels"
+msgstr "前置欄位標籤"
+
+msgid "Values will be saved as %s"
+msgstr "值將被儲存為 %s"
+
+msgid "Prefix Field Names"
+msgstr "前置欄位名稱"
+
+msgid "Unknown field"
+msgstr "未知的欄位"
+
+msgid "Unknown field group"
+msgstr "未知的欄位群組"
+
+msgid "All fields from %s field group"
+msgstr "所有欄位來自 %s 欄位群組"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "新增列"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "版面配置"
+
+msgid "layouts"
+msgstr "版面"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "這個欄位至少需要 {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "此欄位的限制為 {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} 可用 (最大 {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} 需要 (最小 {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "彈性內容需要至少 1 個版面配置"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "點擊下方的 \"%s\" 按鈕以新增設定"
+
+msgid "Add layout"
+msgstr "新增版面"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "複製版面"
+
+msgid "Remove layout"
+msgstr "移除版面"
+
+msgid "Click to toggle"
+msgstr "點擊切換"
+
+msgid "Delete Layout"
+msgstr "刪除版面"
+
+msgid "Duplicate Layout"
+msgstr "複製版面"
+
+msgid "Add New Layout"
+msgstr "新增版面"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "新增版面"
+
+msgid "Min"
+msgstr "最小"
+
+msgid "Max"
+msgstr "最大"
+
+msgid "Minimum Layouts"
+msgstr "最少可使用版面數量"
+
+msgid "Maximum Layouts"
+msgstr "最多可使用版面數量"
+
+msgid "Button Label"
+msgstr "按鈕標籤"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "新增圖片到圖庫"
+
+msgid "Maximum selection reached"
+msgstr "已達到最大選擇"
+
+msgid "Length"
+msgstr "長度"
+
+msgid "Caption"
+msgstr "標題"
+
+msgid "Alt Text"
+msgstr "替代文字"
+
+msgid "Add to gallery"
+msgstr "加入圖庫"
+
+msgid "Bulk actions"
+msgstr "批次操作"
+
+msgid "Sort by date uploaded"
+msgstr "依上傳日期排序"
+
+msgid "Sort by date modified"
+msgstr "依修改日期排序"
+
+msgid "Sort by title"
+msgstr "依標題排序"
+
+msgid "Reverse current order"
+msgstr "反向目前順序"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Minimum Selection"
+msgstr "最小選擇"
+
+msgid "Maximum Selection"
+msgstr "最大選擇"
+
+msgid "Allowed file types"
+msgstr "允許的檔案類型"
+
+msgid "Insert"
+msgstr "插入"
+
+msgid "Specify where new attachments are added"
+msgstr "指定新附件加入的位置"
+
+msgid "Append to the end"
+msgstr "附加在後"
+
+msgid "Prepend to the beginning"
+msgstr "插入至最前"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "已達最小行數 ( {min} 行 )"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "已達最大行數 ( {max} 行 )"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "文章頁面"
+
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "選擇要顯示的分類法"
+
+msgid "Minimum Rows"
+msgstr "最小行數"
+
+msgid "Maximum Rows"
+msgstr "最大行數"
+
+msgid "Collapsed"
+msgstr "收合"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "選取一個子欄位，讓它在行列收合時顯示"
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "拖曳排序"
+
+msgid "Add row"
+msgstr "新增列"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "複製"
+
+msgid "Remove row"
+msgstr "移除列"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "目前使用者"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "網站首頁"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "文章頁面"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "網站首頁"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "文章頁面"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "設定頁面不存在"
+
+msgid "No options pages exist"
+msgstr "設定頁面不存在"
+
+msgid "Deactivate License"
+msgstr "停用授權"
+
+msgid "Activate License"
+msgstr "啟用授權"
+
+msgid "License Information"
+msgstr "授權資訊"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"要解鎖更新服務，請於下方輸入您的授權金鑰。若你沒有授權金鑰，請查閱 <a href=\"%s\" target=\"_blank\">詳情與價目</a>。"
+
+msgid "License Key"
+msgstr "授權金鑰"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Activation Code"
+msgid "Retry Activation"
+msgstr "啟用碼"
+
+msgid "Update Information"
+msgstr "更新資訊"
+
+msgid "Current Version"
+msgstr "目前版本"
+
+msgid "Latest Version"
+msgstr "最新版本"
+
+msgid "Update Available"
+msgstr "可用更新"
+
+msgid "Upgrade Notice"
+msgstr "升級提醒"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "請於上方輸入你的授權金鑰以解鎖更新"
+
+msgid "Update Plugin"
+msgstr "更新外掛"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "請於上方輸入你的授權金鑰以解鎖更新"

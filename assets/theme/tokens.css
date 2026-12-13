@@ -1,0 +1,22 @@
+/*
+ * Next Custom Fields theme: default design tokens.
+ * The values actually used are printed inline after this file (filter: nextcf/theme/tokens).
+ * Dark variant: add the "ncf-dark" body class (filter: nextcf/theme/dark).
+ */
+body.ncf-ui.ncf-dark,
+body.ncf-inputs.ncf-dark {
+	--ncf-accent-50: #26224a;
+	--ncf-accent-100: #2f2a5c;
+	--ncf-accent-200: #4a4190;
+	--ncf-bg: #0f1220;
+	--ncf-card: #171b2e;
+	--ncf-surface-2: #1c2136;
+	--ncf-surface-3: #232942;
+	--ncf-border: #2a3050;
+	--ncf-border-strong: #39406a;
+	--ncf-heading: #f2f3fb;
+	--ncf-text: #d9dcef;
+	--ncf-text-2: #b9bed8;
+	--ncf-muted: #8f95b5;
+	--ncf-muted-2: #6c7294;
+}

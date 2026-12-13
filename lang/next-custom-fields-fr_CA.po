@@ -1,0 +1,681 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+# @ nextcf
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+# @ default
+msgid "Block type name is required."
+msgstr "Le nom de type de bloc est requis."
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr "Le type de bloc \"%s\" est déjà enregistré."
+
+msgid "Switch to Edit"
+msgstr "Passer en Édition"
+
+msgid "Switch to Preview"
+msgstr "Passer en Prévisualisation"
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr "Réglages de %s"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+# @ nextcf
+msgid "Options"
+msgstr "Options"
+
+# @ nextcf
+msgid "Update"
+msgstr "Mise à jour"
+
+# @ nextcf
+msgid "Options Updated"
+msgstr "Options mises à jours"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Pour activer les mises à jour, veuillez entrer votre clé de licence sur la page <a href=\"%s\">Mises à jour</a>. Si vous n’en avez pas, rendez-vous sur nos <a href=\"%s\">détails & tarifs</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>Erreur</b>. Impossible de joindre le serveur"
+
+msgid "Check Again"
+msgstr "Vérifier à nouveau"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Erreur</b>. Impossible de joindre le serveur"
+
+msgid "Publish"
+msgstr "Publier"
+
+# @ default
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Aucun groupe de champs trouvé pour cette page d’options. <a href=\"%s\">Créer un groupe de champs</a>"
+
+# @ nextcf
+msgid "Edit field group"
+msgstr "Modifier le groupe de champs"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Erreur</b>. Impossible de joindre le serveur"
+
+# @ nextcf
+msgid "Updates"
+msgstr "Mises à jour"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Erreur</b>. Impossible d’authentifier la mise à jour. Merci d’essayer à nouveau et si le problème persiste, désactivez et réactivez votre licence Next Fields."
+
+#, fuzzy
+#| msgid ""
+#| "<b>Error</b>. Could not authenticate update package. Please check again "
+#| "or deactivate and reactivate your Next Fields PRO license."
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Erreur</b>. Impossible d’authentifier la mise à jour. Merci d’essayer à nouveau et si le problème persiste, désactivez et réactivez votre licence Next Fields."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Clone"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+# @ nextcf
+msgid "Fields"
+msgstr "Champs"
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Sélectionnez un ou plusieurs champs à cloner"
+
+# @ nextcf
+msgid "Display"
+msgstr "Format d’affichage"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Définit le style utilisé pour générer le champ dupliqué"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+"Groupe (affiche les champs sélectionnés dans un groupe à l’intérieur de ce champ)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Remplace ce champ par les champs sélectionnés"
+
+# @ nextcf
+msgid "Layout"
+msgstr "Mise en page"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Style utilisé pour générer les champs sélectionnés"
+
+msgid "Block"
+msgstr "Bloc"
+
+msgid "Table"
+msgstr "Tableau"
+
+msgid "Row"
+msgstr "Rangée"
+
+msgid "Labels will be displayed as %s"
+msgstr "Les labels seront affichés en tant que %s"
+
+msgid "Prefix Field Labels"
+msgstr "Préfixer les labels de champs"
+
+msgid "Values will be saved as %s"
+msgstr "Les valeurs seront enregistrées en tant que %s"
+
+msgid "Prefix Field Names"
+msgstr "Préfixer les noms de champs"
+
+msgid "Unknown field"
+msgstr "Champ inconnu"
+
+# @ nextcf
+msgid "(no title)"
+msgstr "(sans titre)"
+
+msgid "Unknown field group"
+msgstr "Groupe de champ inconnu"
+
+msgid "All fields from %s field group"
+msgstr "Tous les champs du groupe %s"
+
+# @ nextcf
+msgid "Flexible Content"
+msgstr "Contenu flexible"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+# @ nextcf
+msgid "Add Row"
+msgstr "Ajouter un élément"
+
+# @ nextcf
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "mise-en-forme"
+msgstr[1] "mises-en-forme"
+
+# @ nextcf
+msgid "layouts"
+msgstr "mises-en-forme"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Ce champ requiert au moins {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Ce champ a une limite de {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} disponible (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} requis (min {min})"
+
+# @ nextcf
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Le contenu flexible nécessite au moins une mise-en-forme"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr ""
+"Cliquez sur le bouton « %s » ci-dessous pour créer votre première mise-en-forme"
+
+msgid "Drag to reorder"
+msgstr "Faites glisser pour réorganiser"
+
+# @ nextcf
+msgid "Add layout"
+msgstr "Ajouter une mise-en-forme"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "Dupliquer la mise-en-forme"
+
+# @ nextcf
+msgid "Remove layout"
+msgstr "Retirer la mise-en-forme"
+
+msgid "Click to toggle"
+msgstr "Cliquer pour intervertir"
+
+# @ nextcf
+msgid "Delete Layout"
+msgstr "Supprimer la mise-en-forme"
+
+msgid "Duplicate Layout"
+msgstr "Dupliquer la mise-en-forme"
+
+# @ nextcf
+msgid "Add New Layout"
+msgstr "Ajouter une nouvelle mise-en-forme"
+
+# @ nextcf
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Ajouter une mise-en-forme"
+
+# @ nextcf
+msgid "Label"
+msgstr "Intitulé"
+
+# @ nextcf
+msgid "Name"
+msgstr "Nom"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Max"
+
+# @ nextcf
+msgid "Minimum Layouts"
+msgstr "Nombre minimum de mises-en-forme"
+
+# @ nextcf
+msgid "Maximum Layouts"
+msgstr "Nombre maximum de mises-en-forme"
+
+msgid "Button Label"
+msgstr "Intitulé du bouton"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+# @ nextcf
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+# @ nextcf
+msgid "Add Image to Gallery"
+msgstr "Ajouter l’image à la galerie"
+
+msgid "Maximum selection reached"
+msgstr "Nombre de sélections maximales atteint"
+
+msgid "Length"
+msgstr "Longueur"
+
+# @ nextcf
+msgid "Edit"
+msgstr "Modifier"
+
+# @ nextcf
+msgid "Remove"
+msgstr "Enlever"
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "Caption"
+msgstr "Légende"
+
+msgid "Alt Text"
+msgstr "Texte alternatif"
+
+# @ nextcf
+msgid "Description"
+msgstr "Description"
+
+msgid "Add to gallery"
+msgstr "Ajouter à la galerie"
+
+# @ nextcf
+msgid "Bulk actions"
+msgstr "Actions de groupe"
+
+msgid "Sort by date uploaded"
+msgstr "Ordonner par date d’import"
+
+msgid "Sort by date modified"
+msgstr "Ranger par date de modification"
+
+# @ nextcf
+msgid "Sort by title"
+msgstr "Ranger par titre"
+
+msgid "Reverse current order"
+msgstr "Inverser l’ordre actuel"
+
+# @ nextcf
+msgid "Close"
+msgstr "Fermer"
+
+# @ nextcf
+msgid "Return Format"
+msgstr "Format de la valeur retournée"
+
+# @ nextcf
+msgid "Image Array"
+msgstr "Données de l’image (tableau/Array)"
+
+# @ nextcf
+msgid "Image URL"
+msgstr "URL de l‘image"
+
+# @ nextcf
+msgid "Image ID"
+msgstr "ID de l‘image"
+
+msgid "Library"
+msgstr "Média"
+
+msgid "Limit the media library choice"
+msgstr "Limiter le choix dans la médiathèque"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "Uploaded to post"
+msgstr "Liés à cet article"
+
+# @ nextcf
+msgid "Minimum Selection"
+msgstr "Nombre minimum"
+
+# @ nextcf
+msgid "Maximum Selection"
+msgstr "Nombre maximum"
+
+# @ nextcf
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Restreindre les images envoyées"
+
+msgid "Width"
+msgstr "Largeur"
+
+msgid "Height"
+msgstr "Hauteur"
+
+# @ nextcf
+msgid "File size"
+msgstr "Taille du fichier"
+
+# @ nextcf
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "Allowed file types"
+msgstr "Types de fichiers autorisés"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr ""
+"Extensions autorisées séparées par une virgule. Laissez vide pour autoriser toutes les extensions"
+
+msgid "Insert"
+msgstr "Insérer"
+
+msgid "Specify where new attachments are added"
+msgstr "Définir où les nouveaux fichiers attachés sont ajoutés"
+
+msgid "Append to the end"
+msgstr "Ajouter à la fin"
+
+msgid "Prepend to the beginning"
+msgstr "Insérer au début"
+
+# @ nextcf
+msgid "Preview Size"
+msgstr "Taille de prévisualisation"
+
+#, fuzzy
+#| msgid "%s requires at least %s selection"
+#| msgid_plural "%s requires at least %s selections"
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s requiert au moins %s sélection"
+msgstr[1] "%s requiert au moins %s sélections"
+
+# @ nextcf
+msgid "Repeater"
+msgstr "Répéteur"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Nombre minimum d’éléments atteint ({min} éléments)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Nombre maximum d’éléments atteint ({max} éléments)"
+
+#, fuzzy
+#| msgid "Error loading field."
+msgid "Error loading page"
+msgstr "Échec du chargement du champ."
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+# @ nextcf
+msgid "Sub Fields"
+msgstr "Sous-champs"
+
+# @ nextcf
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "Position"
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Page des articles"
+
+# @ nextcf
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "Choisissez la taxonomie à afficher"
+
+# @ nextcf
+msgid "Minimum Rows"
+msgstr "Nombre minimum d’éléments"
+
+# @ nextcf
+msgid "Maximum Rows"
+msgstr "Nombre maximum d’éléments"
+
+msgid "Collapsed"
+msgstr "Replié"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Choisir un sous champ à afficher lorsque l’élément est replié"
+
+msgid "Invalid nonce."
+msgstr "Nonce invalide."
+
+#, fuzzy
+#| msgid "Invalid nonce."
+msgid "Invalid field key or name."
+msgstr "Nonce invalide."
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Faites glisser pour réorganiser"
+
+# @ nextcf
+msgid "Add row"
+msgstr "Ajouter un élément"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "Dupliquer"
+
+# @ nextcf
+msgid "Remove row"
+msgstr "Retirer l’élément"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "Utilisateur courant"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Page d’accueil"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Page des articles"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Page d’accueil"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Page des articles"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "Aucune page d’option n’existe"
+
+# @ nextcf
+msgid "Options Page"
+msgstr "Page d‘options"
+
+msgid "No options pages exist"
+msgstr "Aucune page d’option n’existe"
+
+msgid "Deactivate License"
+msgstr "Désactiver la licence"
+
+# @ nextcf
+msgid "Activate License"
+msgstr "Activer votre licence"
+
+# @ nextcf
+msgid "License Information"
+msgstr "Informations sur la licence"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Pour débloquer les mises à jour, veuillez entrer votre clé de licence ci-dessous. Si vous n’en avez pas, rendez-vous sur nos <a href=\"%s\" target=\"_blank\">détails & tarifs</a>."
+
+# @ nextcf
+msgid "License Key"
+msgstr "Code de licence"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "Meilleure validation"
+
+# @ nextcf
+msgid "Update Information"
+msgstr "Informations concernant les mises à jour"
+
+msgid "Current Version"
+msgstr "Version installée"
+
+msgid "Latest Version"
+msgstr "Version disponible"
+
+# @ nextcf
+msgid "Update Available"
+msgstr "Mise à jour disponible"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Yes"
+msgstr "Oui"
+
+# @ wp3i
+msgid "Upgrade Notice"
+msgstr "Informations de mise à niveau"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Entrez votre clé de licence ci-dessus pour activer les mises à jour"
+
+# @ nextcf
+msgid "Update Plugin"
+msgstr "Mettre à jour l’extension"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "Entrez votre clé de licence ci-dessus pour activer les mises à jour"

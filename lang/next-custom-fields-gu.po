@@ -1,0 +1,5537 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: gu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr "છબી દૂર કરો"
+
+msgid "Edit image"
+msgstr "છબી સંપાદિત કરો"
+
+msgid "Selected image. Press tab to access image options."
+msgstr "પસંદ કરેલી છબી. છબી વિકલ્પો ઍક્સેસ કરવા માટે ટેબ દબાવો."
+
+msgid "Remove file"
+msgstr "ફાઇલ દૂર કરો"
+
+msgid "Edit file"
+msgstr "ફાઇલ સંપાદિત કરો"
+
+msgid "Selected file. Press tab to access file options."
+msgstr "પસંદ કરેલી ફાઇલ. ફાઇલ વિકલ્પો ઍક્સેસ કરવા માટે ટેબ દબાવો."
+
+msgid "Show Color Wheel"
+msgstr "કલર વ્હીલ બતાવો"
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+"અલ્પવિરામથી વિભાજિત હેક્સ અથવા rgba મૂલ્યો દાખલ કરીને કસ્ટમ રંગ પેલેટનો ઉપયોગ કરો."
+
+msgid "Custom Palette"
+msgstr "કસ્ટમ પેલેટ"
+
+msgid "Use colors from theme.json"
+msgstr "theme.json માંથી રંગોનો ઉપયોગ કરો"
+
+msgid "Specify custom colors"
+msgstr "કસ્ટમ રંગો સ્પષ્ટ કરો"
+
+msgid "Custom Palette Source"
+msgstr "કસ્ટમ પેલેટ સ્ત્રોત"
+
+msgid "Show Custom Palette"
+msgstr "કસ્ટમ પેલેટ બતાવો"
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+"ફીલ્ડ ગ્રુપ શીર્ષકને બદલે ફીલ્ડ ગ્રુપ મેટા બોક્સનો ઉપયોગ કરવા માટે એડિટ સ્ક્રીન પર બતાવેલ શીર્ષક"
+
+msgid "Display Title"
+msgstr "ડિસ્પ્લે શીર્ષક"
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+"ફીલ્ડ જૂથો, પોસ્ટ પ્રકારો અથવા વર્ગીકરણ ધરાવતા JSON ને આયાત કરો (ફક્ત વિશ્વસનીય સ્ત્રોતો માટે)"
+
+msgid "Select JSON File"
+msgstr "JSON ફાઇલ પસંદ કરો"
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+"આયાત કરવા માટે Next Fields JSON ફાઇલ પસંદ કરો. ફક્ત વિશ્વસનીય સ્રોતોમાંથી ફાઇલોનો ઉપયોગ કરો, પછી આયાત કરો પર ક્લિક કરો."
+
+msgid "Use the current date as the default value for this field."
+msgstr "આ ફીલ્ડ માટે ડિફોલ્ટ મૂલ્ય તરીકે વર્તમાન તારીખનો ઉપયોગ કરો."
+
+msgid "Default to the current date"
+msgstr "ડિફોલ્ટ રૂપે વર્તમાન તારીખ"
+
+msgid "Toggle panel"
+msgstr "પેનલ ટૉગલ કરો"
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"%1$s અમને જાણવા મળ્યું છે કે આ વેબસાઇટ Select2 jQuery લાઇબ્રેરીના v3 નો ઉપયોગ કરવા માટે ગોઠવેલી છે, જેને v4 ની તરફેણમાં નાપસંદ કરવામાં આવી છે અને Next Fields ના ભવિષ્યના સંસ્કરણમાં દૂર કરવામાં આવશે. <a href=\"%2$s\" target=\"_blank\">વધુ જાણો</a>."
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr "બનાવેલા વિકલ્પોને ફીલ્ડ ડેફિનેશનમાં \"પસંદગીઓ\" સેટિંગમાં પાછા સાચવો."
+
+msgid "Save Options"
+msgstr "વિકલ્પો સાચવો"
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+"\"સિલેક્ટ\" ઇનપુટ લખીને કન્ટેન્ટ એડિટર્સને નવા વિકલ્પો બનાવવાની મંજૂરી આપો. અલ્પવિરામથી વિભાજિત સ્ટ્રિંગમાંથી બહુવિધ વિકલ્પો બનાવી શકાય છે."
+
+msgid "Create Options"
+msgstr "વિકલ્પો બનાવો"
+
+msgid "Edit Next Fields Field Groups"
+msgstr "Next Fields ફીલ્ડ જૂથો સંપાદિત કરો"
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr "કોઈપણ WP એન્જિન પ્લાન પર 4 મહિના મફત મેળવો"
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr "બ્લોક્સ અને અન્ય સ્થાનો સાથે ક્ષેત્ર જૂથોની સંખ્યા"
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr "બહુવિધ બ્લોક સ્થાનો સાથે ક્ષેત્ર જૂથોની સંખ્યા"
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr "એક બ્લોક સ્થાન સાથે ક્ષેત્ર જૂથોની સંખ્યા"
+
+msgid "All Location Rules"
+msgstr "બધા સ્થાન નિયમો"
+
+msgid "Learn more"
+msgstr "વધુ જાણો"
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr "Next Fields માન્યતા કરવામાં અસમર્થ હતું કારણ કે પ્રદાન કરેલ નોન્સ ચકાસણી નિષ્ફળ ગઈ."
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr "સર્વર દ્વારા કોઈ નોન્સ પ્રાપ્ત ન થવાને કારણે Next Fields માન્યતા કરવામાં અસમર્થ હતું."
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr "દ્વારા વિકસિત અને જાળવણી કરવામાં આવે છે"
+
+msgid "Update Source"
+msgstr "અપડેટ સ્ત્રોત"
+
+msgid "By default only admin users can edit this setting."
+msgstr "ડિફૉલ્ટ રૂપે ફક્ત એડમિન વપરાશકર્તાઓ જ આ સેટિંગને સંપાદિત કરી શકે છે."
+
+msgid "By default only super admin users can edit this setting."
+msgstr "ડિફૉલ્ટ રૂપે ફક્ત સુપર એડમિન વપરાશકર્તાઓ જ આ સેટિંગને સંપાદિત કરી શકે છે."
+
+msgid "Close and Add Field"
+msgstr "બંધ કરો અને ફીલ્ડ ઉમેરો"
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"તમારા વર્ગીકરણ પર મેટા બોક્સની સામગ્રીને હેન્ડલ કરવા માટે કૉલ કરવા માટે PHP ફંક્શન નામ. સુરક્ષા માટે, આ કૉલબેકને $_POST અથવા $_GET જેવા કોઈપણ સુપરગ્લોબલ્સની ઍક્સેસ વિના વિશિષ્ટ સંદર્ભમાં એક્ઝિક્યુટ કરવામાં આવશે."
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"સંપાદન સ્ક્રીન માટે મેટા બોક્સ સેટ કરતી વખતે કૉલ કરવા માટે PHP ફંક્શન નામ. સુરક્ષા માટે, આ કૉલબેકને $_POST અથવા $_GET જેવા કોઈપણ સુપરગ્લોબલ્સની ઍક્સેસ વિના વિશિષ્ટ સંદર્ભમાં એક્ઝિક્યુટ કરવામાં આવશે."
+
+msgid "wordpress.org"
+msgstr "wordpress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr "સંપાદક UI માં મૂલ્યને ઍક્સેસ કરવાની મંજૂરી આપો"
+
+msgid "Learn more."
+msgstr "વધુ જાણો."
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+"સામગ્રી સંપાદકોને બ્લોક બાઈન્ડિંગ્સ અથવા Next Fields શોર્ટકોડનો ઉપયોગ કરીને એડિટર UI માં ફીલ્ડ મૂલ્યને ઍક્સેસ કરવા અને પ્રદર્શિત કરવાની મંજૂરી આપો. %s"
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+"વિનંતી કરેલ Next Fields ફીલ્ડ પ્રકાર બ્લોક બાઈન્ડિંગ્સ અથવા Next Fields શોર્ટકોડમાં આઉટપુટને સપોર્ટ કરતું નથી."
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr "વિનંતી કરેલ Next Fields ફીલ્ડને બાઈન્ડીંગ અથવા Next Fields શોર્ટકોડમાં આઉટપુટ કરવાની મંજૂરી નથી."
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"વિનંતી કરેલ Next Fields ફીલ્ડ પ્રકાર બાઈન્ડીંગ્સ અથવા Next Fields શોર્ટકોડમાં આઉટપુટને સપોર્ટ કરતું નથી."
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr "[Next Fields શોર્ટકોડ બિન-સાર્વજનિક પોસ્ટમાંથી ફીલ્ડ પ્રદર્શિત કરી શકતું નથી]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[આ સાઇટ પર Next Fields શોર્ટકોડ અક્ષમ છે]"
+
+msgid "Businessman Icon"
+msgstr "ઉદ્યોગપતિ ચિહ્ન"
+
+msgid "Forums Icon"
+msgstr "ફોરમ આયકન"
+
+msgid "YouTube Icon"
+msgstr "યુટ્યુબ ચિહ્ન"
+
+msgid "Yes (alt) Icon"
+msgstr "હા ચિહ્ન"
+
+msgid "Xing Icon"
+msgstr "ઝીંગ ચિહ્ન"
+
+msgid "WordPress (alt) Icon"
+msgstr "વર્ડપ્રેસ (વૈકલ્પિક) ચિહ્ન"
+
+msgid "WhatsApp Icon"
+msgstr "વોટ્સએપ ચિહ્ન"
+
+msgid "Write Blog Icon"
+msgstr "બ્લોગ આયકન લખો"
+
+msgid "Widgets Menus Icon"
+msgstr "વિજેટ્સ મેનુ આયકન"
+
+msgid "View Site Icon"
+msgstr "સાઇટ આયકન જુઓ"
+
+msgid "Learn More Icon"
+msgstr "વધુ જાણો આઇકન"
+
+msgid "Add Page Icon"
+msgstr "પૃષ્ઠ ચિહ્ન ઉમેરો"
+
+msgid "Video (alt3) Icon"
+msgstr "વિડિઓ (alt3) આઇકન"
+
+msgid "Video (alt2) Icon"
+msgstr "વિડિઓ (alt2) આઇકન"
+
+msgid "Video (alt) Icon"
+msgstr "વિડિઓ (Alt) આઇકન"
+
+msgid "Update (alt) Icon"
+msgstr "અપડેટ (Alt) આઇકન"
+
+msgid "Universal Access (alt) Icon"
+msgstr "સાર્વત્રિક એક્સેસ (alt) આઇકન"
+
+msgid "Twitter (alt) Icon"
+msgstr "ટ્વિટર (alt) આઇકન"
+
+msgid "Twitch Icon"
+msgstr "ટ્વિટર ચિહ્ન"
+
+msgid "Tide Icon"
+msgstr "ભરતી ચિહ્ન"
+
+msgid "Tickets (alt) Icon"
+msgstr "ટિકિટ ચિહ્ન"
+
+msgid "Text Page Icon"
+msgstr "ટેક્સ્ટ પેજ આયકન"
+
+msgid "Table Row Delete Icon"
+msgstr "Table Row Delete ચિહ્ન"
+
+msgid "Table Row Before Icon"
+msgstr "ચિહ્ન પહેલાં કોષ્ટક પંક્તિ"
+
+msgid "Table Row After Icon"
+msgstr "ચિહ્ન પછી કોષ્ટક પંક્તિ"
+
+msgid "Table Col Delete Icon"
+msgstr "ટેબલ કોલ ડિલીટ આઇકોન"
+
+msgid "Table Col Before Icon"
+msgstr "આઇકોન પહેલા ટેબલ કોલ"
+
+msgid "Table Col After Icon"
+msgstr "આઇકોન પછી ટેબલ કોલ"
+
+msgid "Superhero (alt) Icon"
+msgstr "સુપરહીરો (alt) આઇકન"
+
+msgid "Superhero Icon"
+msgstr "સુપરહીરો આઇકન"
+
+msgid "Spotify Icon"
+msgstr "Spotify આઇકન"
+
+msgid "Shortcode Icon"
+msgstr "શોર્ટકોડ આઇકન"
+
+msgid "Shield (alt) Icon"
+msgstr "શીલ્ડ (alt) આઇકન"
+
+msgid "Share (alt2) Icon"
+msgstr "શેર (alt2) આઇકન"
+
+msgid "Share (alt) Icon"
+msgstr "શેર (alt) આઇકન"
+
+msgid "Saved Icon"
+msgstr "સાચવેલ આઇકન"
+
+msgid "RSS Icon"
+msgstr "RSS ચિહ્ન"
+
+msgid "REST API Icon"
+msgstr "REST API આઇકન"
+
+msgid "Remove Icon"
+msgstr "આઇકન દૂર કરો"
+
+msgid "Reddit Icon"
+msgstr "Reddit આયકન"
+
+msgid "Privacy Icon"
+msgstr "ગોપનીયતા ચિહ્ન"
+
+msgid "Printer Icon"
+msgstr "પ્રિન્ટર આઇકન"
+
+msgid "Podio Icon"
+msgstr "પોડિયો આઇકન"
+
+msgid "Plus (alt2) Icon"
+msgstr "પ્લસ (alt2) આઇકન"
+
+msgid "Plus (alt) Icon"
+msgstr "પ્લસ (alt) આઇકન"
+
+msgid "Plugins Checked Icon"
+msgstr "પ્લગઇન્સ ચેક કરેલ આઇકન"
+
+msgid "Pinterest Icon"
+msgstr "Pinterest આયકન"
+
+msgid "Pets Icon"
+msgstr "પાળતુ પ્રાણીનું ચિહ્ન"
+
+msgid "PDF Icon"
+msgstr "પીડીએફ આઇકન"
+
+msgid "Palm Tree Icon"
+msgstr "પામનું વૃક્ષ ચિહ્ન"
+
+msgid "Open Folder Icon"
+msgstr "ફોલ્ડર આઈકોન ખોલો"
+
+msgid "No (alt) Icon"
+msgstr "નહિં (અલ્ટ) ચિહ્ન"
+
+msgid "Money (alt) Icon"
+msgstr "રોકડ (અલ્ટ) ચિહ્ન"
+
+msgid "Menu (alt3) Icon"
+msgstr "મેનુ (alt3) ચિહ્ન"
+
+msgid "Menu (alt2) Icon"
+msgstr "મેનુ (alt2) ચિહ્ન"
+
+msgid "Menu (alt) Icon"
+msgstr "મેનુ (ઑલ્ટ) ચિહ્ન"
+
+msgid "Spreadsheet Icon"
+msgstr "સ્પ્રેડશીટ આઈકોન"
+
+msgid "Interactive Icon"
+msgstr "મિશ્રિત ચિહ્ન"
+
+msgid "Document Icon"
+msgstr "દસ્તાવેજ ચિહ્ન"
+
+msgid "Default Icon"
+msgstr "ડિફોલ્ટ આઇકન"
+
+msgid "Location (alt) Icon"
+msgstr "સ્થાન (આલ્ટ) આઇકોન"
+
+msgid "LinkedIn Icon"
+msgstr "લિંક્ડઇન આઇકન"
+
+msgid "Instagram Icon"
+msgstr "ઇન્સ્ટાગ્રામ આઇકોન"
+
+msgid "Insert Before Icon"
+msgstr "આઈકોનથી પહેલા દાખલ કરો"
+
+msgid "Insert After Icon"
+msgstr "આઇકોન પછી દાખલ કરો"
+
+msgid "Insert Icon"
+msgstr "આઇકન દાખલ કરો"
+
+msgid "Info Outline Icon"
+msgstr "માહિતી આઉટલાઇન આઇકોન"
+
+msgid "Images (alt2) Icon"
+msgstr "છબીઓ (alt2) આઇકન"
+
+msgid "Images (alt) Icon"
+msgstr "છબીઓ (alt) આઇકન"
+
+msgid "Rotate Right Icon"
+msgstr "જમણું ચિહ્ન ફેરવો"
+
+msgid "Rotate Left Icon"
+msgstr "ડાબે આયકન ફેરવો"
+
+msgid "Rotate Icon"
+msgstr "ચિહ્ન ફેરવો"
+
+msgid "Flip Vertical Icon"
+msgstr "ફ્લિપ વર્ટિકલ આઇકન"
+
+msgid "Flip Horizontal Icon"
+msgstr "ફ્લિપ હોરિઝોન્ટલ આઇકન"
+
+msgid "Crop Icon"
+msgstr "કાપવાનું આઇકન"
+
+msgid "ID (alt) Icon"
+msgstr "ID (alt) આઇકન"
+
+msgid "HTML Icon"
+msgstr "HTML આયકન"
+
+msgid "Hourglass Icon"
+msgstr "રેતીની ઘડિયાળનું ચિહ્ન"
+
+msgid "Heading Icon"
+msgstr "મથાળું આયકન"
+
+msgid "Google Icon"
+msgstr "Google ચિહ્ન"
+
+msgid "Games Icon"
+msgstr "ગેમ્સ આઇકન"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "પૂર્ણસ્ક્રીન બહાર નીકળો (alt) આઇકન"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "પૂર્ણસ્ક્રીન (alt) આઇકન"
+
+msgid "Status Icon"
+msgstr "સ્ટેટસ આઇકન"
+
+msgid "Image Icon"
+msgstr "છબી ચિહ્ન"
+
+msgid "Gallery Icon"
+msgstr "ગેલેરી આઇકન"
+
+msgid "Chat Icon"
+msgstr "ચેટ આઇકન"
+
+msgid "Audio Icon"
+msgstr "ઑડિયો આઇકન"
+
+msgid "Aside Icon"
+msgstr "એક બાજુ ચિહ્ન"
+
+msgid "Food Icon"
+msgstr "ફૂડ આઇકન"
+
+msgid "Exit Icon"
+msgstr "બહાર નીકળો આઇકન"
+
+msgid "Excerpt View Icon"
+msgstr "અવતરણ દૃશ્ય ચિહ્ન"
+
+msgid "Embed Video Icon"
+msgstr "એમ્બેડ વિડિઓ આઇકન"
+
+msgid "Embed Post Icon"
+msgstr "પોસ્ટ આયકન એમ્બેડ કરો"
+
+msgid "Embed Photo Icon"
+msgstr "ફોટો આઇકન એમ્બેડ કરો"
+
+msgid "Embed Generic Icon"
+msgstr "સામાન્ય ચિહ્ન એમ્બેડ કરો"
+
+msgid "Embed Audio Icon"
+msgstr "ઑડિયો આઇકન એમ્બેડ કરો"
+
+msgid "Email (alt2) Icon"
+msgstr "ઇમેઇલ (alt2) આઇકન"
+
+msgid "Ellipsis Icon"
+msgstr "એલિપ્સિસ આઇકન"
+
+msgid "Unordered List Icon"
+msgstr "ક્રમાંકિત સૂચિનું ચિહ્ન"
+
+msgid "RTL Icon"
+msgstr "RTL આઇકન"
+
+msgid "Ordered List RTL Icon"
+msgstr "ક્રમબદ્ધ સૂચિ RTL આઇકન"
+
+msgid "Ordered List Icon"
+msgstr "ઓર્ડર કરેલ સૂચિ ચિહ્ન"
+
+msgid "LTR Icon"
+msgstr "LTR આઇકન"
+
+msgid "Custom Character Icon"
+msgstr "કસ્ટમ કેરેક્ટર આઇકન"
+
+msgid "Edit Page Icon"
+msgstr "પૃષ્ઠ ચિહ્ન સંપાદિત કરો"
+
+msgid "Edit Large Icon"
+msgstr "મોટા ચિહ્નને સંપાદિત કરો"
+
+msgid "Drumstick Icon"
+msgstr "ડ્રમસ્ટિક આઇકન"
+
+msgid "Database View Icon"
+msgstr "ડેટાબેઝ વ્યુ આઇકોન"
+
+msgid "Database Remove Icon"
+msgstr "ડેટાબેઝ દૂર કરો ચિહ્ન"
+
+msgid "Database Import Icon"
+msgstr "ડેટાબેઝ આયાત આયકન"
+
+msgid "Database Export Icon"
+msgstr "ડેટાબેઝ નિકાસ ચિહ્ન"
+
+msgid "Database Add Icon"
+msgstr "ડેટાબેઝ ઉમેરો ચિહ્ન"
+
+msgid "Database Icon"
+msgstr "ડેટાબેઝ આઇકન"
+
+msgid "Cover Image Icon"
+msgstr "કવર ઇમેજ આઇકન"
+
+msgid "Volume On Icon"
+msgstr "ચિહ્ન પર વોલ્યુમ"
+
+msgid "Volume Off Icon"
+msgstr "વોલ્યુમ બંધ આઇકન"
+
+msgid "Skip Forward Icon"
+msgstr "સ્કિપ ફોરવર્ડ આઇકન"
+
+msgid "Skip Back Icon"
+msgstr "સ્કિપ બેક આઇકન"
+
+msgid "Repeat Icon"
+msgstr "પુનરાવર્તન ચિહ્ન"
+
+msgid "Play Icon"
+msgstr "પ્લે આઇકન"
+
+msgid "Pause Icon"
+msgstr "થોભાવો ચિહ્ન"
+
+msgid "Forward Icon"
+msgstr "ફોરવર્ડ આઇકન"
+
+msgid "Back Icon"
+msgstr "પાછળનું ચિહ્ન"
+
+msgid "Columns Icon"
+msgstr "કૉલમ આયકન"
+
+msgid "Color Picker Icon"
+msgstr "રંગ પીકર આયકન"
+
+msgid "Coffee Icon"
+msgstr "કોફી આઇકન"
+
+msgid "Code Standards Icon"
+msgstr "કોડ ધોરણો આયકન"
+
+msgid "Cloud Upload Icon"
+msgstr "ક્લાઉડ અપલોડ આઇકન"
+
+msgid "Cloud Saved Icon"
+msgstr "ક્લાઉડ સેવ આઇકન"
+
+msgid "Car Icon"
+msgstr "કારનું આઇકન"
+
+msgid "Camera (alt) Icon"
+msgstr "કેમેરા (વૈકલ્પિક) આઇકન"
+
+msgid "Calculator Icon"
+msgstr "કેલ્ક્યુલેટર આયકન"
+
+msgid "Button Icon"
+msgstr "બટન આયકન"
+
+msgid "Businessperson Icon"
+msgstr "વ્યવસાયી વ્યક્તિનું ચિહ્ન"
+
+msgid "Tracking Icon"
+msgstr "ટ્રેકિંગ આઇકન"
+
+msgid "Topics Icon"
+msgstr "વિષયોનું આઇકન"
+
+msgid "Replies Icon"
+msgstr "જવાબો આયકન"
+
+msgid "PM Icon"
+msgstr "પીએમ આઇકન"
+
+msgid "Friends Icon"
+msgstr "મિત્રો ચિહ્ન"
+
+msgid "Community Icon"
+msgstr "સમુદાય આઇકન"
+
+msgid "BuddyPress Icon"
+msgstr "BuddyPress ચિહ્ન"
+
+msgid "bbPress Icon"
+msgstr "bbPress ચિહ્ન"
+
+msgid "Activity Icon"
+msgstr "પ્રવૃત્તિ આયકન"
+
+msgid "Book (alt) Icon"
+msgstr "પુસ્તક (વૈકલ્પિક) આઇકન"
+
+msgid "Block Default Icon"
+msgstr "ડિફૉલ્ટ આઇકનને અવરોધિત કરો"
+
+msgid "Bell Icon"
+msgstr "બેલ આઇકન"
+
+msgid "Beer Icon"
+msgstr "બીયર આઇકન"
+
+msgid "Bank Icon"
+msgstr "બેંક આઇકન"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "ઉપર તીર (alt2) ચિહ્ન"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "ઉપર તીર (alt) ચિહ્ન"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "જમણા તીર (alt2) ચિહ્ન"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "જમણે તીર (alt) ચિહ્ન"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "જમણે તીર (alt) ચિહ્ન"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "ડાબી બાજુ તીર (alt) ચિહ્ન"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "નીચે તીર (alt2) ચિહ્ન"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "નીચે તીર (alt) ચિહ્ન"
+
+msgid "Amazon Icon"
+msgstr "એમેઝોન આઇકોન"
+
+msgid "Align Wide Icon"
+msgstr "વાઈડ આયકન સંરેખિત કરો"
+
+msgid "Align Pull Right Icon"
+msgstr "સંરેખિત કરો જમણે ચિહ્ન ખેંચો"
+
+msgid "Align Pull Left Icon"
+msgstr "સંરેખિત કરો ડાબું ચિહ્ન ખેંચો"
+
+msgid "Align Full Width Icon"
+msgstr "પૂર્ણ પહોળાઈનું ચિહ્ન સંરેખિત કરો"
+
+msgid "Airplane Icon"
+msgstr "એરપ્લેન આઇકન"
+
+msgid "Site (alt3) Icon"
+msgstr "સાઇટ (alt3) આઇકન"
+
+msgid "Site (alt2) Icon"
+msgstr "સાઇટ (alt3) આઇકન"
+
+msgid "Site (alt) Icon"
+msgstr "સાઇટ (alt) આઇકન"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr "ફક્ત થોડા ક્લિક્સમાં વિકલ્પો પૃષ્ઠો બનાવવા માટે Next Fields પર અપગ્રેડ કરો."
+
+msgid "Invalid request args."
+msgstr "અમાન્ય વિનંતી args."
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "માફ કરશો, તમને તે કરવાની પરવાનગી નથી"
+
+msgid "Blocks Using Post Meta"
+msgstr "પોસ્ટ મેટાનો ઉપયોગ કરીને બ્લોક્સ"
+
+msgid "Next Fields PRO logo"
+msgstr "Next Fields લોગો"
+
+msgid "Next Fields PRO Logo"
+msgstr "Next Fields લોગો"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr ""
+"જ્યારે પ્રકાર media_library પર સેટ કરેલ હોય ત્યારે %s ને માન્ય જોડાણ ID ની જરૂર પડે છે."
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s એ nextcf ની આવશ્યક મિલકત છે."
+
+msgid "The value of icon to save."
+msgstr "સાચવવા માટેના ચિહ્નનું મૂલ્ય."
+
+msgid "The type of icon to save."
+msgstr "સાચવવા માટેના ચિહ્નનો પ્રકાર."
+
+msgid "Yes Icon"
+msgstr "હા આઇકન"
+
+msgid "WordPress Icon"
+msgstr "વર્ડપ્રેસ આયકન"
+
+msgid "Warning Icon"
+msgstr "ચેતવણી ચિહ્ન"
+
+msgid "Visibility Icon"
+msgstr "દૃશ્યતા આયકન"
+
+msgid "Vault Icon"
+msgstr "વૉલ્ટ આઇકન"
+
+msgid "Upload Icon"
+msgstr "અપલોડ આઇકન"
+
+msgid "Update Icon"
+msgstr "અપડેટ આઇકન"
+
+msgid "Unlock Icon"
+msgstr "અનલૉક આઇકન"
+
+msgid "Universal Access Icon"
+msgstr "યુનિવર્સલ એક્સેસ આઇકન"
+
+msgid "Undo Icon"
+msgstr "પૂર્વવત્ કરો આયકન"
+
+msgid "Twitter Icon"
+msgstr "ટ્વિટર આયકન"
+
+msgid "Trash Icon"
+msgstr "ટ્રેશ આઇકન"
+
+msgid "Translation Icon"
+msgstr "અનુવાદ આઇકન"
+
+msgid "Tickets Icon"
+msgstr "ટિકિટ આયકન"
+
+msgid "Thumbs Up Icon"
+msgstr "થમ્બ્સ અપ આઇકન"
+
+msgid "Thumbs Down Icon"
+msgstr "થમ્બ્સ ડાઉન આઇકન"
+
+msgid "Text Icon"
+msgstr "ટેક્સ્ટ આઇકન"
+
+msgid "Testimonial Icon"
+msgstr "પ્રશંસાપત્ર ચિહ્ન"
+
+msgid "Tagcloud Icon"
+msgstr "ટેગક્લાઉડ આઇકન"
+
+msgid "Tag Icon"
+msgstr "ટૅગ આઇકન"
+
+msgid "Tablet Icon"
+msgstr "ટેબ્લેટ આયકન"
+
+msgid "Store Icon"
+msgstr "સ્ટોર આઇકન"
+
+msgid "Sticky Icon"
+msgstr "સ્ટીકી આઇકન"
+
+msgid "Star Half Icon"
+msgstr "સ્ટાર હાફ આઇકન"
+
+msgid "Star Filled Icon"
+msgstr "સ્ટાર ભરેલ ચિહ્ન"
+
+msgid "Star Empty Icon"
+msgstr "સ્ટાર ખાલી ચિહ્ન"
+
+msgid "Sos Icon"
+msgstr "Sos ચિહ્ન"
+
+msgid "Sort Icon"
+msgstr "સૉર્ટ આઇકન"
+
+msgid "Smiley Icon"
+msgstr "સ્માઇલી આઇકોન"
+
+msgid "Smartphone Icon"
+msgstr "સ્માર્ટફોન આઇકન"
+
+msgid "Slides Icon"
+msgstr "સ્લાઇડ્સ આઇકન"
+
+msgid "Shield Icon"
+msgstr "શિલ્ડ આઇકન"
+
+msgid "Share Icon"
+msgstr "શેર આઇકન"
+
+msgid "Search Icon"
+msgstr "શોધ આયકન"
+
+msgid "Screen Options Icon"
+msgstr "સ્ક્રીન વિકલ્પો આયકન"
+
+msgid "Schedule Icon"
+msgstr "શેડ્યૂલ આઇકન"
+
+msgid "Redo Icon"
+msgstr "ફરીથી કરો આઇકન"
+
+msgid "Randomize Icon"
+msgstr "રેન્ડમાઇઝ આઇકન"
+
+msgid "Products Icon"
+msgstr "પ્રોડક્ટ્સ આયકન"
+
+msgid "Pressthis Icon"
+msgstr "આ ચિહ્ન દબાવો"
+
+msgid "Post Status Icon"
+msgstr "પોસ્ટ સ્ટેટસ આઇકન"
+
+msgid "Portfolio Icon"
+msgstr "પોર્ટફોલિયો આઇકન"
+
+msgid "Plus Icon"
+msgstr "પ્લસ આઇકન"
+
+msgid "Playlist Video Icon"
+msgstr "પ્લેલિસ્ટ વિડિઓ આયકન"
+
+msgid "Playlist Audio Icon"
+msgstr "પ્લેલિસ્ટ ઑડિઓ આયકન"
+
+msgid "Phone Icon"
+msgstr "ફોન આઇકન"
+
+msgid "Performance Icon"
+msgstr "પ્રદર્શન ચિહ્ન"
+
+msgid "Paperclip Icon"
+msgstr "પેપરક્લિપ આઇકન"
+
+msgid "No Icon"
+msgstr "કોઈ આઇકન નથી"
+
+msgid "Networking Icon"
+msgstr "નેટવર્કિંગ ચિહ્ન"
+
+msgid "Nametag Icon"
+msgstr "નેમટેગ આયકન"
+
+msgid "Move Icon"
+msgstr "મૂવ આઇકન"
+
+msgid "Money Icon"
+msgstr "મની આઇકન"
+
+msgid "Minus Icon"
+msgstr "માઈનસ આઈકન"
+
+msgid "Migrate Icon"
+msgstr "સ્થાનાંતરિત આઇકન"
+
+msgid "Microphone Icon"
+msgstr "માઇક્રોફોન આઇકન"
+
+msgid "Megaphone Icon"
+msgstr "મેગાફોન આયકન"
+
+msgid "Marker Icon"
+msgstr "માર્કર આઇકન"
+
+msgid "Lock Icon"
+msgstr "લૉક આઇકન"
+
+msgid "Location Icon"
+msgstr "સ્થાન આયકન"
+
+msgid "List View Icon"
+msgstr "સૂચિ દૃશ્ય આયકન"
+
+msgid "Lightbulb Icon"
+msgstr "લાઇટબલ્બ આઇકન"
+
+msgid "Left Right Icon"
+msgstr "ડાબું જમણું આયકન"
+
+msgid "Layout Icon"
+msgstr "લેઆઉટ આઇકન"
+
+msgid "Laptop Icon"
+msgstr "લેપટોપ આયકન"
+
+msgid "Info Icon"
+msgstr "માહિતી ચિહ્ન"
+
+msgid "Index Card Icon"
+msgstr "ઇન્ડેક્સ કાર્ડ આયકન"
+
+msgid "ID Icon"
+msgstr "ID આયકન"
+
+msgid "Hidden Icon"
+msgstr "છુપાયેલ ચિહ્ન"
+
+msgid "Heart Icon"
+msgstr "હાર્ટ આઇકન"
+
+msgid "Hammer Icon"
+msgstr "હેમર આઇકન"
+
+msgid "Groups Icon"
+msgstr "જૂથો આયકન"
+
+msgid "Grid View Icon"
+msgstr "ગ્રીડ વ્યૂ આઇકન"
+
+msgid "Forms Icon"
+msgstr "ફોર્મ આઇકન"
+
+msgid "Flag Icon"
+msgstr "ધ્વજ આયકન"
+
+msgid "Filter Icon"
+msgstr "ફિલ્ટર આયકન"
+
+msgid "Feedback Icon"
+msgstr "પ્રતિસાદ આયકન"
+
+msgid "Facebook (alt) Icon"
+msgstr "ફેસબુક (alt) આઇકન"
+
+msgid "Facebook Icon"
+msgstr "ફેસબુક ચિહ્ન"
+
+msgid "External Icon"
+msgstr "બાહ્ય ચિહ્ન"
+
+msgid "Email (alt) Icon"
+msgstr "ઇમેઇલ (alt) આઇકન"
+
+msgid "Email Icon"
+msgstr "ઈમેલ આઈકન"
+
+msgid "Video Icon"
+msgstr "વિડિઓ આઇકન"
+
+msgid "Unlink Icon"
+msgstr "અનલિંક આઇકન"
+
+msgid "Underline Icon"
+msgstr "રેખાંકિત ચિહ્ન"
+
+msgid "Text Color Icon"
+msgstr "ટેક્સ્ટ કલર આઇકન"
+
+msgid "Table Icon"
+msgstr "કોષ્ટક આયકન"
+
+msgid "Strikethrough Icon"
+msgstr "સ્ટ્રાઇકથ્રુ આઇકન"
+
+msgid "Spellcheck Icon"
+msgstr "જોડણી તપાસ આયકન"
+
+msgid "Remove Formatting Icon"
+msgstr "ફોર્મેટિંગ આયકન દૂર કરો"
+
+msgid "Quote Icon"
+msgstr "અવતરણ આયકન"
+
+msgid "Paste Word Icon"
+msgstr "વર્ડ આઇકન પેસ્ટ કરો"
+
+msgid "Paste Text Icon"
+msgstr "Paste Text Icon"
+
+msgid "Paragraph Icon"
+msgstr "ફકરો આયકન"
+
+msgid "Outdent Icon"
+msgstr "આઉટડેન્ટ આઇકન"
+
+msgid "Kitchen Sink Icon"
+msgstr "કિચન સિંક આઇકન"
+
+msgid "Justify Icon"
+msgstr "જસ્ટિફાઇ આઇકન"
+
+msgid "Italic Icon"
+msgstr "ઇટાલિક આઇકન"
+
+msgid "Insert More Icon"
+msgstr "વધુ આઇકન દાખલ કરો"
+
+msgid "Indent Icon"
+msgstr "ઇન્ડેન્ટ આઇકન"
+
+msgid "Help Icon"
+msgstr "મદદ ચિહ્ન"
+
+msgid "Expand Icon"
+msgstr "આઇકન વિસ્તૃત કરો"
+
+msgid "Contract Icon"
+msgstr "કરાર ચિહ્ન"
+
+msgid "Code Icon"
+msgstr "કોડ આઇકન"
+
+msgid "Break Icon"
+msgstr "બ્રેક આઇકન"
+
+msgid "Bold Icon"
+msgstr "બોલ્ડ આઇકન"
+
+msgid "Edit Icon"
+msgstr "ચિહ્ન સંપાદિત કરો"
+
+msgid "Download Icon"
+msgstr "ડાઉનલોડ આઇકન"
+
+msgid "Dismiss Icon"
+msgstr "કાઢી નાખો આઇકન"
+
+msgid "Desktop Icon"
+msgstr "ડેસ્કટૉપ આઇકન"
+
+msgid "Dashboard Icon"
+msgstr "ડેશબોર્ડ આઇકન"
+
+msgid "Cloud Icon"
+msgstr "ક્લાઉડ આઇકન"
+
+msgid "Clock Icon"
+msgstr "ઘડિયાળનું ચિહ્ન"
+
+msgid "Clipboard Icon"
+msgstr "ક્લિપબોર્ડ આયકન"
+
+msgid "Chart Pie Icon"
+msgstr "ચાર્ટ પાઇ આઇકન"
+
+msgid "Chart Line Icon"
+msgstr "ચાર્ટ લાઇન આઇકન"
+
+msgid "Chart Bar Icon"
+msgstr "ચાર્ટ બાર આયકન"
+
+msgid "Chart Area Icon"
+msgstr "ચાર્ટ વિસ્તાર આયકન"
+
+msgid "Category Icon"
+msgstr "કેટેગરી આયકન"
+
+msgid "Cart Icon"
+msgstr "કાર્ટ ચિહ્ન"
+
+msgid "Carrot Icon"
+msgstr "ગાજર ચિહ્ન"
+
+msgid "Camera Icon"
+msgstr "કૅમેરા આઇકન"
+
+msgid "Calendar (alt) Icon"
+msgstr "કેલેન્ડર (alt) આઇકન"
+
+msgid "Calendar Icon"
+msgstr "કૅલેન્ડર આયકન"
+
+msgid "Businesswoman Icon"
+msgstr "બિઝનેસવુમન આઇકન"
+
+msgid "Building Icon"
+msgstr "બિલ્ડીંગ આઇકન"
+
+msgid "Book Icon"
+msgstr "બુક આઇકન"
+
+msgid "Backup Icon"
+msgstr "બેકઅપ આયકન"
+
+msgid "Awards Icon"
+msgstr "એવોર્ડ આયકન"
+
+msgid "Art Icon"
+msgstr "કલા ચિહ્ન"
+
+msgid "Arrow Up Icon"
+msgstr "એરો અપ આઇકન"
+
+msgid "Arrow Right Icon"
+msgstr "એરો રાઇટ આઇકન"
+
+msgid "Arrow Left Icon"
+msgstr "તીર ડાબું ચિહ્ન"
+
+msgid "Arrow Down Icon"
+msgstr "એરો ડાઉન આઇકન"
+
+msgid "Archive Icon"
+msgstr "આર્કાઇવ આઇકન"
+
+msgid "Analytics Icon"
+msgstr "Analytics આયકન"
+
+msgid "Align Right Icon"
+msgstr "જમણું ચિહ્ન સંરેખિત કરો"
+
+msgid "Align None Icon"
+msgstr "કોઈ નહીં ચિહ્ન સંરેખિત કરો"
+
+msgid "Align Left Icon"
+msgstr "ડાબું ચિહ્ન સંરેખિત કરો"
+
+msgid "Align Center Icon"
+msgstr "કેન્દ્ર આયકન સંરેખિત કરો"
+
+msgid "Album Icon"
+msgstr "આલ્બમ આઇકન"
+
+msgid "Users Icon"
+msgstr "વપરાશકર્તાઓ ચિહ્ન"
+
+msgid "Tools Icon"
+msgstr "ટૂલ્સ આયકન"
+
+msgid "Site Icon"
+msgstr "સાઇટ ચિહ્ન"
+
+msgid "Settings Icon"
+msgstr "સેટિંગ્સ આયકન"
+
+msgid "Post Icon"
+msgstr "પોસ્ટ આયકન"
+
+msgid "Plugins Icon"
+msgstr "પ્લગઇન્સ આઇકન"
+
+msgid "Page Icon"
+msgstr "પૃષ્ઠ આયકન"
+
+msgid "Network Icon"
+msgstr "નેટવર્ક આઇકન"
+
+msgid "Multisite Icon"
+msgstr "મલ્ટિસાઇટ આઇકન"
+
+msgid "Media Icon"
+msgstr "મીડિયા આઇકન"
+
+msgid "Links Icon"
+msgstr "લિંક્સ આયકન"
+
+msgid "Home Icon"
+msgstr "હોમ આઇકન"
+
+msgid "Customizer Icon"
+msgstr "કસ્ટમાઇઝર આઇકન"
+
+msgid "Comments Icon"
+msgstr "ટિપ્પણીઓ આયકન"
+
+msgid "Collapse Icon"
+msgstr "સંકુચિત કરો આઇકન"
+
+msgid "Appearance Icon"
+msgstr "રોકાણ સિમ્બલ"
+
+msgid "Generic Icon"
+msgstr "મૌલિક ચિહ્ન"
+
+msgid "Icon picker requires a value."
+msgstr "આઇકન પીકરને મૂલ્યની જરૂર છે."
+
+msgid "Icon picker requires an icon type."
+msgstr "આઇકન પિકર માટે એક આઇકન પ્રકારની જરૂર છે."
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+"તમે તમારી શોધ પ્રશ્નના અનુકૂળ ઉપલબ્ધ આઇકોન્સની જાણકારી નીચેની આઇકન પિકરમાં અપડેટ કરવામાં આવી છે."
+
+msgid "No results found for that search term"
+msgstr "તે શોધ શબ્દ માટે કોઈ પરિણામો મળ્યાં નથી."
+
+msgid "Array"
+msgstr "એરેગ"
+
+msgid "String"
+msgstr "શબ્દમાળા"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "આઇકન માટે રીટર્ન ફોર્મેટ સ્પષ્ટ કરો. %s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr "કન્ટેન્ટ એડિટર ક્યાંથી આઇકન પસંદ કરી શકે તે પસંદ કરો."
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr "તમે જે આઇકનનો ઉપયોગ કરવા માંગો છો તેનું URL, અથવા ડેટા URI તરીકે svg"
+
+msgid "Browse Media Library"
+msgstr "મીડિયા લાઇબ્રેરી બ્રાઉઝ કરો"
+
+msgid "The currently selected image preview"
+msgstr "હાલમાં પસંદ કરેલ છબી પૂર્વાવલોકન"
+
+msgid "Click to change the icon in the Media Library"
+msgstr "મીડિયા લાઇબ્રેરીમાં આઇકન બદલવા માટે ક્લિક કરો"
+
+msgid "Search icons..."
+msgstr "ચિહ્નો શોધો..."
+
+msgid "Media Library"
+msgstr "મીડિયા લાઇબ્રેરી"
+
+msgid "Dashicons"
+msgstr "ડેશીકોન્સ"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+"આઇકન પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ UI. ડેશિકન્સ, મીડિયા લાઇબ્રેરી અથવા સ્ટેન્ડઅલોન URL ઇનપુટમાંથી પસંદ કરો."
+
+msgid "Icon Picker"
+msgstr "આઇકન પીકર"
+
+msgid "JSON Load Paths"
+msgstr "JSON લોડ પાથ"
+
+msgid "JSON Save Paths"
+msgstr "JSON સેવ પાથ"
+
+msgid "Registered Next Fields Forms"
+msgstr "રજિસ્ટર્ડ Next Fields ફોર્મ્સ"
+
+msgid "Shortcode Enabled"
+msgstr "રજિસ્ટર્ડ Next Fields ફોર્મ્સ"
+
+msgid "Field Settings Tabs Enabled"
+msgstr "ફીલ્ડ સેટિંગ્સ ટેબ્સ સક્રિય"
+
+msgid "Field Type Modal Enabled"
+msgstr "ફીલ્ડ ટાઈપ મોડીલ સક્રિય છે"
+
+msgid "Admin UI Enabled"
+msgstr "એડમિન યુઆઈ સક્રિય છે"
+
+msgid "Block Preloading Enabled"
+msgstr "બ્લોક પ્રીલોડિંગ સક્રિય છે"
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr "Next Fields બ્લોક વર્ઝન દીઠ બ્લોક્સ"
+
+msgid "Blocks Per API Version"
+msgstr "એપીઆઈ આવર્તન પ્રમાણે બ્લોક્સ"
+
+msgid "Registered Next Fields Blocks"
+msgstr "રજિસ્ટર્ડ Next Fields બ્લોક્સ"
+
+msgid "Light"
+msgstr "લાઇટ"
+
+msgid "Standard"
+msgstr "સામાન્ય"
+
+msgid "REST API Format"
+msgstr "REST API ફોર્મેટ"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "રજિસ્ટર્ડ ઓપ્શન્સ પેજીસ (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "રજિસ્ટર્ડ વિકલ્પો પૃષ્ઠો (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "રજિસ્ટર્ડ વિકલ્પો પૃષ્ઠો (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr "વિકલ્પો પૃષ્ઠો UI સક્ષમ કરેલ છે"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "રજિસ્ટર્ડ ટેક્સોનોમી (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "રજિસ્ટર્ડ ટેક્સોનોમી (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "રજિસ્ટર્ડ પોસ્ટ પ્રકારો (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "રજિસ્ટર્ડ પોસ્ટ પ્રકારો (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "પોસ્ટ પ્રકારો અને વર્ગીકરણો સક્ષમ"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr "ફીલ્ડ પ્રકાર દ્વારા તૃતીય પક્ષ ફીલ્ડની સંખ્યા"
+
+msgid "Number of Fields by Field Type"
+msgstr "ક્ષેત્ર પ્રકાર દ્વારા ક્ષેત્રોની સંખ્યા"
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "GraphQL માટે ફીલ્ડ જૂથો સક્ષમ કર્યા"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "REST API માટે ફીલ્ડ જૂથો સક્ષમ કર્યા"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "રજિસ્ટર્ડ ફીલ્ડ ગ્રુપ્સ (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "રજિસ્ટર્ડ ફીલ્ડ ગ્રુપ્સ (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "રજિસ્ટર્ડ ફીલ્ડ ગ્રુપ્સ (UI)"
+
+msgid "Active Plugins"
+msgstr "સક્રિય પ્લગઇન્સ"
+
+msgid "Parent Theme"
+msgstr "પિતૃ થીમ"
+
+msgid "Active Theme"
+msgstr "સક્રિય થીમ"
+
+msgid "Is Multisite"
+msgstr "મલ્ટીસાઇટ છે"
+
+msgid "MySQL Version"
+msgstr "MySQL સંસ્કરણ"
+
+msgid "WordPress Version"
+msgstr "વર્ડપ્રેસ વર્ઝન"
+
+msgid "Subscription Expiry Date"
+msgstr "સબ્સ્ક્રિપ્શન સમાપ્તિ તારીખ"
+
+msgid "License Status"
+msgstr "લાઇસન્સ સ્થિતિ"
+
+msgid "License Type"
+msgstr "લાઇસન્સનો પ્રકાર"
+
+msgid "Licensed URL"
+msgstr "લાઇસેંસ પ્રાપ્ત URL"
+
+msgid "License Activated"
+msgstr "લાઇસન્સ સક્રિય"
+
+msgid "Free"
+msgstr "મફત"
+
+msgid "Plugin Type"
+msgstr "પ્લગઇન પ્રકાર"
+
+msgid "Plugin Version"
+msgstr "પ્લગઇન સંસ્કરણ"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+"આ વિભાગમાં તમારા Next Fields રૂપરેખાંકન વિશે ડીબગ માહિતી છે જે સપોર્ટને પૂરી પાડવા માટે ઉપયોગી થઈ શકે છે."
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr "આ પૃષ્ઠ પરના Next Fields બ્લોકને તમને ઉપલેબધા કરી નાખો તે પહેલા ધ્યાન આપવાની જરૂર છે."
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+"આઉટપુટ દરમિયાન બદલાયેલા મૂલ્યો શોધી કાઢીએ છીએ ત્યારે આ ડેટા લોગ કરવામાં આવે છે. %1$sતમારા કોડમાં મૂલ્યો છોડી દીધા પછી લોગ સાફ કરો અને%2$s ને કાઢી નાખો. જો અમને ફરીથી બદલાયેલા મૂલ્યો મળશે તો સૂચના ફરીથી દેખાશે."
+
+msgid "Dismiss permanently"
+msgstr "કાયમી ધોરણે કાઢી નાખો"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr "સામગ્રી સંપાદકો માટે સૂચનાઓ. ડેટા સબમિટ કરતી વખતે બતાવવામાં આવે છે."
+
+msgid "Has no term selected"
+msgstr "કોઈ પદ પસંદ કરેલ નથી"
+
+msgid "Has any term selected"
+msgstr "કોઈપણ પદ પસંદ કરેલ છે"
+
+msgid "Terms do not contain"
+msgstr "શરતો સમાવી નથી"
+
+msgid "Terms contain"
+msgstr "શરતો સમાવે છે"
+
+msgid "Term is not equal to"
+msgstr "શબ્દ સમાન નથી"
+
+msgid "Term is equal to"
+msgstr "ટર્મ બરાબર છે"
+
+msgid "Has no user selected"
+msgstr "કોઈ વપરાશકર્તા પસંદ કરેલ નથી"
+
+msgid "Has any user selected"
+msgstr "કોઈપણ વપરાશકર્તા પસંદ કરેલ છે"
+
+msgid "Users do not contain"
+msgstr "વપરાશકર્તાઓ સમાવતા નથી"
+
+msgid "Users contain"
+msgstr "વપરાશકર્તાઓ સમાવે છે"
+
+msgid "User is not equal to"
+msgstr "વપરાશકર્તા બરાબર નથી"
+
+msgid "User is equal to"
+msgstr "વપરાશકર્તા સમાન છે"
+
+msgid "Has no page selected"
+msgstr "કોઈ પૃષ્ઠ પસંદ કરેલ નથી"
+
+msgid "Has any page selected"
+msgstr "કોઈપણ પૃષ્ઠ પસંદ કરેલ છે"
+
+msgid "Pages do not contain"
+msgstr "પૃષ્ઠો સમાવતા નથી"
+
+msgid "Pages contain"
+msgstr "પૃષ્ઠો સમાવે છે"
+
+msgid "Page is not equal to"
+msgstr "પૃષ્ઠ બરાબર નથી"
+
+msgid "Page is equal to"
+msgstr "મૂલ્ય સમાન છે"
+
+msgid "Has no relationship selected"
+msgstr "કોઈ સંબંધ પસંદ કર્યો નથી"
+
+msgid "Has any relationship selected"
+msgstr "પસંદ કરેલ કોઈપણ સંબંધ છે"
+
+msgid "Has no post selected"
+msgstr "કોઈ પોસ્ટ પસંદ કરેલ નથી"
+
+msgid "Has any post selected"
+msgstr "કોઈપણ પોસ્ટ પસંદ કરેલ છે"
+
+msgid "Posts do not contain"
+msgstr "પોસ્ટ સમાવી નથી"
+
+msgid "Posts contain"
+msgstr "પોસ્ટ સમાવે છે"
+
+msgid "Post is not equal to"
+msgstr "પોસ્ટ બરાબર નથી"
+
+msgid "Post is equal to"
+msgstr "પોસ્ટ બરાબર છે"
+
+msgid "Relationships do not contain"
+msgstr "સંબંધોમાં સમાવિષ્ટ નથી"
+
+msgid "Relationships contain"
+msgstr "સંબંધો સમાવે છે"
+
+msgid "Relationship is not equal to"
+msgstr "સંબંધ સમાન નથી"
+
+msgid "Relationship is equal to"
+msgstr "Relationship is equal to"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Next Fields ક્ષેત્રો"
+
+msgid "Next Fields PRO Feature"
+msgstr "Next Fields લક્ષણ"
+
+msgid "Renew PRO to Unlock"
+msgstr "અનલૉક કરવા માટે PRO રિન્યૂ કરો"
+
+msgid "Renew PRO License"
+msgstr "PRO લાઇસન્સ રિન્યૂ કરો"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "સક્રિય લાયસન્સ વિના PRO ક્ષેત્રો સંપાદિત કરી શકાતા નથી."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Next Fields બ્લોકને સોંપેલ ફીલ્ડ જૂથોને સંપાદિત કરવા માટે કૃપા કરીને તમારું Next Fields લાઇસન્સ સક્રિય કરો."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr "આ વિકલ્પો પૃષ્ઠને સંપાદિત કરવા માટે કૃપા કરીને તમારું Next Fields લાઇસન્સ સક્રિય કરો."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"છટકી ગયેલા HTML મૂલ્યો પરત કરવા માત્ર ત્યારે જ શક્ય છે જ્યારે format_value પણ સાચું હોય. સુરક્ષા માટે ફીલ્ડ મૂલ્યો પરત કરવામાં આવ્યા નથી."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"એસ્કેપ કરેલ HTML મૂલ્ય પરત કરવું ત્યારે જ શક્ય છે જ્યારે format_value પણ સાચું હોય. સુરક્ષા માટે ફીલ્ડ મૂલ્ય પરત કરવામાં આવ્યું નથી."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+"%1$s Next Fields હવે <code>the_field</code> અથવા Next Fields શોર્ટકોડ દ્વારા રેન્ડર કરતી વખતે અસલામત HTML ને સ્વયંક્રીય રીતે એસ્કેપ કરે છે. અમને કેટલીક ફીલ્ડ્સનું આઉટપુટ આ પરિવર્તનથી બદલાય ગયું હોવાથી શોધાયું છે, પરંતુ આ જરૂરિયાતે તોડી દેવાનું પરિવર્તન નહીં હોઈ શકે. %2$s."
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr "વધુ વિગતો માટે કૃપા કરીને તમારા સાઇટ એડમિનિસ્ટ્રેટર અથવા ડેવલપરનો સંપર્ક કરો."
+
+msgid "Learn&nbsp;more"
+msgstr "વધુ&nbsp;જાણો"
+
+msgid "Hide&nbsp;details"
+msgstr "&nbsp;વિગતો છુપાવો"
+
+msgid "Show&nbsp;details"
+msgstr "&nbsp;વિગતો બતાવો"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - %3$s દ્વારા પ્રસ્તુત"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Next Fields લાઇસન્સ રિન્યૂ કરો"
+
+msgid "Renew License"
+msgstr "લાયસન્સ રિન્યૂ કરો"
+
+msgid "Manage License"
+msgstr "લાયસન્સ મેનેજ કરો"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "બ્લોક એડિટરમાં 'ઉચ્ચ' સ્થિતિ સમર્થિત નથી"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Next Fields પર અપગ્રેડ કરો"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+"Next Fields <a href=\"%s\" target=\"_blank\">વિકલ્પો પૃષ્ઠો</a> એ ક્ષેત્રો દ્વારા વૈશ્વિક સેટિંગ્સનું સંચાલન કરવા માટેના કસ્ટમ એડમિન પૃષ્ઠો છે. તમે બહુવિધ પૃષ્ઠો અને પેટા પૃષ્ઠો બનાવી શકો છો."
+
+msgid "Add Options Page"
+msgstr "વિકલ્પો પૃષ્ઠ ઉમેરો"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "શીર્ષકના પ્લેસહોલ્ડર તરીકે ઉપયોગમાં લેવાતા એડિટરમાં."
+
+msgid "Title Placeholder"
+msgstr "શીર્ષક પ્લેસહોલ્ડર"
+
+msgid "4 Months Free"
+msgstr "4 મહિના મફત"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr " (%s માંથી ડુપ્લિકેટ)"
+
+msgid "Select Options Pages"
+msgstr "વિકલ્પો પૃષ્ઠો પસંદ કરો"
+
+msgid "Duplicate taxonomy"
+msgstr "ડુપ્લિકેટ વર્ગીકરણ"
+
+msgid "Create taxonomy"
+msgstr "વર્ગીકરણ બનાવો"
+
+msgid "Duplicate post type"
+msgstr "ડુપ્લિકેટ પોસ્ટ પ્રકાર"
+
+msgid "Create post type"
+msgstr "પોસ્ટ પ્રકાર બનાવો"
+
+msgid "Link field groups"
+msgstr "ફીલ્ડ જૂથોને લિંક કરો"
+
+msgid "Add fields"
+msgstr "ક્ષેત્રો ઉમેરો"
+
+msgid "This Field"
+msgstr "આ ક્ષેત્ર"
+
+msgid "Next Fields PRO"
+msgstr "એસીએફ પ્રો"
+
+msgid "Feedback"
+msgstr "પ્રતિસાદ"
+
+msgid "Support"
+msgstr "સપોર્ટ"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "દ્વારા વિકસિત અને જાળવણી કરવામાં આવે છે"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr "પસંદ કરેલ ક્ષેત્ર જૂથોના સ્થાન નિયમોમાં આ %s ઉમેરો."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+"દ્વિપક્ષીય સેટિંગને સક્ષમ કરવાથી તમે આ ફીલ્ડ માટે પસંદ કરેલ દરેક મૂલ્ય માટે લક્ષ્ય ફીલ્ડમાં મૂલ્ય અપડેટ કરી શકો છો, પોસ્ટ ID, વર્ગીકરણ ID અથવા અપડેટ કરવામાં આવી રહેલી આઇટમના વપરાશકર્તા ID ને ઉમેરીને અથવા દૂર કરી શકો છો. વધુ માહિતી માટે, કૃપા કરીને <a href=\"%s\" target=\"_blank\">દસ્તાવેજીકરણ</a> વાંચો."
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"અપડેટ કરવામાં આવી રહેલી આઇટમનો સંદર્ભ પાછો સંગ્રહિત કરવા માટે ક્ષેત્ર(ઓ) પસંદ કરો. તમે આ ક્ષેત્ર પસંદ કરી શકો છો. જ્યાં આ ક્ષેત્ર પ્રદર્શિત થઈ રહ્યું છે તેની સાથે લક્ષ્ય ક્ષેત્રો સુસંગત હોવા જોઈએ. ઉદાહરણ તરીકે, જો આ ક્ષેત્ર વર્ગીકરણ પર પ્રદર્શિત થાય છે, તો તમારું લક્ષ્ય ક્ષેત્ર વર્ગીકરણ પ્રકારનું હોવું જોઈએ"
+
+msgid "Target Field"
+msgstr "લક્ષ્ય ક્ષેત્ર"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr "આ ID નો સંદર્ભ આપીને પસંદ કરેલ મૂલ્યો પર ફીલ્ડ અપડેટ કરો"
+
+msgid "Bidirectional"
+msgstr "દ્વિપક્ષીય"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "%s ફીલ્ડ"
+
+msgid "Select Multiple"
+msgstr "બહુવિધ પસંદ કરો"
+
+msgid "WP Engine logo"
+msgstr "WP એન્જિન લોગો"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr "લોઅર કેસ અક્ષરો, માત્ર અન્ડરસ્કોર અને ડૅશ, મહત્તમ 32 અક્ષરો."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "આ વર્ગીકરણની શરતો સોંપવા માટેની ક્ષમતાનું નામ."
+
+msgid "Assign Terms Capability"
+msgstr "ટર્મ ક્ષમતા સોંપો"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "આ વર્ગીકરણની શરતોને કાઢી નાખવા માટેની ક્ષમતાનું નામ."
+
+msgid "Delete Terms Capability"
+msgstr "ટર્મ ક્ષમતા કાઢી નાખો"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "આ વર્ગીકરણની શરતોને સંપાદિત કરવા માટેની ક્ષમતાનું નામ."
+
+msgid "Edit Terms Capability"
+msgstr "શરતો ક્ષમતા સંપાદિત કરો"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "આ વર્ગીકરણની શરતોનું સંચાલન કરવા માટેની ક્ષમતાનું નામ."
+
+msgid "Manage Terms Capability"
+msgstr "શરતોની ક્ષમતા મેનેજ કરો"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"શોધ પરિણામો અને વર્ગીકરણ આર્કાઇવ પૃષ્ઠોમાંથી પોસ્ટ્સને બાકાત રાખવા જોઈએ કે કેમ તે સેટ કરે છે."
+
+msgid "More Tools from WP Engine"
+msgstr "WP એન્જિનના વધુ સાધનો"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "%s પરની ટીમ દ્વારા વર્ડપ્રેસ સાથે બિલ્ડ કરનારાઓ માટે બનાવેલ છે"
+
+msgid "View Pricing & Upgrade"
+msgstr "કિંમત અને અપગ્રેડ જુઓ"
+
+msgid "Learn More"
+msgstr "વધુ શીખો"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+"તમારા વર્કફ્લોને ઝડપી બનાવો અને Next Fields બ્લોક્સ અને ઓપ્શન્સ પેજીસ જેવી સુવિધાઓ અને રિપીટર, ફ્લેક્સિબલ કન્ટેન્ટ, ક્લોન અને ગેલેરી જેવા અત્યાધુનિક ફીલ્ડ પ્રકારો સાથે વધુ સારી વેબસાઇટ્સ વિકસાવો."
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr "Next Fields સાથે અદ્યતન સુવિધાઓને અનલૉક કરો અને હજી વધુ બનાવો"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s ફીલ્ડ"
+
+msgid "No terms"
+msgstr "કોઈ શરતો નથી"
+
+msgid "No post types"
+msgstr "કોઈ પોસ્ટ પ્રકાર નથી"
+
+msgid "No posts"
+msgstr "કોઈ પોસ્ટ નથી"
+
+msgid "No taxonomies"
+msgstr "કોઈ વર્ગીકરણ નથી"
+
+msgid "No field groups"
+msgstr "કોઈ ક્ષેત્ર જૂથો નથી"
+
+msgid "No fields"
+msgstr "કોઈ ફીલ્ડ નથી"
+
+msgid "No description"
+msgstr "કોઈ વર્ણન નથી"
+
+msgid "Any post status"
+msgstr "કોઈપણ પોસ્ટ સ્થિતિ"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"આ વર્ગીકરણ કી પહેલેથી જ Next Fields ની બહાર નોંધાયેલ અન્ય વર્ગીકરણ દ્વારા ઉપયોગમાં લેવાય છે અને તેનો ઉપયોગ કરી શકાતો નથી."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"આ વર્ગીકરણ કી પહેલેથી જ Next Fields માં અન્ય વર્ગીકરણ દ્વારા ઉપયોગમાં લેવાય છે અને તેનો ઉપયોગ કરી શકાતો નથી."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"વર્ગીકરણ કી માં માત્ર લોઅર કેસ આલ્ફાન્યૂમેરિક અક્ષરો, અન્ડરસ્કોર અથવા ડેશ હોવા જોઈએ."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "વર્ગીકરણ કી 32 અક્ષરોથી ઓછી હોવી જોઈએ."
+
+msgid "No Taxonomies found in Trash"
+msgstr "ટ્રેશમાં કોઈ વર્ગીકરણ મળ્યું નથી"
+
+msgid "No Taxonomies found"
+msgstr "કોઈ વર્ગીકરણ મળ્યું નથી"
+
+msgid "Search Taxonomies"
+msgstr "વર્ગીકરણ શોધો"
+
+msgid "View Taxonomy"
+msgstr "વર્ગીકરણ જુઓ"
+
+msgid "New Taxonomy"
+msgstr "નવુ વર્ગીકરણ"
+
+msgid "Edit Taxonomy"
+msgstr "વર્ગીકરણ સંપાદિત કરો"
+
+msgid "Add New Taxonomy"
+msgstr "નવુ વર્ગીકરણ ઉમેરો"
+
+msgid "No Post Types found in Trash"
+msgstr "ટ્રેશમાં કોઈ પોસ્ટ પ્રકારો મળ્યા નથી"
+
+msgid "No Post Types found"
+msgstr "કોઈ પોસ્ટ પ્રકારો મળ્યા નથી"
+
+msgid "Search Post Types"
+msgstr "પોસ્ટ પ્રકારો શોધો"
+
+msgid "View Post Type"
+msgstr "પોસ્ટનો પ્રકાર જુઓ"
+
+msgid "New Post Type"
+msgstr "નવો પોસ્ટ પ્રકાર"
+
+msgid "Edit Post Type"
+msgstr "પોસ્ટ પ્રકાર સંપાદિત કરો"
+
+msgid "Add New Post Type"
+msgstr "નવો પોસ્ટ પ્રકાર ઉમેરો"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"આ પોસ્ટ ટાઇપ કી પહેલેથી જ Next Fields ની બહાર નોંધાયેલ અન્ય પોસ્ટ પ્રકાર દ્વારા ઉપયોગમાં લેવાય છે અને તેનો ઉપયોગ કરી શકાતો નથી."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"આ પોસ્ટ ટાઇપ કી પહેલેથી જ Next Fields માં અન્ય પોસ્ટ પ્રકાર દ્વારા ઉપયોગમાં છે અને તેનો ઉપયોગ કરી શકાતો નથી."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"આ ફીલ્ડ વર્ડપ્રેસનો <a href=\"%s\" target=\"_blank\">આરક્ષિત શબ્દ</a> ન હોવો જોઈએ."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"પોસ્ટ ટાઈપ કીમાં માત્ર લોઅર કેસ આલ્ફાન્યૂમેરિક અક્ષરો, અન્ડરસ્કોર અથવા ડેશ હોવા જોઈએ."
+
+msgid "The post type key must be under 20 characters."
+msgstr "પોસ્ટ પ્રકાર કી 20 અક્ષરોથી ઓછી હોવી જોઈએ."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "અમે Next Fields બ્લોક્સમાં આ ક્ષેત્રનો ઉપયોગ કરવાની ભલામણ કરતા નથી."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"વર્ડપ્રેસ WYSIWYG એડિટર પ્રદર્શિત કરે છે જે પોસ્ટ્સ અને પૃષ્ઠો જોવા મળે છે જે સમૃદ્ધ ટેક્સ્ટ-એડિટિંગ અનુભવ માટે પરવાનગી આપે છે જે મલ્ટીમીડિયા સામગ્રી માટે પણ પરવાનગી આપે છે."
+
+msgid "WYSIWYG Editor"
+msgstr "WYSIWYG સંપાદક"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"એક અથવા વધુ વપરાશકર્તાઓની પસંદગીની મંજૂરી આપે છે જેનો ઉપયોગ ડેટા ઑબ્જેક્ટ્સ વચ્ચે સંબંધ બનાવવા માટે થઈ શકે છે."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "ખાસ કરીને વેબ એડ્રેસ સ્ટોર કરવા માટે રચાયેલ ટેક્સ્ટ ઇનપુટ."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"એક ટૉગલ જે તમને 1 અથવા 0 (ચાલુ અથવા બંધ, સાચું કે ખોટું, વગેરે) નું મૂલ્ય પસંદ કરવાની મંજૂરી આપે છે. સ્ટાઇલાઇઝ્ડ સ્વીચ અથવા ચેકબોક્સ તરીકે રજૂ કરી શકાય છે."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"સમય પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ UI. ક્ષેત્ર સેટિંગ્સ ઉપયોગ કરીને સમય ફોર્મેટ કસ્ટમાઇઝ કરી શકાય છે."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "ટેક્સ્ટના ફકરાને સ્ટોર કરવા માટે મૂળભૂત ટેક્સ્ટેરિયા ઇનપુટ."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr "મૂળભૂત મૂળ લખાણ ઇનપુટ, એક તાર મૂલ્યો સંગ્રહ કરવા માટે ઉપયોગી."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"ફીલ્ડ સેટિંગ્સમાં ઉલ્લેખિત માપદંડ અને વિકલ્પોના આધારે એક અથવા વધુ વર્ગીકરણ શરતોની પસંદગીની મંજૂરી આપે છે."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"તમને સંપાદન સ્ક્રીનમાં ટેબ કરેલ વિભાગોમાં ક્ષેત્રોને જૂથબદ્ધ કરવાની મંજૂરી આપે છે. ક્ષેત્રોને વ્યવસ્થિત અને સંરચિત રાખવા માટે ઉપયોગી."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "તમે ઉલ્લેખિત કરો છો તે પસંદગીઓની પસંદગી સાથે ડ્રોપડાઉન સૂચિ."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"તમે હાલમાં સંપાદિત કરી રહ્યાં છો તે આઇટમ સાથે સંબંધ બનાવવા માટે એક અથવા વધુ પોસ્ટ્સ, પૃષ્ઠો અથવા કસ્ટમ પોસ્ટ પ્રકારની આઇટમ્સ પસંદ કરવા માટેનું ડ્યુઅલ-કૉલમ ઇન્ટરફેસ. શોધવા અને ફિલ્ટર કરવાના વિકલ્પોનો સમાવેશ થાય છે."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"શ્રેણી સ્લાઇડર તત્વનો ઉપયોગ કરીને ઉલ્લેખિત શ્રેણીમાં સંખ્યાત્મક મૂલ્ય પસંદ કરવા માટેનું ઇનપુટ."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"રેડિયો બટન ઇનપુટ્સનું એક જૂથ જે વપરાશકર્તાને તમે ઉલ્લેખિત મૂલ્યોમાંથી એક જ પસંદગી કરવાની મંજૂરી આપે છે."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"શોધવાના વિકલ્પ સાથે એક અથવા ઘણી પોસ્ટ્સ, પૃષ્ઠો અથવા પોસ્ટ પ્રકારની વસ્તુઓ પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ અને વૈવિધ્યપૂર્ણ UI. "
+
+msgid "An input for providing a password using a masked field."
+msgstr "માસ્ક્ડ ફીલ્ડનો ઉપયોગ કરીને પાસવર્ડ આપવા માટેનું ઇનપુટ."
+
+msgid "Filter by Post Status"
+msgstr "પોસ્ટ સ્ટેટસ દ્વારા ફિલ્ટર કરો"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"શોધવાના વિકલ્પ સાથે, એક અથવા વધુ પોસ્ટ્સ, પૃષ્ઠો, કસ્ટમ પોસ્ટ પ્રકારની આઇટમ્સ અથવા આર્કાઇવ URL પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ ડ્રોપડાઉન."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"મૂળ WordPress oEmbed કાર્યક્ષમતાનો ઉપયોગ કરીને વિડિઓઝ, છબીઓ, ટ્વીટ્સ, ઑડિઓ અને અન્ય સામગ્રીને એમ્બેડ કરવા માટે એક ઇન્ટરેક્ટિવ ઘટક."
+
+msgid "An input limited to numerical values."
+msgstr "સંખ્યાત્મક મૂલ્યો સુધી મર્યાદિત ઇનપુટ."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"અન્ય ક્ષેત્રોની સાથે સંપાદકોને સંદેશ પ્રદર્શિત કરવા માટે વપરાય છે. તમારા ક્ષેત્રોની આસપાસ વધારાના સંદર્ભ અથવા સૂચનાઓ પ્રદાન કરવા માટે ઉપયોગી."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"તમને વર્ડપ્રેસ મૂળ લિંક પીકરનો ઉપયોગ કરીને લિંક અને તેના ગુણધર્મો જેવા કે શીર્ષક અને લક્ષ્યનો ઉલ્લેખ કરવાની મંજૂરી આપે છે."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr "અપલોડ કરવા અથવા છબીઓ પસંદ કરવા માટે મૂળ વર્ડપ્રેસ મીડિયા પીકરનો ઉપયોગ કરે છે."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"ડેટા અને સંપાદન સ્ક્રીનને વધુ સારી રીતે ગોઠવવા માટે જૂથોમાં ક્ષેત્રોને સંરચિત કરવાનો માર્ગ પૂરો પાડે છે."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Google નકશાનો ઉપયોગ કરીને સ્થાન પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ UI. યોગ્ય રીતે પ્રદર્શિત કરવા માટે Google Maps API કી અને વધારાના ગોઠવણીની જરૂર છે."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr "અપલોડ કરવા અથવા છબીઓ પસંદ કરવા માટે મૂળ વર્ડપ્રેસ મીડિયા પીકરનો ઉપયોગ કરે છે."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr "ખાસ કરીને ઈમેલ એડ્રેસ સ્ટોર કરવા માટે રચાયેલ ટેક્સ્ટ ઇનપુટ."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"તારીખ અને સમય પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ UI. તારીખ રીટર્ન ફોર્મેટ ફીલ્ડ સેટિંગ્સનો ઉપયોગ કરીને કસ્ટમાઇઝ કરી શકાય છે."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"સમય પસંદ કરવા માટે એક ઇન્ટરેક્ટિવ UI. ક્ષેત્ર સેટિંગ્સ ઉપયોગ કરીને સમય ફોર્મેટ કસ્ટમાઇઝ કરી શકાય છે."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr "રંગ પસંદ કરવા અથવા હેક્સ મૂલ્યનો ઉલ્લેખ કરવા માટે એક ઇન્ટરેક્ટિવ UI."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"ચેકબૉક્સ ઇનપુટ્સનું જૂથ કે જે વપરાશકર્તાને તમે ઉલ્લેખિત કરો છો તે એક અથવા બહુવિધ મૂલ્યો પસંદ કરવાની મંજૂરી આપે છે."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"તમે ઉલ્લેખિત કરેલ મૂલ્યો સાથેના બટનોનું જૂથ, વપરાશકર્તાઓ પ્રદાન કરેલ મૂલ્યોમાંથી એક વિકલ્પ પસંદ કરી શકે છે."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"તમને કન્ટેન્ટ સંપાદિત કરતી વખતે બતાવવામાં આવતી સંકુચિત પેનલ્સમાં કસ્ટમ ફીલ્ડ્સને જૂથ અને ગોઠવવાની મંજૂરી આપે છે. મોટા ડેટાસેટ્સને વ્યવસ્થિત રાખવા માટે ઉપયોગી."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"આ સ્લાઇડ્સ, ટીમના સભ્યો અને કૉલ-ટુ-એક્શન ટાઇલ્સ જેવી સામગ્રીને પુનરાવર્તિત કરવા માટેનો ઉકેલ પૂરો પાડે છે, પેરન્ટ તરીકે કામ કરીને પેટાફિલ્ડના સમૂહ કે જેને વારંવાર પુનરાવર્તિત કરી શકાય છે."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"આ જોડાણોના સંગ્રહનું સંચાલન કરવા માટે એક ઇન્ટરેક્ટિવ ઇન્ટરફેસ પૂરું પાડે છે. મોટાભાગની સેટિંગ્સ ઇમેજ ફીલ્ડના પ્રકાર જેવી જ હોય ​​છે. વધારાની સેટિંગ્સ તમને ગેલેરીમાં નવા જોડાણો ક્યાં ઉમેરવામાં આવે છે અને જોડાણોની ન્યૂનતમ/મહત્તમ સંખ્યાને મંજૂરી આપે છે તેનો ઉલ્લેખ કરવાની મંજૂરી આપે છે."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"આ એક સરળ, સંરચિત, લેઆઉટ-આધારિત સંપાદક પ્રદાન કરે છે. લવચીક સામગ્રી ક્ષેત્ર તમને ઉપલબ્ધ બ્લોક્સ ડિઝાઇન કરવા માટે લેઆઉટ અને સબફિલ્ડનો ઉપયોગ કરીને સંપૂર્ણ નિયંત્રણ સાથે સામગ્રીને વ્યાખ્યાયિત કરવા, બનાવવા અને સંચાલિત કરવાની મંજૂરી આપે છે."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"આ તમને વર્તમાન ક્ષેત્રોને પસંદ કરવા અને પ્રદર્શિત કરવાની મંજૂરી આપે છે. તે ડેટાબેઝમાં કોઈપણ ફીલ્ડની નકલ કરતું નથી, પરંતુ રન-ટાઇમ પર પસંદ કરેલ ફીલ્ડ્સને લોડ કરે છે અને પ્રદર્શિત કરે છે. ક્લોન ફીલ્ડ કાં તો પોતાને પસંદ કરેલ ફીલ્ડ્સ સાથે બદલી શકે છે અથવા પસંદ કરેલ ફીલ્ડ્સને સબફિલ્ડના જૂથ તરીકે પ્રદર્શિત કરી શકે છે."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "ક્લોન"
+
+msgid "PRO"
+msgstr "પ્રો"
+
+msgid "Advanced"
+msgstr "અદ્યતન"
+
+msgid "JSON (newer)"
+msgstr "JSON (નવું)"
+
+msgid "Original"
+msgstr "અસલ"
+
+msgid "Invalid post ID."
+msgstr "અમાન્ય પોસ્ટ આઈડી."
+
+msgid "Invalid post type selected for review."
+msgstr "સમીક્ષા માટે અમાન્ય પોસ્ટ પ્રકાર પસંદ કર્યો."
+
+msgid "More"
+msgstr "વધુ"
+
+msgid "Tutorial"
+msgstr "ટ્યુટોરીયલ"
+
+msgid "Select Field"
+msgstr "ક્ષેત્ર પસંદ કરો"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "એક અલગ શોધ શબ્દ અજમાવો અથવા %s બ્રાઉઝ કરો"
+
+msgid "Popular fields"
+msgstr "લોકપ્રિય ક્ષેત્રો"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "'%s' માટે કોઈ શોધ પરિણામો નથી"
+
+msgid "Search fields..."
+msgstr "ફીલ્ડ્સ શોધો..."
+
+msgid "Select Field Type"
+msgstr "ક્ષેત્ર પ્રકાર પસંદ કરો"
+
+msgid "Popular"
+msgstr "પ્રખ્યાત"
+
+msgid "Add Taxonomy"
+msgstr "વર્ગીકરણ ઉમેરો"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr "પોસ્ટ પ્રકારની સામગ્રીને વર્ગીકૃત કરવા માટે કસ્ટમ વર્ગીકરણ બનાવો"
+
+msgid "Add Your First Taxonomy"
+msgstr "તમારી પ્રથમ વર્ગીકરણ ઉમેરો"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "અધિક્રમિક વર્ગીકરણમાં વંશજો હોઈ શકે છે (જેમ કે શ્રેણીઓ)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr "અગ્રભાગ પર અને એડમિન ડેશબોર્ડમાં વર્ગીકરણ દૃશ્યમાન બનાવે છે."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr "આ વર્ગીકરણ સાથે વર્ગીકૃત કરી શકાય તેવા એક અથવા ઘણા પોસ્ટ પ્રકારો."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "શૈલી"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "શૈલી"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "શૈલીઓ"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr "`WP_REST_Terms_Controller` ને બદલે વાપરવા માટે વૈકલ્પિક કસ્ટમ નિયંત્રક."
+
+msgid "Expose this post type in the REST API."
+msgstr "REST API માં આ પોસ્ટ પ્રકારનો પર્દાફાશ કરો."
+
+msgid "Customize the query variable name"
+msgstr "ક્વેરી વેરીએબલ નામને કસ્ટમાઇઝ કરો"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"બિન-સુંદર પરમાલિંકનો ઉપયોગ કરીને શરતોને ઍક્સેસ કરી શકાય છે, દા.ત., {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "વંશવેલો વર્ગીકરણ માટે URL માં માતાપિતા-બાળક શબ્દો."
+
+msgid "Customize the slug used in the URL"
+msgstr "URL માં વપરાયેલ સ્લગને કસ્ટમાઇઝ કરો"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "આ વર્ગીકરણ માટે પરમાલિંક્સ અક્ષમ છે."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr "સ્લગ તરીકે વર્ગીકરણ કીનો ઉપયોગ કરીને URL ને ફરીથી લખો. તમારું પરમાલિંક માળખું હશે"
+
+msgid "Taxonomy Key"
+msgstr "વર્ગીકરણ કી"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "આ વર્ગીકરણ માટે વાપરવા માટે પરમાલિંકનો પ્રકાર પસંદ કરો."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr "પોસ્ટ ટાઇપ લિસ્ટિંગ સ્ક્રીન પર વર્ગીકરણ માટે કૉલમ પ્રદર્શિત કરો."
+
+msgid "Show Admin Column"
+msgstr "એડમિન કૉલમ બતાવો"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "ઝડપી/બલ્ક સંપાદન પેનલમાં વર્ગીકરણ બતાવો."
+
+msgid "Quick Edit"
+msgstr "ઝડપી સંપાદન"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "ટેગ ક્લાઉડ વિજેટ નિયંત્રણોમાં વર્ગીકરણની સૂચિ બનાવો."
+
+msgid "Tag Cloud"
+msgstr "ટૅગ ક્લાઉડ"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"મેટા બૉક્સમાંથી સાચવેલા વર્ગીકરણ ડેટાને સેનિટાઇઝ કરવા માટે કૉલ કરવા માટે PHP ફંક્શન નામ."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "મેટા બોક્સ સેનિટાઈઝેશન કોલબેક"
+
+msgid "Register Meta Box Callback"
+msgstr "મેટા બોક્સ કોલબેક રજીસ્ટર કરો"
+
+msgid "No Meta Box"
+msgstr "કોઈ મેટા બોક્સ નથી"
+
+msgid "Custom Meta Box"
+msgstr "કસ્ટમ મેટા બોક્સ"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"સામગ્રી સંપાદક સ્ક્રીન પરના મેટા બોક્સને નિયંત્રિત કરે છે. મૂળભૂત રીતે, શ્રેણીઓ મેટા બોક્સ અધિક્રમિક વર્ગીકરણ માટે બતાવવામાં આવે છે, અને ટૅગ્સ મેટા બૉક્સ બિન-હાયરાર્કિકલ વર્ગીકરણ માટે બતાવવામાં આવે છે."
+
+msgid "Meta Box"
+msgstr "મેટા બોક્સ"
+
+msgid "Categories Meta Box"
+msgstr "શ્રેણીઓ મેટા બોક્સ"
+
+msgid "Tags Meta Box"
+msgstr "ટૅગ્સ મેટા બોક્સ"
+
+msgid "A link to a tag"
+msgstr "ટેગની લિંક"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr "બ્લોક એડિટરમાં વપરાતી નેવિગેશન લિંક બ્લોક ભિન્નતાનું વર્ણન કરે છે."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "%s ની લિંક"
+
+msgid "Tag Link"
+msgstr "ટૅગ લિંક"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr "બ્લોક એડિટરમાં વપરાતી નેવિગેશન લિંક બ્લોક ભિન્નતાનું વર્ણન કરે છે."
+
+msgid "← Go to tags"
+msgstr "← ટૅગ્સ પર જાઓ"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"શબ્દને અપડેટ કર્યા પછી મુખ્ય અનુક્રમણિકા સાથે પાછા લિંક કરવા માટે વપરાયેલ ટેક્સ્ટને સોંપે છે."
+
+msgid "Back To Items"
+msgstr "આઇટમ્સ પર પાછા ફરો"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← %s પર જાઓ"
+
+msgid "Tags list"
+msgstr "ટૅગ્સની સૂચિ"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "કોષ્ટક છુપાયેલા મથાળાને ટેક્સ્ટ અસાઇન કરે છે."
+
+msgid "Tags list navigation"
+msgstr "ટૅગ્સ સૂચિ નેવિગેશન"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "કોષ્ટક પૃષ્ઠ ક્રમાંકન છુપાયેલા મથાળાને ટેક્સ્ટ અસાઇન કરે છે."
+
+msgid "Filter by category"
+msgstr "શ્રેણી દ્વારા ફિલ્ટર કરો"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "પોસ્ટ લિસ્ટ ટેબલમાં ફિલ્ટર બટન પર ટેક્સ્ટ અસાઇન કરે છે."
+
+msgid "Filter By Item"
+msgstr "આઇટમ દ્વારા ફિલ્ટર કરો"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "%s દ્વારા ફિલ્ટર કરો"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr "આ વર્ણન મૂળભૂત રીતે જાણીતું નથી; તેમ છતાં, કોઈક થિમમા કદાચ દેખાય."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "એડિટ ટૅગ્સ સ્ક્રીન પર પેરેન્ટ ફીલ્ડનું વર્ણન કરે છે."
+
+msgid "Description Field Description"
+msgstr "વર્ણન ક્ષેત્રનું વર્ણન"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"અધિક્રમ(hierarchy) બનાવવા માટે એક પેરન્ટ ટર્મ સોંપો. ઉદાહરણ તરીકે જાઝ ટર્મ, બેબોપ અને બિગ બેન્ડની પેરન્ટ હશે."
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "એડિટ ટૅગ્સ સ્ક્રીન પર પેરેન્ટ ફીલ્ડનું વર્ણન કરે છે."
+
+msgid "Parent Field Description"
+msgstr "પિતૃ ક્ષેત્રનું વર્ણન"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"\"સ્લગ\" એ નામનું URL-મૈત્રીપૂર્ણ સંસ્કરણ છે. તે સામાન્ય રીતે બધા લોઅરકેસ હોય છે અને તેમાં માત્ર અક્ષરો, સંખ્યાઓ અને હાઇફન્સ હોય છે."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "એડિટ ટૅગ્સ સ્ક્રીન પર નામ ફીલ્ડનું વર્ણન કરે છે."
+
+msgid "Slug Field Description"
+msgstr "નામ ક્ષેત્ર વર્ણન"
+
+msgid "The name is how it appears on your site"
+msgstr "નામ જે તમારી સાઇટ પર દેખાશે."
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "એડિટ ટૅગ્સ સ્ક્રીન પર નામ ફીલ્ડનું વર્ણન કરે છે."
+
+msgid "Name Field Description"
+msgstr "નામ ક્ષેત્ર વર્ણન"
+
+msgid "No tags"
+msgstr "ટૅગ્સ નથી"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"જ્યારે કોઈ ટૅગ્સ અથવા કૅટેગરીઝ ઉપલબ્ધ ન હોય ત્યારે પોસ્ટ્સ અને મીડિયા સૂચિ કોષ્ટકોમાં પ્રદર્શિત ટેક્સ્ટને અસાઇન કરે છે."
+
+msgid "No Terms"
+msgstr "કોઈ શરતો નથી"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "ના %s"
+
+msgid "No tags found"
+msgstr "કોઈ ટેગ મળ્યા નથી"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"જ્યારે કોઈ ટૅગ્સ ઉપલબ્ધ ન હોય ત્યારે વર્ગીકરણ મેટા બૉક્સમાં 'સૌથી વધુ વપરાયેલામાંથી પસંદ કરો' ટેક્સ્ટને ક્લિક કરતી વખતે પ્રદર્શિત ટેક્સ્ટને અસાઇન કરે છે અને જ્યારે વર્ગીકરણ માટે કોઈ આઇટમ ન હોય ત્યારે ટર્મ્સ લિસ્ટ કોષ્ટકમાં વપરાયેલ ટેક્સ્ટને અસાઇન કરે છે."
+
+msgid "Not Found"
+msgstr "મળ્યું નથી"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "સૌથી વધુ ઉપયોગમાં લેવાતી ટેબના શીર્ષક ક્ષેત્રમાં ટેક્સ્ટ અસાઇન કરે છે."
+
+msgid "Most Used"
+msgstr "સૌથી વધુ વપરાયેલ"
+
+msgid "Choose from the most used tags"
+msgstr "સૌથી વધુ ઉપયોગ થયેલ ટૅગ્સ માંથી પસંદ કરો"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"જ્યારે JavaScript અક્ષમ હોય ત્યારે મેટા બૉક્સમાં વપરાયેલ 'સૌથી વધુ ઉપયોગમાંથી પસંદ કરો' ટેક્સ્ટને અસાઇન કરે છે. માત્ર બિન-હાયરાર્કીકલ વર્ગીકરણ પર વપરાય છે."
+
+msgid "Choose From Most Used"
+msgstr "સૌથી વધુ વપરાયેલમાંથી પસંદ કરો"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "%s સૌથી વધુ ઉપયોગ થયેલ ટૅગ્સ માંથી પસંદ કરો"
+
+msgid "Add or remove tags"
+msgstr "ટૅગ્સ ઉમેરો અથવા દૂર કરો"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"જ્યારે JavaScript અક્ષમ હોય ત્યારે મેટા બૉક્સમાં ઉપયોગમાં લેવાતી આઇટમ્સ ઉમેરો અથવા દૂર કરો ટેક્સ્ટને સોંપે છે. માત્ર બિન-હાયરાર્કીકલ વર્ગીકરણ પર વપરાય છે"
+
+msgid "Add Or Remove Items"
+msgstr "વસ્તુઓ ઉમેરો અથવા દૂર કરો"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "%s ઉમેરો અથવા દૂર કરો"
+
+msgid "Separate tags with commas"
+msgstr "અલ્પવિરામથી ટૅગ્સ અલગ કરો"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"વર્ગીકરણ મેટા બોક્સમાં વપરાયેલ અલ્પવિરામ ટેક્સ્ટ સાથે અલગ આઇટમ સોંપે છે. માત્ર બિન-હાયરાર્કીકલ વર્ગીકરણ પર વપરાય છે."
+
+msgid "Separate Items With Commas"
+msgstr "અલ્પવિરામથી ટૅગ્સ અલગ કરો"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "અલ્પવિરામથી %s ને અલગ કરો"
+
+msgid "Popular Tags"
+msgstr "લોકપ્રિય ટૅગ્સ"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr "લોકપ્રિય આઇટમ ટેક્સ્ટ અસાઇન કરે છે. માત્ર બિન-હાયરાર્કીકલ વર્ગીકરણ માટે વપરાય છે."
+
+msgid "Popular Items"
+msgstr "લોકપ્રિય વસ્તુઓ"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "લોકપ્રિય %s"
+
+msgid "Search Tags"
+msgstr "ટૅગ્સ શોધો"
+
+msgid "Assigns search items text."
+msgstr "શોધ આઇટમ ટેક્સ્ટ સોંપે છે."
+
+msgid "Parent Category:"
+msgstr "પિતૃ શ્રેણી:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr "પેરેન્ટ આઇટમ ટેક્સ્ટ અસાઇન કરે છે, પરંતુ અંતમાં કોલોન (:) સાથે ઉમેરવામાં આવે છે."
+
+msgid "Parent Item With Colon"
+msgstr "કોલોન સાથે પિતૃ શ્રેણી"
+
+msgid "Parent Category"
+msgstr "પિતૃ શ્રેણી"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr "પેરેન્ટ આઇટમ ટેક્સ્ટ અસાઇન કરે છે. માત્ર અધિક્રમિક વર્ગીકરણ પર વપરાય છે."
+
+msgid "Parent Item"
+msgstr "પિતૃ વસ્તુ"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "પેરન્ટ %s"
+
+msgid "New Tag Name"
+msgstr "નવા ટેગ નું નામ"
+
+msgid "Assigns the new item name text."
+msgstr "નવી આઇટમ નામનો ટેક્સ્ટ અસાઇન કરે છે."
+
+msgid "New Item Name"
+msgstr "નવી આઇટમનું નામ"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "નવું %s નામ"
+
+msgid "Add New Tag"
+msgstr "નવું ટેગ ઉમેરો"
+
+msgid "Assigns the add new item text."
+msgstr "નવી આઇટમ ઉમેરો ટેક્સ્ટ સોંપે છે."
+
+msgid "Update Tag"
+msgstr "અદ્યતન ટેગ"
+
+msgid "Assigns the update item text."
+msgstr "અપડેટ આઇટમ ટેક્સ્ટ સોંપે છે."
+
+msgid "Update Item"
+msgstr "આઇટમ અપડેટ કરો"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "%s અપડેટ કરો"
+
+msgid "View Tag"
+msgstr "ટેગ જુઓ"
+
+msgid "In the admin bar to view term during editing."
+msgstr "સંપાદન દરમિયાન શબ્દ જોવા માટે એડમિન બારમાં."
+
+msgid "Edit Tag"
+msgstr "ટેગ માં ફેરફાર કરો"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "શબ્દ સંપાદિત કરતી વખતે સંપાદક સ્ક્રીનની ટોચ પર."
+
+msgid "All Tags"
+msgstr "બધા ટૅગ્સ"
+
+msgid "Assigns the all items text."
+msgstr "બધી આઇટમ ટેક્સ્ટ અસાઇન કરે છે."
+
+msgid "Assigns the menu name text."
+msgstr "મેનુ નામ લખાણ સોંપે છે."
+
+msgid "Menu Label"
+msgstr "મેનુ લેબલ"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "સક્રિય વર્ગીકરણ વર્ડપ્રેસ સાથે સક્ષમ અને નોંધાયેલ છે."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "વર્ગીકરણનો વર્ણનાત્મક સારાંશ."
+
+msgid "A descriptive summary of the term."
+msgstr "શબ્દનો વર્ણનાત્મક સારાંશ."
+
+msgid "Term Description"
+msgstr "ટર્મ વર્ણન"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr "એક શબ્દ, કોઈ જગ્યા નથી. અન્ડરસ્કોર અને ડેશની મંજૂરી છે."
+
+msgid "Term Slug"
+msgstr "ટર્મ સ્લગ"
+
+msgid "The name of the default term."
+msgstr "મૂળભૂત શબ્દનું નામ."
+
+msgid "Term Name"
+msgstr "ટર્મ નામ"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"વર્ગીકરણ માટે એક શબ્દ બનાવો કે જેને કાઢી ન શકાય. તે મૂળભૂત રીતે પોસ્ટ્સ માટે પસંદ કરવામાં આવશે નહીં."
+
+msgid "Default Term"
+msgstr "ડિફૉલ્ટ ટર્મ"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"શું આ વર્ગીકરણની શરતો `wp_set_object_terms()` ને પ્રદાન કરવામાં આવી છે તે ક્રમમાં સૉર્ટ કરવી જોઈએ."
+
+msgid "Sort Terms"
+msgstr "સૉર્ટ શરતો"
+
+msgid "Add Post Type"
+msgstr "નવો પોસ્ટ પ્રકાર"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"વર્ડપ્રેસની કાર્યક્ષમતાને કસ્ટમ પોસ્ટ પ્રકારો સાથે પ્રમાણભૂત પોસ્ટ્સ અને પૃષ્ઠોથી આગળ વિસ્તૃત કરો"
+
+msgid "Add Your First Post Type"
+msgstr "તમારો પ્રથમ પોસ્ટ પ્રકાર ઉમેરો"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "હું જાણું છું કે હું શું કરી રહ્યો છું, મને બધા વિકલ્પો બતાવો."
+
+msgid "Advanced Configuration"
+msgstr "અદ્યતન રૂપરેખાંકન"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "અધિક્રમિક વર્ગીકરણમાં વંશજો હોઈ શકે છે (જેમ કે શ્રેણીઓ)."
+
+msgid "Hierarchical"
+msgstr "વંશવેલો"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "અગ્રભાગ પર અને એડમિન ડેશબોર્ડમાં દૃશ્યમાન."
+
+msgid "Public"
+msgstr "પબ્લિક"
+
+#. translators: example post type
+msgid "movie"
+msgstr "ફિલ્મ"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr "લોઅર કેસ અક્ષરો, માત્ર અન્ડરસ્કોર અને ડૅશ, મહત્તમ ૨૦ અક્ષરો."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "ફિલ્મ"
+
+msgid "Singular Label"
+msgstr "એકવચન નામ"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "મૂવીઝ"
+
+msgid "Plural Label"
+msgstr "બહુવચન નામ"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr "`WP_REST_Posts_Controller` ને બદલે વાપરવા માટે વૈકલ્પિક કસ્ટમ નિયંત્રક."
+
+msgid "Controller Class"
+msgstr "નિયંત્રક વર્ગ"
+
+msgid "The namespace part of the REST API URL."
+msgstr "REST API URL નો નેમસ્પેસ ભાગ."
+
+msgid "Namespace Route"
+msgstr "નેમસ્પેસ રૂટ"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "પોસ્ટ પ્રકાર REST API URL માટે આધાર URL."
+
+msgid "Base URL"
+msgstr "આધાર URL"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"REST API માં આ પોસ્ટ પ્રકારનો પર્દાફાશ કરે છે. બ્લોક એડિટરનો ઉપયોગ કરવા માટે જરૂરી છે."
+
+msgid "Show In REST API"
+msgstr "REST API માં બતાવો"
+
+msgid "Customize the query variable name."
+msgstr "ક્વેરી વેરીએબલ નામને કસ્ટમાઇઝ કરો"
+
+msgid "Query Variable"
+msgstr "ક્વેરી વેરીએબલ"
+
+msgid "No Query Variable Support"
+msgstr "કોઈ ક્વેરી વેરીએબલ સપોર્ટ નથી"
+
+msgid "Custom Query Variable"
+msgstr "કસ્ટમ ક્વેરી વેરીએબલ"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"બિન-સુંદર પરમાલિંકનો ઉપયોગ કરીને શરતોને ઍક્સેસ કરી શકાય છે, દા.ત., {query_var}={term_slug}."
+
+msgid "Query Variable Support"
+msgstr "વેરીએબલ સપોર્ટ ક્વેરી"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr "આઇટમ અને આઇટમ્સ માટેના URL ને ક્વેરી સ્ટ્રિંગ વડે એક્સેસ કરી શકાય છે."
+
+msgid "Publicly Queryable"
+msgstr "સાર્વજનિક રૂપે પૂછવા યોગ્ય"
+
+msgid "Custom slug for the Archive URL."
+msgstr "આર્કાઇવ URL માટે કસ્ટમ સ્લગ."
+
+msgid "Archive Slug"
+msgstr "આર્કાઇવ સ્લેગ"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+"તમારી થીમમાં આર્કાઇવ ટેમ્પલેટ ફાઇલ સાથે કસ્ટમાઇઝ કરી શકાય તેવી આઇટમ આર્કાઇવ ધરાવે છે."
+
+msgid "Archive"
+msgstr "આર્કાઇવ્સ"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr "આર્કાઇવ્સ જેવી વસ્તુઓ URL માટે પૃષ્ઠ ક્રમાંકન સપોર્ટ."
+
+msgid "Pagination"
+msgstr "પૃષ્ઠ ક્રમાંકન"
+
+msgid "RSS feed URL for the post type items."
+msgstr "પોસ્ટ પ્રકારની વસ્તુઓ માટે RSS ફીડ URL."
+
+msgid "Feed URL"
+msgstr "ફીડ URL"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr "URL માં `WP_Rwrite::$front` ઉપસર્ગ ઉમેરવા માટે પરમાલિંક માળખું બદલે છે."
+
+msgid "Front URL Prefix"
+msgstr "ફ્રન્ટ URL ઉપસર્ગ"
+
+msgid "Customize the slug used in the URL."
+msgstr "URL માં વપરાયેલ સ્લગને કસ્ટમાઇઝ કરો."
+
+msgid "URL Slug"
+msgstr "URL સ્લગ"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "આ વર્ગીકરણ માટે પરમાલિંક્સ અક્ષમ છે."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"નીચેના ઇનપુટમાં વ્યાખ્યાયિત કસ્ટમ સ્લગનો ઉપયોગ કરીને URL ને ફરીથી લખો. તમારું પરમાલિંક માળખું હશે"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "કોઈ પરમાલિંક નથી (URL પુનઃલેખન અટકાવો)"
+
+msgid "Custom Permalink"
+msgstr "કસ્ટમ પરમાલિંક"
+
+msgid "Post Type Key"
+msgstr "પોસ્ટ પ્રકાર કી"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr "સ્લગ તરીકે વર્ગીકરણ કીનો ઉપયોગ કરીને URL ને ફરીથી લખો. તમારું પરમાલિંક માળખું હશે"
+
+msgid "Permalink Rewrite"
+msgstr "પરમાલિંક ફરીથી લખો"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr "જ્યારે તે વપરાશકર્તા કાઢી નાખવામાં આવે ત્યારે વપરાશકર્તા દ્વારા આઇટમ્સ કાઢી નાખો."
+
+msgid "Delete With User"
+msgstr "વપરાશકર્તા સાથે કાઢી નાખો"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr "પોસ્ટ પ્રકારને 'ટૂલ્સ' > 'નિકાસ'માંથી નિકાસ કરવાની મંજૂરી આપો."
+
+msgid "Can Export"
+msgstr "નિકાસ કરી શકે છે"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr "વૈકલ્પિક રીતે ક્ષમતાઓમાં ઉપયોગમાં લેવા માટે બહુવચન પ્રદાન કરો."
+
+msgid "Plural Capability Name"
+msgstr "બહુવચન ક્ષમતા નામ"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr "આ પોસ્ટ પ્રકાર માટેની ક્ષમતાઓને આધાર આપવા માટે અન્ય પોસ્ટ પ્રકાર પસંદ કરો."
+
+msgid "Singular Capability Name"
+msgstr "એકવચન ક્ષમતા નામ"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"મૂળભૂત રીતે પોસ્ટ પ્રકારની ક્ષમતાઓ 'પોસ્ટ' ક્ષમતાના નામોને વારસામાં મેળવશે, દા.ત. એડિટ_પોસ્ટ, ડિલીટ_પોસ્ટ. પોસ્ટ પ્રકારની વિશિષ્ટ ક્ષમતાઓનો ઉપયોગ કરવા સક્ષમ કરો, દા.ત. edit_{singular}, delete_{plural}."
+
+msgid "Rename Capabilities"
+msgstr "ક્ષમતાઓનું નામ બદલો"
+
+msgid "Exclude From Search"
+msgstr "શોધમાંથી બાકાત રાખો"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"આઇટમ્સને 'દેખાવ' > 'મેનૂઝ' સ્ક્રીનમાં મેનૂમાં ઉમેરવાની મંજૂરી આપો. 'સ્ક્રીન વિકલ્પો'માં ચાલુ કરવું આવશ્યક છે."
+
+msgid "Appearance Menus Support"
+msgstr "દેખાવ મેનુ આધાર"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "એડમિન બારમાં 'નવા' મેનૂમાં આઇટમ તરીકે દેખાય છે."
+
+msgid "Show In Admin Bar"
+msgstr "એડમિન બારમાં બતાવો"
+
+msgid "Custom Meta Box Callback"
+msgstr "કસ્ટમ મેટા બોક્સ કોલબેક"
+
+msgid "Menu Icon"
+msgstr "મેનુ આયકન"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "એડમિન ડેશબોર્ડમાં સાઇડબાર મેનૂમાં સ્થિતિ."
+
+msgid "Menu Position"
+msgstr "મેનુ સ્થિતિ"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"ડિફૉલ્ટ રૂપે પોસ્ટના પ્રકારને એડમિન મેનૂમાં નવી ટોચની આઇટમ મળશે. જો હાલની ટોચની આઇટમ અહીં પૂરી પાડવામાં આવે છે, તો પોસ્ટનો પ્રકાર તેની હેઠળ સબમેનુ આઇટમ તરીકે ઉમેરવામાં આવશે."
+
+msgid "Admin Menu Parent"
+msgstr "એડમિન મેનુ પેરન્ટ"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "સાઇડબાર મેનૂમાં એડમિન એડિટર નેવિગેશન."
+
+msgid "Show In Admin Menu"
+msgstr "એડમિન મેનુમાં બતાવો"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "એડમિન ડેશબોર્ડમાં વસ્તુઓને સંપાદિત અને સંચાલિત કરી શકાય છે."
+
+msgid "Show In UI"
+msgstr "UI માં બતાવો"
+
+msgid "A link to a post."
+msgstr "પોસ્ટની લિંક."
+
+msgid "Description for a navigation link block variation."
+msgstr "નેવિગેશન લિંક બ્લોક વિવિધતા માટે વર્ણન."
+
+msgid "Item Link Description"
+msgstr "આઇટમ લિંક વર્ણન"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "%s ની લિંક."
+
+msgid "Post Link"
+msgstr "પોસ્ટ લિંક"
+
+msgid "Title for a navigation link block variation."
+msgstr "નેવિગેશન લિંક બ્લોક વિવિધતા માટે શીર્ષક."
+
+msgid "Item Link"
+msgstr "આઇટમ લિંક"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "%s લિંક"
+
+msgid "Post updated."
+msgstr "પોસ્ટ અપડેટ થઇ ગઈ છે."
+
+msgid "In the editor notice after an item is updated."
+msgstr "આઇટમ અપડેટ થયા પછી એડિટર નોટિસમાં."
+
+msgid "Item Updated"
+msgstr "આઈટમ અપડેટેડ."
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s અપડેટ થઇ ગયું!"
+
+msgid "Post scheduled."
+msgstr "સુનિશ્ચિત પોસ્ટ."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "આઇટમ સુનિશ્ચિત કર્યા પછી સંપાદક સૂચનામાં."
+
+msgid "Item Scheduled"
+msgstr "આઇટમ સુનિશ્ચિત"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s શેડ્યૂલ."
+
+msgid "Post reverted to draft."
+msgstr "પોસ્ટ ડ્રાફ્ટમાં પાછું ફેરવ્યું."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr "આઇટમને ડ્રાફ્ટમાં પાછી ફેરવ્યા પછી સંપાદક સૂચનામાં."
+
+msgid "Item Reverted To Draft"
+msgstr "આઇટમ ડ્રાફ્ટમાં પાછી ફેરવાઈ"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s ડ્રાફ્ટમાં પાછું ફર્યું."
+
+msgid "Post published privately."
+msgstr "પોસ્ટ ખાનગી રીતે પ્રકાશિત."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "આઇટમ સુનિશ્ચિત કર્યા પછી સંપાદક સૂચનામાં."
+
+msgid "Item Published Privately"
+msgstr "આઇટમ ખાનગી રીતે પ્રકાશિત"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s ખાનગી રીતે પ્રકાશિત."
+
+msgid "Post published."
+msgstr "પોસ્ટ પ્રકાશિત થઇ ગઈ છે."
+
+msgid "In the editor notice after publishing an item."
+msgstr "આઇટમ સુનિશ્ચિત કર્યા પછી સંપાદક સૂચનામાં."
+
+msgid "Item Published"
+msgstr "આઇટમ પ્રકાશિત"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s પ્રકાશિત."
+
+msgid "Posts list"
+msgstr "પોસ્ટ્સ યાદી"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"પોસ્ટ ટાઇપ લિસ્ટ સ્ક્રીન પરની ફિલ્ટર લિંક્સ માટે સ્ક્રીન રીડર્સ દ્વારા ઉપયોગમાં લેવાય છે."
+
+msgid "Items List"
+msgstr "આઇટ્મસ  યાદી"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "%s યાદી"
+
+msgid "Posts list navigation"
+msgstr "પોસ્ટ્સ સંશોધક માટે ની યાદી"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"પોસ્ટ ટાઇપ લિસ્ટ સ્ક્રીન પરની ફિલ્ટર લિંક્સ માટે સ્ક્રીન રીડર્સ દ્વારા ઉપયોગમાં લેવાય છે."
+
+msgid "Items List Navigation"
+msgstr "વસ્તુઓની યાદી સંશોધક"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "%s ટૅગ્સ યાદી નેવિગેશન"
+
+msgid "Filter posts by date"
+msgstr "તારીખ દ્વારા પોસ્ટ્સ ફિલ્ટર કરો"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"પોસ્ટ ટાઇપ લિસ્ટ સ્ક્રીન પર તારીખ દ્વારા ફિલ્ટર માટે સ્ક્રીન રીડર્સ દ્વારા ઉપયોગમાં લેવાય છે."
+
+msgid "Filter Items By Date"
+msgstr "તારીખ દ્વારા આઇટમ્સ ફિલ્ટર કરો"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "તારીખ દ્વારા %s ફિલ્ટર કરો"
+
+msgid "Filter posts list"
+msgstr "પોસ્ટની સૂચિ ને ફિલ્ટર કરો"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"પોસ્ટ ટાઇપ લિસ્ટ સ્ક્રીન પરની ફિલ્ટર લિંક્સ માટે સ્ક્રીન રીડર્સ દ્વારા ઉપયોગમાં લેવાય છે."
+
+msgid "Filter Items List"
+msgstr "વસ્તુઓ ની યાદી ફિલ્ટર કરો"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "%s સૂચિને ફિલ્ટર કરો"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr "મીડિયા મોડલમાં આ આઇટમ પર અપલોડ કરેલ તમામ મીડિયા દર્શાવે છે."
+
+msgid "Uploaded To This Item"
+msgstr "આ પોસ્ટમાં અપલોડ કરવામાં આવ્યું છે"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "%s આ પોસ્ટમાં અપલોડ કરવામાં આવ્યું છે"
+
+msgid "Insert into post"
+msgstr "પોસ્ટ માં સામેલ કરો"
+
+msgid "As the button label when adding media to content."
+msgstr "સામગ્રીમાં મીડિયા ઉમેરતી વખતે બટન લેબલ તરીકે."
+
+msgid "Insert Into Media Button"
+msgstr "મીડિયા બટનમાં દાખલ કરો"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "%s માં દાખલ કરો"
+
+msgid "Use as featured image"
+msgstr "વૈશિષ્ટિકૃત છબી તરીકે ઉપયોગ કરો"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr "વૈશિષ્ટિકૃત છબી તરીકે છબીનો ઉપયોગ કરવા માટે પસંદ કરવા માટેના બટન લેબલ તરીકે."
+
+msgid "Use Featured Image"
+msgstr "વૈશિષ્ટિકૃત છબીનો ઉપયોગ કરો"
+
+msgid "Remove featured image"
+msgstr "વૈશિષ્ટિકૃત છબી દૂર કરો"
+
+msgid "As the button label when removing the featured image."
+msgstr "ફીચર્ડ ઈમેજ દૂર કરતી વખતે બટન લેબલ તરીકે."
+
+msgid "Remove Featured Image"
+msgstr "વિશેષ ચિત્ર દૂર કરો"
+
+msgid "Set featured image"
+msgstr "ફીચર્ડ ચિત્ર સેટ કરો"
+
+msgid "As the button label when setting the featured image."
+msgstr "ફીચર્ડ ઈમેજ સેટ કરતી વખતે બટન લેબલ તરીકે."
+
+msgid "Set Featured Image"
+msgstr "ફીચર્ડ છબી સેટ કરો"
+
+msgid "Featured image"
+msgstr "વૈશિષ્ટિકૃત છબી"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr "ફીચર્ડ ઈમેજ મેટા બોક્સના શીર્ષક માટે ઉપયોગમાં લેવાતા એડિટરમાં."
+
+msgid "Featured Image Meta Box"
+msgstr "ફીચર્ડ ઇમેજ મેટા બોક્સ"
+
+msgid "Post Attributes"
+msgstr "પોસ્ટ લક્ષણો"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr "પોસ્ટ એટ્રીબ્યુટ્સ મેટા બોક્સના શીર્ષક માટે ઉપયોગમાં લેવાતા એડિટરમાં."
+
+msgid "Attributes Meta Box"
+msgstr "લક્ષણો મેટા બોક્સ"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "%s પોસ્ટ લક્ષણો"
+
+msgid "Post Archives"
+msgstr "કાર્ય આર્કાઇવ્ઝ"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"આ લેબલ સાથે 'પોસ્ટ ટાઇપ આર્કાઇવ' આઇટમ્સને આર્કાઇવ્સ સક્ષમ સાથે CPTમાં અસ્તિત્વમાંના મેનૂમાં આઇટમ ઉમેરતી વખતે બતાવવામાં આવેલી પોસ્ટ્સની સૂચિમાં ઉમેરે છે. જ્યારે 'લાઈવ પ્રીવ્યૂ' મોડમાં મેનુ સંપાદિત કરવામાં આવે ત્યારે જ દેખાય છે અને કસ્ટમ આર્કાઈવ સ્લગ પ્રદાન કરવામાં આવે છે."
+
+msgid "Archives Nav Menu"
+msgstr "આર્કાઇવ્સ નેવ મેનુ"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "%s આર્કાઇવ્સ"
+
+msgid "No posts found in Trash"
+msgstr "ટ્રેશમાં કોઈ પોસ્ટ્સ મળી નથી"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr "જ્યારે ટ્રેશમાં કોઈ પોસ્ટ ન હોય ત્યારે પોસ્ટ ટાઇપ લિસ્ટ સ્ક્રીનની ટોચ પર."
+
+msgid "No Items Found in Trash"
+msgstr "ટ્રેશમાં કોઈ આઇટમ્સ મળી નથી"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "ટ્રેશમાં કોઈ %s મળ્યું નથી"
+
+msgid "No posts found"
+msgstr "કોઈ પોસ્ટ મળી નથી"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"જ્યારે પ્રદર્શિત કરવા માટે કોઈ પોસ્ટ્સ ન હોય ત્યારે પોસ્ટ ટાઇપ સૂચિ સ્ક્રીનની ટોચ પર."
+
+msgid "No Items Found"
+msgstr "કોઈ આઇટમ્સ મળી નથી"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "કોઈ %s મળ્યું નથી"
+
+msgid "Search Posts"
+msgstr "પોસ્ટ્સ શોધો"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "શબ્દ સંપાદિત કરતી વખતે સંપાદક સ્ક્રીનની ટોચ પર."
+
+msgid "Search Items"
+msgstr "આઇટમ્સ શોધો"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "%s શોધો"
+
+msgid "Parent Page:"
+msgstr "પિતૃ પૃષ્ઠ:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "પોસ્ટ ટાઇપ લિસ્ટ સ્ક્રીનમાં અધિક્રમિક પ્રકારો માટે."
+
+msgid "Parent Item Prefix"
+msgstr "પિતૃ આઇટમ ઉપસર્ગ"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "પેરન્ટ %s"
+
+msgid "New Post"
+msgstr "નવી પોસ્ટ"
+
+msgid "New Item"
+msgstr "નવી આઇટમ"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "નવું %s"
+
+msgid "Add New Post"
+msgstr "નવી પોસ્ટ ઉમેરો"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "શબ્દ સંપાદિત કરતી વખતે સંપાદક સ્ક્રીનની ટોચ પર."
+
+msgid "Add New Item"
+msgstr "નવી આઇટમ ઉમેરો"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "નવું %s ઉમેરો"
+
+msgid "View Posts"
+msgstr "પોસ્ટ્સ જુઓ"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"પેરેન્ટ આઇટમ 'બધી પોસ્ટ્સ' વ્યુમાં એડમિન બારમાં દેખાય છે, જો પોસ્ટ પ્રકાર આર્કાઇવ્સને સપોર્ટ કરે છે અને હોમ પેજ તે પોસ્ટ પ્રકારનું આર્કાઇવ નથી."
+
+msgid "View Items"
+msgstr "આઇટમ જુઓ"
+
+msgid "View Post"
+msgstr "પોસ્ટ જુઓ"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "આઇટમમાં ફેરફાર કરતી વખતે તેને જોવા માટે એડમિન બારમાં."
+
+msgid "View Item"
+msgstr "આઇટમ જુઓ"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "%s જુઓ"
+
+msgid "Edit Post"
+msgstr "પોસ્ટ સુધારો"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "આઇટમ સંપાદિત કરતી વખતે એડિટર સ્ક્રીનની ટોચ પર."
+
+msgid "Edit Item"
+msgstr "આઇટમ સંપાદિત કરો"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "%s સંપાદિત કરો"
+
+msgid "All Posts"
+msgstr "બધા પોસ્ટ્સ"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "એડમિન ડેશબોર્ડમાં પોસ્ટ ટાઇપ સબમેનુમાં."
+
+msgid "All Items"
+msgstr "બધી વસ્તુઓ"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "બધા %s"
+
+msgid "Admin menu name for the post type."
+msgstr "પોસ્ટ પ્રકાર માટે એડમિન મેનુ નામ."
+
+msgid "Menu Name"
+msgstr "મેનુ નુ નામ"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr "એકવચન અને બહુવચન લેબલ્સનો ઉપયોગ કરીને બધા લેબલ્સ ફરીથી બનાવો"
+
+msgid "Regenerate"
+msgstr "પુનઃસર્જન કરો"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "સક્રિય પોસ્ટ પ્રકારો સક્ષમ અને વર્ડપ્રેસ સાથે નોંધાયેલ છે."
+
+msgid "A descriptive summary of the post type."
+msgstr "પોસ્ટ પ્રકારનો વર્ણનાત્મક સારાંશ."
+
+msgid "Add Custom"
+msgstr "કસ્ટમ ઉમેરો"
+
+msgid "Enable various features in the content editor."
+msgstr "સામગ્રી સંપાદકમાં વિવિધ સુવિધાઓને સક્ષમ કરો."
+
+msgid "Post Formats"
+msgstr "પોસ્ટ ફોર્મેટ્સ"
+
+msgid "Editor"
+msgstr "સંપાદક"
+
+msgid "Trackbacks"
+msgstr "ટ્રેકબેક્સ"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr "પોસ્ટ પ્રકારની વસ્તુઓનું વર્ગીકરણ કરવા માટે વર્તમાન વર્ગીકરણ પસંદ કરો."
+
+msgid "Browse Fields"
+msgstr "ક્ષેત્રો બ્રાઉઝ કરો"
+
+msgid "Nothing to import"
+msgstr "આયાત કરવા માટે કંઈ નથી"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ". કસ્ટમ પોસ્ટ પ્રકાર UI પ્લગઇન નિષ્ક્રિય કરી શકાય છે."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "કસ્ટમ પોસ્ટ પ્રકાર UI માંથી %d આઇટમ આયાત કરી -"
+msgstr[1] "કસ્ટમ પોસ્ટ પ્રકાર UI માંથી %d આઇટમ આયાત કરી -"
+
+msgid "Failed to import taxonomies."
+msgstr "વર્ગીકરણ આયાત કરવામાં નિષ્ફળ."
+
+msgid "Failed to import post types."
+msgstr "પોસ્ટ પ્રકારો આયાત કરવામાં નિષ્ફળ."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr "કસ્ટમ પોસ્ટ પ્રકાર UI પ્લગઇનમાંથી કંઈપણ આયાત માટે પસંદ કરેલ નથી."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "1 આઇટમ આયાત કરી"
+msgstr[1] "%s આઇટમ આયાત કરી"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"પહેલાથી જ અસ્તિત્વમાં છે તે જ કી સાથે પોસ્ટ પ્રકાર અથવા વર્ગીકરણ આયાત કરવાથી વર્તમાન પોસ્ટ પ્રકાર અથવા વર્ગીકરણની સેટિંગ્સ આયાતની સાથે ઓવરરાઈટ થઈ જશે."
+
+msgid "Import from Custom Post Type UI"
+msgstr "કસ્ટમ પોસ્ટ પ્રકાર UI માંથી આયાત કરો"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"નીચેના કોડનો ઉપયોગ પસંદ કરેલી વસ્તુઓના સ્થાનિક સંસ્કરણની નોંધણી કરવા માટે થઈ શકે છે. સ્થાનિક રીતે ફીલ્ડ જૂથો, પોસ્ટ પ્રકારો અથવા વર્ગીકરણને સંગ્રહિત કરવાથી ઝડપી લોડ ટાઈમ, વર્ઝન કંટ્રોલ અને ડાયનેમિક ફીલ્ડ્સ/સેટિંગ્સ જેવા ઘણા ફાયદા મળી શકે છે. ફક્ત નીચેના કોડને તમારી થીમની functions.php ફાઇલમાં કોપી અને પેસ્ટ કરો અથવા તેને બાહ્ય ફાઇલમાં સમાવિષ્ટ કરો, પછી Next Fields એડમિન તરફથી આઇટમ્સને નિષ્ક્રિય કરો અથવા કાઢી નાખો."
+
+msgid "Export - Generate PHP"
+msgstr "નિકાસ - PHP જનરેટ કરો"
+
+msgid "Export"
+msgstr "નિકાસ કરો"
+
+msgid "Select Taxonomies"
+msgstr "વર્ગીકરણ પસંદ કરો"
+
+msgid "Select Post Types"
+msgstr "પોસ્ટ પ્રકારો પસંદ કરો"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "1 આઇટમ નિકાસ કરી."
+msgstr[1] "%s વસ્તુઓ નિકાસ કરી."
+
+msgid "Category"
+msgstr "વર્ગ"
+
+msgid "Tag"
+msgstr "ટૅગ"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "%s વર્ગીકરણ બનાવ્યું"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "%s વર્ગીકરણ અપડેટ કર્યું"
+
+msgid "Taxonomy draft updated."
+msgstr "વર્ગીકરણ ડ્રાફ્ટ અપડેટ કર્યો."
+
+msgid "Taxonomy scheduled for."
+msgstr "વર્ગીકરણ માટે સુનિશ્ચિત."
+
+msgid "Taxonomy submitted."
+msgstr "વર્ગીકરણ સબમિટ કર્યું."
+
+msgid "Taxonomy saved."
+msgstr "વર્ગીકરણ સાચવ્યું."
+
+msgid "Taxonomy deleted."
+msgstr "વર્ગીકરણ કાઢી નાખ્યું."
+
+msgid "Taxonomy updated."
+msgstr "વર્ગીકરણ અપડેટ કર્યું."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"આ વર્ગીકરણ રજીસ્ટર થઈ શક્યું નથી કારણ કે તેની કી અન્ય પ્લગઈન અથવા થીમ દ્વારા નોંધાયેલ અન્ય વર્ગીકરણ દ્વારા ઉપયોગમાં લેવાય છે."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "વર્ગીકરણ સમન્વયિત."
+msgstr[1] "%s વર્ગીકરણ સમન્વયિત."
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "વર્ગીકરણ ડુપ્લિકેટ."
+msgstr[1] "%s વર્ગીકરણ ડુપ્લિકેટ."
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "વર્ગીકરણ નિષ્ક્રિય."
+msgstr[1] "%s વર્ગીકરણ નિષ્ક્રિય."
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "વર્ગીકરણ સક્રિય થયું."
+msgstr[1] "%s વર્ગીકરણ સક્રિય."
+
+msgid "Terms"
+msgstr "શરતો"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "પોસ્ટ પ્રકાર સમન્વયિત."
+msgstr[1] "%s પોસ્ટ પ્રકારો સમન્વયિત."
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "પોસ્ટ પ્રકાર ડુપ્લિકેટ."
+msgstr[1] "%s પોસ્ટ પ્રકારો ડુપ્લિકેટ."
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "પોસ્ટ પ્રકાર નિષ્ક્રિય."
+msgstr[1] "%s પોસ્ટ પ્રકારો નિષ્ક્રિય કર્યા."
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "પોસ્ટનો પ્રકાર સક્રિય કર્યો."
+msgstr[1] "%s પોસ્ટ પ્રકારો સક્રિય થયા."
+
+msgid "Post Types"
+msgstr "પોસ્ટ પ્રકારો"
+
+msgid "Advanced Settings"
+msgstr "સંવર્ધિત વિકલ્પો"
+
+msgid "Basic Settings"
+msgstr "મૂળભૂત સેટિંગ્સ"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"આ પોસ્ટ પ્રકાર રજીસ્ટર થઈ શક્યો નથી કારણ કે તેની કી અન્ય પ્લગઈન અથવા થીમ દ્વારા નોંધાયેલ અન્ય પોસ્ટ પ્રકાર દ્વારા ઉપયોગમાં લેવાય છે."
+
+msgid "Pages"
+msgstr "પૃષ્ઠો"
+
+msgid "Link Existing Field Groups"
+msgstr "હાલના ફીલ્ડ જૂથોને લિંક કરો"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "%s પોસ્ટ પ્રકાર બનાવ્યો"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "%s માં ફીલ્ડ્સ ઉમેરો"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "%s પોસ્ટ પ્રકાર અપડેટ કર્યો"
+
+msgid "Post type draft updated."
+msgstr "પોસ્ટ પ્રકાર ડ્રાફ્ટ અપડેટ કર્યો."
+
+msgid "Post type scheduled for."
+msgstr "પોસ્ટ પ્રકાર માટે સુનિશ્ચિત થયેલ છે."
+
+msgid "Post type submitted."
+msgstr "પોસ્ટનો પ્રકાર સબમિટ કર્યો."
+
+msgid "Post type saved."
+msgstr "પોસ્ટનો પ્રકાર સાચવ્યો."
+
+msgid "Post type updated."
+msgstr "પોસ્ટ પ્રકાર અપડેટ કર્યો."
+
+msgid "Post type deleted."
+msgstr "પોસ્ટનો પ્રકાર કાઢી નાખ્યો."
+
+msgid "Type to search..."
+msgstr "શોધવા માટે ટાઇપ કરો..."
+
+msgid "PRO Only"
+msgstr "માત્ર પ્રો"
+
+msgid "Field groups linked successfully."
+msgstr "ક્ષેત્ર જૂથો સફળતાપૂર્વક લિંક થયા."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"કસ્ટમ પોસ્ટ પ્રકાર UI સાથે નોંધાયેલ પોસ્ટ પ્રકારો અને વર્ગીકરણ આયાત કરો અને Next Fields સાથે તેનું સંચાલન કરો. <a href=\"%s\">પ્રારંભ કરો</a>."
+
+msgid "Next Fields"
+msgstr "એસીએફ"
+
+msgid "taxonomy"
+msgstr "વર્ગીકરણ"
+
+msgid "post type"
+msgstr "પોસ્ટ પ્રકાર"
+
+msgid "Done"
+msgstr "પૂર્ણ"
+
+msgid "Field Group(s)"
+msgstr "ક્ષેત્ર જૂથો"
+
+msgid "Select one or many field groups..."
+msgstr "એક અથવા ઘણા ક્ષેત્ર જૂથો પસંદ કરો..."
+
+msgid "Please select the field groups to link."
+msgstr "કૃપા કરીને લિંક કરવા માટે ફીલ્ડ જૂથો પસંદ કરો."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "ફીલ્ડ ગ્રુપ સફળતાપૂર્વક લિંક થયું."
+msgstr[1] "ફીલ્ડ જૂથો સફળતાપૂર્વક લિંક થયા."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "નોંધણી નિષ્ફળ"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"This item could not be registered because its key is in use by another item registered by another plugin or theme."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Permissions"
+msgstr "પરવાનગીઓ"
+
+msgid "URLs"
+msgstr "URLs"
+
+msgid "Visibility"
+msgstr "દૃશ્યતા"
+
+msgid "Labels"
+msgstr "લેબલ્સ"
+
+msgid "Field Settings Tabs"
+msgstr "ફીલ્ડ સેટિંગ્સ ટૅબ્સ"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[એસીએફ શોર્ટકોડ મૂલ્ય પૂર્વાવલોકન માટે અક્ષમ કર્યું]"
+
+msgid "Close Modal"
+msgstr "મોડલ બંધ કરો"
+
+msgid "Field moved to other group"
+msgstr "ફિલ્ડ અન્ય જૂથમાં ખસેડવામાં આવ્યું"
+
+msgid "Close modal"
+msgstr "મોડલ બંધ કરો"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "આ ટૅબ પર ટૅબનું નવું જૂથ શરૂ કરો."
+
+msgid "New Tab Group"
+msgstr "નવું ટૅબ જૂથ"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Select2 નો ઉપયોગ કરીને સ્ટાઇલવાળી ચેકબોક્ષનો ઉપયોગ કરો"
+
+msgid "Save Other Choice"
+msgstr "અન્ય પસંદગી સાચવો"
+
+msgid "Allow Other Choice"
+msgstr "અન્ય પસંદગીની મંજૂરી આપો"
+
+msgid "Add Toggle All"
+msgstr "બધાને ટૉગલ કરો ઉમેરો"
+
+msgid "Save Custom Values"
+msgstr "કસ્ટમ મૂલ્યો સાચવો"
+
+msgid "Allow Custom Values"
+msgstr "કસ્ટમ મૂલ્યોને મંજૂરી આપો"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr "ચેકબોક્સ કસ્ટમ મૂલ્યો ખાલી હોઈ શકતા નથી. કોઈપણ ખાલી મૂલ્યોને અનચેક કરો."
+
+msgid "Updates"
+msgstr "સુધારાઓ"
+
+msgid "Advanced Custom Fields logo"
+msgstr "એડવાન્સ્ડ કસ્ટમ ફીલ્ડ્સ લોગો"
+
+msgid "Save Changes"
+msgstr "ફેરફારો સેવ કરો"
+
+msgid "Field Group Title"
+msgstr "ફિલ્ડ જૂથનું શીર્ષક"
+
+msgid "Add title"
+msgstr "શીર્ષક ઉમેરો"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Next Fields માં નવા છો? અમારી <a href=\"%s\" target=\"_blank\">શરૂઆત માર્ગદર્શિકા</a> પર એક નજર નાખો."
+
+msgid "Add Field Group"
+msgstr "ક્ષેત્ર જૂથ ઉમેરો"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields કસ્ટમ ફીલ્ડ્સને એકસાથે જૂથબદ્ધ કરવા માટે <a href=\"%s\" target=\"_blank\">ફીલ્ડ ગ્રુપ્સ</a> નો ઉપયોગ કરે છે, અને પછી તે ફીલ્ડ્સને સ્ક્રીનને સંપાદિત કરવા માટે જોડે છે."
+
+msgid "Add Your First Field Group"
+msgstr "તમારું પ્રથમ ક્ષેત્ર જૂથ ઉમેરો"
+
+msgid "Options Pages"
+msgstr "વિકલ્પો પૃષ્ઠો"
+
+msgid "Next Fields Blocks"
+msgstr "Next Fields બ્લોક્સ"
+
+msgid "Gallery Field"
+msgstr "ગેલેરી ક્ષેત્ર"
+
+msgid "Flexible Content Field"
+msgstr "લવચીક સામગ્રી ક્ષેત્ર"
+
+msgid "Repeater Field"
+msgstr "પુનરાવર્તક સૂચિ"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Next Fields સાથે વધારાની સુવિધાઓ અનલૉક કરો"
+
+msgid "Delete Field Group"
+msgstr "ક્ષેત્ર જૂથ કાઢી નાખો"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "%1$s ના રોજ %2$s વાગ્યે બનાવ્યું"
+
+msgid "Group Settings"
+msgstr "જૂથ સેટિંગ્સ"
+
+msgid "Location Rules"
+msgstr "સ્થાન નિયમો"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"30 થી વધુ ફીલ્ડ પ્રકારોમાંથી પસંદ કરો. <a href=\"%s\" target=\"_blank\">વધુ જાણો</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"તમારી પોસ્ટ્સ, પૃષ્ઠો, કસ્ટમ પોસ્ટ પ્રકારો અને અન્ય WordPress સામગ્રી માટે નવા કસ્ટમ ફીલ્ડ્સ બનાવવાનું શરૂ કરો."
+
+msgid "Add Your First Field"
+msgstr "તમારું પ્રથમ ક્ષેત્ર ઉમેરો"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "ક્ષેત્ર ઉમેરો"
+
+msgid "Presentation"
+msgstr "રજૂઆત"
+
+msgid "Validation"
+msgstr "માન્યતા"
+
+msgid "General"
+msgstr "સામાન્ય"
+
+msgid "Import JSON"
+msgstr "JSON આયાત કરો"
+
+msgid "Export As JSON"
+msgstr "JSON તરીકે નિકાસ કરો"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "ક્ષેત્ર જૂથ નિષ્ક્રિય."
+msgstr[1] "%s ફીલ્ડ જૂથો નિષ્ક્રિય કર્યા."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "ક્ષેત્ર જૂથ સક્રિય."
+msgstr[1] "%s ફીલ્ડ જૂથો સક્રિય થયા."
+
+msgid "Deactivate"
+msgstr "નિષ્ક્રિય"
+
+msgid "Deactivate this item"
+msgstr "આ આઇટમ નિષ્ક્રિય કરો"
+
+msgid "Activate"
+msgstr "સક્રિય કરો"
+
+msgid "Activate this item"
+msgstr "આ આઇટમ સક્રિય કરો"
+
+msgid "Move field group to trash?"
+msgstr "ફીલ્ડ ગ્રુપને ટ્રેશમાં ખસેડીએ?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "નિષ્ક્રિય"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP એન્જિન"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"અદ્યતન કસ્ટમ ફીલ્ડ્સ અને એડવાન્સ કસ્ટમ ફીલ્ડ્સ PRO એક જ સમયે સક્રિય ન હોવા જોઈએ. અમે એડવાન્સ્ડ કસ્ટમ ફીલ્ડ્સ પ્રોને આપમેળે નિષ્ક્રિય કરી દીધું છે."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"અદ્યતન કસ્ટમ ફીલ્ડ્સ અને એડવાન્સ કસ્ટમ ફીલ્ડ્સ PRO એક જ સમયે સક્રિય ન હોવા જોઈએ. અમે એડવાન્સ્ડ કસ્ટમ ફીલ્ડ્સને આપમેળે નિષ્ક્રિય કરી દીધા છે."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s પાસે %2$s ભૂમિકા ધરાવતો વપરાશકર્તા હોવો આવશ્યક છે."
+msgstr[1] "%1$s પાસે નીચેનામાંથી કોઈ એક ભૂમિકા ધરાવતો વપરાશકર્તા હોવો આવશ્યક છે: %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s પાસે માન્ય વપરાશકર્તા ID હોવો આવશ્યક છે."
+
+msgid "Invalid request."
+msgstr "અમાન્ય વિનંતી."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s એ %2$s માંથી એક નથી."
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s માં %2$s શબ્દ હોવો આવશ્યક છે."
+msgstr[1] "%1$s માં નીચેનામાંથી એક શબ્દ હોવો આવશ્યક છે: %2$s"
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s પોસ્ટ પ્રકાર %2$s હોવો જોઈએ."
+msgstr[1] "%1$s નીચેના પોસ્ટ પ્રકારોમાંથી એક હોવો જોઈએ: %2$s"
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s પાસે માન્ય પોસ્ટ ID હોવો આવશ્યક છે."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s ને માન્ય જોડાણ ID ની જરૂર છે."
+
+msgid "Show in REST API"
+msgstr "REST API માં બતાવો"
+
+msgid "Enable Transparency"
+msgstr "પારદર્શિતા સક્ષમ કરો"
+
+msgid "RGBA Array"
+msgstr "RGBA એરે"
+
+msgid "RGBA String"
+msgstr "RGBA સ્ટ્રિંગ"
+
+msgid "Hex String"
+msgstr "હેક્સ સ્ટ્રિંગ"
+
+msgid "Upgrade to PRO"
+msgstr "પ્રો પર અપગ્રેડ કરો"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "સક્રિય"
+
+msgid "'%s' is not a valid email address"
+msgstr "'%s' ઈ - મેઈલ સરનામું માન્ય નથી."
+
+msgid "Color value"
+msgstr "રંગનું મુલ્ય"
+
+msgid "Select default color"
+msgstr "મુળભૂત રંગ પસંદ કરો"
+
+msgid "Clear color"
+msgstr "રંગ સાફ કરો"
+
+msgid "Blocks"
+msgstr "બ્લોક્સ"
+
+msgid "Options"
+msgstr "વિકલ્પો"
+
+msgid "Users"
+msgstr "વપરાશકર્તાઓ"
+
+msgid "Menu items"
+msgstr "મેનુ વસ્તુઓ"
+
+msgid "Widgets"
+msgstr "વિજેટો"
+
+msgid "Attachments"
+msgstr "જોડાણો"
+
+msgid "Taxonomies"
+msgstr "વર્ગીકરણ"
+
+msgid "Posts"
+msgstr "પોસ્ટો"
+
+msgid "Last updated: %s"
+msgstr "છેલ્લી અપડેટ: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr "માફ કરશો, આ પોસ્ટ અલગ સરખામણી માટે અનુપલબ્ધ છે."
+
+msgid "Invalid field group parameter(s)."
+msgstr "અમાન્ય ક્ષેત્ર જૂથ પરિમાણ(ઓ)."
+
+msgid "Awaiting save"
+msgstr "સેવ પ્રતીક્ષામાં છે"
+
+msgid "Saved"
+msgstr "સેવ થયેલ"
+
+msgid "Import"
+msgstr "આયાત"
+
+msgid "Review changes"
+msgstr "ફેરફારોની સમીક્ષા કરો"
+
+msgid "Located in: %s"
+msgstr "સ્થિત થયેલ છે: %s"
+
+msgid "Located in plugin: %s"
+msgstr "પ્લગઇનમાં સ્થિત: %s"
+
+msgid "Located in theme: %s"
+msgstr "થીમ્સમાં સ્થિત: %s"
+
+msgid "Various"
+msgstr "વિવિધ"
+
+msgid "Sync changes"
+msgstr "સમન્વય ફેરફારો"
+
+msgid "Loading diff"
+msgstr "તફાવત લોડ કરી રહ્યું છે"
+
+msgid "Review local JSON changes"
+msgstr "સ્થાનિક JSON ફેરફારોની સમીક્ષા કરો"
+
+msgid "Visit website"
+msgstr "વેબસાઇટની મુલાકાત લો"
+
+msgid "View details"
+msgstr "વિગતો જુઓ"
+
+msgid "Version %s"
+msgstr "આવૃત્તિ %s"
+
+msgid "Information"
+msgstr "માહિતી"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">હેલ્પ ડેસ્ક</a>. અમારા હેલ્પ ડેસ્ક પરના સપોર્ટ પ્રોફેશનલ્સ તમારા વધુ ઊંડાણપૂર્વકના, ટેકનિકલ પડકારોમાં મદદ કરશે."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">ચર્ચાઓ</a>. અમારા સમુદાય ફોરમ પર એક સક્રિય અને મૈત્રીપૂર્ણ સમુદાય છે જે તમને Next Fields વિશ્વના 'કેવી રીતે કરવું' તે સમજવામાં મદદ કરી શકે છે."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">દસ્તાવેજીકરણ</a>. અમારા વ્યાપક દસ્તાવેજીકરણમાં મોટાભાગની પરિસ્થિતિઓ માટે સંદર્ભો અને માર્ગદર્શિકાઓ શામેલ છે જેનો તમે સામનો કરી શકો છો."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"અમે સમર્થનને લઈને કટ્ટરપંથી છીએ અને ઈચ્છીએ છીએ કે તમે Next Fields સાથે તમારી વેબસાઇટનો શ્રેષ્ઠ લાભ મેળવો. જો તમને કોઈ મુશ્કેલી આવે, તો ત્યાં ઘણી જગ્યાએ મદદ મળી શકે છે:"
+
+msgid "Help & Support"
+msgstr "મદદ અને આધાર"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"જો તમને તમારી જાતને સહાયની જરૂર જણાય તો સંપર્કમાં રહેવા માટે કૃપા કરીને મદદ અને સમર્થન ટેબનો ઉપયોગ કરો."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"તમારું પહેલું ફીલ્ડ ગ્રુપ બનાવતા પહેલા, અમે ભલામણ કરીએ છીએ કે તમે પ્લગઇનની ફિલસૂફી અને શ્રેષ્ઠ પ્રથાઓથી પરિચિત થવા માટે અમારી <a href=\"%s\" target=\"_blank\">શરૂઆત કરવી</a> માર્ગદર્શિકા વાંચો."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"એડવાન્સ્ડ કસ્ટમ ફીલ્ડ્સ પ્લગઇન વર્ડપ્રેસ એડિટ સ્ક્રીનને વધારાના ફીલ્ડ્સ સાથે કસ્ટમાઇઝ કરવા માટે વિઝ્યુઅલ ફોર્મ બિલ્ડર અને કોઈપણ થીમ ટેમ્પલેટ ફાઇલમાં કસ્ટમ ફીલ્ડ મૂલ્યો પ્રદર્શિત કરવા માટે એક સાહજિક API પ્રદાન કરે છે."
+
+msgid "Overview"
+msgstr "અવલોકન"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "સ્થાન પ્રકાર \"%s\" પહેલાથી જ નોંધાયેલ છે."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "\"%s\" વર્ગ અસ્તિત્વમાં નથી."
+
+msgid "Invalid nonce."
+msgstr "અમાન્ય નૉન."
+
+msgid "Error loading field."
+msgstr "ફીલ્ડ લોડ કરવામાં ભૂલ."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>ભૂલ</strong>: %s"
+
+msgid "Widget"
+msgstr "વિજેટ"
+
+msgid "User Role"
+msgstr "વપરાશકર્તાની ભૂમિકા"
+
+msgid "Comment"
+msgstr "ટિપ્પણી"
+
+msgid "Post Format"
+msgstr "પોસ્ટ ફોર્મેટ"
+
+msgid "Menu Item"
+msgstr "મેનુ આઈટમ"
+
+msgid "Post Status"
+msgstr "પોસ્ટની સ્થિતિ"
+
+msgid "Menus"
+msgstr "મેનુઓ"
+
+msgid "Menu Locations"
+msgstr "મેનુ ની જગ્યાઓ"
+
+msgid "Menu"
+msgstr "મેનુ"
+
+msgid "Post Taxonomy"
+msgstr "પોસ્ટ વર્ગીકરણ"
+
+msgid "Child Page (has parent)"
+msgstr "બાળ પૃષ્ઠ (માતાપિતા છે)"
+
+msgid "Parent Page (has children)"
+msgstr "માતાપિતાનું પૃષ્ઠ (બાળકો છે)"
+
+msgid "Top Level Page (no parent)"
+msgstr "ટોચના સ્તરનું પૃષ્ઠ (કોઈ માતાપિતા નહીં)"
+
+msgid "Posts Page"
+msgstr "પોસ્ટ્સ પેજ"
+
+msgid "Front Page"
+msgstr "પહેલું પાનું"
+
+msgid "Page Type"
+msgstr "પેજ પ્રકાર"
+
+msgid "Viewing back end"
+msgstr "પાછળનો છેડો જોઈ રહ્યાં છીએ"
+
+msgid "Viewing front end"
+msgstr "આગળનો છેડો જોઈ રહ્યાં છીએ"
+
+msgid "Logged in"
+msgstr "લૉગ ઇન કર્યું"
+
+msgid "Current User"
+msgstr "વર્તમાન વપરાશકર્તા"
+
+msgid "Page Template"
+msgstr "પેજ ટેમ્પલેટ"
+
+msgid "Register"
+msgstr "રજિસ્ટર"
+
+msgid "Add / Edit"
+msgstr "ઉમેરો / સંપાદિત કરો"
+
+msgid "User Form"
+msgstr "વપરાશકર્તા ફોર્મ"
+
+msgid "Page Parent"
+msgstr "પેજ પેરન્ટ"
+
+msgid "Super Admin"
+msgstr "સુપર સંચાલક"
+
+msgid "Current User Role"
+msgstr "વર્તમાન વપરાશકર્તા ભૂમિકા"
+
+msgid "Default Template"
+msgstr "મૂળભૂત ટેમ્પલેટ"
+
+msgid "Post Template"
+msgstr "પોસ્ટ ટેમ્પલેટ"
+
+msgid "Post Category"
+msgstr "પોસ્ટ કેટેગરી"
+
+msgid "All %s formats"
+msgstr "બધા %s ફોર્મેટ"
+
+msgid "Attachment"
+msgstr "જોડાણ"
+
+msgid "%s value is required"
+msgstr "%s મૂલ્ય જરૂરી છે"
+
+msgid "Show this field if"
+msgstr "જો આ ક્ષેત્ર બતાવો"
+
+msgid "Conditional Logic"
+msgstr "શરતી તર્ક"
+
+msgid "and"
+msgstr "અને"
+
+msgid "Local JSON"
+msgstr "સ્થાનિક JSON"
+
+msgid "Clone Field"
+msgstr "ક્લોન ફીલ્ડ"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"કૃપા કરીને તમામ પ્રીમિયમ એડ-ઓન્સ (%s) નવીનતમ સંસ્કરણ પર અપડેટ થયા છે તે પણ તપાસો."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr "આ સંસ્કરણમાં તમારા ડેટાબેઝમાં સુધારાઓ છે અને તેને અપગ્રેડની જરૂર છે."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "%1$s v%2$s પર અપડેટ કરવા બદલ આભાર!"
+
+msgid "Database Upgrade Required"
+msgstr "ડેટાબેઝ અપગ્રેડ જરૂરી છે"
+
+msgid "Options Page"
+msgstr "વિકલ્પો પૃષ્ઠ"
+
+msgid "Gallery"
+msgstr "ગેલેરી"
+
+msgid "Flexible Content"
+msgstr "લવચીક સામગ્રી"
+
+msgid "Repeater"
+msgstr "રીપીટર"
+
+msgid "Back to all tools"
+msgstr "બધા સાધનો પર પાછા"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"જો સંપાદન સ્ક્રીન પર બહુવિધ ફીલ્ડ જૂથો દેખાય છે, તો પ્રથમ ફીલ્ડ જૂથના વિકલ્પોનો ઉપયોગ કરવામાં આવશે (સૌથી ઓછો ઓર્ડર નંબર ધરાવતો)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr "સંપાદન સ્ક્રીનમાંથી વસ્તુઓને <b>છુપાવવા</b> માટે <b>પસંદ કરો</b>."
+
+msgid "Hide on screen"
+msgstr "સ્ક્રીન પર છુપાવો"
+
+msgid "Send Trackbacks"
+msgstr "ટ્રેકબેકસ મોકલો"
+
+msgid "Tags"
+msgstr "ટૅગ્સ"
+
+msgid "Categories"
+msgstr "કેટેગરીઓ"
+
+msgid "Page Attributes"
+msgstr "પેજ લક્ષણો"
+
+msgid "Format"
+msgstr "ફોર્મેટ"
+
+msgid "Author"
+msgstr "લેખક"
+
+msgid "Slug"
+msgstr "સ્લગ"
+
+msgid "Revisions"
+msgstr "પુનરાવર્તનો"
+
+msgid "Comments"
+msgstr "ટિપ્પણીઓ"
+
+msgid "Discussion"
+msgstr "ચર્ચા"
+
+msgid "Excerpt"
+msgstr "અવતરણ"
+
+msgid "Content Editor"
+msgstr "સામગ્રી સંપાદક"
+
+msgid "Permalink"
+msgstr "પરમાલિંક"
+
+msgid "Shown in field group list"
+msgstr "ફીલ્ડ જૂથ સૂચિમાં બતાવેલ છે"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "નીચલા ક્રમવાળા ક્ષેત્ર જૂથો પહેલા દેખાશે"
+
+msgid "Order No."
+msgstr "ઓર્ડર નં."
+
+msgid "Below fields"
+msgstr "નીચે ફીલ્ડ્સ"
+
+msgid "Below labels"
+msgstr "લેબલ્સ નીચે"
+
+msgid "Instruction Placement"
+msgstr "સૂચના પ્લેસમેન્ટ"
+
+msgid "Label Placement"
+msgstr "લેબલ પ્લેસમેન્ટ"
+
+msgid "Side"
+msgstr "બાજુ"
+
+msgid "Normal (after content)"
+msgstr "સામાન્ય (સામગ્રી પછી)"
+
+msgid "High (after title)"
+msgstr "ઉચ્ચ (શીર્ષક પછી)"
+
+msgid "Position"
+msgstr "પદ"
+
+msgid "Seamless (no metabox)"
+msgstr "સીમલેસ (કોઈ મેટાબોક્સ નથી)"
+
+msgid "Standard (WP metabox)"
+msgstr "સ્ટાન્ડર્ડ (WP મેટાબોક્સ)"
+
+msgid "Style"
+msgstr "સ્ટાઇલ"
+
+msgid "Type"
+msgstr "પ્રકાર"
+
+msgid "Key"
+msgstr "ચાવી"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "ઓર્ડર"
+
+msgid "Close Field"
+msgstr "બંધ ક્ષેત્ર"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "ક્લાસ"
+
+msgid "width"
+msgstr "પહોળાઈ"
+
+msgid "Wrapper Attributes"
+msgstr "રેપર વિશેષતાઓ"
+
+msgid "Required"
+msgstr "જરૂરી?"
+
+msgid "Instructions"
+msgstr "સૂચનાઓ"
+
+msgid "Field Type"
+msgstr "ક્ષેત્ર પ્રકાર"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr "એક શબ્દ, ખાલી જગ્યા નહીં. અન્ડરસ્કોર્સ અને ડેશની મંજૂરી છે."
+
+msgid "Field Name"
+msgstr "ક્ષેત્રનું નામ"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "આ નામ EDIT પેજ પર દેખાશે."
+
+msgid "Field Label"
+msgstr "ફીલ્ડ લેબલ"
+
+msgid "Delete"
+msgstr "કાઢી નાખો"
+
+msgid "Delete field"
+msgstr "ફિલ્ડ કાઢી નાખો"
+
+msgid "Move"
+msgstr "ખસેડો"
+
+msgid "Move field to another group"
+msgstr "ફીલ્ડને બીજા જૂથમાં ખસેડો"
+
+msgid "Duplicate field"
+msgstr "ડુપ્લિકેટ ફીલ્ડ"
+
+msgid "Edit field"
+msgstr "ફાઇલ સંપાદિત કરો"
+
+msgid "Drag to reorder"
+msgstr "ફરીથી ક્રમાંકિત કરવા માટે ખેંચો"
+
+msgid "Show this field group if"
+msgstr "આ ફીલ્ડ ગ્રુપ બતાવો જો"
+
+msgid "No updates available."
+msgstr "કોઈ અપડેટ ઉપલબ્ધ નથી."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr "ડેટાબેઝ અપગ્રેડ પૂર્ણ. <a href=\"%s\">નવું શું છે તે જુઓ</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "અપગ્રેડ કાર્યો વાંચી રહ્યા છીએ..."
+
+msgid "Upgrade failed."
+msgstr "અપગ્રેડ નિષ્ફળ ગયું."
+
+msgid "Upgrade complete."
+msgstr "અપગ્રેડ પૂર્ણ."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "ડેટાને %s સંસ્કરણમાં અપગ્રેડ કરી રહ્યું છે"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"આગળ વધતા પહેલા તમારા ડેટાબેઝનો બેકઅપ લેવાની ભારપૂર્વક ભલામણ કરવામાં આવે છે. શું તમે ખરેખર અપડેટર હમણાં ચલાવવા માંગો છો?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "કૃપા કરીને અપગ્રેડ કરવા માટે ઓછામાં ઓછી એક સાઇટ પસંદ કરો."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr "ડેટાબેઝ અપગ્રેડ પૂર્ણ થયું. <a href=\"%s\">નેટવર્ક ડેશબોર્ડ પર પાછા ફરો</a>"
+
+msgid "Site is up to date"
+msgstr "સાઇટ અપ ટુ ડેટ છે"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "વેબસાઈટને %1$s થી %2$s સુધી ડેટાબેઝ સુધારાની જરૂર છે"
+
+msgid "Site"
+msgstr "સાઇટ"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "અપગ્રેડ સાઇટ્સ"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"નીચેની સાઇટ્સને DB સુધારાની જરૂર છે. તમે અદ્યતન બનાવા માંગો છો તે તપાસો અને પછી %s પર ક્લિક કરો."
+
+msgid "Add rule group"
+msgstr "નિયમ જૂથ ઉમેરો"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"કયા સંપાદન સ્ક્રીનો આ અદ્યતન કસ્ટમ ફીલ્ડ્સનો ઉપયોગ કરશે તે નક્કી કરવા માટે નિયમોનો સમૂહ બનાવો."
+
+msgid "Rules"
+msgstr "નિયમો"
+
+msgid "Copied"
+msgstr "કૉપિ થઇ ગયું"
+
+msgid "Copy to clipboard"
+msgstr "ક્લિપબોર્ડ પર કૉપિ કરો"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"તમે નિકાસ કરવા માંગો છો તે વસ્તુઓ પસંદ કરો અને પછી તમારી નિકાસ પદ્ધતિ પસંદ કરો. .json ફાઇલમાં નિકાસ કરવા માટે JSON તરીકે નિકાસ કરો જે પછી તમે અન્ય Next Fields સ્થાપનમાં આયાત કરી શકો છો. PHP કોડ પર નિકાસ કરવા માટે PHP ઉત્પન્ન કરો જેને તમે તમારી થીમમાં મૂકી શકો છો."
+
+msgid "Select Field Groups"
+msgstr "ક્ષેત્ર જૂથો પસંદ કરો"
+
+msgid "No field groups selected"
+msgstr "કોઈ ફીલ્ડ જૂથો પસંદ કર્યા નથી"
+
+msgid "Generate PHP"
+msgstr "PHP જનરેટ કરો"
+
+msgid "Export Field Groups"
+msgstr "નિકાસ ક્ષેત્ર જૂથો"
+
+msgid "Import file empty"
+msgstr "ખાલી ફાઇલ આયાત કરો"
+
+msgid "Incorrect file type"
+msgstr "ખોટો ફાઇલ પ્રકાર"
+
+msgid "Error uploading file. Please try again"
+msgstr "ફાઇલ અપલોડ કરવામાં ભૂલ. કૃપા કરીને ફરી પ્રયાસ કરો."
+
+msgid "Import Field Groups"
+msgstr "ક્ષેત્ર જૂથો આયાત કરો"
+
+msgid "Sync"
+msgstr "સમન્વય"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "%s પસંદ કરો"
+
+msgid "Duplicate"
+msgstr "ડુપ્લિકેટ"
+
+msgid "Duplicate this item"
+msgstr "આ આઇટમની નકલ કરો"
+
+msgid "Supports"
+msgstr "આધાર આપે છે"
+
+msgid "Documentation"
+msgstr "માર્ગદર્શિકા"
+
+msgid "Description"
+msgstr "વર્ણન"
+
+msgid "Sync available"
+msgstr "સિંક ઉપલબ્ધ છે"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "ફીલ્ડ જૂથ સમન્વયિત."
+msgstr[1] "%s ફીલ્ડ જૂથો સિંક્રનાઇઝ થયા."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "ફીલ્ડ ગ્રુપ ડુપ્લિકેટ કર્યું."
+msgstr[1] "%s ફીલ્ડ જૂથો ડુપ્લિકેટ થયા."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "સક્રિય <span class=\"count\">(%s)</span>"
+msgstr[1] "સક્રિય <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "સાઇટ્સની સમીક્ષા કરો અને અપગ્રેડ કરો"
+
+msgid "Upgrade Database"
+msgstr "ડેટાબેઝ અપગ્રેડ કરો"
+
+msgid "Custom Fields"
+msgstr "કસ્ટમ ફીલ્ડ"
+
+msgid "Move Field"
+msgstr "ક્ષેત્ર ખસેડો"
+
+msgid "Please select the destination for this field"
+msgstr "કૃપા કરીને આ ફીલ્ડ માટે ગંતવ્ય પસંદ કરો."
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "%1$s ક્ષેત્ર હવે %2$s ક્ષેત્ર જૂથમાં મળી શકે છે"
+
+msgid "Move Complete."
+msgstr "ખસેડો પૂર્ણ."
+
+msgid "Active"
+msgstr "સક્રિય"
+
+msgid "Field Keys"
+msgstr "ફીલ્ડ કીઓ"
+
+msgid "Settings"
+msgstr "સેટિંગ્સ"
+
+msgid "Location"
+msgstr "સ્થાન"
+
+msgid "Null"
+msgstr "શૂન્ય"
+
+msgid "copy"
+msgstr "નકલ"
+
+msgid "(this field)"
+msgstr "(આ ક્ષેત્ર)"
+
+msgid "Checked"
+msgstr "ચકાસાયેલ"
+
+msgid "Move Custom Field"
+msgstr "કસ્ટમ ફીલ્ડ ખસેડો"
+
+msgid "No toggle fields available"
+msgstr "કોઈ ટૉગલ ફીલ્ડ ઉપલબ્ધ નથી"
+
+msgid "Field group title is required"
+msgstr "ક્ષેત્ર જૂથ શીર્ષક આવશ્યક છે"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr "જ્યાં સુધી તેના ફેરફારો સાચવવામાં ન આવે ત્યાં સુધી આ ક્ષેત્ર ખસેડી શકાતું નથી"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "શબ્દમાળા \"field_\" નો ઉપયોગ ક્ષેત્રના નામની શરૂઆતમાં થઈ શકશે નહીં"
+
+msgid "Field group draft updated."
+msgstr "ફીલ્ડ ગ્રુપ ડ્રાફ્ટ અપડેટ કર્યો."
+
+msgid "Field group scheduled for."
+msgstr "ક્ષેત્ર જૂથ માટે સુનિશ્ચિત થયેલ છે."
+
+msgid "Field group submitted."
+msgstr "ક્ષેત્ર જૂથ સબમિટ."
+
+msgid "Field group saved."
+msgstr "ક્ષેત્ર જૂથ સાચવ્યું."
+
+msgid "Field group published."
+msgstr "ક્ષેત્ર જૂથ પ્રકાશિત."
+
+msgid "Field group deleted."
+msgstr "ફીલ્ડ જૂથ કાઢી નાખ્યું."
+
+msgid "Field group updated."
+msgstr "ફીલ્ડ જૂથ અપડેટ કર્યું."
+
+msgid "Tools"
+msgstr "સાધનો"
+
+msgid "is not equal to"
+msgstr "ની સમાન નથી"
+
+msgid "is equal to"
+msgstr "ની બરાબર છે"
+
+msgid "Forms"
+msgstr "સ્વરૂપો"
+
+msgid "Page"
+msgstr "પેજ"
+
+msgid "Post"
+msgstr "પોસ્ટ"
+
+msgid "Relational"
+msgstr "સંબંધી"
+
+msgid "Choice"
+msgstr "પસંદગી"
+
+msgid "Basic"
+msgstr "પાયાની"
+
+msgid "Unknown"
+msgstr "અજ્ઞાત"
+
+msgid "Field type does not exist"
+msgstr "ક્ષેત્ર પ્રકાર અસ્તિત્વમાં નથી"
+
+msgid "Spam Detected"
+msgstr "સ્પામ શોધાયેલ"
+
+msgid "Post updated"
+msgstr "પોસ્ટ અપડેટ થઇ ગઈ"
+
+msgid "Update"
+msgstr "સુધારો"
+
+msgid "Validate Email"
+msgstr "ઇમેઇલ માન્ય કરો"
+
+msgid "Content"
+msgstr "લખાણ"
+
+msgid "Title"
+msgstr "શીર્ષક"
+
+msgid "Edit field group"
+msgstr "ક્ષેત્ર જૂથ સંપાદિત કરો"
+
+msgid "Selection is less than"
+msgstr "પસંદગી કરતાં ઓછી છે"
+
+msgid "Selection is greater than"
+msgstr "પસંદગી કરતાં વધારે છે"
+
+msgid "Value is less than"
+msgstr "કરતાં ઓછું મૂલ્ય છે"
+
+msgid "Value is greater than"
+msgstr "કરતાં વધુ મૂલ્ય છે"
+
+msgid "Value contains"
+msgstr "મૂલ્ય સમાવે છે"
+
+msgid "Value matches pattern"
+msgstr "મૂલ્ય પેટર્ન સાથે મેળ ખાય છે"
+
+msgid "Value is not equal to"
+msgstr "મૂલ્ય સમાન નથી"
+
+msgid "Value is equal to"
+msgstr "મૂલ્ય સમાન છે"
+
+msgid "Has no value"
+msgstr "કોઈ મૂલ્ય નથી"
+
+msgid "Has any value"
+msgstr "કોઈપણ મૂલ્ય ધરાવે છે"
+
+msgid "Cancel"
+msgstr "રદ"
+
+msgid "Are you sure?"
+msgstr "શું તમને ખાતરી છે?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d ફીલ્ડ પર ધ્યાન આપવાની જરૂર છે"
+
+msgid "1 field requires attention"
+msgstr "1 ફીલ્ડ પર ધ્યાન આપવાની જરૂર છે"
+
+msgid "Validation failed"
+msgstr "માન્યતા નિષ્ફળ"
+
+msgid "Validation successful"
+msgstr "માન્યતા સફળ"
+
+msgid "Restricted"
+msgstr "પ્રતિબંધિત"
+
+msgid "Collapse Details"
+msgstr "વિગતો સંકુચિત કરો"
+
+msgid "Expand Details"
+msgstr "વિગતો વિસ્તૃત કરો"
+
+msgid "Uploaded to this post"
+msgstr "આ પોસ્ટમાં અપલોડ કરવામાં આવ્યું છે"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "સુધારો"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "સંપાદિત કરો"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr "જો તમે આ પૃષ્ઠ છોડીને જશો તો તમે કરેલા ફેરફારો ખોવાઈ જશે"
+
+msgid "File type must be %s."
+msgstr "ફાઇલનો પ્રકાર %s હોવો આવશ્યક છે."
+
+msgid "or"
+msgstr "અથવા"
+
+msgid "File size must not exceed %s."
+msgstr "ફાઇલનું કદ %s થી વધુ ન હોવું જોઈએ."
+
+msgid "File size must be at least %s."
+msgstr "ફાઇલનું કદ ઓછામાં ઓછું %s હોવું જોઈએ."
+
+msgid "Image height must not exceed %dpx."
+msgstr "છબીની ઊંચાઈ %dpx કરતાં વધુ ન હોવી જોઈએ."
+
+msgid "Image height must be at least %dpx."
+msgstr "છબીની ઊંચાઈ ઓછામાં ઓછી %dpx હોવી જોઈએ."
+
+msgid "Image width must not exceed %dpx."
+msgstr "છબીની પહોળાઈ %dpx થી વધુ ન હોવી જોઈએ."
+
+msgid "Image width must be at least %dpx."
+msgstr "છબીની પહોળાઈ ઓછામાં ઓછી %dpx હોવી જોઈએ."
+
+msgid "(no title)"
+msgstr "(કોઈ શીર્ષક નથી)"
+
+msgid "Full Size"
+msgstr "પૂર્ણ કદ"
+
+msgid "Large"
+msgstr "મોટું"
+
+msgid "Medium"
+msgstr "મધ્યમ"
+
+msgid "Thumbnail"
+msgstr "થંબનેલ"
+
+msgid "(no label)"
+msgstr "(લેબલ નથી)"
+
+msgid "Sets the textarea height"
+msgstr "ટેક્સ્ટેરિયા ઊંચાઈ સેટ કરે છે"
+
+msgid "Rows"
+msgstr "પંક્તિઓ"
+
+msgid "Text Area"
+msgstr "ટેક્સ્ટ વિસ્તાર"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr ""
+"બધા વિકલ્પોને ટૉગલ કરવા માટે એક વધારાનો ચેકબોક્સ ઉમેરો.બધા વિકલ્પોને ટૉગલ કરવા માટે એક વધારાનો ચેકબોક્સ ઉમેરો."
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "ફીલ્ડની પસંદગીઓમાં 'કસ્ટમ' મૂલ્યો સાચવો"
+
+msgid "Allow 'custom' values to be added"
+msgstr "'કસ્ટમ' મૂલ્યો ઉમેરવાની મંજૂરી આપો"
+
+msgid "Add new choice"
+msgstr "નવી પસંદગી ઉમેરો"
+
+msgid "Toggle All"
+msgstr "બધાને ટૉગલ કરો"
+
+msgid "Allow Archives URLs"
+msgstr "આર્કાઇવ URL ને મંજૂરી આપો"
+
+msgid "Archives"
+msgstr "આર્કાઇવ્સ"
+
+msgid "Page Link"
+msgstr "પૃષ્ઠ લિંક"
+
+msgid "Add"
+msgstr "ઉમેરો"
+
+msgid "Name"
+msgstr "નામ"
+
+msgid "%s added"
+msgstr "%s ઉમેર્યું"
+
+msgid "%s already exists"
+msgstr "%s પહેલાથી જ અસ્તિત્વમાં છે"
+
+msgid "User unable to add new %s"
+msgstr "વપરાશકર્તા નવા %s ઉમેરવામાં અસમર્થ છે"
+
+msgid "Term ID"
+msgstr "ટર્મ ID"
+
+msgid "Term Object"
+msgstr "ટર્મ ઑબ્જેક્ટ"
+
+msgid "Load value from posts terms"
+msgstr "પોસ્ટ ટર્મ્સમાંથી મૂલ્ય લોડ કરો"
+
+msgid "Load Terms"
+msgstr "લોડ શરતો"
+
+msgid "Connect selected terms to the post"
+msgstr "પસંદ કરેલા શબ્દોને પોસ્ટ સાથે જોડો"
+
+msgid "Save Terms"
+msgstr "શરતો સાચવો"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "સંપાદન કરતી વખતે નવી શરતો બનાવવાની મંજૂરી આપો"
+
+msgid "Create Terms"
+msgstr "શરતો બનાવો"
+
+msgid "Radio Buttons"
+msgstr "રેડિયો બટનો"
+
+msgid "Single Value"
+msgstr "સિંગલ વેલ્યુ"
+
+msgid "Multi Select"
+msgstr "મલ્ટી સિલેક્ટ"
+
+msgid "Checkbox"
+msgstr "ચેકબોક્સ"
+
+msgid "Multiple Values"
+msgstr "બહુવિધ મૂલ્યો"
+
+msgid "Select the appearance of this field"
+msgstr "આ ક્ષેત્રનો દેખાવ પસંદ કરો"
+
+msgid "Appearance"
+msgstr "દેખાવ"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "પ્રદર્શિત કરવા માટે વર્ગીકરણ પસંદ કરો"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "ના %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "મૂલ્ય %d જેટલું અથવા તેનાથી ઓછું હોવું આવશ્યક છે."
+
+msgid "Value must be equal to or higher than %d"
+msgstr "મૂલ્ય %d ની બરાબર અથવા વધારે હોવું જોઈએ"
+
+msgid "Value must be a number"
+msgstr "મૂલ્ય સંખ્યા હોવી જોઈએ"
+
+msgid "Number"
+msgstr "સંખ્યા"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "ક્ષેત્રની પસંદગીમાં 'અન્ય' મૂલ્યો સાચવો"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "કસ્ટમ મૂલ્યોને મંજૂરી આપવા માટે 'અન્ય' વિકલ્પ ઉમેરો"
+
+msgid "Other"
+msgstr "અન્ય"
+
+msgid "Radio Button"
+msgstr "રેડિયો બટન"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"પાછલા એકોર્ડિયનને રોકવા માટે અંતિમ બિંદુને વ્યાખ્યાયિત કરો. આ એકોર્ડિયન દેખાશે નહીં."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "આ એકોર્ડિયનને બીજાને બંધ કર્યા વિના ખોલવા દો."
+
+msgid "Multi-Expand"
+msgstr "બહુ-વિસ્તૃત"
+
+msgid "Display this accordion as open on page load."
+msgstr "આ એકોર્ડિયનને પેજ લોડ પર ખુલ્લું તરીકે દર્શાવો."
+
+msgid "Open"
+msgstr "ઓપન"
+
+msgid "Accordion"
+msgstr "એકોર્ડિયન"
+
+msgid "Restrict which files can be uploaded"
+msgstr "કઈ ફાઇલો અપલોડ કરી શકાય તે પ્રતિબંધિત કરો"
+
+msgid "File ID"
+msgstr "ફાઈલ આઈડી"
+
+msgid "File URL"
+msgstr "ફાઈલ યુઆરએલ"
+
+msgid "File Array"
+msgstr "ફાઇલ એરે"
+
+msgid "Add File"
+msgstr "ફાઇલ ઉમેરો"
+
+msgid "No file selected"
+msgstr "કોઈ ફાઇલ પસંદ કરી નથી"
+
+msgid "File name"
+msgstr "ફાઇલનું નામ"
+
+msgid "Update File"
+msgstr "ફાઇલ અપડેટ કરો"
+
+msgid "Edit File"
+msgstr "ફાઇલ સંપાદિત કરો\t"
+
+msgid "Select File"
+msgstr "ફાઇલ પસંદ કરો"
+
+msgid "File"
+msgstr "ફાઇલ"
+
+msgid "Password"
+msgstr "પાસવર્ડ"
+
+msgid "Specify the value returned"
+msgstr "પરત કરેલ મૂલ્યનો ઉલ્લેખ કરો"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "લેઝી લોડ પસંદગીઓ માટે AJAX નો ઉપયોગ કરીએ?"
+
+msgid "Enter each default value on a new line"
+msgstr "દરેક ડિફોલ્ટ મૂલ્ય નવી લાઇન પર દાખલ કરો"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "પસંદ કરો"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "લોડિંગ નિષ્ફળ થયું"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "શોધી રહ્યું છે..."
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "વધુ પરિણામો લોડ કરી રહ્યાં છીએ&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "તમે માત્ર %d વસ્તુઓ પસંદ કરી શકો છો"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "તમે માત્ર 1 આઇટમ પસંદ કરી શકો છો"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "કૃપા કરીને %d અક્ષરો કાઢી નાખો"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "કૃપા કરીને 1 અક્ષર કાઢી નાખો"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "કૃપા કરીને %d અથવા વધુ અક્ષરો દાખલ કરો"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "કૃપા કરીને 1 અથવા વધુ અક્ષરો દાખલ કરો"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "કોઈ બરાબરી મળી નથી"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr "%d પરિણામો ઉપલબ્ધ છે, શોધખોળ કરવા માટે ઉપર અને નીચે એરો કીનો ઉપયોગ કરો."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "એક પરિણામ ઉપલબ્ધ છે, તેને પસંદ કરવા માટે એન્ટર દબાવો."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "પસંદ કરો"
+
+msgid "User ID"
+msgstr "વપરાશકર્તા ID"
+
+msgid "User Object"
+msgstr "વપરાશકર્તા ઑબ્જેક્ટ"
+
+msgid "User Array"
+msgstr "વપરાશકર્તા એરે"
+
+msgid "All user roles"
+msgstr "તમામ વપરાશકર્તા ભૂમિકાઓ"
+
+msgid "Filter by Role"
+msgstr "ભૂમિકા દ્વારા ફિલ્ટર કરો"
+
+msgid "User"
+msgstr "વપરાશકર્તા"
+
+msgid "Separator"
+msgstr "વિભાજક"
+
+msgid "Select Color"
+msgstr "રંગ પસંદ કરો"
+
+msgid "Default"
+msgstr "મૂળભૂત"
+
+msgid "Clear"
+msgstr "સાફ કરો"
+
+msgid "Color Picker"
+msgstr "રંગ પીકર"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "પ"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "પી એમ(PM)"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "એ"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "સવારે"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "પસંદ કરો"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "પૂર્ણ"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "હવે"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "સમય ઝોન"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "માઇક્રોસેકન્ડ"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "મિલીસેકન્ડ"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "સેકન્ડ"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "મિનિટ"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "કલાક"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "સમય"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "સમય પસંદ કરો"
+
+msgid "Date Time Picker"
+msgstr "તારીખ સમય પીકર"
+
+msgid "Endpoint"
+msgstr "અંતિમ બિંદુ"
+
+msgid "Left aligned"
+msgstr "ડાબે સંરેખિત"
+
+msgid "Top aligned"
+msgstr "ટોચ સંરેખિત"
+
+msgid "Placement"
+msgstr "પ્લેસમેન્ટ"
+
+msgid "Tab"
+msgstr "ટેબ"
+
+msgid "Value must be a valid URL"
+msgstr "મૂલ્ય એક માન્ય URL હોવું આવશ્યક છે"
+
+msgid "Link URL"
+msgstr "લિંક યુઆરએલ"
+
+msgid "Link Array"
+msgstr "લિંક એરે"
+
+msgid "Opens in a new window/tab"
+msgstr "નવી વિંડો/ટેબમાં ખુલે છે"
+
+msgid "Select Link"
+msgstr "લિંક પસંદ કરો"
+
+msgid "Link"
+msgstr "લિંક"
+
+msgid "Email"
+msgstr "ઇમેઇલ"
+
+msgid "Step Size"
+msgstr "પગલું કદ"
+
+msgid "Maximum Value"
+msgstr "મહત્તમ મૂલ્ય"
+
+msgid "Minimum Value"
+msgstr "ન્યૂનતમ મૂલ્ય"
+
+msgid "Range"
+msgstr "શ્રેણી"
+
+msgid "Both (Array)"
+msgstr "બંને (એરે)"
+
+msgid "Label"
+msgstr "લેબલ"
+
+msgid "Value"
+msgstr "મૂલ્ય"
+
+msgid "Vertical"
+msgstr "ઊભું"
+
+msgid "Horizontal"
+msgstr "આડું"
+
+msgid "red : Red"
+msgstr "લાલ : લાલ"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr "વધુ નિયંત્રણ માટે, તમે આના જેવું મૂલ્ય અને નામપટ્ટી બંનેનો ઉલ્લેખ કરી શકો છો:"
+
+msgid "Enter each choice on a new line."
+msgstr "દરેક પસંદગીને નવી લાઇન પર દાખલ કરો."
+
+msgid "Choices"
+msgstr "પસંદગીઓ"
+
+msgid "Button Group"
+msgstr "બટન જૂથ"
+
+msgid "Allow Null"
+msgstr "નલને મંજૂરી આપો"
+
+msgid "Parent"
+msgstr "પેરેન્ટ"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "જ્યાં સુધી ફીલ્ડ ક્લિક ન થાય ત્યાં સુધી TinyMCE પ્રારંભ કરવામાં આવશે નહીં"
+
+msgid "Delay Initialization"
+msgstr "વિલંબ આરંભ"
+
+msgid "Show Media Upload Buttons"
+msgstr "મીડિયા અપલોડ બટનો બતાવો"
+
+msgid "Toolbar"
+msgstr "ટૂલબાર"
+
+msgid "Text Only"
+msgstr "ફક્ત ટેક્સ્ટ"
+
+msgid "Visual Only"
+msgstr "માત્ર વિઝ્યુઅલ"
+
+msgid "Visual & Text"
+msgstr "વિઝ્યુઅલ અને ટેક્સ્ટ"
+
+msgid "Tabs"
+msgstr "ટૅબ્સ"
+
+msgid "Click to initialize TinyMCE"
+msgstr "TinyMCE શરૂ કરવા માટે ક્લિક કરો."
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "લખાણ"
+
+msgid "Visual"
+msgstr "દ્રશ્ય"
+
+msgid "Value must not exceed %d characters"
+msgstr "મૂલ્ય %d અક્ષરોથી વધુ ન હોવું જોઈએ"
+
+msgid "Leave blank for no limit"
+msgstr "કોઈ મર્યાદા ન હોય તો ખાલી છોડી દો"
+
+msgid "Character Limit"
+msgstr "અક્ષર મર્યાદા"
+
+msgid "Appears after the input"
+msgstr "ઇનપુટ પછી દેખાય છે"
+
+msgid "Append"
+msgstr "ઉમેરો"
+
+msgid "Appears before the input"
+msgstr "ઇનપુટ પહેલાં દેખાય છે"
+
+msgid "Prepend"
+msgstr "પ્રીપેન્ડ"
+
+msgid "Appears within the input"
+msgstr "ઇનપુટમાં દેખાય છે"
+
+msgid "Placeholder Text"
+msgstr "પ્લેસહોલ્ડર ટેક્સ્ટ"
+
+msgid "Appears when creating a new post"
+msgstr "નવી પોસ્ટ બનાવતી વખતે દેખાય છે"
+
+msgid "Text"
+msgstr "લખાણ"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s ને ઓછામાં ઓછા %2$s પસંદગીની જરૂર છે"
+msgstr[1] "%1$s ને ઓછામાં ઓછી %2$s પસંદગીની જરૂર છે"
+
+msgid "Post ID"
+msgstr "પોસ્ટ આઈડી"
+
+msgid "Post Object"
+msgstr "ઑબ્જેક્ટ પોસ્ટ કરો"
+
+msgid "Maximum Posts"
+msgstr "મહત્તમ પોસ્ટ્સ"
+
+msgid "Minimum Posts"
+msgstr "ન્યૂનતમ પોસ્ટ્સ"
+
+msgid "Featured Image"
+msgstr "ફીચર્ડ છબી"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "દરેક પરિણામમાં પસંદ કરેલા તત્વો પ્રદર્શિત થશે."
+
+msgid "Elements"
+msgstr "તત્વો"
+
+msgid "Taxonomy"
+msgstr "વર્ગીકરણ"
+
+msgid "Post Type"
+msgstr "પોસ્ટ પ્રકાર"
+
+msgid "Filters"
+msgstr "ફિલ્ટર્સ"
+
+msgid "All taxonomies"
+msgstr "બધા વર્ગીકરણ"
+
+msgid "Filter by Taxonomy"
+msgstr "વર્ગીકરણ દ્વારા ફિલ્ટર કરો"
+
+msgid "All post types"
+msgstr "બધા પોસ્ટ પ્રકારો"
+
+msgid "Filter by Post Type"
+msgstr "પોસ્ટ પ્રકાર દ્વારા ફિલ્ટર કરો"
+
+msgid "Search..."
+msgstr "શોધો"
+
+msgid "Select taxonomy"
+msgstr "વર્ગીકરણ પસંદ કરો"
+
+msgid "Select post type"
+msgstr "પોસ્ટ પ્રકાર પસંદ કરો"
+
+msgid "No matches found"
+msgstr "કોઈ બરાબરી મળી નથી"
+
+msgid "Loading"
+msgstr "લોડ કરી રહ્યું છે"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "મહત્તમ મૂલ્યો પહોંચી ગયા ( {max} મૂલ્યો )"
+
+msgid "Relationship"
+msgstr "સંબંધ"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "અલ્પવિરામથી વિભાજિત સૂચિ. તમામ પ્રકારના માટે ખાલી છોડો"
+
+msgid "Allowed File Types"
+msgstr "મંજૂર ફાઇલ પ્રકારો"
+
+msgid "Maximum"
+msgstr "મહત્તમ"
+
+msgid "File size"
+msgstr "ફાઈલ સાઇઝ઼:"
+
+msgid "Restrict which images can be uploaded"
+msgstr "કઈ છબીઓ અપલોડ કરી શકાય તે પ્રતિબંધિત કરો"
+
+msgid "Minimum"
+msgstr "ન્યૂનતમ"
+
+msgid "Uploaded to post"
+msgstr "પોસ્ટમાં અપલોડ કરવામાં આવ્યું છે"
+
+msgid "All"
+msgstr "બધા"
+
+msgid "Limit the media library choice"
+msgstr "મીડિયા લાઇબ્રેરીની પસંદગીને મર્યાદિત કરો"
+
+msgid "Library"
+msgstr "લાઇબ્રેરી"
+
+msgid "Preview Size"
+msgstr "પૂર્વાવલોકન કદ"
+
+msgid "Image ID"
+msgstr "છબી ID"
+
+msgid "Image URL"
+msgstr "ચિત્ર યુઆરએલ"
+
+msgid "Image Array"
+msgstr "છબી એરે"
+
+msgid "Specify the returned value on front end"
+msgstr "અગ્રભાગ પર પરત કરેલ મૂલ્યનો ઉલ્લેખ કરો"
+
+msgid "Return Value"
+msgstr "વળતર મૂલ્ય"
+
+msgid "Add Image"
+msgstr "ચિત્ર ઉમેરો"
+
+msgid "No image selected"
+msgstr "કોઇ ચિત્ર પસંદ નથી કયુઁ"
+
+msgid "Remove"
+msgstr "દૂર કરો"
+
+msgid "Edit"
+msgstr "સંપાદિત કરો"
+
+msgid "All images"
+msgstr "બધી છબીઓ"
+
+msgid "Update Image"
+msgstr "છબી અપડેટ કરો"
+
+msgid "Edit Image"
+msgstr "છબી સંપાદિત કરો"
+
+msgid "Select Image"
+msgstr "છબી પસંદ કરો"
+
+msgid "Image"
+msgstr "છબી"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr "HTML માર્કઅપને અનુવાદ બદલે દૃશ્યમાન લખાણ તરીકે પ્રદર્શિત કરવાની મંજૂરી આપો"
+
+msgid "Escape HTML"
+msgstr "એસ્કેપ HTML"
+
+msgid "No Formatting"
+msgstr "કોઈ ફોર્મેટિંગ નથી"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "આપમેળે &lt;br&gt; ઉમેરો"
+
+msgid "Automatically add paragraphs"
+msgstr "આપમેળે ફકરા ઉમેરો"
+
+msgid "Controls how new lines are rendered"
+msgstr "નવી રેખાઓ કેવી રીતે રેન્ડર કરવામાં આવે છે તેનું નિયંત્રણ કરે છે"
+
+msgid "New Lines"
+msgstr "નવી રેખાઓ"
+
+msgid "Week Starts On"
+msgstr "પર અઠવાડિયું શરૂ થાય છે"
+
+msgid "The format used when saving a value"
+msgstr "મૂલ્ય સાચવતી વખતે વપરાતી ગોઠવણ"
+
+msgid "Save Format"
+msgstr "ફોર્મેટ સાચવો"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Wk"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "પૂર્વ"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "આગળ"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "આજે"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "પૂર્ણ"
+
+msgid "Date Picker"
+msgstr "તારીખ પીકર"
+
+msgid "Width"
+msgstr "પહોળાઈ"
+
+msgid "Embed Size"
+msgstr "એમ્બેડ કદ"
+
+msgid "Enter URL"
+msgstr "યુઆરએલ દાખલ કરો"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "જ્યારે નિષ્ક્રિય હોય ત્યારે લખાણ બતાવવામાં આવે છે"
+
+msgid "Off Text"
+msgstr "બંધ ટેક્સ્ટ"
+
+msgid "Text shown when active"
+msgstr "સક્રિય હોય ત્યારે ટેક્સ્ટ બતાવવામાં આવે છે"
+
+msgid "On Text"
+msgstr "ટેક્સ્ટ પર"
+
+msgid "Stylized UI"
+msgstr "શૈલીયુક્ત UI"
+
+msgid "Default Value"
+msgstr "મૂળભૂત મૂલ્ય"
+
+msgid "Displays text alongside the checkbox"
+msgstr "ચેકબોક્સની સાથે ટેક્સ્ટ દર્શાવે છે"
+
+msgid "Message"
+msgstr "સંદેશ"
+
+msgid "No"
+msgstr "ના"
+
+msgid "Yes"
+msgstr "હા"
+
+msgid "True / False"
+msgstr "સાચું / ખોટું"
+
+msgid "Row"
+msgstr "પંક્તિ"
+
+msgid "Table"
+msgstr "ટેબલ"
+
+msgid "Block"
+msgstr "બ્લોક"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "પસંદ કરેલા ફીલ્ડ્સ રેન્ડર કરવા માટે વપરાયેલી શૈલીનો ઉલ્લેખ કરો."
+
+msgid "Layout"
+msgstr "લેઆઉટ"
+
+msgid "Sub Fields"
+msgstr "પેટા ક્ષેત્રો"
+
+msgid "Group"
+msgstr "જૂથ"
+
+msgid "Customize the map height"
+msgstr "નકશાની ઊંચાઈ કસ્ટમાઇઝ કરો"
+
+msgid "Height"
+msgstr "ઊંચાઈ"
+
+msgid "Set the initial zoom level"
+msgstr "પ્રારંભિક ઝૂમ સ્તર સેટ કરો"
+
+msgid "Zoom"
+msgstr "ઝૂમ"
+
+msgid "Center the initial map"
+msgstr "શરૂઆતના નકશાને મધ્યમાં રાખો"
+
+msgid "Center"
+msgstr "મધ્ય"
+
+msgid "Search for address..."
+msgstr "સરનામું શોધો..."
+
+msgid "Find current location"
+msgstr "વર્તમાન સ્થાન શોધો"
+
+msgid "Clear location"
+msgstr "સ્થાન સાફ કરો"
+
+msgid "Search"
+msgstr "શોધો"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "માફ કરશો, આ બ્રાઉઝર ભૌગોલિક સ્થાનને સપોર્ટ કરતું નથી."
+
+msgid "Google Map"
+msgstr "ગૂગલે નકશો"
+
+msgid "The format returned via template functions"
+msgstr "ટેમ્પલેટ ફંક્શન દ્વારા ફોર્મેટ પરત કરવામાં આવ્યું"
+
+msgid "Return Format"
+msgstr "રીટર્ન ફોર્મેટ"
+
+msgid "Custom:"
+msgstr "કસ્ટમ:"
+
+msgid "The format displayed when editing a post"
+msgstr "પોસ્ટ સંપાદિત કરતી વખતે પ્રદર્શિત થતું ફોર્મેટ"
+
+msgid "Display Format"
+msgstr "ડિસ્પ્લે ફોર્મેટ"
+
+msgid "Time Picker"
+msgstr "તારીખ પીકર"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "નિષ્ક્રિય <span class=\"count\">(%s)</span>"
+msgstr[1] "નિષ્ક્રિય <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "ટ્રેશમાં કોઈ ફીલ્ડ મળ્યાં નથી"
+
+msgid "No Fields found"
+msgstr "કોઈ ક્ષેત્રો મળ્યાં નથી"
+
+msgid "Search Fields"
+msgstr "શોધ ક્ષેત્રો"
+
+msgid "View Field"
+msgstr "ક્ષેત્ર જુઓ"
+
+msgid "New Field"
+msgstr "નવી ફીલ્ડ"
+
+msgid "Edit Field"
+msgstr "ફીલ્ડ સંપાદિત કરો"
+
+msgid "Add New Field"
+msgstr "નવી ફીલ્ડ ઉમેરો"
+
+msgid "Field"
+msgstr "ફિલ્ડ"
+
+msgid "Fields"
+msgstr "ક્ષેત્રો"
+
+msgid "No Field Groups found in Trash"
+msgstr "ટ્રેશમાં કોઈ ફીલ્ડ જૂથો મળ્યાં નથી"
+
+msgid "No Field Groups found"
+msgstr "કોઈ ક્ષેત્ર જૂથો મળ્યાં નથી"
+
+msgid "Search Field Groups"
+msgstr "ક્ષેત્ર જૂથો શોધો"
+
+msgid "View Field Group"
+msgstr "ક્ષેત્ર જૂથ જુઓ"
+
+msgid "New Field Group"
+msgstr "નવું ક્ષેત્ર જૂથ"
+
+msgid "Edit Field Group"
+msgstr "ક્ષેત્ર જૂથ સંપાદિત કરો"
+
+msgid "Add New Field Group"
+msgstr "નવું ક્ષેત્ર જૂથ ઉમેરો"
+
+msgid "Add New"
+msgstr "નવું ઉમેરો"
+
+msgid "Field Group"
+msgstr "ક્ષેત્ર જૂથ"
+
+msgid "Field Groups"
+msgstr "ક્ષેત્ર જૂથો"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr "શક્તિશાળી, વ્યાવસાયિક અને સાહજિક ક્ષેત્રો સાથે વર્ડપ્રેસ ને કસ્ટમાઇઝ કરો."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "અદ્યતન કસ્ટમ ક્ષેત્રો"

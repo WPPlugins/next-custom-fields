@@ -1,0 +1,6001 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr "Fjern bilde"
+
+msgid "Edit image"
+msgstr "Rediger bilde"
+
+msgid "Selected image. Press tab to access image options."
+msgstr "Valgt bilsde. Trykk tab for bildealternativer."
+
+msgid "Remove file"
+msgstr "Fjern fil"
+
+msgid "Edit file"
+msgstr "Rediger fil"
+
+msgid "Selected file. Press tab to access file options."
+msgstr "Valgt fil. Trykk tab for filalternativer."
+
+msgid "Show Color Wheel"
+msgstr "Vis fargehjul"
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+"Bruk en tilpasset fargepalett ved å legge inn kommaseparate heksadesimale- eller rgba-verdier."
+
+msgid "Custom Palette"
+msgstr "Tilpasset palett"
+
+msgid "Use colors from theme.json"
+msgstr "Bruk farger fra theme.json"
+
+msgid "Specify custom colors"
+msgstr "Angi tilpassede farger"
+
+msgid "Custom Palette Source"
+msgstr "Kilde for tilpasset palett"
+
+msgid "Show Custom Palette"
+msgstr "Vis tilpasset palett"
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+"Tittel som vises på redigeringsskjermen for feltgruppens metaboks, som skal brukes i stedet for feltgruppens tittel."
+
+msgid "Display Title"
+msgstr "Vis tittel"
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+"Importer JSON som inneholder feltgrupper, innleggstyper eller taksonomier (kun pålitelige kilder)"
+
+msgid "Select JSON File"
+msgstr "Velg JSON-fil"
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+"Velg en Next Fields JSON-fil som skal importeres. Bruk bare filer fra pålitelige kilder, og klikk deretter på Importer."
+
+msgid "Use the current date as the default value for this field."
+msgstr "Bruk gjeldende dato som standardverdi for dette feltet."
+
+msgid "Default to the current date"
+msgstr "Standard til gjeldende dato"
+
+msgid "Toggle panel"
+msgstr "Veksle mellom panel"
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"%1$s Vi har oppdaget at dette nettstedet er konfigurert til å bruke v3 av Select2 jQuery-biblioteket, som har blitt utfaset til fordel for v4 og vil bli fjernet i en fremtidig versjon av Next Fields. <a href=\"%2$s\" target=\"_blank\">Lær mer om</a> dette."
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+"Lagre opprettede alternativer tilbake til \"Valg\"-innstillingen i feltdefinisjonen."
+
+msgid "Save Options"
+msgstr "Lagre innstillinger"
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+"Tillat innholdsredaktører å opprette nye alternativer ved å skrive i Velg-inngangen. Flere alternativer kan opprettes fra en kommaseparert streng."
+
+msgid "Create Options"
+msgstr "Opprett alternativer"
+
+msgid "Edit Next Fields Field Groups"
+msgstr "Rediger Next Fields-feltgrupper"
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr "Få 4 måneder gratis på alle WP Engine-abonnementer"
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr "Antall feltgrupper med blokker og andre lokasjoner"
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr "Antall feltgrupper med flere blokkplasseringer"
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr "Antall feltgrupper med én enkelt blokkplassering"
+
+msgid "All Location Rules"
+msgstr "Alle regler for plassering"
+
+msgid "Learn more"
+msgstr "Finn ut mer"
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+"Next Fields klarte ikke fullføre validering fordi den oppgitte noncen feilet verifiseringen."
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr ""
+"Next Fields klarte ikke utføre validering fordi ingen nonce ble gitt av serveren."
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr "er utviklet og vedlikeholdt av"
+
+msgid "Update Source"
+msgstr "Oppdater kilde"
+
+msgid "By default only admin users can edit this setting."
+msgstr "Som standard kan bare administratorer redigere denne innstillingen."
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+"Som standard kan bare superadministratorer redigere denne innstillingen."
+
+msgid "Close and Add Field"
+msgstr "Lukk og legg til felt"
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Et PHP-funksjonsnavn som skal kalles for å håndtere innholdet i en metaboks i taksonomien din. Av sikkerhetshensyn vil denne tilbakekallingen utføres i en spesiell kontekst uten tilgang til noen superglobaler som $_POST eller $_GET."
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Et PHP-funksjonsnavn som skal kalles når du setter opp metaboksene for redigeringsskjermen. Av sikkerhetshensyn vil denne tilbakekallingen utføres i en spesiell kontekst uten tilgang til noen superglobaler som $_POST eller $_GET."
+
+msgid "wordpress.org"
+msgstr "wordpress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr "Tillat tilgang til verdi i redigeringsgrensesnittet"
+
+msgid "Learn more."
+msgstr "Lær mer."
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+"Tillat innholdsredaktører å få tilgang til og vise feltverdien i redigeringsgrensesnittet ved hjelp av blokkbindinger eller Next Fields-kortkoden. %s"
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+"Den forespurte Next Fields-felttypen støtter ikke utdata i Block Bindings eller Next Fields-kortkoden."
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Det forespurte Next Fields-feltet kan ikke vises i bindinger eller i Next Fields-kortkoden."
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Den forespurte Next Fields-felttypen støtter ikke utdata i bindinger eller Next Fields Shortcode."
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr "[Next Fields-kortkoden kan ikke vise felt fra ikke-offentlige innlegg]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[Next Fields-kortkoden er deaktivert på dette nettstedet]"
+
+msgid "Businessman Icon"
+msgstr "Ikon for businessmann"
+
+msgid "Forums Icon"
+msgstr "Ikon for forum"
+
+msgid "YouTube Icon"
+msgstr "Ikon for YouTube"
+
+msgid "Yes (alt) Icon"
+msgstr "Ikon for ja (alternativ)"
+
+msgid "Xing Icon"
+msgstr "Ikon for Xing"
+
+msgid "WordPress (alt) Icon"
+msgstr "Ikon for WordPress (alternativ)"
+
+msgid "WhatsApp Icon"
+msgstr "Ikon for WhatsApp"
+
+msgid "Write Blog Icon"
+msgstr "Ikon for skriv blogg"
+
+msgid "Widgets Menus Icon"
+msgstr "Ikon for widgetmenyer"
+
+msgid "View Site Icon"
+msgstr "Ikon for vis side"
+
+msgid "Learn More Icon"
+msgstr "Ikon for lær mer"
+
+msgid "Add Page Icon"
+msgstr "Ikon for legg til side"
+
+msgid "Video (alt3) Icon"
+msgstr "Ikon for video (alternativ 3)"
+
+msgid "Video (alt2) Icon"
+msgstr "Ikon for video (alternativ 2)"
+
+msgid "Video (alt) Icon"
+msgstr "Ikon for video (alternativ)"
+
+msgid "Update (alt) Icon"
+msgstr "Ikon for oppdater (alternativ)"
+
+msgid "Universal Access (alt) Icon"
+msgstr "Ikon for universell tilgang (alternativ)"
+
+msgid "Twitter (alt) Icon"
+msgstr "Ikon for Twitter (alt)"
+
+msgid "Twitch Icon"
+msgstr "Ikon for Twitch"
+
+msgid "Tide Icon"
+msgstr "Ikon for Tide"
+
+msgid "Tickets (alt) Icon"
+msgstr "Ikon for billetter (alternativ)"
+
+msgid "Text Page Icon"
+msgstr "Ikon for tekstside"
+
+msgid "Table Row Delete Icon"
+msgstr "Ikon for slett tabellrad"
+
+msgid "Table Row Before Icon"
+msgstr "Ikon for tabellrad før"
+
+msgid "Table Row After Icon"
+msgstr "Ikon for tabellrad etter"
+
+msgid "Table Col Delete Icon"
+msgstr "Ikon for slett tabellkolonne"
+
+msgid "Table Col Before Icon"
+msgstr "Ikon for tabellkolonne før"
+
+msgid "Table Col After Icon"
+msgstr "Ikon for tabellkolonne etter"
+
+msgid "Superhero (alt) Icon"
+msgstr "Ikon for superhelt (alternativ)"
+
+msgid "Superhero Icon"
+msgstr "Ikon for superhelt"
+
+msgid "Spotify Icon"
+msgstr "Ikon for Spotify"
+
+msgid "Shortcode Icon"
+msgstr "Ikon for kortkode"
+
+msgid "Shield (alt) Icon"
+msgstr "Ikon for skjold (alternativ)"
+
+msgid "Share (alt2) Icon"
+msgstr "Ikon for del (alternativ 2)"
+
+msgid "Share (alt) Icon"
+msgstr "Ikon for del (alternativ)"
+
+msgid "Saved Icon"
+msgstr "Ikon for lagret"
+
+msgid "RSS Icon"
+msgstr "Ikon for RSS"
+
+msgid "REST API Icon"
+msgstr "Ikon for REST API"
+
+msgid "Remove Icon"
+msgstr "Ikon for fjern"
+
+msgid "Reddit Icon"
+msgstr "Ikon for Reddit"
+
+msgid "Privacy Icon"
+msgstr "Ikon for personvern"
+
+msgid "Printer Icon"
+msgstr "Ikon for skriver"
+
+msgid "Podio Icon"
+msgstr "Ikon for Podio"
+
+msgid "Plus (alt2) Icon"
+msgstr "Ikon for pluss (alternativ 2)"
+
+msgid "Plus (alt) Icon"
+msgstr "Ikon for pluss (alternativ)"
+
+msgid "Plugins Checked Icon"
+msgstr "Ikon for avmerkede utvidelser"
+
+msgid "Pinterest Icon"
+msgstr "Ikon for Pinterest"
+
+msgid "Pets Icon"
+msgstr "Ikon for kjæledyr"
+
+msgid "PDF Icon"
+msgstr "Ikon for PDF"
+
+msgid "Palm Tree Icon"
+msgstr "Ikon for palmetre"
+
+msgid "Open Folder Icon"
+msgstr "Ikon for åpne mappe"
+
+msgid "No (alt) Icon"
+msgstr "Ikon for nei (alternativ)"
+
+msgid "Money (alt) Icon"
+msgstr "Ikon for penger (alternativ)"
+
+msgid "Menu (alt3) Icon"
+msgstr "Ikon for meny (alternativ 3)"
+
+msgid "Menu (alt2) Icon"
+msgstr "Ikon for meny (alternativ 2)"
+
+msgid "Menu (alt) Icon"
+msgstr "Ikon for meny (alternativ)"
+
+msgid "Spreadsheet Icon"
+msgstr "Ikon for regneark"
+
+msgid "Interactive Icon"
+msgstr "Ikon for interaktiv"
+
+msgid "Document Icon"
+msgstr "Ikon for dokument"
+
+msgid "Default Icon"
+msgstr "Standardikon"
+
+msgid "Location (alt) Icon"
+msgstr "Ikon for lokasjon (alternativ)"
+
+msgid "LinkedIn Icon"
+msgstr "Ikon for LinkedIn"
+
+msgid "Instagram Icon"
+msgstr "Ikon for Instagram"
+
+msgid "Insert Before Icon"
+msgstr "Ikon for sett inn før"
+
+msgid "Insert After Icon"
+msgstr "Ikon for sett inn etter"
+
+msgid "Insert Icon"
+msgstr "Ikon for sett inn"
+
+msgid "Info Outline Icon"
+msgstr "Omrissikon for info"
+
+msgid "Images (alt2) Icon"
+msgstr "Ikon for bilder (alternativ 2)"
+
+msgid "Images (alt) Icon"
+msgstr "Ikon for bilder (alternativ)"
+
+msgid "Rotate Right Icon"
+msgstr "Ikon for roter høyre"
+
+msgid "Rotate Left Icon"
+msgstr "Ikon for roter venstre"
+
+msgid "Rotate Icon"
+msgstr "Ikon for roter"
+
+msgid "Flip Vertical Icon"
+msgstr "Ikon for vend vertikalt"
+
+msgid "Flip Horizontal Icon"
+msgstr "Ikon for vend horisontalt"
+
+msgid "Crop Icon"
+msgstr "Ikon for beskjær"
+
+msgid "ID (alt) Icon"
+msgstr "Ikon for ID (alternativ)"
+
+msgid "HTML Icon"
+msgstr "Ikon for HTML"
+
+msgid "Hourglass Icon"
+msgstr "Ikon for timeglass"
+
+msgid "Heading Icon"
+msgstr "Ikon for overskrift"
+
+msgid "Google Icon"
+msgstr "Ikon for Google"
+
+msgid "Games Icon"
+msgstr "Ikon for spill"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "Ikon for lukk fullskjerm (alternativ)"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "Ikon for fullskjerm (alternativ)"
+
+msgid "Status Icon"
+msgstr "Ikon for status"
+
+msgid "Image Icon"
+msgstr "Ikon for bilde"
+
+msgid "Gallery Icon"
+msgstr "Ikon for galleri"
+
+msgid "Chat Icon"
+msgstr "Ikon for chat"
+
+msgid "Audio Icon"
+msgstr "Ikon for lyd"
+
+msgid "Aside Icon"
+msgstr "Ikon for notis"
+
+msgid "Food Icon"
+msgstr "Ikon for mat"
+
+msgid "Exit Icon"
+msgstr "Ikon for avslutt"
+
+msgid "Excerpt View Icon"
+msgstr "Ikon for vis utdrag"
+
+msgid "Embed Video Icon"
+msgstr "Ikon for bygg inn video"
+
+msgid "Embed Post Icon"
+msgstr "Ikon for bygg inn innlegg"
+
+msgid "Embed Photo Icon"
+msgstr "Ikon for bygg inn bilde"
+
+msgid "Embed Generic Icon"
+msgstr "Ikon for bygg inn"
+
+msgid "Embed Audio Icon"
+msgstr "Ikon for bygg inn lyd"
+
+msgid "Email (alt2) Icon"
+msgstr "Ikon for e-post (alternativ 2)"
+
+msgid "Ellipsis Icon"
+msgstr "Ikon for ellipse"
+
+msgid "Unordered List Icon"
+msgstr "Ikon for usortert liste"
+
+msgid "RTL Icon"
+msgstr "Ikon for høyre til venstre"
+
+msgid "Ordered List RTL Icon"
+msgstr "Ikon for sortert liste høyre til venstre"
+
+msgid "Ordered List Icon"
+msgstr "Ikon for sortert liste"
+
+msgid "LTR Icon"
+msgstr "Ikon for venstre til høyre"
+
+msgid "Custom Character Icon"
+msgstr "Ikon for tilpasset karakter"
+
+msgid "Edit Page Icon"
+msgstr "Ikon for rediger side"
+
+msgid "Edit Large Icon"
+msgstr "Stort ikon for rediger"
+
+msgid "Drumstick Icon"
+msgstr "Ikon for trommestikker"
+
+msgid "Database View Icon"
+msgstr "Ikon for vis database"
+
+msgid "Database Remove Icon"
+msgstr "Ikon for fjern database"
+
+msgid "Database Import Icon"
+msgstr "Ikon for importer database"
+
+msgid "Database Export Icon"
+msgstr "Ikon for eksporter database"
+
+msgid "Database Add Icon"
+msgstr "Ikon for legg til database"
+
+msgid "Database Icon"
+msgstr "Ikon for database"
+
+msgid "Cover Image Icon"
+msgstr "Ikon for omslagsbilde"
+
+msgid "Volume On Icon"
+msgstr "Ikon for volum på"
+
+msgid "Volume Off Icon"
+msgstr "Ikon for volum av"
+
+msgid "Skip Forward Icon"
+msgstr "Ikon for hopp fremover"
+
+msgid "Skip Back Icon"
+msgstr "Ikon for hopp tilbake"
+
+msgid "Repeat Icon"
+msgstr "Ikon for gjenta"
+
+msgid "Play Icon"
+msgstr "Ikon for spill av"
+
+msgid "Pause Icon"
+msgstr "Ikon for pause"
+
+msgid "Forward Icon"
+msgstr "Ikon for fremover"
+
+msgid "Back Icon"
+msgstr "Ikon for bakover"
+
+msgid "Columns Icon"
+msgstr "Ikon for kolonner"
+
+msgid "Color Picker Icon"
+msgstr "Ikon for fargevelger"
+
+msgid "Coffee Icon"
+msgstr "Ikon for kaffe"
+
+msgid "Code Standards Icon"
+msgstr "Ikon for kodestandarder"
+
+msgid "Cloud Upload Icon"
+msgstr "Ikon for skyopplasting"
+
+msgid "Cloud Saved Icon"
+msgstr "Ikon for skylagret"
+
+msgid "Car Icon"
+msgstr "Ikon for bil"
+
+msgid "Camera (alt) Icon"
+msgstr "Ikon for kamera (alternativ)"
+
+msgid "Calculator Icon"
+msgstr "Ikon for kalkulator"
+
+msgid "Button Icon"
+msgstr "Ikon for knapp"
+
+msgid "Businessperson Icon"
+msgstr "Ikon for businessperson"
+
+msgid "Tracking Icon"
+msgstr "Ikon for sporing"
+
+msgid "Topics Icon"
+msgstr "Ikon for emner"
+
+msgid "Replies Icon"
+msgstr "Ikon for svar"
+
+msgid "PM Icon"
+msgstr "Ikon for privat melding"
+
+msgid "Friends Icon"
+msgstr "Ikon for venner"
+
+msgid "Community Icon"
+msgstr "Ikon for samfunn"
+
+msgid "BuddyPress Icon"
+msgstr "Ikon for BuddyPress"
+
+msgid "bbPress Icon"
+msgstr "Ikon for bbPress"
+
+msgid "Activity Icon"
+msgstr "Ikon for aktivitet"
+
+msgid "Book (alt) Icon"
+msgstr "Ikon for bok (alternativ)"
+
+msgid "Block Default Icon"
+msgstr "Ikon for standardblokk"
+
+msgid "Bell Icon"
+msgstr "Ikon for bjelle"
+
+msgid "Beer Icon"
+msgstr "Ikon for øl"
+
+msgid "Bank Icon"
+msgstr "Ikon for bank"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "Ikon for pil opp (alternativ 2)"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "Ikon for pil opp (alternativ)"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "Ikon for pil høyre (alternativ 2)"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "Ikon for pil høyre (alternativ)"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "Ikon for pil venstre (alternativ 2)"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "Ikon for venstre pil (alternativ)"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "Ikon for pil ned (alternativ 2)"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "Ikon for pil ned (alternativ)"
+
+msgid "Amazon Icon"
+msgstr "Ikon for Amazon"
+
+msgid "Align Wide Icon"
+msgstr "Ikon for bred justering"
+
+msgid "Align Pull Right Icon"
+msgstr "Ikon for trekk høyre"
+
+msgid "Align Pull Left Icon"
+msgstr "Ikon for trekk venstre"
+
+msgid "Align Full Width Icon"
+msgstr "Ikon for justering til full bredde"
+
+msgid "Airplane Icon"
+msgstr "Ikon for fly"
+
+msgid "Site (alt3) Icon"
+msgstr "Ikon for side (alternativ 3)"
+
+msgid "Site (alt2) Icon"
+msgstr "Ikon for side (alternativ 2)"
+
+msgid "Site (alt) Icon"
+msgstr "Ikon for side (alternativ)"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr ""
+"Oppgrader til Next Fields for å opprette innstillinger-sider med bare noen få klikk"
+
+msgid "Invalid request args."
+msgstr "Ugyldige argumenter for forespørsel."
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "Beklager, du har ikke tillatelse til å gjøre det."
+
+msgid "Blocks Using Post Meta"
+msgstr "Blokker ved hjelp av Post Meta"
+
+msgid "Next Fields PRO logo"
+msgstr "Next Fields-logo"
+
+msgid "Next Fields PRO Logo"
+msgstr "Next Fields-logo"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr "%s krever en gyldig vedleggs-ID når type er satt til media_library."
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s er en nødvendig egenskap for nextcf."
+
+msgid "The value of icon to save."
+msgstr "Verdien av ikonet som skal lagres."
+
+msgid "The type of icon to save."
+msgstr "Hvilken type ikon som skal lagres."
+
+msgid "Yes Icon"
+msgstr "Ikon for ja"
+
+msgid "WordPress Icon"
+msgstr "Ikon for WordPress"
+
+msgid "Warning Icon"
+msgstr "Ikon for advarsel"
+
+msgid "Visibility Icon"
+msgstr "Ikon for synlighet"
+
+msgid "Vault Icon"
+msgstr "Ikon for hvelv"
+
+msgid "Upload Icon"
+msgstr "Ikon for opplasting"
+
+msgid "Update Icon"
+msgstr "Ikon for oppdatering"
+
+msgid "Unlock Icon"
+msgstr "Ikon for opplåsing"
+
+msgid "Universal Access Icon"
+msgstr "Ikon for universell tilgang"
+
+msgid "Undo Icon"
+msgstr "Ikon for angre"
+
+msgid "Twitter Icon"
+msgstr "Ikon for Twitter"
+
+msgid "Trash Icon"
+msgstr "Ikon for papirkurv"
+
+msgid "Translation Icon"
+msgstr "Ikon for oversettelse"
+
+msgid "Tickets Icon"
+msgstr "Ikon for billetter"
+
+msgid "Thumbs Up Icon"
+msgstr "Ikon for tommel opp"
+
+msgid "Thumbs Down Icon"
+msgstr "Ikon for tommel ned"
+
+msgid "Text Icon"
+msgstr "Ikon for tekst"
+
+msgid "Testimonial Icon"
+msgstr "Ikon for anmeldelse"
+
+msgid "Tagcloud Icon"
+msgstr "Ikon for stikkordsky"
+
+msgid "Tag Icon"
+msgstr "Ikon for stikkord"
+
+msgid "Tablet Icon"
+msgstr "Ikon for nettbrett"
+
+msgid "Store Icon"
+msgstr "Ikon for butikk"
+
+msgid "Sticky Icon"
+msgstr "Ikon for klistret"
+
+msgid "Star Half Icon"
+msgstr "Ikon for halv stjerne"
+
+msgid "Star Filled Icon"
+msgstr "Ikon for hel stjerne"
+
+msgid "Star Empty Icon"
+msgstr "Ikon for tom stjerne"
+
+msgid "Sos Icon"
+msgstr "Ikon for SOS"
+
+msgid "Sort Icon"
+msgstr "Ikon for sortering"
+
+msgid "Smiley Icon"
+msgstr "Ikon for smilefjes"
+
+msgid "Smartphone Icon"
+msgstr "Ikon for smarttelefon"
+
+msgid "Slides Icon"
+msgstr "Ikon for lysbilder"
+
+msgid "Shield Icon"
+msgstr "Ikon for skjold"
+
+msgid "Share Icon"
+msgstr "Ikon for deling"
+
+msgid "Search Icon"
+msgstr "Ikon for søk"
+
+msgid "Screen Options Icon"
+msgstr "Ikon for Visningsinnstillinger"
+
+msgid "Schedule Icon"
+msgstr "Ikon for planlegg"
+
+msgid "Redo Icon"
+msgstr "Ikon for omgjør"
+
+msgid "Randomize Icon"
+msgstr "Ikon for tilfeldig"
+
+msgid "Products Icon"
+msgstr "Ikon for produkter"
+
+msgid "Pressthis Icon"
+msgstr "Ikon for Trykk her"
+
+msgid "Post Status Icon"
+msgstr "Ikon for innleggsstatus"
+
+msgid "Portfolio Icon"
+msgstr "Ikon for Portefølje"
+
+msgid "Plus Icon"
+msgstr "Plussikon"
+
+msgid "Playlist Video Icon"
+msgstr "Videoikon for spilleliste"
+
+msgid "Playlist Audio Icon"
+msgstr "Lydikon for spilleliste"
+
+msgid "Phone Icon"
+msgstr "Telefonikon"
+
+msgid "Performance Icon"
+msgstr "Ikon for ytelse"
+
+msgid "Paperclip Icon"
+msgstr "Papirklips-ikon"
+
+msgid "No Icon"
+msgstr "Ingen ikon"
+
+msgid "Networking Icon"
+msgstr "Nettverksikon"
+
+msgid "Nametag Icon"
+msgstr "Ikon for navneskilt"
+
+msgid "Move Icon"
+msgstr "Flytt ikon"
+
+msgid "Money Icon"
+msgstr "Pengeikon"
+
+msgid "Minus Icon"
+msgstr "Minus-ikon"
+
+msgid "Migrate Icon"
+msgstr "Ikon for migrering"
+
+msgid "Microphone Icon"
+msgstr "Mikrofonikon"
+
+msgid "Megaphone Icon"
+msgstr "Ikon for megafon"
+
+msgid "Marker Icon"
+msgstr "Markørikon"
+
+msgid "Lock Icon"
+msgstr "Lås-ikon"
+
+msgid "Location Icon"
+msgstr "Stedsikon"
+
+msgid "List View Icon"
+msgstr "Ikon for listevisning"
+
+msgid "Lightbulb Icon"
+msgstr "Lyspære-ikon"
+
+msgid "Left Right Icon"
+msgstr "Venstre Høyre Ikon"
+
+msgid "Layout Icon"
+msgstr "Layout-ikon"
+
+msgid "Laptop Icon"
+msgstr "Ikon for bærbar PC"
+
+msgid "Info Icon"
+msgstr "Info-ikon"
+
+msgid "Index Card Icon"
+msgstr "Ikon for indekskort"
+
+msgid "ID Icon"
+msgstr "ID-ikon"
+
+msgid "Hidden Icon"
+msgstr "Skjult ikon"
+
+msgid "Heart Icon"
+msgstr "Hjerteikon"
+
+msgid "Hammer Icon"
+msgstr "Hammer-ikon"
+
+msgid "Groups Icon"
+msgstr "Ikon for grupper"
+
+msgid "Grid View Icon"
+msgstr "Ikon for rutenettvisning"
+
+msgid "Forms Icon"
+msgstr "Ikon for skjemaer"
+
+msgid "Flag Icon"
+msgstr "Flagg-ikon"
+
+msgid "Filter Icon"
+msgstr "Filterikon"
+
+msgid "Feedback Icon"
+msgstr "Ikon for tilbakemelding"
+
+msgid "Facebook (alt) Icon"
+msgstr "Facebook-ikon (alt)"
+
+msgid "Facebook Icon"
+msgstr "Facebook-ikon"
+
+msgid "External Icon"
+msgstr "Eksternt ikon"
+
+msgid "Email (alt) Icon"
+msgstr "E-post (alt)-ikon"
+
+msgid "Email Icon"
+msgstr "E-postikon"
+
+msgid "Video Icon"
+msgstr "Video Ikon"
+
+msgid "Unlink Icon"
+msgstr "Ikon for opphev kobling"
+
+msgid "Underline Icon"
+msgstr "Ikon for understreking"
+
+msgid "Text Color Icon"
+msgstr "Ikon for tekstfarge"
+
+msgid "Table Icon"
+msgstr "Tabellikon"
+
+msgid "Strikethrough Icon"
+msgstr "Ikon for gjennomstreking"
+
+msgid "Spellcheck Icon"
+msgstr "Ikon for stavekontroll"
+
+msgid "Remove Formatting Icon"
+msgstr "Fjern formateringsikonet"
+
+msgid "Quote Icon"
+msgstr "Sitat-ikon"
+
+msgid "Paste Word Icon"
+msgstr "Lim inn ordikon"
+
+msgid "Paste Text Icon"
+msgstr "Ikon for lim inn tekst"
+
+msgid "Paragraph Icon"
+msgstr "Ikon for avsnitt"
+
+msgid "Outdent Icon"
+msgstr "Outdent-ikon"
+
+msgid "Kitchen Sink Icon"
+msgstr "Ikon for kjøkkenvask"
+
+msgid "Justify Icon"
+msgstr "Rettferdiggjør ikonet"
+
+msgid "Italic Icon"
+msgstr "Kursiv ikon"
+
+msgid "Insert More Icon"
+msgstr "Sett inn mer-ikon"
+
+msgid "Indent Icon"
+msgstr "Ikon for innrykk"
+
+msgid "Help Icon"
+msgstr "Hjelp-ikon"
+
+msgid "Expand Icon"
+msgstr "Utvid ikon"
+
+msgid "Contract Icon"
+msgstr "Kontraktsikon"
+
+msgid "Code Icon"
+msgstr "Kodeikon"
+
+msgid "Break Icon"
+msgstr "Pause-ikon"
+
+msgid "Bold Icon"
+msgstr "Fet ikon"
+
+msgid "Edit Icon"
+msgstr "Rediger ikon"
+
+msgid "Download Icon"
+msgstr "Last ned ikon"
+
+msgid "Dismiss Icon"
+msgstr "Ikon for avvisning"
+
+msgid "Desktop Icon"
+msgstr "Skrivebordsikon"
+
+msgid "Dashboard Icon"
+msgstr "Ikon for dashbord"
+
+msgid "Cloud Icon"
+msgstr "Skyikon"
+
+msgid "Clock Icon"
+msgstr "Klokkeikon"
+
+msgid "Clipboard Icon"
+msgstr "Ikon for utklippstavle"
+
+msgid "Chart Pie Icon"
+msgstr "Ikon for kakediagram"
+
+msgid "Chart Line Icon"
+msgstr "Ikon for kartlinje"
+
+msgid "Chart Bar Icon"
+msgstr "Ikon for diagramlinje"
+
+msgid "Chart Area Icon"
+msgstr "Ikon for kartområde"
+
+msgid "Category Icon"
+msgstr "Kategori-ikon"
+
+msgid "Cart Icon"
+msgstr "Handlevogn ikon"
+
+msgid "Carrot Icon"
+msgstr "Ikon for gulrot"
+
+msgid "Camera Icon"
+msgstr "Kameraikon"
+
+msgid "Calendar (alt) Icon"
+msgstr "Kalender (alt)-ikon"
+
+msgid "Calendar Icon"
+msgstr "Kalenderikon"
+
+msgid "Businesswoman Icon"
+msgstr "Ikon for forretningskvinne"
+
+msgid "Building Icon"
+msgstr "Bygningsikon"
+
+msgid "Book Icon"
+msgstr "Bokikon"
+
+msgid "Backup Icon"
+msgstr "Ikon for sikkerhetskopiering"
+
+msgid "Awards Icon"
+msgstr "Ikon for utmerkelser"
+
+msgid "Art Icon"
+msgstr "Kunstikon"
+
+msgid "Arrow Up Icon"
+msgstr "Pil opp-ikon"
+
+msgid "Arrow Right Icon"
+msgstr "Pil til høyre-ikon"
+
+msgid "Arrow Left Icon"
+msgstr "Ikon for pil til venstre"
+
+msgid "Arrow Down Icon"
+msgstr "Pil ned-ikonet"
+
+msgid "Archive Icon"
+msgstr "Ikon for arkiv"
+
+msgid "Analytics Icon"
+msgstr "Ikon for analyse"
+
+msgid "Align Right Icon"
+msgstr "Ikon for justering til høyre"
+
+msgid "Align None Icon"
+msgstr "Juster ingen ikon"
+
+msgid "Align Left Icon"
+msgstr "Juster venstre ikon"
+
+msgid "Align Center Icon"
+msgstr "Juster senterikonet"
+
+msgid "Album Icon"
+msgstr "Albumikon"
+
+msgid "Users Icon"
+msgstr "Ikon for brukere"
+
+msgid "Tools Icon"
+msgstr "Verktøy-ikon"
+
+msgid "Site Icon"
+msgstr "Nettstedsikon"
+
+msgid "Settings Icon"
+msgstr "Ikon for innstillinger"
+
+msgid "Post Icon"
+msgstr "Innleggsikon"
+
+msgid "Plugins Icon"
+msgstr "Ikon for utvidelsesmoduler"
+
+msgid "Page Icon"
+msgstr "Sideikon"
+
+msgid "Network Icon"
+msgstr "Nettverksikon"
+
+msgid "Multisite Icon"
+msgstr "Ikon for flere nettsteder"
+
+msgid "Media Icon"
+msgstr "Medieikon"
+
+msgid "Links Icon"
+msgstr "Ikon for lenker"
+
+msgid "Home Icon"
+msgstr "Hjem-ikon"
+
+msgid "Customizer Icon"
+msgstr "Ikon for tilpasning"
+
+msgid "Comments Icon"
+msgstr "Kommentarer ikon"
+
+msgid "Collapse Icon"
+msgstr "Skjul ikon"
+
+msgid "Appearance Icon"
+msgstr "Utseendeikon"
+
+msgid "Generic Icon"
+msgstr "Generisk ikon"
+
+msgid "Icon picker requires a value."
+msgstr "Ikonvelgeren krever en verdi."
+
+msgid "Icon picker requires an icon type."
+msgstr "Ikonvelgeren krever en ikontype."
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+"De tilgjengelige ikonene som samsvarer med søket ditt, er oppdatert i ikonvelgeren nedenfor."
+
+msgid "No results found for that search term"
+msgstr "Ingen resultater funnet for dette søkeordet"
+
+msgid "Array"
+msgstr "Tabell"
+
+msgid "String"
+msgstr "Streng"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "Angi returformatet for ikonet. %s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr "Velg hvor innholdsredaktørene kan velge ikonet fra."
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr "URL-adressen til ikonet du ønsker å bruke, eller svg som Data URI"
+
+msgid "Browse Media Library"
+msgstr "Bla gjennom mediebiblioteket"
+
+msgid "The currently selected image preview"
+msgstr "Forhåndsvisning av det valgte bildet"
+
+msgid "Click to change the icon in the Media Library"
+msgstr "Klikk for å endre ikonet i mediebiblioteket"
+
+msgid "Search icons..."
+msgstr "Søk etter ikoner..."
+
+msgid "Media Library"
+msgstr "Mediebibliotek"
+
+msgid "Dashicons"
+msgstr "Dashicons"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+"Et interaktivt brukergrensesnitt for å velge et ikon. Velg fra Dashicons, mediebiblioteket eller en frittstående URL-inngang."
+
+msgid "Icon Picker"
+msgstr "Ikonvelger"
+
+msgid "JSON Load Paths"
+msgstr "JSON-innlastingsstier"
+
+msgid "JSON Save Paths"
+msgstr "JSON-lagringsstier"
+
+msgid "Registered Next Fields Forms"
+msgstr "Registrerte Next Fields-skjemaer"
+
+msgid "Shortcode Enabled"
+msgstr "Kortkode aktivert"
+
+msgid "Field Settings Tabs Enabled"
+msgstr "Faner for feltinnstillinger Aktivert"
+
+msgid "Field Type Modal Enabled"
+msgstr "Felttype Modal Aktivert"
+
+msgid "Admin UI Enabled"
+msgstr "Administratorgrensesnitt aktivert"
+
+msgid "Block Preloading Enabled"
+msgstr "Forhåndsinnlasting av blokker aktivert"
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr "Blokker per Next Fields-blokkversjon"
+
+msgid "Blocks Per API Version"
+msgstr "Blokker per API-versjon"
+
+msgid "Registered Next Fields Blocks"
+msgstr "Registrerte Next Fields-blokker"
+
+msgid "Light"
+msgstr "Lys"
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "REST API Format"
+msgstr "REST API-format"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "Registrerte alternativsider (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "Registrerte sider med alternativer (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "Registrerte sider med alternativer (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr "Alternativsider UI aktivert"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "Registrerte taksonomier (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "Registrerte taksonomier (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "Registrerte innleggstyper (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "Registrerte innleggstyper (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "Innleggstyper og taksonomier aktivert"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr "Antall tredjepartsfelt etter felttype"
+
+msgid "Number of Fields by Field Type"
+msgstr "Antall felt etter felttype"
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "Feltgrupper aktivert for GraphQL"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "Feltgrupper aktivert for REST API"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "Registrerte feltgrupper (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "Registrerte feltgrupper (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "Registrerte feltgrupper (UI)"
+
+msgid "Active Plugins"
+msgstr "Aktive utvidelser"
+
+msgid "Parent Theme"
+msgstr "Foreldertema"
+
+msgid "Active Theme"
+msgstr "Aktivt tema"
+
+msgid "Is Multisite"
+msgstr "Er multisite"
+
+msgid "MySQL Version"
+msgstr "MySQL-versjon:"
+
+msgid "WordPress Version"
+msgstr "WordPress-versjon"
+
+msgid "Subscription Expiry Date"
+msgstr "Abonnementets utløpsdato"
+
+msgid "License Status"
+msgstr "Status på lisens"
+
+msgid "License Type"
+msgstr "Lisenstype"
+
+msgid "Licensed URL"
+msgstr "Lisensiert URL"
+
+msgid "License Activated"
+msgstr "Lisens aktivert"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Plugin Type"
+msgstr "Type utvidelse"
+
+msgid "Plugin Version"
+msgstr "Versjon av utvidelsen"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+"Denne delen inneholder feilsøkingsinformasjon om Next Fields-konfigurasjonen som kan være nyttig å gi til kundestøtte."
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr "En Next Fields-blokk på denne siden krever oppmerksomhet før du kan lagre."
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+"Disse dataene loggføres når vi oppdager verdier som er endret under utdata. %1$sTøm loggen og lukk%2$s etter å ha tatt ut verdiene i koden din. Meldingen vises igjen hvis vi oppdager endrede verdier på nytt."
+
+msgid "Dismiss permanently"
+msgstr "Avvis permanent"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr "Instruksjoner for innholdsredaktører. Vises når du sender inn data."
+
+msgid "Has no term selected"
+msgstr "Har ikke valgt noen termer"
+
+msgid "Has any term selected"
+msgstr "Har valgt term"
+
+msgid "Terms do not contain"
+msgstr "Betingelsene inneholder ikke"
+
+msgid "Terms contain"
+msgstr "Betingelsene inneholder"
+
+msgid "Term is not equal to"
+msgstr "Betegnelsen er ikke lik"
+
+msgid "Term is equal to"
+msgstr "Betegnelsen er lik"
+
+msgid "Has no user selected"
+msgstr "Har ingen bruker valgt"
+
+msgid "Has any user selected"
+msgstr "Har vilkårlig bruker valgt"
+
+msgid "Users do not contain"
+msgstr "Brukere inneholder ikke"
+
+msgid "Users contain"
+msgstr "Brukerne inneholder"
+
+msgid "User is not equal to"
+msgstr "Bruker er ikke lik"
+
+msgid "User is equal to"
+msgstr "Bruker er lik"
+
+msgid "Has no page selected"
+msgstr "Har ingen side valgt"
+
+msgid "Has any page selected"
+msgstr "Har vilkårlig side valgt"
+
+msgid "Pages do not contain"
+msgstr "Sidene ikke inneholder"
+
+msgid "Pages contain"
+msgstr "Sidene inneholder"
+
+msgid "Page is not equal to"
+msgstr "Side er ikke lik"
+
+msgid "Page is equal to"
+msgstr "Side er lik"
+
+msgid "Has no relationship selected"
+msgstr "Har ingen relasjoner valgt"
+
+msgid "Has any relationship selected"
+msgstr "Har vilkårlig relasjon valgt"
+
+msgid "Has no post selected"
+msgstr "Har ingen innlegg valgt"
+
+msgid "Has any post selected"
+msgstr "Har vilkårlig innlegg valgt"
+
+msgid "Posts do not contain"
+msgstr "Innleggene inneholder ikke"
+
+msgid "Posts contain"
+msgstr "Innleggene inneholder"
+
+msgid "Post is not equal to"
+msgstr "Innlegg er ikke lik"
+
+msgid "Post is equal to"
+msgstr "Innlegg er lik"
+
+msgid "Relationships do not contain"
+msgstr "Relasjoner inneholder ikke"
+
+msgid "Relationships contain"
+msgstr "Relasjoner inneholder"
+
+msgid "Relationship is not equal to"
+msgstr "Relasjon er ikke lik"
+
+msgid "Relationship is equal to"
+msgstr "Relasjon er lik"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Next Fields-felter"
+
+msgid "Next Fields PRO Feature"
+msgstr "Next Fields-funksjon"
+
+msgid "Renew PRO to Unlock"
+msgstr "Forny PRO for å låse opp"
+
+msgid "Renew PRO License"
+msgstr "Forny PRO-lisens"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "PRO-felt kan ikke redigeres uten en aktiv lisens."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Aktiver Next Fields-lisensen din for å redigere feltgrupper som er tilordnet en Next Fields-blokk."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr "Aktiver Next Fields-lisensen din for å redigere innstillingene på siden."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"Det er bare mulig å returnere escaped HTML-verdier når format_value også er true. Feltverdiene er ikke returnert av sikkerhetshensyn."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"Det er bare mulig å returnere en escaped HTML-verdi når format_value også er true. Feltverdien er ikke returnert av sikkerhetshensyn."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+"%1$s Next Fields unnslipper nå automatisk usikker HTML når den gjengis av <code>the_field</code> eller Next Fields-kortkoden. Vi har oppdaget at utdataene til noen av feltene dine har blitt endret av denne endringen, men det er ikke sikkert at dette er en vesentlig endring. %2$s."
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Ta kontakt med nettstedets administrator eller utvikler for mer informasjon."
+
+msgid "Learn&nbsp;more"
+msgstr "Lær mer"
+
+msgid "Hide&nbsp;details"
+msgstr "Skjul&nbsp;detaljer"
+
+msgid "Show&nbsp;details"
+msgstr "Vis&nbsp;detaljer"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - gjengitt via %3$s"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Forny Next Fields-lisens"
+
+msgid "Renew License"
+msgstr "Forny lisens"
+
+msgid "Manage License"
+msgstr "Behandle lisens"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "Posisjonen «høy» støttes ikke i blokkredigeringen"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Oppgrader til Next Fields"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Next Fields-alternativsider</a> er egendefinerte administrasjonssider for å administrere globale innstillinger via felt. Du kan opprette flere sider og undersider."
+
+msgid "Add Options Page"
+msgstr "Legg til alternativer-siden"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "I redigeringsprogrammet brukes den som plassholder for tittelen."
+
+msgid "Title Placeholder"
+msgstr "Tittelplassholder"
+
+msgid "4 Months Free"
+msgstr "4 måneder gratis"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(Duplisert fra %s)"
+
+msgid "Select Options Pages"
+msgstr "Velg innstillingssider"
+
+msgid "Duplicate taxonomy"
+msgstr "Dupliser taksonomi"
+
+msgid "Create taxonomy"
+msgstr "Opprett taksonomi"
+
+msgid "Duplicate post type"
+msgstr "Dupliser innleggstype"
+
+msgid "Create post type"
+msgstr "Opprett innleggstype"
+
+msgid "Link field groups"
+msgstr "Koble sammen feltgrupper"
+
+msgid "Add fields"
+msgstr "Legg til felt"
+
+msgid "This Field"
+msgstr "Dette feltet"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields"
+
+msgid "Feedback"
+msgstr "Tilbakemelding"
+
+msgid "Support"
+msgstr "Brukerstøtte"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "er utviklet og vedlikeholdes av"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr ""
+"Legg til innleggstypen/taksonomien %s i plasseringsreglene for de valgte feltgruppene."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+"Hvis du aktiverer toveis-innstillingen, kan du oppdatere en verdi i målfeltene for hver verdi som er valgt for dette feltet, og legge til eller fjerne innleggs-ID, taksonomi-ID eller bruker-ID for elementet som oppdateres. Hvis du vil ha mer informasjon, kan du lese <a href=\"%s\" target=\"_blank\">dokumentasjonen</a>."
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"Velg felt(er) for å lagre referansen tilbake til elementet som oppdateres. Du kan velge dette feltet. Målfeltene må være kompatible med hvor dette feltet vises. Hvis dette feltet for eksempel vises i en taksonomi, bør målfeltet være av typen taksonomi"
+
+msgid "Target Field"
+msgstr "Målfelt"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr ""
+"Oppdater et felt på de valgte verdiene, med referanse tilbake til denne ID-en"
+
+msgid "Bidirectional"
+msgstr "Toveis"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "%s-felt"
+
+msgid "Select Multiple"
+msgstr "Velg flere"
+
+msgid "WP Engine logo"
+msgstr "WP Engine-logo"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr "Kun små bokstaver, understrek og bindestreker, maks. 32 tegn."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "Funksjonsnavnet for tildeling av termer i denne taksonomien."
+
+msgid "Assign Terms Capability"
+msgstr "Tilordne vilkår-funksjonalitet"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "Funksjonsnavnet for sletting av termer i denne taksonomien."
+
+msgid "Delete Terms Capability"
+msgstr "Mulighet for å slette vilkår"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "Funksjonsnavnet for redigering av termer i denne taksonomien."
+
+msgid "Edit Terms Capability"
+msgstr "Mulighet til å redigere begrep"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "Kapabilitetsnavnet for håndtering av termer i denne taksonomien."
+
+msgid "Manage Terms Capability"
+msgstr "Administrere vilkårskapasitet"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Angir om innlegg skal utelukkes fra søkeresultater og taksonomiarkivsider."
+
+msgid "More Tools from WP Engine"
+msgstr "Flere verktøy fra WP Engine"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "Bygget for de som bygger med WordPress, av teamet på %s"
+
+msgid "View Pricing & Upgrade"
+msgstr "Se priser og oppgrader"
+
+msgid "Learn More"
+msgstr "Les mer"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+"Få raskere arbeidsflyt og utvikle bedre nettsteder med funksjoner som Next Fields-blokker og innstilling-sider, og sofistikerte felttyper som Repeater, Flexible Content, Clone og Gallery."
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr "Lås opp avanserte funksjoner og bygg enda mer med Next Fields"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s felt"
+
+msgid "No terms"
+msgstr "Ingen vilkår"
+
+msgid "No post types"
+msgstr "Ingen innleggstyper"
+
+msgid "No posts"
+msgstr "Ingen innlegg"
+
+msgid "No taxonomies"
+msgstr "Ingen taksonomier"
+
+msgid "No field groups"
+msgstr "Ingen feltgrupper"
+
+msgid "No fields"
+msgstr "Ingen felter"
+
+msgid "No description"
+msgstr "Ingen beskrivelse"
+
+msgid "Any post status"
+msgstr "Enhver innleggsstatus"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Denne taksonominøkkelen er allerede i bruk av en annen taksonomi som er registrert utenfor Next Fields, og kan ikke brukes."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Denne taksonominøkkelen er allerede i bruk av en annen taksonomi i Next Fields og kan ikke brukes."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Taksonominøkkelen må bare inneholde små alfanumeriske tegn, understrek eller bindestreker."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "Taksonominøkkelen må bestå av mindre enn 32 tegn."
+
+msgid "No Taxonomies found in Trash"
+msgstr "Ingen taksonomier funnet i papirkurven"
+
+msgid "No Taxonomies found"
+msgstr "Ingen taksonomier funnet"
+
+msgid "Search Taxonomies"
+msgstr "Søk i taksonomier"
+
+msgid "View Taxonomy"
+msgstr "Vis taksonomi"
+
+msgid "New Taxonomy"
+msgstr "Ny taksonomi"
+
+msgid "Edit Taxonomy"
+msgstr "Rediger taksonomi"
+
+msgid "Add New Taxonomy"
+msgstr "Legg til ny taksonomi"
+
+msgid "No Post Types found in Trash"
+msgstr "Ingen innleggstyper funnet i papirkurven"
+
+msgid "No Post Types found"
+msgstr "Ingen innleggstyper funnet"
+
+msgid "Search Post Types"
+msgstr "Søk etter innleggstyper"
+
+msgid "View Post Type"
+msgstr "Vis egendefinert innlegg"
+
+msgid "New Post Type"
+msgstr "Ny innleggstype"
+
+msgid "Edit Post Type"
+msgstr "Rediger innleggstype"
+
+msgid "Add New Post Type"
+msgstr "Legg til ny innleggstype"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Denne posttypenøkkelen er allerede i bruk av en annen posttype som er registrert utenfor Next Fields, og kan ikke brukes."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Denne posttypenøkkelen er allerede i bruk av en annen posttype i Next Fields og kan ikke brukes."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Dette feltet må ikke være et <a href=\"%s\" target=\"_blank\">reservert WordPress-uttrykk</a>."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Posttypenøkkelen må bare inneholde små alfanumeriske tegn, understrek eller bindestreker."
+
+msgid "The post type key must be under 20 characters."
+msgstr "Innleggstypenøkkelen må være under 20 tegn."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Vi anbefaler ikke å bruke dette feltet i Next Fields Blocks."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"Viser WordPress WYSIWYG-redigeringsprogrammet som du ser i Innlegg og Sider, slik at du får en rik tekstredigeringsopplevelse som også gir mulighet for multimedieinnhold."
+
+msgid "WYSIWYG Editor"
+msgstr "WYSIWYG-editor"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Gjør det mulig å velge én eller flere brukere som kan brukes til å opprette relasjoner mellom dataobjekter."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "En tekstinngang som er spesielt utviklet for lagring av nettadresser."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"En bryter som lar deg velge en verdi på 1 eller 0 (på eller av, sant eller usant osv.). Kan presenteres som en stilisert bryter eller avkrysningsboks."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Et interaktivt brukergrensesnitt for valg av klokkeslett. Tidsformatet kan tilpasses ved hjelp av feltinnstillingene."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "Et grunnleggende tekstområde for lagring av tekstavsnitt."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr "En enkel tekstinngang, nyttig for lagring av enkeltstrengverdier."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Gjør det mulig å velge ett eller flere taksonomibegreper basert på kriteriene og alternativene som er angitt i feltinnstillingene."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"Gjør det mulig å gruppere felt i faner i redigeringsskjermbildet. Nyttig for å holde feltene organisert og strukturert."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "En nedtrekksliste med et utvalg av valgmuligheter som du angir."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"Et grensesnitt med to kolonner der du kan velge ett eller flere innlegg, sider eller egendefinerte innleggstyper for å opprette en relasjon til det aktuelle elementet du redigerer. Inkluderer alternativer for å søke og filtrere."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"En inngang for å velge en numerisk verdi innenfor et spesifisert område ved hjelp av et skyveelement."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"En gruppe radioknapper som lar brukeren foreta ett enkelt valg blant verdier du angir."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Et interaktivt og tilpassbart brukergrensesnitt for å velge ett eller flere innlegg, sider eller innleggstyper med mulighet for å søke. "
+
+msgid "An input for providing a password using a masked field."
+msgstr "En inngang for å angi et passord ved hjelp av et maskert felt."
+
+msgid "Filter by Post Status"
+msgstr "Filtrer etter innleggsstatus"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"En interaktiv nedtrekksmeny der du kan velge ett eller flere innlegg, sider, egendefinerte innleggstyper eller arkiv-URL-er, med mulighet for å søke."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"En interaktiv komponent for innbygging av videoer, bilder, tweets, lyd og annet innhold ved hjelp av WordPress' egen oEmbed-funksjonalitet."
+
+msgid "An input limited to numerical values."
+msgstr "En inndata begrenset til numeriske verdier."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"Brukes til å vise en melding til redaktørene sammen med andre felt. Nyttig for å gi ekstra kontekst eller instruksjoner rundt feltene dine."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"Lar deg spesifisere en lenke og dens egenskaper, for eksempel tittel og mål, ved hjelp av WordPress' egen lenkevelger."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr "Bruker WordPress' egen medievelger til å laste opp eller velge bilder."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Gjør det mulig å strukturere feltene i grupper for å organisere dataene og redigeringsskjermbildet på en bedre måte."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Et interaktivt brukergrensesnitt for å velge et sted ved hjelp av Google Maps. Krever en Google Maps API-nøkkel og ytterligere konfigurasjon for å vises riktig."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr "Bruker WordPress' egen medievelger til å laste opp eller velge filer."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr ""
+"En tekstinngang som er spesielt utviklet for lagring av e-postadresser."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Et interaktivt brukergrensesnitt for valg av dato og klokkeslett. Dato-returformatet kan tilpasses ved hjelp av feltinnstillingene."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Et interaktivt brukergrensesnitt for å velge en dato. Dato-returformatet kan tilpasses ved hjelp av feltinnstillingene."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr ""
+"Et interaktivt brukergrensesnitt for å velge en farge eller angi en Hex-verdi."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"En gruppe avkrysningsbokser som lar brukeren velge én eller flere verdier som du angir."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"En gruppe knapper med verdier som du angir, der brukerne kan velge ett alternativ blant de angitte verdiene."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"Gjør det mulig å gruppere og organisere egendefinerte felt i sammenleggbare paneler som vises mens du redigerer innhold. Nyttig for å holde orden i store datasett."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"Dette gir en løsning for gjentatt innhold, for eksempel lysbilder, teammedlemmer og oppfordringer til handling, ved å fungere som et overordnet felt for et sett med underfelt som kan gjentas om og om igjen."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"Dette gir et interaktivt grensesnitt for håndtering av en samling vedlegg. De fleste innstillingene er de samme som for felttypen Bilde. I tillegg kan du angi hvor nye vedlegg skal legges til i galleriet, og hvor mange vedlegg som er tillatt (minimum/maksimum)."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"Dette gir en enkel, strukturert og layoutbasert editor. I feltet Fleksibelt innhold kan du definere, opprette og administrere innhold med full kontroll ved hjelp av oppsett og underfelt for å utforme de tilgjengelige blokkene."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"Med denne funksjonen kan du velge og vise eksisterende felt. Den dupliserer ingen felt i databasen, men laster inn og viser de valgte feltene i kjøretiden. Klon-feltet kan enten erstatte seg selv med de valgte feltene eller vise de valgte feltene som en gruppe underfelter."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Klone"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Avansert"
+
+msgid "JSON (newer)"
+msgstr "JSON (nyere)"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Invalid post ID."
+msgstr "Ugyldig innlegg-ID."
+
+msgid "Invalid post type selected for review."
+msgstr "Ugyldig innleggstype valgt for gjennomgang."
+
+msgid "More"
+msgstr "Mer"
+
+msgid "Tutorial"
+msgstr "Opplæring"
+
+msgid "Select Field"
+msgstr "Velg Felt"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Prøv et annet søkeord eller bla gjennom %s"
+
+msgid "Popular fields"
+msgstr "Populære felt"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "Ingen søkeresultater for '%s'"
+
+msgid "Search fields..."
+msgstr "Søk etter felt..."
+
+msgid "Select Field Type"
+msgstr "Velg felttype"
+
+msgid "Popular"
+msgstr "Populære"
+
+msgid "Add Taxonomy"
+msgstr "Legg til taksonomi"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr ""
+"Opprett egendefinerte taksonomier for å klassifisere innleggstypeinnhold"
+
+msgid "Add Your First Taxonomy"
+msgstr "Legg til din første taksonomi"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "Hierarkiske taksonomier kan ha etterkommere (som kategorier)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr "Gjør en taksonomi synlig på frontend og i admin-dashbordet."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr ""
+"En eller flere innleggstyper som kan klassifiseres med denne taksonomien."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "sjanger"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Sjanger"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Sjangre"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"Valgfri egendefinert kontroller som skal brukes i stedet for `WP_REST_Terms_Controller`."
+
+msgid "Expose this post type in the REST API."
+msgstr "Eksponere denne innleggstypen i REST API."
+
+msgid "Customize the query variable name"
+msgstr "Tilpass navnet på spørringsvariabelen"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Termer kan nås ved hjelp av den ikke-pretty permalink, f.eks. {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Foreldre-barn-termer i URL-adresser for hierarkiske taksonomier."
+
+msgid "Customize the slug used in the URL"
+msgstr "Tilpass sluggen som brukes i URL-en"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Permalenker for denne taksonomien er deaktivert."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+"Skriv om URL-adressen ved å bruke taksonominøkkelen som slug. Permalink-strukturen din vil være"
+
+msgid "Taxonomy Key"
+msgstr "Taksonomi-nøkkel"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "Velg hvilken type permalink som skal brukes for denne taksonomien."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr ""
+"Vis en kolonne for taksonomien på skjermbildene for oppføring av innleggstyper."
+
+msgid "Show Admin Column"
+msgstr "Vis admin-kolonne"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Vis taksonomien i hurtig-/bulkredigeringspanelet."
+
+msgid "Quick Edit"
+msgstr "Hurtigredigering"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "Oppgi taksonomien i Tag Cloud Widget-kontrollene."
+
+msgid "Tag Cloud"
+msgstr "Stikkordsky"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"Et PHP-funksjonsnavn som skal kalles for å rense taksonomidata som er lagret fra en metaboks."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Tilbakekalling av metaboksrensing"
+
+msgid "Register Meta Box Callback"
+msgstr "Registrer Meta Box Callback"
+
+msgid "No Meta Box"
+msgstr "Ingen metaboks"
+
+msgid "Custom Meta Box"
+msgstr "Egendefinert metaboks"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"Styrer metaboksen på innholdsredigeringsskjermen. Som standard vises metaboksen Kategorier for hierarkiske taksonomier, og metaboksen Tagger vises for ikke-hierarkiske taksonomier."
+
+msgid "Meta Box"
+msgstr "Metaboks"
+
+msgid "Categories Meta Box"
+msgstr "Kategorier Metaboks"
+
+msgid "Tags Meta Box"
+msgstr "Tagger Metaboks"
+
+msgid "A link to a tag"
+msgstr "En lenke til en tagg"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+"Beskriver en variant av en navigasjonslenkeblokk som brukes i blokkeditoren."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "En lenke til en %s"
+
+msgid "Tag Link"
+msgstr "Stikkordlenke"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+"Tilordner en tittel for navigasjonslenkeblokkvariasjonen som brukes i blokkeredigereren."
+
+msgid "← Go to tags"
+msgstr "← Gå til tagger"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"Tilordner teksten som brukes til å lenke tilbake til hovedindeksen etter oppdatering av et begrep."
+
+msgid "Back To Items"
+msgstr "Tilbake til varer"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← Gå til %s"
+
+msgid "Tags list"
+msgstr "Stikkordliste"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "Tilordner tekst til tabellens skjulte overskrift."
+
+msgid "Tags list navigation"
+msgstr "Stikkordlistenavigering"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "Tilordner tekst til tabellens skjulte pagineringsoverskrift."
+
+msgid "Filter by category"
+msgstr "Filtrere etter kategori"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "Tilordner tekst til filterknappen i tabellen med innleggslister."
+
+msgid "Filter By Item"
+msgstr "Filtrer etter element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "Filtrer etter %s"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Beskrivelsen er ikke fremtredende som standard, men den kan vises i enkelte temaer."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "Beskriver feltet Beskrivelse på skjermen Rediger stikkord."
+
+msgid "Description Field Description"
+msgstr "Beskrivelse for beskrivelsesfeltet"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"Tilordne et overordnet begrep for å opprette et hierarki. Begrepet Jazz vil for eksempel være overordnet Bebop og Big Band"
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "Beskriver feltet Parent på skjermbildet Rediger tagger."
+
+msgid "Parent Field Description"
+msgstr "Overordnet felt-beskrivelse"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"\"Sluggen\" er den URL-vennlige versjonen av navnet. Den er vanligvis skrevet med små bokstaver og inneholder bare bokstaver, tall og bindestreker."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Beskriver Slug-feltet på skjermbildet Rediger tagger."
+
+msgid "Slug Field Description"
+msgstr "Beskrivelse av identifikator-felt"
+
+msgid "The name is how it appears on your site"
+msgstr "Navnet er slik det vises på nettstedet ditt"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Beskriver navnefeltet på skjermen Rediger stikkord."
+
+msgid "Name Field Description"
+msgstr "Navnefelt-beskrivelse"
+
+msgid "No tags"
+msgstr "Ingen stikkord"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"Tilordner teksten som vises i innleggene og medielistetabellene når ingen tagger eller kategorier er tilgjengelige."
+
+msgid "No Terms"
+msgstr "Ingen betegnelse"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "Ingen %s"
+
+msgid "No tags found"
+msgstr "Ingen stikkord funnet"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"Tilordner teksten som vises når du klikker på teksten \"velg blant de mest brukte\" i metaboksen for taksonomi når ingen tagger er tilgjengelige, og tilordner teksten som brukes i termlistetabellen når det ikke finnes noen elementer for en taksonomi."
+
+msgid "Not Found"
+msgstr "Ikke funnet"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "Tilordner tekst til tittelfeltet i kategorien Mest brukte."
+
+msgid "Most Used"
+msgstr "Mest brukt"
+
+msgid "Choose from the most used tags"
+msgstr "Velg blant de mest brukte stikkord"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"Tilordner teksten \"velg blant de mest brukte\" som brukes i metaboksen når JavaScript er deaktivert. Brukes bare på ikke-hierarkiske taksonomier."
+
+msgid "Choose From Most Used"
+msgstr "Velg mellom de mest brukte"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "Velg blant oftest brukte %s"
+
+msgid "Add or remove tags"
+msgstr "Legg til eller fjern stikkord"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"Tilordner teksten for å legge til eller fjerne elementer som brukes i metaboksen når JavaScript er deaktivert. Brukes bare på ikke-hierarkiske taksonomier"
+
+msgid "Add Or Remove Items"
+msgstr "Legg til eller fjern elementer"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "Legg til eller fjern %s"
+
+msgid "Separate tags with commas"
+msgstr "Adskill stikkord med komma"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"Tilordner det separate elementet med kommaer til teksten som brukes i taksonomiens metaboks. Brukes bare på ikke-hierarkiske taksonomier."
+
+msgid "Separate Items With Commas"
+msgstr "Adskill elementer med komma"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "Adskill %s med komma"
+
+msgid "Popular Tags"
+msgstr "Populære stikkord"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+"Tilordner tekst til populære elementer. Brukes bare for ikke-hierarkiske taksonomier."
+
+msgid "Popular Items"
+msgstr "Populære elementer"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "Populære %s"
+
+msgid "Search Tags"
+msgstr "Søk etter stikkord"
+
+msgid "Assigns search items text."
+msgstr "Tilordner søkeelementene tekst."
+
+msgid "Parent Category:"
+msgstr "Forelder-kategori:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr ""
+"Tilordner overordnet elementtekst, men med et kolon (:) lagt til på slutten."
+
+msgid "Parent Item With Colon"
+msgstr "Overordnet element med kolon"
+
+msgid "Parent Category"
+msgstr "Forelderkategori"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+"Tilordner tekst til overordnet element. Brukes bare i hierarkiske taksonomier."
+
+msgid "Parent Item"
+msgstr "Forelder Element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "Overordnet %s"
+
+msgid "New Tag Name"
+msgstr "Nytt stikkordsnavn"
+
+msgid "Assigns the new item name text."
+msgstr "Tilordner den nye teksten for elementnavnet."
+
+msgid "New Item Name"
+msgstr "Nytt navn på element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Nytt %s-navn"
+
+msgid "Add New Tag"
+msgstr "Legg til stikkord"
+
+msgid "Assigns the add new item text."
+msgstr "Tilordner teksten for legg til nytt element."
+
+msgid "Update Tag"
+msgstr "Oppdater stikkord"
+
+msgid "Assigns the update item text."
+msgstr "Tilordner teksten for oppdateringselementet."
+
+msgid "Update Item"
+msgstr "Oppdater element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "Oppdater %s"
+
+msgid "View Tag"
+msgstr "Vis stikkord"
+
+msgid "In the admin bar to view term during editing."
+msgstr "I adminlinjen for å se begrepet under redigering."
+
+msgid "Edit Tag"
+msgstr "Rediger stikkord"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "Øverst på redigeringsskjermen når du redigerer et begrep."
+
+msgid "All Tags"
+msgstr "Alle stikkord"
+
+msgid "Assigns the all items text."
+msgstr "Tilordner teksten for alle elementer."
+
+msgid "Assigns the menu name text."
+msgstr "Tilordner teksten til menynavnet."
+
+msgid "Menu Label"
+msgstr "Meny-etikett"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Aktive taksonomier er aktivert og registrert i WordPress."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "En beskrivende oppsummering av taksonomien."
+
+msgid "A descriptive summary of the term."
+msgstr "En beskrivende oppsummering av termen."
+
+msgid "Term Description"
+msgstr "Term-beskrivelse"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr "Ett ord, ingen mellomrom. Underscores og bindestreker er tillatt."
+
+msgid "Term Slug"
+msgstr "Termlenke"
+
+msgid "The name of the default term."
+msgstr "Navnet på standardtermen."
+
+msgid "Term Name"
+msgstr "Term-navn"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"Opprett et begrep for taksonomien som ikke kan slettes. Det vil ikke bli valgt for innlegg som standard."
+
+msgid "Default Term"
+msgstr "Standardterm"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"Om termer i denne taksonomien skal sorteres i den rekkefølgen de oppgis til `wp_set_object_terms()`."
+
+msgid "Sort Terms"
+msgstr "Sorteringsbetingelser"
+
+msgid "Add Post Type"
+msgstr "Legg til innleggstype"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Utvid funksjonaliteten i WordPress utover standard innlegg og sider med egendefinerte innleggstyper."
+
+msgid "Add Your First Post Type"
+msgstr "Legg til din første innleggstype"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Jeg vet hva jeg gjør. Vis meg alle alternativene."
+
+msgid "Advanced Configuration"
+msgstr "Avansert konfigurasjon"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "Hierarkiske innleggstyper kan ha etterkommere (som sider)."
+
+msgid "Hierarchical"
+msgstr "Hierarkisk"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Synlig på frontend og i admin-dashbordet."
+
+msgid "Public"
+msgstr "Offentlig"
+
+#. translators: example post type
+msgid "movie"
+msgstr "film"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr "Kun små bokstaver, understrek og bindestreker, maks. 20 tegn."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Film"
+
+msgid "Singular Label"
+msgstr "Entallsetikett"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Filmer"
+
+msgid "Plural Label"
+msgstr "Flertalsetikett"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"Valgfri egendefinert kontroller som skal brukes i stedet for `WP_REST_Posts_Controller`."
+
+msgid "Controller Class"
+msgstr "Controller-klasse"
+
+msgid "The namespace part of the REST API URL."
+msgstr "Navneromsdelen av REST API-URL-en."
+
+msgid "Namespace Route"
+msgstr "Navnerom for rute"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "Basis-URL-en for REST API-URL-ene for innleggstypen."
+
+msgid "Base URL"
+msgstr "Base URL"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Eksponerer denne innleggstypen i REST API. Nødvendig for å bruke blokkeredigereren."
+
+msgid "Show In REST API"
+msgstr "Vis i REST API"
+
+msgid "Customize the query variable name."
+msgstr "Tilpass navnet på spørringsvariabelen."
+
+msgid "Query Variable"
+msgstr "Spørrevariabel"
+
+msgid "No Query Variable Support"
+msgstr "Ingen støtte for spørringsvariabler"
+
+msgid "Custom Query Variable"
+msgstr "Egendefinert spørringsvariabel"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Elementer kan nås ved hjelp av den ikke-pretty permalink, f.eks. {post_type}={post_slug}."
+
+msgid "Query Variable Support"
+msgstr "Støtte for spørringsvariabler"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+"URL-adresser for et element og elementer kan nås med en spørringsstreng."
+
+msgid "Publicly Queryable"
+msgstr "Offentlig søkbar"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Egendefinert slug for arkiv-URL-en."
+
+msgid "Archive Slug"
+msgstr "Arkiv URL-identifikator"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr "Har et varearkiv som kan tilpasses med en arkivmalfil i temaet ditt."
+
+msgid "Archive"
+msgstr "Arkiv"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr ""
+"Støtte for paginering av URL-adresser til elementer, for eksempel arkivene."
+
+msgid "Pagination"
+msgstr "Paginering"
+
+msgid "RSS feed URL for the post type items."
+msgstr "URL-adressen til RSS-feeden for innleggstypen."
+
+msgid "Feed URL"
+msgstr "Feed URL"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+"Endrer permalenkestrukturen slik at `WP_Rewrite::$front`-prefikset legges til i URL-adressene."
+
+msgid "Front URL Prefix"
+msgstr "URL-prefiks på forsiden"
+
+msgid "Customize the slug used in the URL."
+msgstr "Tilpass sluggen som brukes i URL-en."
+
+msgid "URL Slug"
+msgstr "URL-identifikator"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Permalinker for denne innleggstypen er deaktivert."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"Skriv om URL-adressen ved hjelp av en egendefinert slug definert i inndataene nedenfor. Din permalinkstruktur vil være"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "Ingen Permalink (forhindrer omskriving av URL-adresser)"
+
+msgid "Custom Permalink"
+msgstr "Tilpasset Permalink"
+
+msgid "Post Type Key"
+msgstr "Nøkkel for innleggstype"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+"Skriv om URL-adressen ved å bruke innleggstypenøkkelen som slug. Din permalinkstruktur vil være"
+
+msgid "Permalink Rewrite"
+msgstr "Omskriving av Permalink"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr "Slett elementer fra en bruker når denne brukeren slettes."
+
+msgid "Delete With User"
+msgstr "Slett med bruker"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr ""
+"Tillat at innleggstypen kan eksporteres fra \"Verktøy\" > \"Eksporter\"."
+
+msgid "Can Export"
+msgstr "Kan eksportere"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr "Oppgi eventuelt et flertall som skal brukes i capabilities."
+
+msgid "Plural Capability Name"
+msgstr "Flertall Kapabilitetsnavn"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Velg en annen innleggstype for å basere funksjonene for denne innleggstypen."
+
+msgid "Singular Capability Name"
+msgstr "Navn på singulær kapasitet"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"Som standard vil funksjonene for innleggstypen arve navnene på \"Post\"-funksjonene, f.eks. edit_post, delete_posts. Aktiver for å bruke innleggstypespesifikke funksjoner, f.eks. edit_{singular}, delete_{plural}."
+
+msgid "Rename Capabilities"
+msgstr "Endre navn på funksjoner"
+
+msgid "Exclude From Search"
+msgstr "Ekskludere fra søkeresultater"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Tillat at elementer legges til i menyer i skjermbildet \"Utseende\" > \"Menyer\". Må være slått på i \"Skjermalternativer\"."
+
+msgid "Appearance Menus Support"
+msgstr "Støtte for menyer i Utseende"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Vises som et element i \"Ny\"-menyen i adminlinjen."
+
+msgid "Show In Admin Bar"
+msgstr "Vis på verktøylinjen"
+
+msgid "Custom Meta Box Callback"
+msgstr "Egendefinert tilbakekalling av metaboks"
+
+msgid "Menu Icon"
+msgstr "Menyikon"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "Posisjonen i sidefeltmenyen i admin-dashbordet."
+
+msgid "Menu Position"
+msgstr "Menyplassering"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"Som standard vil innleggstypen få et nytt toppnivåelement i adminmenyen. Hvis et eksisterende toppnivåelement er angitt her, vil innleggstypen bli lagt til som et undermenyelement under det."
+
+msgid "Admin Menu Parent"
+msgstr "Administrasjonsmeny Overordnet"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "Navigering i administratorredigering i sidefeltmenyen."
+
+msgid "Show In Admin Menu"
+msgstr "Vis i Admin-menyen"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "Elementer kan redigeres og administreres i admin-dashbordet."
+
+msgid "Show In UI"
+msgstr "Vis i brukergrensesnittet"
+
+msgid "A link to a post."
+msgstr "En lenke til et innlegg."
+
+msgid "Description for a navigation link block variation."
+msgstr "Beskrivelse for en variant av en navigasjonslenkeblokk."
+
+msgid "Item Link Description"
+msgstr "Beskrivelse for elementlenken"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "En kobling til en %s."
+
+msgid "Post Link"
+msgstr "Elementlenke"
+
+msgid "Title for a navigation link block variation."
+msgstr "Tittel for en variant av en navigasjonslenkeblokk."
+
+msgid "Item Link"
+msgstr "Lenke"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "%s lenke"
+
+msgid "Post updated."
+msgstr "Innlegget er oppdatert."
+
+msgid "In the editor notice after an item is updated."
+msgstr "I redigeringsmeldingen etter at et element er oppdatert."
+
+msgid "Item Updated"
+msgstr "Elementet oppdatert"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s oppdatert."
+
+msgid "Post scheduled."
+msgstr "Innlegget er planlagt"
+
+msgid "In the editor notice after scheduling an item."
+msgstr "I redigeringsmeldingen etter at du har planlagt et element."
+
+msgid "Item Scheduled"
+msgstr "Element planlagt"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s planlagt."
+
+msgid "Post reverted to draft."
+msgstr "Innlegget er tilbakeført til utkast."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr ""
+"I redigeringsmeldingen etter at du har tilbakestilt et element til utkast."
+
+msgid "Item Reverted To Draft"
+msgstr "Elementet er omgjort til utkast"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s lagret som kladd."
+
+msgid "Post published privately."
+msgstr "Innlegget er publisert privat."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "I redaktørens varsel etter publisering av et privat element."
+
+msgid "Item Published Privately"
+msgstr "Element publisert privat"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s publisert privat."
+
+msgid "Post published."
+msgstr "Innlegg publisert."
+
+msgid "In the editor notice after publishing an item."
+msgstr "I redaktørens melding etter publisering av et element."
+
+msgid "Item Published"
+msgstr "Element publisert"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s publisert."
+
+msgid "Posts list"
+msgstr "Liste over innlegg"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"Brukes av skjermlesere for postlisten på skjermbildet for posttypelisten."
+
+msgid "Items List"
+msgstr "Liste over elementer"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "%sliste"
+
+msgid "Posts list navigation"
+msgstr "Navigasjon i innleggslisten"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"Brukes av skjermlesere for paginering av filterlisten på skjermbildet for innleggstyper."
+
+msgid "Items List Navigation"
+msgstr "Navigering i elementlisten"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "%slistenavigasjon"
+
+msgid "Filter posts by date"
+msgstr "Filtrer innlegg etter dato"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"Brukes av skjermlesere for å filtrere etter dato på skjermbildet for innleggstyper."
+
+msgid "Filter Items By Date"
+msgstr "Filtrer elementer etter dato"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "Filtrer %s etter dato"
+
+msgid "Filter posts list"
+msgstr "Filtrer innleggslisten"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"Brukes av skjermlesere for overskriften for filterlenker på skjermbildet for innleggstyper."
+
+msgid "Filter Items List"
+msgstr "Liste over filterelementer"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "Filtrer %sliste"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+"I mediemodalen vises alle medier som er lastet opp til dette elementet."
+
+msgid "Uploaded To This Item"
+msgstr "Lastet opp til dette elementet"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "Lastet opp til dette %s"
+
+msgid "Insert into post"
+msgstr "Sett inn"
+
+msgid "As the button label when adding media to content."
+msgstr "Som knappetikett når du legger til medier i innholdet."
+
+msgid "Insert Into Media Button"
+msgstr "Sett inn i Media-knappen"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "Sett inn i %s"
+
+msgid "Use as featured image"
+msgstr "Bruk som fremhevet bilde"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr "Som knappetikett for å velge å bruke et bilde som utvalgt bilde."
+
+msgid "Use Featured Image"
+msgstr "Bruk utvalgt bilde"
+
+msgid "Remove featured image"
+msgstr "Fjern fremhevet bilde"
+
+msgid "As the button label when removing the featured image."
+msgstr "Som knappetikett når du fjerner det uthevede bildet."
+
+msgid "Remove Featured Image"
+msgstr "Fjern fremhevet bilde"
+
+msgid "Set featured image"
+msgstr "Angi fremhevet bilde"
+
+msgid "As the button label when setting the featured image."
+msgstr "Som knappetikett når du angir det uthevede bildet."
+
+msgid "Set Featured Image"
+msgstr "Velg fremhevet bilde"
+
+msgid "Featured image"
+msgstr "Fremhevet bilde"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr ""
+"I redigeringsprogrammet som brukes til tittelen på metaboksen for utvalgt bilde."
+
+msgid "Featured Image Meta Box"
+msgstr "Metaboks for utvalgt bilde"
+
+msgid "Post Attributes"
+msgstr "Innleggsattributter"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr ""
+"I redigeringsverktøyet som brukes for tittelen på metaboksen for innleggsattributter."
+
+msgid "Attributes Meta Box"
+msgstr "Attributter Metaboks"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "%sattributter"
+
+msgid "Post Archives"
+msgstr "Innleggsarkiv"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Legger til \"Post Type Archive\"-elementer med denne etiketten i listen over innlegg som vises når du legger til elementer i en eksisterende meny i en CPT med arkiv aktivert. Vises bare når du redigerer menyer i \"Live forhåndsvisning\"-modus og en egendefinert arkivslug er angitt."
+
+msgid "Archives Nav Menu"
+msgstr "Navigasjonsmeny for arkiver"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "%sarkiv"
+
+msgid "No posts found in Trash"
+msgstr "Ingen innlegg funnet i Søppel"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+"Øverst i skjermbildet med innleggstyper når det ikke finnes noen innlegg i papirkurven."
+
+msgid "No Items Found in Trash"
+msgstr "Ingen gjenstander funnet i søpla"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "Ingen %s funnet i papirkurven"
+
+msgid "No posts found"
+msgstr "Ingen innlegg funnet"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"Øverst i skjermbildet for innleggstyper når det ikke finnes noen innlegg å vise."
+
+msgid "No Items Found"
+msgstr "Ingen gjenstander funnet"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "Ingen %s ble funnet"
+
+msgid "Search Posts"
+msgstr "Søk etter innlegg"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "Øverst i skjermbildet for varer når du søker etter en vare."
+
+msgid "Search Items"
+msgstr "Søk i elementer"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "Søk %s"
+
+msgid "Parent Page:"
+msgstr "Forelderside:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "For hierarkiske typer på skjermen for innleggstypeliste."
+
+msgid "Parent Item Prefix"
+msgstr "Overordnet prefiks"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "Forelder-%s:"
+
+msgid "New Post"
+msgstr "Nye innlegg"
+
+msgid "New Item"
+msgstr "Nytt element"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "Nytt %s"
+
+msgid "Add New Post"
+msgstr "Legg til nytt innlegg"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "Øverst i redigeringsskjermen når du legger til et nytt element."
+
+msgid "Add New Item"
+msgstr "Legg til ny"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Legg til ny %s"
+
+msgid "View Posts"
+msgstr "Vis innlegg"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Vises i adminlinjen i visningen \"Alle innlegg\", forutsatt at innleggstypen støtter arkiver og at startsiden ikke er et arkiv av den aktuelle innleggstypen."
+
+msgid "View Items"
+msgstr "Vis elementer"
+
+msgid "View Post"
+msgstr "Vis innlegg"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "I adminlinjen for å vise elementet når du redigerer det."
+
+msgid "View Item"
+msgstr "Vis element"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "Vis %s"
+
+msgid "Edit Post"
+msgstr "Rediger innlegg"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "Øverst i redigeringsskjermen når du redigerer et element."
+
+msgid "Edit Item"
+msgstr "Redigere element"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "Rediger %s"
+
+msgid "All Posts"
+msgstr "Alle innlegg"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "I undermenyen for innleggstype i admin-dashbordet."
+
+msgid "All Items"
+msgstr "Alle elementer"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Alle %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Navn på administratormeny for innleggstypen."
+
+msgid "Menu Name"
+msgstr "Menynavn"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr "Regenerere alle etiketter ved hjelp av etikettene Singular og Plural"
+
+msgid "Regenerate"
+msgstr "Regenerer"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "Aktive innleggstyper er aktivert og registrert i WordPress."
+
+msgid "A descriptive summary of the post type."
+msgstr "En beskrivende oppsummering av innleggstypen."
+
+msgid "Add Custom"
+msgstr "Legg til egendefinert"
+
+msgid "Enable various features in the content editor."
+msgstr "Aktiver ulike funksjoner i innholdsredigeringen."
+
+msgid "Post Formats"
+msgstr "Innleggsformater"
+
+msgid "Editor"
+msgstr "Redaktør"
+
+msgid "Trackbacks"
+msgstr "Tilbaketråkk"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr ""
+"Velg eksisterende taksonomier for å klassifisere elementer av innleggstypen."
+
+msgid "Browse Fields"
+msgstr "Bla gjennom felt"
+
+msgid "Nothing to import"
+msgstr "Ingenting å importere"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ". Utvidelsen Custom Post Type UI kan deaktiveres."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] ""
+"Importert %d-element fra brukergrensesnittet for egendefinerte innleggstyper"
+msgstr[1] ""
+
+msgid "Failed to import taxonomies."
+msgstr "Kunne ikke importere taksonomier."
+
+msgid "Failed to import post types."
+msgstr "Kunne ikke importere innleggstyper."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr "Ingenting fra utvidelsen Custom Post Type UI er valgt for import."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "Importert 1 element"
+msgstr[1] ""
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"Hvis du importerer en innleggstype eller taksonomi med samme nøkkel som en som allerede finnes, vil innstillingene for den eksisterende innleggstypen eller taksonomien bli overskrevet med innstillingene for importen."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Importer fra Custom Post Type UI"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"Følgende kode kan brukes til å registrere en lokal versjon av de valgte elementene. Lokal lagring av feltgrupper, innleggstyper eller taksonomier kan gi mange fordeler, for eksempel raskere innlastingstid, versjonskontroll og dynamiske felt/innstillinger. Bare kopier og lim inn følgende kode i temaets functions.php-fil eller inkluder den i en ekstern fil, og deaktiver eller slett deretter elementene fra Next Fields-administratoren."
+
+msgid "Export - Generate PHP"
+msgstr "Eksporter - Generer PHP"
+
+msgid "Export"
+msgstr "Eksporter"
+
+msgid "Select Taxonomies"
+msgstr "Velg taksonomier"
+
+msgid "Select Post Types"
+msgstr "Velg innleggstyper"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "Eksporterte 1 element."
+msgstr[1] ""
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Tag"
+msgstr "Stikkord"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "Taksonomien %s opprettet"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "Taksonomien %s oppdatert"
+
+msgid "Taxonomy draft updated."
+msgstr "Utkast til taksonomi oppdatert."
+
+msgid "Taxonomy scheduled for."
+msgstr "Taksonomi planlagt for."
+
+msgid "Taxonomy submitted."
+msgstr "Taksonomi innsendt."
+
+msgid "Taxonomy saved."
+msgstr "Taksonomi lagret."
+
+msgid "Taxonomy deleted."
+msgstr "Taksonomi slettet."
+
+msgid "Taxonomy updated."
+msgstr "Taksonomien er oppdatert."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Denne taksonomien kunne ikke registreres fordi nøkkelen er i bruk av en annen taksonomi som er registrert av en annen utvidelse eller et annet tema."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Taksonomien er synkronisert."
+msgstr[1] ""
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Taksonomi duplisert."
+msgstr[1] ""
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Taksonomi deaktivert."
+msgstr[1] ""
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Taksonomi aktivert."
+msgstr[1] ""
+
+msgid "Terms"
+msgstr "Vilkår"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Innleggstype synkronisert."
+msgstr[1] ""
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Innleggstype duplisert."
+msgstr[1] ""
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Innleggstype deaktivert."
+msgstr[1] ""
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Innleggstype aktivert."
+msgstr[1] ""
+
+msgid "Post Types"
+msgstr "Innleggstyper"
+
+msgid "Advanced Settings"
+msgstr "Avanserte innstillinger"
+
+msgid "Basic Settings"
+msgstr "Grunnleggende Innstillinger"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Denne innleggstypen kunne ikke registreres fordi nøkkelen er i bruk av en annen innleggstype som er registrert av en annen utvidelse eller et annet tema."
+
+msgid "Pages"
+msgstr "Sider"
+
+msgid "Link Existing Field Groups"
+msgstr "Koble eksisterende feltgrupper"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "Innleggstype %s opprettet"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "Legg til felt i %s"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "Innleggstype %s oppdatert"
+
+msgid "Post type draft updated."
+msgstr "Utkast til innleggstype oppdatert."
+
+msgid "Post type scheduled for."
+msgstr "Innleggstype planlagt for."
+
+msgid "Post type submitted."
+msgstr "Innsendt innleggstype."
+
+msgid "Post type saved."
+msgstr "Innleggstype lagret."
+
+msgid "Post type updated."
+msgstr "Innleggstype oppdatert."
+
+msgid "Post type deleted."
+msgstr "Innleggstype slettet."
+
+msgid "Type to search..."
+msgstr "Søk etter felt..."
+
+msgid "PRO Only"
+msgstr "Kun PRO"
+
+msgid "Field groups linked successfully."
+msgstr "Feltgruppene ble koblet til."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Importer innleggstyper og taksonomier som er registrert med Custom Post Type UI, og administrer dem med Next Fields. <a href=\"%s\">Kom i gang</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "taksonomi"
+
+msgid "post type"
+msgstr "innleggstype"
+
+msgid "Done"
+msgstr "Ferdig"
+
+msgid "Field Group(s)"
+msgstr "Feltgruppe(r)"
+
+msgid "Select one or many field groups..."
+msgstr "Velg én eller flere feltgrupper..."
+
+msgid "Please select the field groups to link."
+msgstr "Velg feltgrupper du vil koble sammen."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Feltgruppen ble koblet til."
+msgstr[1] "Feltgrupper koblet sammen."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Registrering mislyktes"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Dette elementet kunne ikke registreres fordi nøkkelen er i bruk av et annet element som er registrert av en annen utvidelse eller et annet tema."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Permissions"
+msgstr "Rettigheter"
+
+msgid "URLs"
+msgstr "URL-er"
+
+msgid "Visibility"
+msgstr "Synlighet"
+
+msgid "Labels"
+msgstr "Etiketter"
+
+msgid "Field Settings Tabs"
+msgstr "Faner for feltinnstillinger"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Next Fields-kortkodeverdi deaktivert for forhåndsvisning]"
+
+msgid "Close Modal"
+msgstr "Lukk modalvindu"
+
+msgid "Field moved to other group"
+msgstr "Felt flyttet til annen gruppe"
+
+msgid "Close modal"
+msgstr "Lukk vindu"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Start en ny gruppe med faner på denne fanen."
+
+msgid "New Tab Group"
+msgstr "Ny fanegruppe"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Bruk en stilisert avkrysningsboks ved hjelp av select2"
+
+msgid "Save Other Choice"
+msgstr "Lagre andre valg"
+
+msgid "Allow Other Choice"
+msgstr "Tillat andre valg"
+
+msgid "Add Toggle All"
+msgstr "Legg til Toggle All"
+
+msgid "Save Custom Values"
+msgstr "Lagre egendefinerte verdier"
+
+msgid "Allow Custom Values"
+msgstr "Tillat egendefinerte verdier"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Avmerkingsboksens egendefinerte verdier kan ikke være tomme. Fjern merket for tomme verdier."
+
+msgid "Updates"
+msgstr "Oppdateringer"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Next Custom Fields -logo"
+
+msgid "Save Changes"
+msgstr "Lagre endringer"
+
+msgid "Field Group Title"
+msgstr "Tittel på feltgruppe"
+
+msgid "Add title"
+msgstr "Legg til tittel"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Er du ny med Next Fields? Ta en kikk på vår <a href=\"%s\" target=\"_blank\">hurtigstart</a>."
+
+msgid "Add Field Group"
+msgstr "Legg til feltgruppe"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields bruker <a href=\"%s\" target=\"_blank\">feltgrupper</a> til å gruppere egendefinerte felt sammen, og deretter knytte disse feltene til redigeringsskjermbilder."
+
+msgid "Add Your First Field Group"
+msgstr "Legg til din første feltgruppe"
+
+msgid "Options Pages"
+msgstr "Sider med alternativer"
+
+msgid "Next Fields Blocks"
+msgstr "Next Fields-blokker"
+
+msgid "Gallery Field"
+msgstr "Galleri Felt"
+
+msgid "Flexible Content Field"
+msgstr "Fleksibelt innholdsfelt"
+
+msgid "Repeater Field"
+msgstr "Gjentakende felt"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Lås opp ekstra funksjoner med Next Fields"
+
+msgid "Delete Field Group"
+msgstr "Slett feltgruppe"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "Opprettet den %1$s kl %2$s"
+
+msgid "Group Settings"
+msgstr "Gruppeinnstillinger"
+
+msgid "Location Rules"
+msgstr "Regler for plassering"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"Velg mellom over 30 felttyper. <a href=\"%s\" target=\"_blank\">Lær mer</a> om dette."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Kom i gang med å opprette nye egendefinerte felt for innlegg, sider, egendefinerte innleggstyper og annet WordPress-innhold."
+
+msgid "Add Your First Field"
+msgstr "Legg til ditt første felt"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Legg til felt"
+
+msgid "Presentation"
+msgstr "Presentasjon"
+
+msgid "Validation"
+msgstr "Validering"
+
+msgid "General"
+msgstr "Generelt"
+
+msgid "Import JSON"
+msgstr "Importer JSON"
+
+msgid "Export As JSON"
+msgstr "Eksporter som JSON"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "Feltgruppe deaktivert."
+msgstr[1] "%s feltgrupper deaktivert."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "Feltgruppe aktivert."
+msgstr[1] "%s feltgrupper aktivert."
+
+msgid "Deactivate"
+msgstr "Deaktiver"
+
+msgid "Deactivate this item"
+msgstr "Deaktiver dette elementet"
+
+msgid "Activate"
+msgstr "Aktiver"
+
+msgid "Activate this item"
+msgstr "Aktiver dette elementet"
+
+msgid "Move field group to trash?"
+msgstr "Flytte feltgruppe til papirkurven?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Inaktiv"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Next Custom Fields og Next Custom Fields bør ikke være aktiverte samtidig. Vi har automatisk deaktivert Next Custom Fields."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Next Custom Fields og Next Custom Fields bør ikke være aktiverte samtidig. Vi har automatisk deaktivert Next Custom Fields."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s må ha en bruker med rollen %2$s."
+msgstr[1] "%1$s må ha en bruker med en av følgende roller: %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s må ha en gyldig bruker-ID."
+
+msgid "Invalid request."
+msgstr "Ugyldig forespørsel."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s er ikke en av %2$s"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s må ha termen %2$s."
+msgstr[1] "%1$s må ha én av følgende termer: %2$s"
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s må være av innleggstypen %2$s."
+msgstr[1] "%1$s må være en av følgende innleggstyper: %2$s"
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s må ha en gyldig innlegg-ID."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s må ha en gyldig vedlegg-ID."
+
+msgid "Show in REST API"
+msgstr "Vise i REST API"
+
+msgid "Enable Transparency"
+msgstr "Aktiver gjennomsiktighet"
+
+msgid "RGBA Array"
+msgstr "RGBA-rekke"
+
+msgid "RGBA String"
+msgstr "RGBA-streng"
+
+msgid "Hex String"
+msgstr "Hex-streng"
+
+msgid "Upgrade to PRO"
+msgstr "Oppgrader til Pro"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "'%s' is not a valid email address"
+msgstr "'‌‌%s' er ikke en gyldig e-postadresse"
+
+msgid "Color value"
+msgstr "Fargeverdi"
+
+msgid "Select default color"
+msgstr "Velg standardfarge"
+
+msgid "Clear color"
+msgstr "Fjern farge"
+
+msgid "Blocks"
+msgstr "Blokker"
+
+msgid "Options"
+msgstr "Alternativer"
+
+msgid "Users"
+msgstr "Brukere"
+
+msgid "Menu items"
+msgstr "Menyelementer"
+
+msgid "Widgets"
+msgstr "Widgeter"
+
+msgid "Attachments"
+msgstr "Vedlegg"
+
+msgid "Taxonomies"
+msgstr "Taksonomier"
+
+msgid "Posts"
+msgstr "Innlegg"
+
+msgid "Last updated: %s"
+msgstr "Sist oppdatert: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr "Beklager, dette innlegget kan ikke sjekkes for forskjeller."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Ugyldige parametere for feltgruppe."
+
+msgid "Awaiting save"
+msgstr "Venter på lagring"
+
+msgid "Saved"
+msgstr "Lagret"
+
+msgid "Import"
+msgstr "Importer"
+
+msgid "Review changes"
+msgstr "Gjennomgå endringer"
+
+msgid "Located in: %s"
+msgstr "Plassert i: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Plassert i utvidelse: %s"
+
+msgid "Located in theme: %s"
+msgstr "Plassert i tema: %s"
+
+msgid "Various"
+msgstr "Forskjellig"
+
+msgid "Sync changes"
+msgstr "Synkroniseringsendringer"
+
+msgid "Loading diff"
+msgstr "Laster diff"
+
+msgid "Review local JSON changes"
+msgstr "Se over lokale endinger for JSON"
+
+msgid "Visit website"
+msgstr "Besøk nettsted"
+
+msgid "View details"
+msgstr "Vis detaljer"
+
+msgid "Version %s"
+msgstr "Versjon %s"
+
+msgid "Information"
+msgstr "Informasjon"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Hjelpesenteret</a> . Supportmedarbeiderne på hjelpesenteret vårt vil hjelpe deg med mer omfattende, tekniske utfordringer."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Diskusjoner</a>. Vi har et aktivt og vennlig fellesskap på våre fellesskapsfora som kan hjelpe deg med å finne ut av hvordan Next Fields-verdenen fungerer."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Dokumentasjon</a>. Vår omfattende dokumentasjon inneholder referanser og veiledninger for de fleste situasjoner du kan komme ut for."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Vi er fanatiske når det gjelder support, og ønsker at du skal få mest mulig ut av nettstedet ditt med Next Fields. Hvis du støter på problemer, finnes det flere steder du kan få hjelp:"
+
+msgid "Help & Support"
+msgstr "Hjelp og brukerstøtte"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr "Bruk fanen «Hjelp og støtte» for å kontakte oss hvis du trenger hjelp."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"Før du oppretter din første feltgruppe, anbefaler vi at du først leser vår <a href=\"%s\" target=\"_blank\">Kom i gang</a>-guide for å gjøre deg kjent med utvidelsens filosofi og beste praksis."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"Med Next Custom Fields-utvidelsen får du en visuell skjema-bygger som lar deg tilpasse WordPress-redigeringsskjermene med ekstra felt, og en intuitiv API som viser tilpassede feltverdier i alle temamaler."
+
+msgid "Overview"
+msgstr "Oversikt"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "Lokasjonstypen \"%s\" er allerede registrert."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "Klassen \"%s\" finnes ikke."
+
+msgid "Invalid nonce."
+msgstr "Ugyldig engangskode."
+
+msgid "Error loading field."
+msgstr "Feil ved lasting av felt."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Feil</strong>: %s"
+
+msgid "Widget"
+msgstr "Widget"
+
+msgid "User Role"
+msgstr "Brukerrolle"
+
+msgid "Comment"
+msgstr "Kommentar"
+
+msgid "Post Format"
+msgstr "Innleggsformat"
+
+msgid "Menu Item"
+msgstr "Menypunkt"
+
+msgid "Post Status"
+msgstr "Innleggsstatus"
+
+msgid "Menus"
+msgstr "Menyer"
+
+msgid "Menu Locations"
+msgstr "Menylokasjoner"
+
+msgid "Menu"
+msgstr "Meny"
+
+msgid "Post Taxonomy"
+msgstr "Innleggs Taksanomi"
+
+msgid "Child Page (has parent)"
+msgstr "Underside (har forelder)"
+
+msgid "Parent Page (has children)"
+msgstr "Forelderside (har undersider)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Toppnivåside (ingen forelder)"
+
+msgid "Posts Page"
+msgstr "Innleggsside"
+
+msgid "Front Page"
+msgstr "Forside"
+
+msgid "Page Type"
+msgstr "Sidetype"
+
+msgid "Viewing back end"
+msgstr "Viser baksiden"
+
+msgid "Viewing front end"
+msgstr "Viser fremsiden"
+
+msgid "Logged in"
+msgstr "Innlogget"
+
+msgid "Current User"
+msgstr "Nåværende Bruker"
+
+msgid "Page Template"
+msgstr "Sidemal"
+
+msgid "Register"
+msgstr "Registrer"
+
+msgid "Add / Edit"
+msgstr "Legg til / Endre"
+
+msgid "User Form"
+msgstr "Brukerskjema"
+
+msgid "Page Parent"
+msgstr "Sideforelder"
+
+msgid "Super Admin"
+msgstr "Superadmin"
+
+msgid "Current User Role"
+msgstr "Nåværende Brukerrolle"
+
+msgid "Default Template"
+msgstr "Standardmal"
+
+msgid "Post Template"
+msgstr "Innleggsmal"
+
+msgid "Post Category"
+msgstr "Innleggskategori"
+
+msgid "All %s formats"
+msgstr "Alle %s-formater"
+
+msgid "Attachment"
+msgstr "Vedlegg"
+
+msgid "%s value is required"
+msgstr "%s verdi er påkrevd"
+
+msgid "Show this field if"
+msgstr "Vis dette feltet hvis"
+
+msgid "Conditional Logic"
+msgstr "Betinget logikk"
+
+msgid "and"
+msgstr "og"
+
+msgid "Local JSON"
+msgstr "Lokal JSON"
+
+msgid "Clone Field"
+msgstr "Klonefelt"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Vennligst sjekk at alle premium-tillegg (%s) er oppdatert til siste versjon."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+"Denne versjonen inneholder forbedringer til din database, og krever en oppgradering."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Takk for at du oppgraderer til %1$s v%2$s!"
+
+msgid "Database Upgrade Required"
+msgstr "Oppdatering av database er påkrevd"
+
+msgid "Options Page"
+msgstr "Side for alternativer"
+
+msgid "Gallery"
+msgstr "Galleri"
+
+msgid "Flexible Content"
+msgstr "Fleksibelt Innhold"
+
+msgid "Repeater"
+msgstr "Gjentaker"
+
+msgid "Back to all tools"
+msgstr "Tilbake til alle verktøy"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Om flere feltgrupper kommer på samme redigeringsskjerm, vil den første gruppens innstillinger bli brukt (den med laveste rekkefølgenummer)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr "<b>Velg</b> elementer for å <b>skjule</b> dem på redigeringsskjermen."
+
+msgid "Hide on screen"
+msgstr "Skjul på skjerm"
+
+msgid "Send Trackbacks"
+msgstr "Send tilbakesporinger"
+
+msgid "Tags"
+msgstr "Stikkord"
+
+msgid "Categories"
+msgstr "Kategorier"
+
+msgid "Page Attributes"
+msgstr "Sideattributter"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Author"
+msgstr "Forfatter"
+
+msgid "Slug"
+msgstr "Identifikator"
+
+msgid "Revisions"
+msgstr "Revisjoner"
+
+msgid "Comments"
+msgstr "Kommentarer"
+
+msgid "Discussion"
+msgstr "Diskusjon"
+
+msgid "Excerpt"
+msgstr "Utdrag"
+
+msgid "Content Editor"
+msgstr "Redigeringverktøy for innhold"
+
+msgid "Permalink"
+msgstr "Permalenke"
+
+msgid "Shown in field group list"
+msgstr "Vist i feltgruppeliste"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Feltgrupper med en lavere rekkefølge vil vises først"
+
+msgid "Order No."
+msgstr "Rekkefølgenr."
+
+msgid "Below fields"
+msgstr "Under felter"
+
+msgid "Below labels"
+msgstr "Under etiketter"
+
+msgid "Instruction Placement"
+msgstr "Instruksjonsplassering"
+
+msgid "Label Placement"
+msgstr "Etikettplassering"
+
+msgid "Side"
+msgstr "Sideordnet"
+
+msgid "Normal (after content)"
+msgstr "Normal (etter innhold)"
+
+msgid "High (after title)"
+msgstr "Høy (etter tittel)"
+
+msgid "Position"
+msgstr "Posisjon"
+
+msgid "Seamless (no metabox)"
+msgstr "Sømløs (ingen metaboks)"
+
+msgid "Standard (WP metabox)"
+msgstr "Standard (WP metaboks)"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Key"
+msgstr "Nøkkel"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Rekkefølge"
+
+msgid "Close Field"
+msgstr "Stengt felt"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "klasse"
+
+msgid "width"
+msgstr "bredde"
+
+msgid "Wrapper Attributes"
+msgstr "Attributter for innpakning"
+
+msgid "Required"
+msgstr "Obligatorisk"
+
+msgid "Instructions"
+msgstr "Instruksjoner"
+
+msgid "Field Type"
+msgstr "Felttype"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr "Enkelt ord, ingen mellomrom. Understrekning og bindestreker tillatt"
+
+msgid "Field Name"
+msgstr "Feltnavn"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Dette er navnet som vil vises på redigeringssiden"
+
+msgid "Field Label"
+msgstr "Feltetikett"
+
+msgid "Delete"
+msgstr "Slett"
+
+msgid "Delete field"
+msgstr "Slett felt"
+
+msgid "Move"
+msgstr "Flytt"
+
+msgid "Move field to another group"
+msgstr "Flytt felt til annen gruppe"
+
+msgid "Duplicate field"
+msgstr "Dupliser felt"
+
+msgid "Edit field"
+msgstr "Rediger felt"
+
+msgid "Drag to reorder"
+msgstr "Dra for å endre rekkefølge"
+
+msgid "Show this field group if"
+msgstr "Vis denne feltgruppen hvis"
+
+msgid "No updates available."
+msgstr "Ingen oppdateringer tilgjengelig."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr ""
+"Oppgradering av database fullført. <a href=\"%s\">Se hva som er nytt</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "Leser oppgraderingsoppgaver..."
+
+msgid "Upgrade failed."
+msgstr "Oppgradering milsyktes."
+
+msgid "Upgrade complete."
+msgstr "Oppgradering fullført."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "Oppgraderer data til versjon %s"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"Det er sterkt anbefalt at du sikkerhetskopierer databasen før du fortsetter. Er du sikker på at du vil kjøre oppdateringen nå?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Vennligst velg minst ett nettsted å oppgradere."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr ""
+"Databaseoppgradering fullført. <a href=\"%s\">Tilbake til kontrollpanelet for nettverket</a>"
+
+msgid "Site is up to date"
+msgstr "Nettstedet er oppdatert"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "Nettstedet krever databaseoppgradering fra %1$s til %2$s"
+
+msgid "Site"
+msgstr "Nettsted"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Oppgrader nettsteder"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"Følgende nettsteder krever en DB-oppgradering. Kryss av for de du ønsker å oppgradere og klikk så %s."
+
+msgid "Add rule group"
+msgstr "Legg til regelgruppe"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Lag et sett regler for å bestemme hvilke skjermer som skal bruke disse avanserte egendefinerte feltene"
+
+msgid "Rules"
+msgstr "Regler"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy to clipboard"
+msgstr "Kopier til utklippstavle"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Velg de feltgruppene du ønsker å eksportere og velgs så din eksportmetode. Eksporter som JSON til en json-fil som du senere kan importere til en annen Next Fields-installasjon. Bruk Generer PHP-knappen til å eksportere til PHP-kode som du kan sette inn i ditt tema."
+
+msgid "Select Field Groups"
+msgstr "Velg feltgrupper"
+
+msgid "No field groups selected"
+msgstr "Ingen feltgrupper valgt"
+
+msgid "Generate PHP"
+msgstr "Generer PHP"
+
+msgid "Export Field Groups"
+msgstr "Eksporter feltgrupper"
+
+msgid "Import file empty"
+msgstr "Importfil tom"
+
+msgid "Incorrect file type"
+msgstr "Feil filtype"
+
+msgid "Error uploading file. Please try again"
+msgstr "Filopplastingsfeil. Vennligst forsøk på nytt"
+
+msgid "Import Field Groups"
+msgstr "Importer feltgrupper"
+
+msgid "Sync"
+msgstr "Synk"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "Velg %s"
+
+msgid "Duplicate"
+msgstr "Dupliser"
+
+msgid "Duplicate this item"
+msgstr "Dupliser dette elementet"
+
+msgid "Supports"
+msgstr "Brukerstøtte"
+
+msgid "Documentation"
+msgstr "Dokumentasjon"
+
+msgid "Description"
+msgstr "Beskrivelse"
+
+msgid "Sync available"
+msgstr "Synk tilgjengelig"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "Feltgruppe synkronisert."
+msgstr[1] "%s feltgrupper synkronisert."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "Feltgruppe duplisert."
+msgstr[1] "%s feltgrupper duplisert."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Aktiv <span class=\"count\">(%s)</span>"
+msgstr[1] "Aktive<span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Gjennomgå nettsteder og oppgrader"
+
+msgid "Upgrade Database"
+msgstr "Oppgrader database"
+
+msgid "Custom Fields"
+msgstr "Egendefinerte felt"
+
+msgid "Move Field"
+msgstr "Flytt felt"
+
+msgid "Please select the destination for this field"
+msgstr "Vennligst velg destinasjon for dette feltet"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "%1$s feltet kan nå bli funnet i feltgruppen %2$s"
+
+msgid "Move Complete."
+msgstr "Flytting fullført."
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Field Keys"
+msgstr "Feltnøkler"
+
+msgid "Settings"
+msgstr "Innstillinger"
+
+msgid "Location"
+msgstr "Plassering"
+
+msgid "Null"
+msgstr "Null"
+
+msgid "copy"
+msgstr "kopi"
+
+msgid "(this field)"
+msgstr "(dette feltet)"
+
+msgid "Checked"
+msgstr "Avkrysset"
+
+msgid "Move Custom Field"
+msgstr "Flytt egendefinert felt"
+
+msgid "No toggle fields available"
+msgstr "Ingen vekslefelt er tilgjengelige"
+
+msgid "Field group title is required"
+msgstr "Feltgruppetittel er obligatorisk"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr "Dette feltet kan ikke flyttes før endringene har blitt lagret"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "Strengen \"field_\" kan ikke brukes i starten på et feltnavn"
+
+msgid "Field group draft updated."
+msgstr "Kladd for feltgruppe oppdatert."
+
+msgid "Field group scheduled for."
+msgstr "Feltgruppe planlagt til."
+
+msgid "Field group submitted."
+msgstr "Feltgruppe innsendt."
+
+msgid "Field group saved."
+msgstr "Feltgruppe lagret."
+
+msgid "Field group published."
+msgstr "Feltgruppe publisert."
+
+msgid "Field group deleted."
+msgstr "Feltgruppe slettet."
+
+msgid "Field group updated."
+msgstr "Feltgruppe oppdatert."
+
+msgid "Tools"
+msgstr "Verktøy"
+
+msgid "is not equal to"
+msgstr "er ikke lik til"
+
+msgid "is equal to"
+msgstr "er lik"
+
+msgid "Forms"
+msgstr "Skjema"
+
+msgid "Page"
+msgstr "Side"
+
+msgid "Post"
+msgstr "Innlegg"
+
+msgid "Relational"
+msgstr "Relasjonell"
+
+msgid "Choice"
+msgstr "Valg"
+
+msgid "Basic"
+msgstr "Grunnleggende"
+
+msgid "Unknown"
+msgstr "Ukjent"
+
+msgid "Field type does not exist"
+msgstr "Felttype eksisterer ikke"
+
+msgid "Spam Detected"
+msgstr "Spam oppdaget"
+
+msgid "Post updated"
+msgstr "Innlegg oppdatert"
+
+msgid "Update"
+msgstr "Oppdater"
+
+msgid "Validate Email"
+msgstr "Valider e-post"
+
+msgid "Content"
+msgstr "Innhold"
+
+msgid "Title"
+msgstr "Tittel"
+
+msgid "Edit field group"
+msgstr "Rediger feltgruppe"
+
+msgid "Selection is less than"
+msgstr "Valget er mindre enn"
+
+msgid "Selection is greater than"
+msgstr "Valget er større enn"
+
+msgid "Value is less than"
+msgstr "Verdi er mindre enn"
+
+msgid "Value is greater than"
+msgstr "Verdi er større enn"
+
+msgid "Value contains"
+msgstr "Verdi inneholder"
+
+msgid "Value matches pattern"
+msgstr "Verdi passer til mønster"
+
+msgid "Value is not equal to"
+msgstr "Verdi er ikke lik"
+
+msgid "Value is equal to"
+msgstr "Verdi er lik"
+
+msgid "Has no value"
+msgstr "Har ingen verdi"
+
+msgid "Has any value"
+msgstr "Har en verdi"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Are you sure?"
+msgstr "Er du sikker?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d felter krever oppmerksomhet"
+
+msgid "1 field requires attention"
+msgstr "1 felt krever oppmerksomhet"
+
+msgid "Validation failed"
+msgstr "Validering feilet"
+
+msgid "Validation successful"
+msgstr "Validering vellykket"
+
+msgid "Restricted"
+msgstr "Begrenset"
+
+msgid "Collapse Details"
+msgstr "Trekk sammen detaljer"
+
+msgid "Expand Details"
+msgstr "Utvid detaljer"
+
+msgid "Uploaded to this post"
+msgstr "Lastet opp til dette innlegget"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Oppdater"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr ""
+"Endringene du har gjort vil gå tapt om du navigerer bort fra denne siden"
+
+msgid "File type must be %s."
+msgstr "Filtype må være %s."
+
+msgid "or"
+msgstr "eller"
+
+msgid "File size must not exceed %s."
+msgstr "Filstørrelsen må ikke overstige %s."
+
+msgid "File size must be at least %s."
+msgstr "Filstørrelse må minst være %s."
+
+msgid "Image height must not exceed %dpx."
+msgstr "Bildehøyde må ikke overstige %dpx."
+
+msgid "Image height must be at least %dpx."
+msgstr "Bildehøyde må være minst %dpx."
+
+msgid "Image width must not exceed %dpx."
+msgstr "Bildebredde må ikke overstige %dpx."
+
+msgid "Image width must be at least %dpx."
+msgstr "Bildebredde må være minst %dpx."
+
+msgid "(no title)"
+msgstr "(ingen tittel)"
+
+msgid "Full Size"
+msgstr "Full størrelse"
+
+msgid "Large"
+msgstr "Stor"
+
+msgid "Medium"
+msgstr "Middels"
+
+msgid "Thumbnail"
+msgstr "Miniatyrbilde"
+
+msgid "(no label)"
+msgstr "(ingen etikett)"
+
+msgid "Sets the textarea height"
+msgstr "Setter høyde på tekstområde"
+
+msgid "Rows"
+msgstr "Rader"
+
+msgid "Text Area"
+msgstr "Tekstområde"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr "Legg en ekstra avkryssningsboks foran for å veksle alle valg"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "Lagre \"egendefinerte\" verdier til feltvalg"
+
+msgid "Allow 'custom' values to be added"
+msgstr "Tillat 'egendefinerte' verdier til å bli lagt til"
+
+msgid "Add new choice"
+msgstr "Legg til nytt valg"
+
+msgid "Toggle All"
+msgstr "Veksle alle"
+
+msgid "Allow Archives URLs"
+msgstr "Tillat arkiv-URLer"
+
+msgid "Archives"
+msgstr "Arkiv"
+
+msgid "Page Link"
+msgstr "Sidelenke"
+
+msgid "Add"
+msgstr "Legg til"
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "%s added"
+msgstr "%s lagt til"
+
+msgid "%s already exists"
+msgstr "%s finnes allerede"
+
+msgid "User unable to add new %s"
+msgstr "Bruker kan ikke legge til ny %s"
+
+msgid "Term ID"
+msgstr "Term-ID"
+
+msgid "Term Object"
+msgstr "Term-objekt"
+
+msgid "Load value from posts terms"
+msgstr "Last verdi fra innleggstermer"
+
+msgid "Load Terms"
+msgstr "Last termer"
+
+msgid "Connect selected terms to the post"
+msgstr "Koble valgte termer til innlegget"
+
+msgid "Save Terms"
+msgstr "Lagre termer"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Tillat at nye termer legges til ved redigering"
+
+msgid "Create Terms"
+msgstr "Lag termer"
+
+msgid "Radio Buttons"
+msgstr "Radioknapper"
+
+msgid "Single Value"
+msgstr "Enkeltverdi"
+
+msgid "Multi Select"
+msgstr "Flervalg"
+
+msgid "Checkbox"
+msgstr "Avkrysningsboks"
+
+msgid "Multiple Values"
+msgstr "Flere verdier"
+
+msgid "Select the appearance of this field"
+msgstr "Velg visning av dette feltet"
+
+msgid "Appearance"
+msgstr "Utseende"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Velg taksonomi som skal vises"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "Ingen %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "Verdi må være lik eller lavere enn %d"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "Verdi må være lik eller høyere enn %d"
+
+msgid "Value must be a number"
+msgstr "Verdi må være et tall"
+
+msgid "Number"
+msgstr "Tall"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "Lagre \"andre\" verdier til feltets valg"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "Legg \"andre\"-valget for å tillate egendefinerte verdier"
+
+msgid "Other"
+msgstr "Andre"
+
+msgid "Radio Button"
+msgstr "Radioknapp"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Definer et endepunkt å stanse for det forrige trekkspillet. Dette trekkspillet vil ikke være synlig."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Tillat dette trekkspillet å åpne uten å lukke andre."
+
+msgid "Multi-Expand"
+msgstr "Fler-utvid"
+
+msgid "Display this accordion as open on page load."
+msgstr "Vis dette trekkspillet som åpent ved sidelastingen."
+
+msgid "Open"
+msgstr "Åpne"
+
+msgid "Accordion"
+msgstr "Trekkspill"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Begrens hvilke filer som kan lastes opp"
+
+msgid "File ID"
+msgstr "Fil-ID"
+
+msgid "File URL"
+msgstr "URL til fil"
+
+msgid "File Array"
+msgstr "Filrekke"
+
+msgid "Add File"
+msgstr "Legg til fil"
+
+msgid "No file selected"
+msgstr "Ingen fil valgt"
+
+msgid "File name"
+msgstr "Filnavn"
+
+msgid "Update File"
+msgstr "Oppdater fil"
+
+msgid "Edit File"
+msgstr "Rediger fil"
+
+msgid "Select File"
+msgstr "Velg fil"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "Password"
+msgstr "Passord"
+
+msgid "Specify the value returned"
+msgstr "Angi returnert verdi"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "Bruk ajax for lat lastingsvalg?"
+
+msgid "Enter each default value on a new line"
+msgstr "Angi hver standardverdi på en ny linje"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Velg"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "Innlasting feilet"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "Søker&hellip;"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "Laster flere resultat&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Du kan kun velge %d elementer"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Du kan kun velge 1 element"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Vennligst slett %d tegn"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Vennligst slett 1 tegn"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Vennligst angi %d eller flere tegn"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Vennligst angi 1 eller flere tegn"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "Ingen treff funnet"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr ""
+"%d resultater er tilgjengelige, bruk opp- og nedpiltaster for å navigere."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Ett resultat er tilgjengelig, trykk enter for å velge det."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Velg"
+
+msgid "User ID"
+msgstr "Bruker-ID"
+
+msgid "User Object"
+msgstr "Bruker-objekt"
+
+msgid "User Array"
+msgstr "Bruker-rekke"
+
+msgid "All user roles"
+msgstr "Alle brukerroller"
+
+msgid "Filter by Role"
+msgstr "Filtrer etter rolle"
+
+msgid "User"
+msgstr "Bruker"
+
+msgid "Separator"
+msgstr "Skille"
+
+msgid "Select Color"
+msgstr "Velg farge"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Clear"
+msgstr "Fjern"
+
+msgid "Color Picker"
+msgstr "Fargevelger"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Velg"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Utført"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Nå"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Tidssone"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Mikrosekund"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Millisekund"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "Sekund"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Minutt"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Time"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Tid"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Velg tid"
+
+msgid "Date Time Picker"
+msgstr "Datovelger"
+
+msgid "Endpoint"
+msgstr "Endepunkt"
+
+msgid "Left aligned"
+msgstr "Venstrejustert"
+
+msgid "Top aligned"
+msgstr "Toppjustert"
+
+msgid "Placement"
+msgstr "Plassering"
+
+msgid "Tab"
+msgstr "Fane"
+
+msgid "Value must be a valid URL"
+msgstr "Verdien må være en gyldig URL"
+
+msgid "Link URL"
+msgstr "Lenke-URL"
+
+msgid "Link Array"
+msgstr "Lenkerekke"
+
+msgid "Opens in a new window/tab"
+msgstr "Åpnes i en ny fane"
+
+msgid "Select Link"
+msgstr "Velg lenke"
+
+msgid "Link"
+msgstr "Lenke"
+
+msgid "Email"
+msgstr "E-post"
+
+msgid "Step Size"
+msgstr "Trinnstørrelse"
+
+msgid "Maximum Value"
+msgstr "Maksimumsverdi"
+
+msgid "Minimum Value"
+msgstr "Minimumsverdi"
+
+msgid "Range"
+msgstr "Område"
+
+msgid "Both (Array)"
+msgstr "Begge (rekke)"
+
+msgid "Label"
+msgstr "Etikett"
+
+msgid "Value"
+msgstr "Verdi"
+
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Horizontal"
+msgstr "Horisontal"
+
+msgid "red : Red"
+msgstr "rød : Rød"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"For mer kontroll, kan du spesifisere både en verdi og en etikett som dette:"
+
+msgid "Enter each choice on a new line."
+msgstr "Tast inn hvert valg på en ny linje."
+
+msgid "Choices"
+msgstr "Valg"
+
+msgid "Button Group"
+msgstr "Knappegruppe"
+
+msgid "Allow Null"
+msgstr "Tillat null"
+
+msgid "Parent"
+msgstr "Forelder"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "TinyMCE vil ikke bli initialisert før dette feltet er klikket"
+
+msgid "Delay Initialization"
+msgstr "Forsinke initialisering"
+
+msgid "Show Media Upload Buttons"
+msgstr "Vis opplastingsknapper for mediefiler"
+
+msgid "Toolbar"
+msgstr "Verktøylinje"
+
+msgid "Text Only"
+msgstr "Kun tekst"
+
+msgid "Visual Only"
+msgstr "Kun visuell"
+
+msgid "Visual & Text"
+msgstr "Visuell og tekst"
+
+msgid "Tabs"
+msgstr "Faner"
+
+msgid "Click to initialize TinyMCE"
+msgstr "Klikk for å initialisere TinyMCE"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Visual"
+msgstr "Visuell"
+
+msgid "Value must not exceed %d characters"
+msgstr "Verdi må ikke overstige %d tegn"
+
+msgid "Leave blank for no limit"
+msgstr "La være tom for ingen begrensning"
+
+msgid "Character Limit"
+msgstr "Tegnbegrensing"
+
+msgid "Appears after the input"
+msgstr "Vises etter input"
+
+msgid "Append"
+msgstr "Tilføy"
+
+msgid "Appears before the input"
+msgstr "Vises før input"
+
+msgid "Prepend"
+msgstr "Legg til foran"
+
+msgid "Appears within the input"
+msgstr "Vises innenfor input"
+
+msgid "Placeholder Text"
+msgstr "Plassholder-tekst"
+
+msgid "Appears when creating a new post"
+msgstr "Vises når nytt innlegg lages"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s krever minst %2$s valgt"
+msgstr[1] "%1$s krever minst %2$s valgte"
+
+msgid "Post ID"
+msgstr "Innleggs-ID"
+
+msgid "Post Object"
+msgstr "Innleggsobjekt"
+
+msgid "Maximum Posts"
+msgstr "Maksimum antall innlegg"
+
+msgid "Minimum Posts"
+msgstr "Minimum antall innlegg"
+
+msgid "Featured Image"
+msgstr "Fremhevet bilde"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Valgte elementer vil bli vist for hvert resultat"
+
+msgid "Elements"
+msgstr "Elementer"
+
+msgid "Taxonomy"
+msgstr "Taksonomi"
+
+msgid "Post Type"
+msgstr "Innholdstype"
+
+msgid "Filters"
+msgstr "Filtre"
+
+msgid "All taxonomies"
+msgstr "Alle taksonomier"
+
+msgid "Filter by Taxonomy"
+msgstr "Filtrer etter taksonomi"
+
+msgid "All post types"
+msgstr "Alle innholdstyper"
+
+msgid "Filter by Post Type"
+msgstr "Filtrer etter innholdstype"
+
+msgid "Search..."
+msgstr "Søk..."
+
+msgid "Select taxonomy"
+msgstr "Velg taksonomi"
+
+msgid "Select post type"
+msgstr "Velg innholdstype"
+
+msgid "No matches found"
+msgstr "Ingen treff funnet"
+
+msgid "Loading"
+msgstr "Laster"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "Maksimal verdi nådd ( {max} verdier )"
+
+msgid "Relationship"
+msgstr "Forhold"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Kommaseparert liste. La være tom for alle typer"
+
+msgid "Allowed File Types"
+msgstr "Tillatte filtyper"
+
+msgid "Maximum"
+msgstr "Maksimum"
+
+msgid "File size"
+msgstr "Filstørrelse"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Begrens hvilke bilder som kan lastes opp"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Uploaded to post"
+msgstr "Lastet opp til innlegget"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Limit the media library choice"
+msgstr "Begrens mediabibilotekutvalget"
+
+msgid "Library"
+msgstr "Bibliotek"
+
+msgid "Preview Size"
+msgstr "Forhåndsvis størrelse"
+
+msgid "Image ID"
+msgstr "Bilde-ID"
+
+msgid "Image URL"
+msgstr "Bilde-URL"
+
+msgid "Image Array"
+msgstr "Bilderekke"
+
+msgid "Specify the returned value on front end"
+msgstr "Angi den returnerte verdien på fremsiden"
+
+msgid "Return Value"
+msgstr "Returverdi"
+
+msgid "Add Image"
+msgstr "Legg til bilde"
+
+msgid "No image selected"
+msgstr "Intet bilde valgt"
+
+msgid "Remove"
+msgstr "Fjern"
+
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "All images"
+msgstr "Alle bilder"
+
+msgid "Update Image"
+msgstr "Oppdater bilde"
+
+msgid "Edit Image"
+msgstr "Rediger bilde"
+
+msgid "Select Image"
+msgstr "Velg bilde"
+
+msgid "Image"
+msgstr "Bilde"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr "Tillat HTML-markering vises som synlig tekst i stedet for gjengivelse"
+
+msgid "Escape HTML"
+msgstr "Unnslipp HTML"
+
+msgid "No Formatting"
+msgstr "Ingen formatering"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Legg automatisk til &lt;br&gt;"
+
+msgid "Automatically add paragraphs"
+msgstr "Legg til avsnitt automatisk"
+
+msgid "Controls how new lines are rendered"
+msgstr "Kontrollerer hvordan nye linjer er gjengitt"
+
+msgid "New Lines"
+msgstr "Nye linjer"
+
+msgid "Week Starts On"
+msgstr "Uken starter på"
+
+msgid "The format used when saving a value"
+msgstr "Formatet som er brukt ved lagring av verdi"
+
+msgid "Save Format"
+msgstr "Lagringsformat"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Uke"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Forrige"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Neste"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "I dag"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Ferdig"
+
+msgid "Date Picker"
+msgstr "Datovelger"
+
+msgid "Width"
+msgstr "Bredde"
+
+msgid "Embed Size"
+msgstr "Innbyggingsstørrelse"
+
+msgid "Enter URL"
+msgstr "Angi URL"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "Tekst vist når inaktiv"
+
+msgid "Off Text"
+msgstr "Tekst for av"
+
+msgid "Text shown when active"
+msgstr "Tekst vist når aktiv"
+
+msgid "On Text"
+msgstr "Tekst for på"
+
+msgid "Stylized UI"
+msgstr "Stilisert UI"
+
+msgid "Default Value"
+msgstr "Standardverdi"
+
+msgid "Displays text alongside the checkbox"
+msgstr "Viser tekst ved siden av avkrysingsboksen"
+
+msgid "Message"
+msgstr "Melding"
+
+msgid "No"
+msgstr "Nei"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "True / False"
+msgstr "Sann/Usann"
+
+msgid "Row"
+msgstr "Rad"
+
+msgid "Table"
+msgstr "Tabell"
+
+msgid "Block"
+msgstr "Blokk"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Spesifiser stil brukt til å gjengi valgte felt"
+
+msgid "Layout"
+msgstr "Oppsett"
+
+msgid "Sub Fields"
+msgstr "Underfelt"
+
+msgid "Group"
+msgstr "Gruppe"
+
+msgid "Customize the map height"
+msgstr "Tilpass karthøyden"
+
+msgid "Height"
+msgstr "Høyde"
+
+msgid "Set the initial zoom level"
+msgstr "Velg første zoomnivå"
+
+msgid "Zoom"
+msgstr "Forstørr"
+
+msgid "Center the initial map"
+msgstr "Sentrer det opprinnelige kartet"
+
+msgid "Center"
+msgstr "Midtstill"
+
+msgid "Search for address..."
+msgstr "Søk etter adresse..."
+
+msgid "Find current location"
+msgstr "Finn gjeldende plassering"
+
+msgid "Clear location"
+msgstr "Fjern plassering"
+
+msgid "Search"
+msgstr "Søk"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Beklager, denne nettleseren støtter ikke geolokalisering"
+
+msgid "Google Map"
+msgstr "Google Maps"
+
+msgid "The format returned via template functions"
+msgstr "Formatet returnert via malfunksjoner"
+
+msgid "Return Format"
+msgstr "Returformat"
+
+msgid "Custom:"
+msgstr "Egendefinert:"
+
+msgid "The format displayed when editing a post"
+msgstr "Format som vises når innlegg redigeres"
+
+msgid "Display Format"
+msgstr "Vist format"
+
+msgid "Time Picker"
+msgstr "Tidsvelger"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "Inaktiv <span class=\"count\">(%s)</span>"
+msgstr[1] "Inaktive <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "Ingen felt funnet i papirkurven"
+
+msgid "No Fields found"
+msgstr "Ingen felter funnet"
+
+msgid "Search Fields"
+msgstr "Søk felt"
+
+msgid "View Field"
+msgstr "Vis felt"
+
+msgid "New Field"
+msgstr "Nytt felt"
+
+msgid "Edit Field"
+msgstr "Rediger felt"
+
+msgid "Add New Field"
+msgstr "Legg til nytt felt"
+
+msgid "Field"
+msgstr "Felt"
+
+msgid "Fields"
+msgstr "Felter"
+
+msgid "No Field Groups found in Trash"
+msgstr "Ingen feltgrupper funnet i papirkurven"
+
+msgid "No Field Groups found"
+msgstr "Ingen feltgrupper funnet"
+
+msgid "Search Field Groups"
+msgstr "Søk feltgrupper"
+
+msgid "View Field Group"
+msgstr "Vis feltgruppe"
+
+msgid "New Field Group"
+msgstr "Ny feltgruppe"
+
+msgid "Edit Field Group"
+msgstr "Rediger feltgruppe"
+
+msgid "Add New Field Group"
+msgstr "Legg til ny feltgruppe"
+
+msgid "Add New"
+msgstr "Legg til ny"
+
+msgid "Field Group"
+msgstr "Feltgruppe"
+
+msgid "Field Groups"
+msgstr "Feltgrupper"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr "Tilpass WordPress med kraftfulle, profesjonelle og intuitive felt."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+msgid "Block type name is required."
+msgstr ""
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr ""
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "Alternativer er oppdatert"
+
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr ""
+
+msgid "Check Again"
+msgstr "Sjekk igjen"
+
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr ""
+
+msgid "Publish"
+msgstr "Publiser"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Ingen egendefinerte feltgrupper funnet for denne valg-siden. <a href=\"%s\">Opprette en egendefinert feltgruppe</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Feil</b>. Kan ikke koble til oppdateringsserveren"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Velg ett eller flere felt du ønsker å klone"
+
+msgid "Display"
+msgstr "Vis"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Angi stil som brukes til å gjengi klone-feltet"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "Gruppe (viser valgt felt i en gruppe innenfor dette feltet)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Sømløs (erstatter dette feltet med utvalgte felter)"
+
+msgid "Labels will be displayed as %s"
+msgstr "Etiketter vises som %s"
+
+msgid "Prefix Field Labels"
+msgstr "Prefiks feltetiketter"
+
+msgid "Values will be saved as %s"
+msgstr "Verdier vil bli lagret som %s"
+
+msgid "Prefix Field Names"
+msgstr "Prefiks feltnavn"
+
+msgid "Unknown field"
+msgstr "Ukjent felt"
+
+msgid "Unknown field group"
+msgstr "Ukjent feltgruppe"
+
+msgid "All fields from %s field group"
+msgstr "Alle felt fra %s feltgruppe"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Legg til rad"
+
+#, fuzzy
+#| msgid "layout"
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "oppsett"
+msgstr[1] "oppsett"
+
+msgid "layouts"
+msgstr "oppsett"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Dette feltet krever minst {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr ""
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} tilgjengelig (maks {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} kreves (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Fleksibelt innholdsfelt krever minst en layout"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Klikk \"%s\"-knappen nedenfor for å begynne å lage oppsettet"
+
+msgid "Add layout"
+msgstr "Legg til oppsett"
+
+msgid "Duplicate layout"
+msgstr ""
+
+msgid "Remove layout"
+msgstr "Fjern oppsett"
+
+msgid "Click to toggle"
+msgstr "Klikk for å veksle"
+
+msgid "Delete Layout"
+msgstr "Slett oppsett"
+
+msgid "Duplicate Layout"
+msgstr "Dupliser oppsett"
+
+msgid "Add New Layout"
+msgstr "Legg til nytt oppsett"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Legg til oppsett"
+
+msgid "Min"
+msgstr "Minimum"
+
+msgid "Max"
+msgstr "Maksimum"
+
+msgid "Minimum Layouts"
+msgstr "Minimum oppsett"
+
+msgid "Maximum Layouts"
+msgstr "Maksimum oppsett"
+
+msgid "Button Label"
+msgstr "Knappetikett"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Legg bildet til galleri"
+
+msgid "Maximum selection reached"
+msgstr "Maksimalt utvalg nådd"
+
+msgid "Length"
+msgstr "Lengde"
+
+msgid "Caption"
+msgstr "Bildetekst"
+
+msgid "Alt Text"
+msgstr "Alternativ tekst"
+
+msgid "Add to gallery"
+msgstr "Legg til galleri"
+
+msgid "Bulk actions"
+msgstr "Massehandlinger"
+
+msgid "Sort by date uploaded"
+msgstr "Sorter etter dato lastet opp"
+
+msgid "Sort by date modified"
+msgstr "Sorter etter dato endret"
+
+msgid "Sort by title"
+msgstr "Sorter etter tittel"
+
+msgid "Reverse current order"
+msgstr "Snu gjeldende rekkefølge"
+
+msgid "Close"
+msgstr "Lukk"
+
+msgid "Minimum Selection"
+msgstr "Minimum antall valg"
+
+msgid "Maximum Selection"
+msgstr "Maksimum antall valg"
+
+msgid "Allowed file types"
+msgstr "Tillatte filtyper"
+
+msgid "Insert"
+msgstr "Sett inn"
+
+msgid "Specify where new attachments are added"
+msgstr "Angi hvor nye vedlegg er lagt"
+
+msgid "Append to the end"
+msgstr "Tilføy til slutten"
+
+msgid "Prepend to the beginning"
+msgstr "Sett inn foran"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Minimum antall rader nådd ({min} rader)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Maksimum antall rader nådd ({max} rader)"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+msgid "Rows Per Page"
+msgstr ""
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "Minimum antall rader"
+
+msgid "Maximum Rows"
+msgstr "Maksimum antall rader"
+
+msgid "Collapsed"
+msgstr "Sammenfoldet"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Velg et underfelt å vise når raden er skjult"
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Dra for å endre rekkefølge"
+
+msgid "Add row"
+msgstr "Legg til rad"
+
+msgid "Duplicate row"
+msgstr ""
+
+msgid "Remove row"
+msgstr "Fjern rad"
+
+msgid "Current Page"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Forside"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Innleggsside"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Forside"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Innleggsside"
+
+msgid "No block types exist"
+msgstr ""
+
+msgid "No options pages exist"
+msgstr "Ingen side for alternativer eksisterer"
+
+msgid "Deactivate License"
+msgstr "Deaktiver lisens"
+
+msgid "Activate License"
+msgstr "Aktiver lisens"
+
+msgid "License Information"
+msgstr "Lisensinformasjon"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"For å låse opp oppdateringer må lisensnøkkelen skrives inn under. Se <a href=\"%s\" target=\"_blank\">detaljer og priser</a> dersom du ikke har lisensnøkkel."
+
+msgid "License Key"
+msgstr "Lisensnøkkel"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+msgid "Retry Activation"
+msgstr ""
+
+msgid "Update Information"
+msgstr "Oppdateringsinformasjon"
+
+msgid "Current Version"
+msgstr "Gjeldende versjon"
+
+msgid "Latest Version"
+msgstr "Siste versjon"
+
+msgid "Update Available"
+msgstr "Oppdatering tilgjengelig"
+
+msgid "Upgrade Notice"
+msgstr "Oppgraderingsvarsel"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Oppgi lisensnøkkelen ovenfor for låse opp oppdateringer"
+
+msgid "Update Plugin"
+msgstr "Oppdater plugin"
+
+msgid "Please reactivate your license to unlock updates"
+msgstr ""

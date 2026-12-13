@@ -1,0 +1,28 @@
+/* Next Custom Fields - Clone field (edit screen). */
+
+/* Seamless: no box or label of its own; the cloned fields look like part of the group. */
+.next-custom-fields-field.next-custom-fields-field-clone.-seamless {
+	padding: 0 !important;
+	border: 0 !important;
+}
+
+.next-custom-fields-field.next-custom-fields-field-clone.-seamless > .next-custom-fields-label {
+	display: none;
+}
+
+.next-custom-fields-field.next-custom-fields-field-clone.-seamless > .next-custom-fields-input > .next-custom-fields-clone-seamless {
+	border: 0;
+	background: transparent;
+}
+
+.next-custom-fields-field.next-custom-fields-field-clone.-seamless > .next-custom-fields-input > .next-custom-fields-clone-seamless > .next-custom-fields-field {
+	border-top: 1px solid #eee;
+}
+
+.next-custom-fields-clone-warning {
+	margin: 0 0 6px;
+	padding: 8px 12px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+	color: var(--ncf-heading, #1d2327);
+}

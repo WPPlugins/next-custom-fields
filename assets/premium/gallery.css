@@ -1,0 +1,203 @@
+/* Next Custom Fields - Gallery field (edit screen). */
+
+.next-custom-fields-gallery {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+}
+
+.next-custom-fields-gallery-main {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+/* Empty state */
+.next-custom-fields-gallery .next-custom-fields-gallery-empty {
+	display: none;
+	margin: 0 0 8px;
+	padding: 24px 12px;
+	border: 1px dashed var(--ncf-border-strong, #c3c4c7);
+	border-radius: 4px;
+	color: var(--ncf-muted, #646970);
+	text-align: center;
+}
+
+.next-custom-fields-gallery.-empty .next-custom-fields-gallery-empty {
+	display: block;
+}
+
+/* Thumbnail grid */
+.next-custom-fields-gallery .next-custom-fields-gallery-items {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.next-custom-fields-gallery.-empty .next-custom-fields-gallery-items {
+	display: none;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-item {
+	position: relative;
+	margin: 0;
+	aspect-ratio: 1 / 1;
+	border: 1px solid var(--ncf-border, #dcdcde);
+	border-radius: 4px;
+	background: var(--ncf-surface-2, #f6f7f7);
+	overflow: hidden;
+	cursor: move;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-item.-active {
+	border-color: var(--ncf-accent, #2271b1);
+	box-shadow: 0 0 0 2px var(--ncf-accent, #2271b1);
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-thumb {
+	display: block;
+	width: 100%;
+	height: 100%;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-thumb:focus {
+	outline: 2px solid var(--ncf-accent, #2271b1);
+	outline-offset: -2px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-remove {
+	position: absolute;
+	top: 4px;
+	right: 4px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.6);
+	color: #fff;
+	cursor: pointer;
+	opacity: 0;
+	transition: opacity 0.15s;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-item:hover .next-custom-fields-gallery-remove,
+.next-custom-fields-gallery .next-custom-fields-gallery-remove:focus {
+	opacity: 1;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-remove:hover {
+	background: #b32d2e;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-placeholder {
+	border: 1px dashed var(--ncf-accent, #2271b1);
+	border-radius: 4px;
+	background: var(--ncf-accent-50, #f0f6fc);
+	visibility: visible !important;
+}
+
+/* Footer */
+.next-custom-fields-gallery .next-custom-fields-gallery-footer {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	margin-top: 8px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-count {
+	color: var(--ncf-muted, #646970);
+	font-size: 12px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-button.disabled {
+	pointer-events: none;
+	opacity: 0.5;
+}
+
+/* Details panel */
+.next-custom-fields-gallery .next-custom-fields-gallery-panel {
+	flex: 0 0 260px;
+	padding: 12px;
+	border: 1px solid var(--ncf-border, #dcdcde);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel[hidden] {
+	display: none;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-preview img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0 auto 8px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-file {
+	margin: 0 0 8px;
+	color: var(--ncf-muted, #646970);
+	font-size: 12px;
+	word-break: break-all;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-row {
+	margin: 0 0 8px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-row label {
+	display: block;
+	margin-bottom: 2px;
+	font-weight: 600;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-row input,
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-row textarea {
+	width: 100%;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-status {
+	color: #00a32a;
+	font-size: 12px;
+}
+
+.next-custom-fields-gallery .next-custom-fields-gallery-panel-status.-error {
+	color: #b32d2e;
+}
+
+@media screen and (max-width: 782px) {
+	.next-custom-fields-gallery {
+		flex-direction: column;
+	}
+
+	.next-custom-fields-gallery .next-custom-fields-gallery-panel {
+		flex-basis: auto;
+		width: 100%;
+		box-sizing: border-box;
+	}
+}

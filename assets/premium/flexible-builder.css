@@ -1,0 +1,70 @@
+/* Next Custom Fields - Flexible Content layouts builder (field group screen). */
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-builder-template[hidden] {
+	display: none;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout {
+	margin: 0 0 12px;
+	padding: 12px;
+	border: 1px solid var(--ncf-border, #dcdcde);
+	border-left: 4px solid var(--ncf-accent, #2271b1);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 8px 12px;
+	margin-bottom: 8px;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-handle {
+	align-self: center;
+	color: #8c8f94;
+	cursor: move;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	font-size: 12px;
+	color: var(--ncf-text-2, #50575e);
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting.-label,
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting.-name {
+	flex: 1 1 160px;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting.-min input,
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting.-max input {
+	width: 70px;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting.-description {
+	margin-bottom: 8px;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-setting.-description input {
+	width: 100%;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout-delete {
+	align-self: center;
+	color: #b32d2e;
+}
+
+.next-custom-fields-fc-builder .next-custom-fields-fc-layout .next-custom-fields-fc-layout-fields {
+	padding: 0;
+	border: 0;
+}
+
+.next-custom-fields-fc-builder .ui-sortable-placeholder {
+	visibility: visible !important;
+	border: 1px dashed var(--ncf-accent, #2271b1);
+	background: var(--ncf-accent-50, #f0f6fc);
+}

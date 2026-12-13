@@ -1,0 +1,643 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Fields"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "vyžaduje sa hodnota %s"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "New Settings"
+msgid "%s settings"
+msgstr "Nové nastavenia"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options"
+msgstr "Nastavenia "
+
+msgid "Update"
+msgstr "Aktualizovať "
+
+msgid "Options Updated"
+msgstr "Nastavenia aktualizované"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>"
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Aby ste zapli aktualizácie, musíte zadať licencčný kľúč na stránke <a href=\"%s\">aktualizácií</a>. Ak nemáte licenčný kľúč, porizte si <a href=\"%s\">podrobnosti a ceny</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>Chyba</b>. Nie je možné sa spojiť so serverom"
+
+msgid "Check Again"
+msgstr "Skontrolovať znova"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Chyba</b>. Nie je možné sa spojiť so serverom"
+
+msgid "Publish"
+msgstr "Publikovať "
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Pre túto stránku neboli nájdené žiadne vlastné skupiny polí. <a href=\"%s\">Vytvoriť novú vlastnú skupinu polí</a>"
+
+msgid "Edit field group"
+msgstr "Upraviť skupinu polí "
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Chyba</b>. Nie je možné sa spojiť so serverom"
+
+msgid "Updates"
+msgstr "Aktualizácie"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+
+msgctxt "noun"
+msgid "Clone"
+msgstr ""
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Fields"
+msgstr "Polia "
+
+msgid "Select one or more fields you wish to clone"
+msgstr ""
+
+msgid "Display"
+msgstr "Zobrazenie"
+
+msgid "Specify the style used to render the clone field"
+msgstr ""
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr ""
+
+msgid "Layout"
+msgstr "Rozmiestnenie"
+
+msgid "Specify the style used to render the selected fields"
+msgstr ""
+
+msgid "Block"
+msgstr "Blok"
+
+msgid "Table"
+msgstr "Tabuľka"
+
+msgid "Row"
+msgstr "Riadok"
+
+#, fuzzy
+#| msgid "Selected elements will be displayed in each result"
+msgid "Labels will be displayed as %s"
+msgstr "Vybraté prvky budú zobrazené v každom výsledku "
+
+#, fuzzy
+#| msgid "Field Label"
+msgid "Prefix Field Labels"
+msgstr "Označenie poľa "
+
+msgid "Values will be saved as %s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Field Name"
+msgid "Prefix Field Names"
+msgstr "Meno poľa "
+
+#, fuzzy
+#| msgid "Below fields"
+msgid "Unknown field"
+msgstr "Pod poliami"
+
+msgid "(no title)"
+msgstr "(bez názvu)"
+
+#, fuzzy
+#| msgid "Synchronise field group"
+msgid "Unknown field group"
+msgstr "Zobraziť túto skupinu poľa, ak"
+
+msgid "All fields from %s field group"
+msgstr ""
+
+msgid "Flexible Content"
+msgstr "Flexibilný obsah "
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Pridať riadok"
+
+#, fuzzy
+#| msgid "layout"
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "rozloženie"
+msgstr[1] "rozloženie"
+msgstr[2] "rozloženie"
+
+msgid "layouts"
+msgstr "rozloženia"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Toto pole vyžaduje najmenej {min} {label} {identifier}"
+
+#, fuzzy
+#| msgid "This field has a limit of {max} {identifier}"
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Toto pole vyžaduje najviac {max} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} dostupné (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} vyžadované (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Flexibilný obsah vyžaduje aspoň jedno rozloženie"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Pre vytvorenie rozloženia kliknite na tlačidlo \"%s\""
+
+msgid "Drag to reorder"
+msgstr "Zmeňte poradie pomocou funkcie ťahaj a pusť"
+
+msgid "Add layout"
+msgstr "Pridať rozloženie"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "Duplikovať rozloženie"
+
+msgid "Remove layout"
+msgstr "Odstrániť rozloženie"
+
+msgid "Click to toggle"
+msgstr ""
+
+msgid "Delete Layout"
+msgstr "Vymazať rozloženie"
+
+msgid "Duplicate Layout"
+msgstr "Duplikovať rozloženie"
+
+msgid "Add New Layout"
+msgstr "Pridať nové rozloženie"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Pridať rozloženie"
+
+msgid "Label"
+msgstr "Označenie "
+
+msgid "Name"
+msgstr "Meno"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Minimum Layouts"
+msgstr "Minimálne rozloženie"
+
+msgid "Maximum Layouts"
+msgstr "Maximálne rozloženie"
+
+msgid "Button Label"
+msgstr "Označenie tlačidla"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Gallery"
+msgstr "Galéria"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Pridať obrázok do galérie"
+
+msgid "Maximum selection reached"
+msgstr "Maximálne dosiahnuté hodnoty"
+
+msgid "Length"
+msgstr "Dĺžka"
+
+msgid "Edit"
+msgstr "Upraviť"
+
+msgid "Remove"
+msgstr "Odstrániť"
+
+msgid "Title"
+msgstr "Názov"
+
+#, fuzzy
+#| msgid "Options"
+msgid "Caption"
+msgstr "Nastavenia "
+
+#, fuzzy
+#| msgid "Text"
+msgid "Alt Text"
+msgstr "Text "
+
+msgid "Description"
+msgstr ""
+
+msgid "Add to gallery"
+msgstr "Pridať do galérie"
+
+msgid "Bulk actions"
+msgstr "Hromadné akcie"
+
+msgid "Sort by date uploaded"
+msgstr "Triediť podľa dátumu nahrania"
+
+msgid "Sort by date modified"
+msgstr "Triediť podľa poslednej úpravy"
+
+msgid "Sort by title"
+msgstr "Triediť podľa názvu"
+
+msgid "Reverse current order"
+msgstr "Zvrátiť aktuálnu objednávku"
+
+msgid "Close"
+msgstr "Zatvoriť "
+
+msgid "Return Format"
+msgstr "Formát odpovede"
+
+msgid "Image Array"
+msgstr "Obrázok "
+
+msgid "Image URL"
+msgstr "URL adresa obrázka "
+
+msgid "Image ID"
+msgstr "ID obrázka "
+
+msgid "Library"
+msgstr "Knižnica "
+
+msgid "Limit the media library choice"
+msgstr "Obmedziť výber knižnice médií "
+
+msgid "All"
+msgstr "Všetky "
+
+msgid "Uploaded to post"
+msgstr "Nahrané do príspevku "
+
+msgid "Minimum Selection"
+msgstr "Minimálny výber"
+
+msgid "Maximum Selection"
+msgstr "Maximálny výber"
+
+msgid "Minimum"
+msgstr "Minimálny počet"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Určite, ktoré typy obrázkov môžu byť nahraté"
+
+msgid "Width"
+msgstr "Šírka"
+
+msgid "Height"
+msgstr "Výška "
+
+msgid "File size"
+msgstr "Veľkosť súboru "
+
+msgid "Maximum"
+msgstr "Maximálny počet"
+
+msgid "Allowed file types"
+msgstr "Povolené typy súborov"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Zoznam, oddelený čiarkou. Nechajte prázdne pre všetky typy"
+
+msgid "Insert"
+msgstr ""
+
+msgid "Specify where new attachments are added"
+msgstr ""
+
+#, fuzzy
+#| msgid "Appears after the input"
+msgid "Append to the end"
+msgstr "Zobrazí sa po vstupe"
+
+msgid "Prepend to the beginning"
+msgstr ""
+
+msgid "Preview Size"
+msgstr "Veľkosť náhľadu "
+
+#, fuzzy
+#| msgid "%s requires at least %s selection"
+#| msgid_plural "%s requires at least %s selections"
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s vyžaduje výber najmenej %s"
+msgstr[1] "%s vyžadujú výber najmenej %s"
+msgstr[2] "%s vyžaduje výbej najmenej %s"
+
+msgid "Repeater"
+msgstr "Opakovač"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Dosiahnutý počet minimálneho počtu riadkov ({min} rows)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Maximálny počet riadkov ({max} rows)"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Sub Fields"
+msgstr "Podpolia"
+
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "Pozícia "
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Stránka príspevkov "
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "Minimálny počet riadkov"
+
+msgid "Maximum Rows"
+msgstr "Maximálny počet riadkov"
+
+#, fuzzy
+#| msgid "Collapse Details"
+msgid "Collapsed"
+msgstr "Zmenšiť detaily "
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr ""
+
+msgid "Invalid nonce."
+msgstr ""
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Zmeňte poradie pomocou funkcie ťahaj a pusť"
+
+msgid "Add row"
+msgstr "Pridať riadok"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "Duplikovať "
+
+msgid "Remove row"
+msgstr "Odstrániť riadok"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "Aktuálny používateľ"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Úvodná stránka "
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Stránka príspevkov "
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Úvodná stránka "
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Stránka príspevkov "
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "Neexistujú nastavenia stránok"
+
+msgid "Options Page"
+msgstr "Stránka nastavení "
+
+msgid "No options pages exist"
+msgstr "Neexistujú nastavenia stránok"
+
+msgid "Deactivate License"
+msgstr "Deaktivovať licenciu"
+
+msgid "Activate License"
+msgstr "Aktivovať licenciu"
+
+#, fuzzy
+#| msgid "Update Information"
+msgid "License Information"
+msgstr "Aktualizovať infromácie"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>"
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Aby ste zapli aktualizácie, musíte zadať licencčný kľúč na stránke <a href=\"%s\">aktualizácií</a>. Ak nemáte licenčný kľúč, porizte si <a href=\"%s\">podrobnosti a ceny</a>."
+
+msgid "License Key"
+msgstr "Licenčný kľúč"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "Lepšie overovanie"
+
+msgid "Update Information"
+msgstr "Aktualizovať infromácie"
+
+msgid "Current Version"
+msgstr "Aktuálna verzia"
+
+msgid "Latest Version"
+msgstr "Posledná verzia"
+
+msgid "Update Available"
+msgstr "Dostupná aktualizácia"
+
+msgid "No"
+msgstr "Nie"
+
+msgid "Yes"
+msgstr "Áno "
+
+msgid "Upgrade Notice"
+msgstr "Oznam o aktualizácii"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Pre odblokovanie aktualizácii, prosím zadajte váš licenčný kľúč"
+
+msgid "Update Plugin"
+msgstr "Aktualizovať modul"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "Pre odblokovanie aktualizácii, prosím zadajte váš licenčný kľúč"

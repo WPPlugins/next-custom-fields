@@ -1,0 +1,634 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "الحقول المخصصة المتقدمة للمحترفين"
+
+msgid "Block type name is required."
+msgstr "اسم نوع الكتلة مطلوب."
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr "نوع الكتلة \"%s\" مسجل بالفعل."
+
+msgid "Switch to Edit"
+msgstr "قم بالتبديل للتحرير"
+
+msgid "Switch to Preview"
+msgstr "قم بالتبديل للمعاينة"
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr "%s الإعدادات"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options"
+msgstr "خيارات"
+
+msgid "Update"
+msgstr "تحديث"
+
+msgid "Options Updated"
+msgstr "تم تحديث الإعدادات"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"لتمكين التحديثات، الرجاء إدخال مفتاح الترخيص الخاص بك على صفحة <a href=\"%s\">التحديثات</a> . إذا لم يكن لديك مفتاح ترخيص، يرجى الاطلاع على <a href=\"%s\">التفاصيل والتسعير</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>خطأ</b>. تعذر الاتصال بخادم التحديث"
+
+msgid "Check Again"
+msgstr "تحقق مرة اخرى"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>خطأ</b>. تعذر الاتصال بخادم التحديث"
+
+msgid "Publish"
+msgstr "نشر"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"لم يتم العثور على أية \"مجموعات حقول مخصصة لصفحة الخيارات هذة. <a href=\"%s\">أنشئ مجموعة حقول مخصصة</a>"
+
+msgid "Edit field group"
+msgstr "تحرير مجموعة الحقول"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>خطأ</b>. تعذر الاتصال بخادم التحديث"
+
+msgid "Updates"
+msgstr "تحديثات"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b> خطأ </ b>. تعذرت مصادقة حزمة التحديث. يرجى التحقق مرة أخرى أو إلغاء تنشيط وإعادة تنشيط ترخيص Next Fields الخاص بك."
+
+#, fuzzy
+#| msgid ""
+#| "<b>Error</b>. Could not authenticate update package. Please check again "
+#| "or deactivate and reactivate your Next Fields PRO license."
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b> خطأ </ b>. تعذرت مصادقة حزمة التحديث. يرجى التحقق مرة أخرى أو إلغاء تنشيط وإعادة تنشيط ترخيص Next Fields الخاص بك."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "تكرار"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Fields"
+msgstr "حقول"
+
+msgid "Select one or more fields you wish to clone"
+msgstr "حدد حقل واحد أو أكثر ترغب في تكراره"
+
+msgid "Display"
+msgstr "عرض"
+
+msgid "Specify the style used to render the clone field"
+msgstr "حدد النمط المستخدم لعرض حقل التكرار"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "المجموعة (تعرض الحقول المحددة في مجموعة ضمن هذا الحقل)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "سلس (يستبدل هذا الحقل بالحقول المحددة)"
+
+msgid "Layout"
+msgstr "المخطط"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "حدد النمط المستخدم لعرض الحقول المحددة"
+
+msgid "Block"
+msgstr "كتلة"
+
+msgid "Table"
+msgstr "جدول"
+
+msgid "Row"
+msgstr "صف"
+
+msgid "Labels will be displayed as %s"
+msgstr "سيتم عرض التسمية كـ %s"
+
+msgid "Prefix Field Labels"
+msgstr "بادئة تسمية الحقول"
+
+msgid "Values will be saved as %s"
+msgstr "سيتم حفظ القيم كـ %s"
+
+msgid "Prefix Field Names"
+msgstr "بادئة أسماء الحقول"
+
+msgid "Unknown field"
+msgstr "حقل غير معروف"
+
+msgid "(no title)"
+msgstr "(بدون عنوان)"
+
+msgid "Unknown field group"
+msgstr "مجموعة حقول غير معروفة"
+
+msgid "All fields from %s field group"
+msgstr "جميع الحقول من مجموعة الحقول %s"
+
+msgid "Flexible Content"
+msgstr "المحتوى المرن"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid "Add Row"
+msgstr "إضافة صف"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "التخطيط"
+msgstr[1] "التخطيط"
+msgstr[2] "التخطيط"
+msgstr[3] "التخطيط"
+msgstr[4] "التخطيط"
+msgstr[5] "التخطيط"
+
+msgid "layouts"
+msgstr "التخطيطات"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "يتطلب هذا الحقل على الأقل {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "يحتوي هذا الحقل حد {max} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} متاح (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} مطلوب (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "يتطلب المحتوى المرن تخطيط واحد على الأقل"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "انقر فوق الزر \"%s\" أدناه لبدء إنشاء التخطيط الخاص بك"
+
+msgid "Drag to reorder"
+msgstr "اسحب لإعادة الترتيب"
+
+msgid "Add layout"
+msgstr "إضافة مخطط جديد"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "تكرار التخطيط"
+
+msgid "Remove layout"
+msgstr "إزالة المخطط"
+
+msgid "Click to toggle"
+msgstr "انقر للتبديل"
+
+msgid "Delete Layout"
+msgstr "حذف المخطط"
+
+msgid "Duplicate Layout"
+msgstr "تكرار التخطيط"
+
+msgid "Add New Layout"
+msgstr "إضافة مخطط جديد"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "إضافة مخطط جديد"
+
+msgid "Label"
+msgstr "تسمية"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Min"
+msgstr "الحد الأدنى"
+
+msgid "Max"
+msgstr "الحد أقصى"
+
+msgid "Minimum Layouts"
+msgstr "الحد الأدنى للتخطيطات"
+
+msgid "Maximum Layouts"
+msgstr "الحد الأقصى للتخطيطات"
+
+msgid "Button Label"
+msgstr "تسمية الزر"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+msgid "Gallery"
+msgstr "الالبوم"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "اضافة صورة للمعرض"
+
+msgid "Maximum selection reached"
+msgstr "وصلت للحد الأقصى"
+
+msgid "Length"
+msgstr "الطول"
+
+msgid "Edit"
+msgstr "تحرير"
+
+msgid "Remove"
+msgstr "ازالة"
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Caption"
+msgstr "كلمات توضيحية"
+
+msgid "Alt Text"
+msgstr "النص البديل"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Add to gallery"
+msgstr "اضافة الى المعرض"
+
+msgid "Bulk actions"
+msgstr "اجراءات جماعية"
+
+msgid "Sort by date uploaded"
+msgstr "ترتيب حسب تاريخ الرفع"
+
+msgid "Sort by date modified"
+msgstr "ترتيب حسب تاريخ التعديل"
+
+msgid "Sort by title"
+msgstr "ترتيب حسب العنوان"
+
+msgid "Reverse current order"
+msgstr "عكس الترتيب الحالي"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Return Format"
+msgstr "التنسيق المسترجع"
+
+msgid "Image Array"
+msgstr "مصفوفة الصور"
+
+msgid "Image URL"
+msgstr "رابط الصورة"
+
+msgid "Image ID"
+msgstr "معرف الصورة"
+
+msgid "Library"
+msgstr "المكتبة"
+
+msgid "Limit the media library choice"
+msgstr "الحد من اختيار مكتبة الوسائط"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Uploaded to post"
+msgstr "مرفوع الى المقالة"
+
+msgid "Minimum Selection"
+msgstr "الحد الأدنى للاختيار"
+
+msgid "Maximum Selection"
+msgstr "الحد الأقصى للاختيار"
+
+msgid "Minimum"
+msgstr "الحد الأدنى"
+
+msgid "Restrict which images can be uploaded"
+msgstr "تقييد الصور التي يمكن رفعها"
+
+msgid "Width"
+msgstr "العرض"
+
+msgid "Height"
+msgstr "الإرتفاع"
+
+msgid "File size"
+msgstr "حجم الملف"
+
+msgid "Maximum"
+msgstr "الحد الأقصى"
+
+msgid "Allowed file types"
+msgstr "أنواع الملفات المسموح بها"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "قائمة مفصولة بفواصل. اترك المساحة فارغة للسماح بالكل"
+
+msgid "Insert"
+msgstr "إدراج"
+
+msgid "Specify where new attachments are added"
+msgstr "حدد مكان إضافة المرفقات الجديدة"
+
+msgid "Append to the end"
+msgstr "إلحاق بالنهاية"
+
+msgid "Prepend to the beginning"
+msgstr "إلحاق بالبداية"
+
+msgid "Preview Size"
+msgstr "حجم المعاينة"
+
+#, fuzzy
+#| msgid "%s requires at least %s selection"
+#| msgid_plural "%s requires at least %s selections"
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s يتطلب على الأقل %s تحديد"
+msgstr[1] "%s يتطلب على الأقل %s تحديد"
+msgstr[2] "%s يتطلب على الأقل %s تحديدان"
+msgstr[3] "%s يتطلب على الأقل %s تحديد"
+msgstr[4] "%s يتطلب على الأقل %s تحديد"
+msgstr[5] "%s يتطلب على الأقل %s تحديد"
+
+msgid "Repeater"
+msgstr "المكرر"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "وصلت للحد الأدنى من الصفوف ({min} صف)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "بلغت الحد الأقصى من الصفوف ({max} صف)"
+
+#, fuzzy
+#| msgid "Error loading field."
+msgid "Error loading page"
+msgstr "خطأ في تحميل الحقل."
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Sub Fields"
+msgstr "الحقول الفرعية"
+
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "الموضع"
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "صفحة المقالات"
+
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "حدد التصنيف الذي سيتم عرضه"
+
+msgid "Minimum Rows"
+msgstr "الحد الأدنى من الصفوف"
+
+msgid "Maximum Rows"
+msgstr "الحد الأقصى من الصفوف"
+
+msgid "Collapsed"
+msgstr "طي"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "حدد حقل فرعي للإظهار عند طي الصف"
+
+msgid "Invalid nonce."
+msgstr "غير صالح"
+
+#, fuzzy
+#| msgid "Invalid nonce."
+msgid "Invalid field key or name."
+msgstr "غير صالح"
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "اسحب لإعادة الترتيب"
+
+msgid "Add row"
+msgstr "إضافة صف"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "تكرار"
+
+msgid "Remove row"
+msgstr "إزالة صف"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "المستخدم الحالي"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "الصفحة الرئسية"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "صفحة المقالات"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "الصفحة الرئسية"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "صفحة المقالات"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "لا توجد صفحة خيارات"
+
+msgid "Options Page"
+msgstr "خيارات الصفحة"
+
+msgid "No options pages exist"
+msgstr "لا توجد صفحة خيارات"
+
+msgid "Deactivate License"
+msgstr "تعطيل الترخيص"
+
+msgid "Activate License"
+msgstr "تفعيل الترخيص"
+
+msgid "License Information"
+msgstr "معلومات الترخيص"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"لتمكين التحديثات، الرجاء إدخال مفتاح الترخيص الخاص بك أدناه. إذا لم يكن لديك مفتاح ترخيص، يرجى الاطلاع على <a href=\"%s\">التفاصيل والتسعير</a>."
+
+msgid "License Key"
+msgstr "مفتاح الترخيص"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "تحقق افضل"
+
+msgid "Update Information"
+msgstr "معلومات التحديث"
+
+msgid "Current Version"
+msgstr "النسخة الحالية"
+
+msgid "Latest Version"
+msgstr "آخر نسخة"
+
+msgid "Update Available"
+msgstr "هنالك تحديث متاح"
+
+msgid "No"
+msgstr "لا"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "Upgrade Notice"
+msgstr "إشعار الترقية"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "يرجى إدخال مفتاح الترخيص أعلاه لإلغاء تأمين التحديثات"
+
+msgid "Update Plugin"
+msgstr "تحديث الاضافة"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "يرجى إدخال مفتاح الترخيص أعلاه لإلغاء تأمين التحديثات"

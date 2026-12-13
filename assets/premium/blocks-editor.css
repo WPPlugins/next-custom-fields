@@ -1,0 +1,38 @@
+/* Next Custom Fields - field-powered blocks (block editor). */
+
+/* Sidebar form */
+.next-custom-fields-block-form .next-custom-fields-field {
+	padding: 8px 0 !important;
+	border: 0 !important;
+}
+
+.next-custom-fields-block-form .next-custom-fields-fields > .next-custom-fields-field {
+	border-top: 0;
+}
+
+.next-custom-fields-block-form .next-custom-fields-block-group-title {
+	margin: 12px 0 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.next-custom-fields-block-form .next-custom-fields-label label {
+	font-weight: 600;
+}
+
+.next-custom-fields-block-loading,
+.next-custom-fields-block-no-fields {
+	color: var(--ncf-muted, #646970);
+}
+
+/* Canvas preview: links in previews must not navigate away from the editor. */
+.next-custom-fields-block-editor a {
+	pointer-events: none;
+}
+
+.next-custom-fields-block-missing {
+	padding: 12px;
+	border: 1px dashed var(--ncf-border-strong, #c3c4c7);
+	color: var(--ncf-muted, #646970);
+}

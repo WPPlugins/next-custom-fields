@@ -1,0 +1,6036 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-03T15:31:58+00:00\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Edit image"
+msgstr ""
+
+msgid "Selected image. Press tab to access image options."
+msgstr ""
+
+msgid "Remove file"
+msgstr ""
+
+msgid "Edit file"
+msgstr ""
+
+msgid "Selected file. Press tab to access file options."
+msgstr ""
+
+msgid "Show Color Wheel"
+msgstr ""
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+
+msgid "Custom Palette"
+msgstr ""
+
+msgid "Use colors from theme.json"
+msgstr ""
+
+msgid "Specify custom colors"
+msgstr ""
+
+msgid "Custom Palette Source"
+msgstr ""
+
+msgid "Show Custom Palette"
+msgstr ""
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+
+msgid "Display Title"
+msgstr ""
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+
+msgid "Select JSON File"
+msgstr ""
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+
+msgid "Use the current date as the default value for this field."
+msgstr ""
+
+msgid "Default to the current date"
+msgstr ""
+
+msgid "Toggle panel"
+msgstr ""
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+
+msgid "Save Options"
+msgstr ""
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+
+msgid "Create Options"
+msgstr ""
+
+msgid "Edit Next Fields Field Groups"
+msgstr ""
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr ""
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr ""
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr ""
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr ""
+
+msgid "All Location Rules"
+msgstr ""
+
+msgid "Learn more"
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr ""
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr ""
+
+msgid "Update Source"
+msgstr ""
+
+msgid "By default only admin users can edit this setting."
+msgstr ""
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+
+msgid "Close and Add Field"
+msgstr ""
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid "wordpress.org"
+msgstr ""
+
+msgid "Allow Access to Value in Editor UI"
+msgstr ""
+
+msgid "Learn more."
+msgstr ""
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr ""
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr ""
+
+msgid "Businessman Icon"
+msgstr ""
+
+msgid "Forums Icon"
+msgstr ""
+
+msgid "YouTube Icon"
+msgstr ""
+
+msgid "Yes (alt) Icon"
+msgstr ""
+
+msgid "Xing Icon"
+msgstr ""
+
+msgid "WordPress (alt) Icon"
+msgstr ""
+
+msgid "WhatsApp Icon"
+msgstr ""
+
+msgid "Write Blog Icon"
+msgstr ""
+
+msgid "Widgets Menus Icon"
+msgstr ""
+
+msgid "View Site Icon"
+msgstr ""
+
+msgid "Learn More Icon"
+msgstr ""
+
+msgid "Add Page Icon"
+msgstr ""
+
+msgid "Video (alt3) Icon"
+msgstr ""
+
+msgid "Video (alt2) Icon"
+msgstr ""
+
+msgid "Video (alt) Icon"
+msgstr ""
+
+msgid "Update (alt) Icon"
+msgstr ""
+
+msgid "Universal Access (alt) Icon"
+msgstr ""
+
+msgid "Twitter (alt) Icon"
+msgstr ""
+
+msgid "Twitch Icon"
+msgstr ""
+
+msgid "Tide Icon"
+msgstr ""
+
+msgid "Tickets (alt) Icon"
+msgstr ""
+
+msgid "Text Page Icon"
+msgstr ""
+
+msgid "Table Row Delete Icon"
+msgstr ""
+
+msgid "Table Row Before Icon"
+msgstr ""
+
+msgid "Table Row After Icon"
+msgstr ""
+
+msgid "Table Col Delete Icon"
+msgstr ""
+
+msgid "Table Col Before Icon"
+msgstr ""
+
+msgid "Table Col After Icon"
+msgstr ""
+
+msgid "Superhero (alt) Icon"
+msgstr ""
+
+msgid "Superhero Icon"
+msgstr ""
+
+msgid "Spotify Icon"
+msgstr ""
+
+msgid "Shortcode Icon"
+msgstr ""
+
+msgid "Shield (alt) Icon"
+msgstr ""
+
+msgid "Share (alt2) Icon"
+msgstr ""
+
+msgid "Share (alt) Icon"
+msgstr ""
+
+msgid "Saved Icon"
+msgstr ""
+
+msgid "RSS Icon"
+msgstr ""
+
+msgid "REST API Icon"
+msgstr ""
+
+msgid "Remove Icon"
+msgstr ""
+
+msgid "Reddit Icon"
+msgstr ""
+
+msgid "Privacy Icon"
+msgstr ""
+
+msgid "Printer Icon"
+msgstr ""
+
+msgid "Podio Icon"
+msgstr ""
+
+msgid "Plus (alt2) Icon"
+msgstr ""
+
+msgid "Plus (alt) Icon"
+msgstr ""
+
+msgid "Plugins Checked Icon"
+msgstr ""
+
+msgid "Pinterest Icon"
+msgstr ""
+
+msgid "Pets Icon"
+msgstr ""
+
+msgid "PDF Icon"
+msgstr ""
+
+msgid "Palm Tree Icon"
+msgstr ""
+
+msgid "Open Folder Icon"
+msgstr ""
+
+msgid "No (alt) Icon"
+msgstr ""
+
+msgid "Money (alt) Icon"
+msgstr ""
+
+msgid "Menu (alt3) Icon"
+msgstr ""
+
+msgid "Menu (alt2) Icon"
+msgstr ""
+
+msgid "Menu (alt) Icon"
+msgstr ""
+
+msgid "Spreadsheet Icon"
+msgstr ""
+
+msgid "Interactive Icon"
+msgstr ""
+
+msgid "Document Icon"
+msgstr ""
+
+msgid "Default Icon"
+msgstr ""
+
+msgid "Location (alt) Icon"
+msgstr ""
+
+msgid "LinkedIn Icon"
+msgstr ""
+
+msgid "Instagram Icon"
+msgstr ""
+
+msgid "Insert Before Icon"
+msgstr ""
+
+msgid "Insert After Icon"
+msgstr ""
+
+msgid "Insert Icon"
+msgstr ""
+
+msgid "Info Outline Icon"
+msgstr ""
+
+msgid "Images (alt2) Icon"
+msgstr ""
+
+msgid "Images (alt) Icon"
+msgstr ""
+
+msgid "Rotate Right Icon"
+msgstr ""
+
+msgid "Rotate Left Icon"
+msgstr ""
+
+msgid "Rotate Icon"
+msgstr ""
+
+msgid "Flip Vertical Icon"
+msgstr ""
+
+msgid "Flip Horizontal Icon"
+msgstr ""
+
+msgid "Crop Icon"
+msgstr ""
+
+msgid "ID (alt) Icon"
+msgstr ""
+
+msgid "HTML Icon"
+msgstr ""
+
+msgid "Hourglass Icon"
+msgstr ""
+
+msgid "Heading Icon"
+msgstr ""
+
+msgid "Google Icon"
+msgstr ""
+
+msgid "Games Icon"
+msgstr ""
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr ""
+
+msgid "Fullscreen (alt) Icon"
+msgstr ""
+
+msgid "Status Icon"
+msgstr ""
+
+msgid "Image Icon"
+msgstr ""
+
+msgid "Gallery Icon"
+msgstr ""
+
+msgid "Chat Icon"
+msgstr ""
+
+msgid "Audio Icon"
+msgstr ""
+
+msgid "Aside Icon"
+msgstr ""
+
+msgid "Food Icon"
+msgstr ""
+
+msgid "Exit Icon"
+msgstr ""
+
+msgid "Excerpt View Icon"
+msgstr ""
+
+msgid "Embed Video Icon"
+msgstr ""
+
+msgid "Embed Post Icon"
+msgstr ""
+
+msgid "Embed Photo Icon"
+msgstr ""
+
+msgid "Embed Generic Icon"
+msgstr ""
+
+msgid "Embed Audio Icon"
+msgstr ""
+
+msgid "Email (alt2) Icon"
+msgstr ""
+
+msgid "Ellipsis Icon"
+msgstr ""
+
+msgid "Unordered List Icon"
+msgstr ""
+
+msgid "RTL Icon"
+msgstr ""
+
+msgid "Ordered List RTL Icon"
+msgstr ""
+
+msgid "Ordered List Icon"
+msgstr ""
+
+msgid "LTR Icon"
+msgstr ""
+
+msgid "Custom Character Icon"
+msgstr ""
+
+msgid "Edit Page Icon"
+msgstr ""
+
+msgid "Edit Large Icon"
+msgstr ""
+
+msgid "Drumstick Icon"
+msgstr ""
+
+msgid "Database View Icon"
+msgstr ""
+
+msgid "Database Remove Icon"
+msgstr ""
+
+msgid "Database Import Icon"
+msgstr ""
+
+msgid "Database Export Icon"
+msgstr ""
+
+msgid "Database Add Icon"
+msgstr ""
+
+msgid "Database Icon"
+msgstr ""
+
+msgid "Cover Image Icon"
+msgstr ""
+
+msgid "Volume On Icon"
+msgstr ""
+
+msgid "Volume Off Icon"
+msgstr ""
+
+msgid "Skip Forward Icon"
+msgstr ""
+
+msgid "Skip Back Icon"
+msgstr ""
+
+msgid "Repeat Icon"
+msgstr ""
+
+msgid "Play Icon"
+msgstr ""
+
+msgid "Pause Icon"
+msgstr ""
+
+msgid "Forward Icon"
+msgstr ""
+
+msgid "Back Icon"
+msgstr ""
+
+msgid "Columns Icon"
+msgstr ""
+
+msgid "Color Picker Icon"
+msgstr ""
+
+msgid "Coffee Icon"
+msgstr ""
+
+msgid "Code Standards Icon"
+msgstr ""
+
+msgid "Cloud Upload Icon"
+msgstr ""
+
+msgid "Cloud Saved Icon"
+msgstr ""
+
+msgid "Car Icon"
+msgstr ""
+
+msgid "Camera (alt) Icon"
+msgstr ""
+
+msgid "Calculator Icon"
+msgstr ""
+
+msgid "Button Icon"
+msgstr ""
+
+msgid "Businessperson Icon"
+msgstr ""
+
+msgid "Tracking Icon"
+msgstr ""
+
+msgid "Topics Icon"
+msgstr ""
+
+msgid "Replies Icon"
+msgstr ""
+
+msgid "PM Icon"
+msgstr ""
+
+msgid "Friends Icon"
+msgstr ""
+
+msgid "Community Icon"
+msgstr ""
+
+msgid "BuddyPress Icon"
+msgstr ""
+
+msgid "bbPress Icon"
+msgstr ""
+
+msgid "Activity Icon"
+msgstr ""
+
+msgid "Book (alt) Icon"
+msgstr ""
+
+msgid "Block Default Icon"
+msgstr ""
+
+msgid "Bell Icon"
+msgstr ""
+
+msgid "Beer Icon"
+msgstr ""
+
+msgid "Bank Icon"
+msgstr ""
+
+msgid "Arrow Up (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Up (alt) Icon"
+msgstr ""
+
+msgid "Arrow Right (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Right (alt) Icon"
+msgstr ""
+
+msgid "Arrow Left (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Left (alt) Icon"
+msgstr ""
+
+msgid "Arrow Down (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Down (alt) Icon"
+msgstr ""
+
+msgid "Amazon Icon"
+msgstr ""
+
+msgid "Align Wide Icon"
+msgstr ""
+
+msgid "Align Pull Right Icon"
+msgstr ""
+
+msgid "Align Pull Left Icon"
+msgstr ""
+
+msgid "Align Full Width Icon"
+msgstr ""
+
+msgid "Airplane Icon"
+msgstr ""
+
+msgid "Site (alt3) Icon"
+msgstr ""
+
+msgid "Site (alt2) Icon"
+msgstr ""
+
+msgid "Site (alt) Icon"
+msgstr ""
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr ""
+
+msgid "Invalid request args."
+msgstr ""
+
+msgid "Sorry, you do not have permission to do that."
+msgstr ""
+
+msgid "Blocks Using Post Meta"
+msgstr ""
+
+msgid "Next Fields PRO logo"
+msgstr ""
+
+msgid "Next Fields PRO Logo"
+msgstr ""
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr ""
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr ""
+
+msgid "The value of icon to save."
+msgstr ""
+
+msgid "The type of icon to save."
+msgstr ""
+
+msgid "Yes Icon"
+msgstr ""
+
+msgid "WordPress Icon"
+msgstr ""
+
+msgid "Warning Icon"
+msgstr ""
+
+msgid "Visibility Icon"
+msgstr ""
+
+msgid "Vault Icon"
+msgstr ""
+
+msgid "Upload Icon"
+msgstr ""
+
+msgid "Update Icon"
+msgstr ""
+
+msgid "Unlock Icon"
+msgstr ""
+
+msgid "Universal Access Icon"
+msgstr ""
+
+msgid "Undo Icon"
+msgstr ""
+
+msgid "Twitter Icon"
+msgstr ""
+
+msgid "Trash Icon"
+msgstr ""
+
+msgid "Translation Icon"
+msgstr ""
+
+msgid "Tickets Icon"
+msgstr ""
+
+msgid "Thumbs Up Icon"
+msgstr ""
+
+msgid "Thumbs Down Icon"
+msgstr ""
+
+msgid "Text Icon"
+msgstr ""
+
+msgid "Testimonial Icon"
+msgstr ""
+
+msgid "Tagcloud Icon"
+msgstr ""
+
+msgid "Tag Icon"
+msgstr ""
+
+msgid "Tablet Icon"
+msgstr ""
+
+msgid "Store Icon"
+msgstr ""
+
+msgid "Sticky Icon"
+msgstr ""
+
+msgid "Star Half Icon"
+msgstr ""
+
+msgid "Star Filled Icon"
+msgstr ""
+
+msgid "Star Empty Icon"
+msgstr ""
+
+msgid "Sos Icon"
+msgstr ""
+
+msgid "Sort Icon"
+msgstr ""
+
+msgid "Smiley Icon"
+msgstr ""
+
+msgid "Smartphone Icon"
+msgstr ""
+
+msgid "Slides Icon"
+msgstr ""
+
+msgid "Shield Icon"
+msgstr ""
+
+msgid "Share Icon"
+msgstr ""
+
+msgid "Search Icon"
+msgstr ""
+
+msgid "Screen Options Icon"
+msgstr ""
+
+msgid "Schedule Icon"
+msgstr ""
+
+msgid "Redo Icon"
+msgstr ""
+
+msgid "Randomize Icon"
+msgstr ""
+
+msgid "Products Icon"
+msgstr ""
+
+msgid "Pressthis Icon"
+msgstr ""
+
+msgid "Post Status Icon"
+msgstr ""
+
+msgid "Portfolio Icon"
+msgstr ""
+
+msgid "Plus Icon"
+msgstr ""
+
+msgid "Playlist Video Icon"
+msgstr ""
+
+msgid "Playlist Audio Icon"
+msgstr ""
+
+msgid "Phone Icon"
+msgstr ""
+
+msgid "Performance Icon"
+msgstr ""
+
+msgid "Paperclip Icon"
+msgstr ""
+
+msgid "No Icon"
+msgstr ""
+
+msgid "Networking Icon"
+msgstr ""
+
+msgid "Nametag Icon"
+msgstr ""
+
+msgid "Move Icon"
+msgstr ""
+
+msgid "Money Icon"
+msgstr ""
+
+msgid "Minus Icon"
+msgstr ""
+
+msgid "Migrate Icon"
+msgstr ""
+
+msgid "Microphone Icon"
+msgstr ""
+
+msgid "Megaphone Icon"
+msgstr ""
+
+msgid "Marker Icon"
+msgstr ""
+
+msgid "Lock Icon"
+msgstr ""
+
+msgid "Location Icon"
+msgstr ""
+
+msgid "List View Icon"
+msgstr ""
+
+msgid "Lightbulb Icon"
+msgstr ""
+
+msgid "Left Right Icon"
+msgstr ""
+
+msgid "Layout Icon"
+msgstr ""
+
+msgid "Laptop Icon"
+msgstr ""
+
+msgid "Info Icon"
+msgstr ""
+
+msgid "Index Card Icon"
+msgstr ""
+
+msgid "ID Icon"
+msgstr ""
+
+msgid "Hidden Icon"
+msgstr ""
+
+msgid "Heart Icon"
+msgstr ""
+
+msgid "Hammer Icon"
+msgstr ""
+
+msgid "Groups Icon"
+msgstr ""
+
+msgid "Grid View Icon"
+msgstr ""
+
+msgid "Forms Icon"
+msgstr ""
+
+msgid "Flag Icon"
+msgstr ""
+
+msgid "Filter Icon"
+msgstr ""
+
+msgid "Feedback Icon"
+msgstr ""
+
+msgid "Facebook (alt) Icon"
+msgstr ""
+
+msgid "Facebook Icon"
+msgstr ""
+
+msgid "External Icon"
+msgstr ""
+
+msgid "Email (alt) Icon"
+msgstr ""
+
+msgid "Email Icon"
+msgstr ""
+
+msgid "Video Icon"
+msgstr ""
+
+msgid "Unlink Icon"
+msgstr ""
+
+msgid "Underline Icon"
+msgstr ""
+
+msgid "Text Color Icon"
+msgstr ""
+
+msgid "Table Icon"
+msgstr ""
+
+msgid "Strikethrough Icon"
+msgstr ""
+
+msgid "Spellcheck Icon"
+msgstr ""
+
+msgid "Remove Formatting Icon"
+msgstr ""
+
+msgid "Quote Icon"
+msgstr ""
+
+msgid "Paste Word Icon"
+msgstr ""
+
+msgid "Paste Text Icon"
+msgstr ""
+
+msgid "Paragraph Icon"
+msgstr ""
+
+msgid "Outdent Icon"
+msgstr ""
+
+msgid "Kitchen Sink Icon"
+msgstr ""
+
+msgid "Justify Icon"
+msgstr ""
+
+msgid "Italic Icon"
+msgstr ""
+
+msgid "Insert More Icon"
+msgstr ""
+
+msgid "Indent Icon"
+msgstr ""
+
+msgid "Help Icon"
+msgstr ""
+
+msgid "Expand Icon"
+msgstr ""
+
+msgid "Contract Icon"
+msgstr ""
+
+msgid "Code Icon"
+msgstr ""
+
+msgid "Break Icon"
+msgstr ""
+
+msgid "Bold Icon"
+msgstr ""
+
+msgid "Edit Icon"
+msgstr ""
+
+msgid "Download Icon"
+msgstr ""
+
+msgid "Dismiss Icon"
+msgstr ""
+
+msgid "Desktop Icon"
+msgstr ""
+
+msgid "Dashboard Icon"
+msgstr ""
+
+msgid "Cloud Icon"
+msgstr ""
+
+msgid "Clock Icon"
+msgstr ""
+
+msgid "Clipboard Icon"
+msgstr ""
+
+msgid "Chart Pie Icon"
+msgstr ""
+
+msgid "Chart Line Icon"
+msgstr ""
+
+msgid "Chart Bar Icon"
+msgstr ""
+
+msgid "Chart Area Icon"
+msgstr ""
+
+msgid "Category Icon"
+msgstr ""
+
+msgid "Cart Icon"
+msgstr ""
+
+msgid "Carrot Icon"
+msgstr ""
+
+msgid "Camera Icon"
+msgstr ""
+
+msgid "Calendar (alt) Icon"
+msgstr ""
+
+msgid "Calendar Icon"
+msgstr ""
+
+msgid "Businesswoman Icon"
+msgstr ""
+
+msgid "Building Icon"
+msgstr ""
+
+msgid "Book Icon"
+msgstr ""
+
+msgid "Backup Icon"
+msgstr ""
+
+msgid "Awards Icon"
+msgstr ""
+
+msgid "Art Icon"
+msgstr ""
+
+msgid "Arrow Up Icon"
+msgstr ""
+
+msgid "Arrow Right Icon"
+msgstr ""
+
+msgid "Arrow Left Icon"
+msgstr ""
+
+msgid "Arrow Down Icon"
+msgstr ""
+
+msgid "Archive Icon"
+msgstr ""
+
+msgid "Analytics Icon"
+msgstr ""
+
+msgid "Align Right Icon"
+msgstr ""
+
+msgid "Align None Icon"
+msgstr ""
+
+msgid "Align Left Icon"
+msgstr ""
+
+msgid "Align Center Icon"
+msgstr ""
+
+msgid "Album Icon"
+msgstr ""
+
+msgid "Users Icon"
+msgstr ""
+
+msgid "Tools Icon"
+msgstr ""
+
+msgid "Site Icon"
+msgstr ""
+
+msgid "Settings Icon"
+msgstr ""
+
+msgid "Post Icon"
+msgstr ""
+
+msgid "Plugins Icon"
+msgstr ""
+
+msgid "Page Icon"
+msgstr ""
+
+msgid "Network Icon"
+msgstr ""
+
+msgid "Multisite Icon"
+msgstr ""
+
+msgid "Media Icon"
+msgstr ""
+
+msgid "Links Icon"
+msgstr ""
+
+msgid "Home Icon"
+msgstr ""
+
+msgid "Customizer Icon"
+msgstr ""
+
+msgid "Comments Icon"
+msgstr ""
+
+msgid "Collapse Icon"
+msgstr ""
+
+msgid "Appearance Icon"
+msgstr ""
+
+msgid "Generic Icon"
+msgstr ""
+
+msgid "Icon picker requires a value."
+msgstr ""
+
+msgid "Icon picker requires an icon type."
+msgstr ""
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+
+msgid "No results found for that search term"
+msgstr ""
+
+msgid "Array"
+msgstr ""
+
+msgid "String"
+msgstr ""
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr ""
+
+msgid "Select where content editors can choose the icon from."
+msgstr ""
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr ""
+
+msgid "Browse Media Library"
+msgstr ""
+
+msgid "The currently selected image preview"
+msgstr ""
+
+msgid "Click to change the icon in the Media Library"
+msgstr ""
+
+msgid "Search icons..."
+msgstr ""
+
+msgid "Media Library"
+msgstr ""
+
+msgid "Dashicons"
+msgstr ""
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+
+msgid "Icon Picker"
+msgstr ""
+
+msgid "JSON Load Paths"
+msgstr ""
+
+msgid "JSON Save Paths"
+msgstr ""
+
+msgid "Registered Next Fields Forms"
+msgstr ""
+
+msgid "Shortcode Enabled"
+msgstr ""
+
+msgid "Field Settings Tabs Enabled"
+msgstr ""
+
+msgid "Field Type Modal Enabled"
+msgstr ""
+
+msgid "Admin UI Enabled"
+msgstr ""
+
+msgid "Block Preloading Enabled"
+msgstr ""
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr ""
+
+msgid "Blocks Per API Version"
+msgstr ""
+
+msgid "Registered Next Fields Blocks"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Standard"
+msgstr ""
+
+msgid "REST API Format"
+msgstr ""
+
+msgid "Registered Options Pages (PHP)"
+msgstr ""
+
+msgid "Registered Options Pages (JSON)"
+msgstr ""
+
+msgid "Registered Options Pages (UI)"
+msgstr ""
+
+msgid "Options Pages UI Enabled"
+msgstr ""
+
+msgid "Registered Taxonomies (JSON)"
+msgstr ""
+
+msgid "Registered Taxonomies (UI)"
+msgstr ""
+
+msgid "Registered Post Types (JSON)"
+msgstr ""
+
+msgid "Registered Post Types (UI)"
+msgstr ""
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr ""
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr ""
+
+msgid "Number of Fields by Field Type"
+msgstr ""
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr ""
+
+msgid "Field Groups Enabled for REST API"
+msgstr ""
+
+msgid "Registered Field Groups (JSON)"
+msgstr ""
+
+msgid "Registered Field Groups (PHP)"
+msgstr ""
+
+msgid "Registered Field Groups (UI)"
+msgstr ""
+
+msgid "Active Plugins"
+msgstr ""
+
+msgid "Parent Theme"
+msgstr ""
+
+msgid "Active Theme"
+msgstr ""
+
+msgid "Is Multisite"
+msgstr ""
+
+msgid "MySQL Version"
+msgstr ""
+
+msgid "WordPress Version"
+msgstr ""
+
+msgid "Subscription Expiry Date"
+msgstr ""
+
+msgid "License Status"
+msgstr ""
+
+msgid "License Type"
+msgstr ""
+
+msgid "Licensed URL"
+msgstr ""
+
+msgid "License Activated"
+msgstr ""
+
+msgid "Free"
+msgstr ""
+
+msgid "Plugin Type"
+msgstr ""
+
+msgid "Plugin Version"
+msgstr ""
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr ""
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+
+msgid "Dismiss permanently"
+msgstr ""
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr ""
+
+msgid "Has no term selected"
+msgstr ""
+
+msgid "Has any term selected"
+msgstr ""
+
+msgid "Terms do not contain"
+msgstr ""
+
+msgid "Terms contain"
+msgstr ""
+
+msgid "Term is not equal to"
+msgstr ""
+
+msgid "Term is equal to"
+msgstr ""
+
+msgid "Has no user selected"
+msgstr ""
+
+msgid "Has any user selected"
+msgstr ""
+
+msgid "Users do not contain"
+msgstr ""
+
+msgid "Users contain"
+msgstr ""
+
+msgid "User is not equal to"
+msgstr ""
+
+msgid "User is equal to"
+msgstr ""
+
+msgid "Has no page selected"
+msgstr ""
+
+msgid "Has any page selected"
+msgstr ""
+
+msgid "Pages do not contain"
+msgstr ""
+
+msgid "Pages contain"
+msgstr ""
+
+msgid "Page is not equal to"
+msgstr ""
+
+msgid "Page is equal to"
+msgstr ""
+
+msgid "Has no relationship selected"
+msgstr ""
+
+msgid "Has any relationship selected"
+msgstr ""
+
+msgid "Has no post selected"
+msgstr ""
+
+msgid "Has any post selected"
+msgstr ""
+
+msgid "Posts do not contain"
+msgstr ""
+
+msgid "Posts contain"
+msgstr ""
+
+msgid "Post is not equal to"
+msgstr ""
+
+msgid "Post is equal to"
+msgstr ""
+
+msgid "Relationships do not contain"
+msgstr ""
+
+msgid "Relationships contain"
+msgstr ""
+
+msgid "Relationship is not equal to"
+msgstr ""
+
+msgid "Relationship is equal to"
+msgstr ""
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Camps de l'Next Fields"
+
+msgid "Next Fields PRO Feature"
+msgstr "Característiques de l'Next Fields"
+
+msgid "Renew PRO to Unlock"
+msgstr "Renoveu a PRO per desbloquejar"
+
+msgid "Renew PRO License"
+msgstr "Renova la llicència PRO"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "Els camps PRO no es poden editar sense una llicència activa."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Activeu la llicència Next Fields per a editar els grups de camps assignats a un bloc Next Fields."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr "Activeu la llicència Next Fields per editar aquesta pàgina d'opcions."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"Retornar els valors HTML escapats només és possible quan format_value també és true. Els valors del camp no s'han retornat per seguretat."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"Retornar un valor HTML escapat només és possible quan format_value també és true. El valor del camp no s'ha retornat per seguretat."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+"L'Next Fields %1$s ara escapa automàticament de l'HTML insegur quan es renderitza amb <code>the_field</code> o el codi de substitució de l'Next Fields. Hem detectat que la sortida d'alguns dels vostres camps ha estat modificada per aquest canvi, però pot ser que no s'hagi trencat res. %2$s."
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Contacteu amb l'administrador o el desenvolupador del vostre lloc per a més detalls."
+
+msgid "Learn&nbsp;more"
+msgstr ""
+
+msgid "Hide&nbsp;details"
+msgstr "Amaga&nbsp;detalls"
+
+msgid "Show&nbsp;details"
+msgstr "Mostra&nbsp;detalls"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - renderitzat via %3$s"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Renova la llicència Next Fields"
+
+msgid "Renew License"
+msgstr "Renova la llicència"
+
+msgid "Manage License"
+msgstr "Gestiona la llicència"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "No s'admet la posició \"Alta\" a l'editor de blocs."
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Actualitza a Next Fields"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+"Les <a href=\"%s\" target=\"_blank\">pàgines d'opcions</a> d'Next Fields són pàgines d'administració personalitzades per a gestionar la configuració global mitjançant camps. Podeu crear diverses pàgines i subpàgines."
+
+msgid "Add Options Page"
+msgstr "Afegeix una pàgina d'opcions"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "A l'editor s'utilitza com a marcador de posició del títol."
+
+msgid "Title Placeholder"
+msgstr "Marcador de posició del títol"
+
+msgid "4 Months Free"
+msgstr "4 mesos gratuïts"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(Duplicat de %s)"
+
+msgid "Select Options Pages"
+msgstr "Selecciona les pàgines d'opcions"
+
+msgid "Duplicate taxonomy"
+msgstr "Duplica la taxonomia"
+
+msgid "Create taxonomy"
+msgstr "Crea una taxonomia"
+
+msgid "Duplicate post type"
+msgstr "Duplica el tipus d'entrada"
+
+msgid "Create post type"
+msgstr "Crea un tipus de contingut"
+
+msgid "Link field groups"
+msgstr "Enllaça grups de camps"
+
+msgid "Add fields"
+msgstr "Afegeix camps"
+
+msgid "This Field"
+msgstr "Aquest camp"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields"
+
+msgid "Feedback"
+msgstr "Opinions"
+
+msgid "Support"
+msgstr "Suport"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "és desenvolupat i mantingut per"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr "Afegeix %s a les regles d'ubicació dels grups de camps seleccionats."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+"Activar el paràmetre bidireccional permet actualitzar un valor als camps de destinació per cada valor seleccionat per aquest camp, afegint o suprimint l'ID d'entrada, l'ID de taxonomia o l'ID d'usuari de l'element que s'està actualitzant. Per a més informació, llegeix la <a href=\"%s\" target=\"_blank\">documentació</a>."
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"Selecciona els camps per emmagatzemar la referència a l'element que s'està actualitzant. Podeu seleccionar aquest camp. Els camps de destinació han de ser compatibles amb el lloc on s'està mostrant aquest camp. Per exemple, si aquest camp es mostra a una taxonomia, el camp de destinació ha de ser del tipus taxonomia"
+
+msgid "Target Field"
+msgstr "Camp de destinació"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr ""
+"Actualitza un camp amb els valors seleccionats, fent referència a aquest identificador"
+
+msgid "Bidirectional"
+msgstr "Bidireccional"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "Camp %s"
+
+msgid "Select Multiple"
+msgstr "Selecciona múltiples"
+
+msgid "WP Engine logo"
+msgstr "Logotip de WP Engine"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr "Només minúscules, subratllats i guions, màxim 32 caràcters."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "El nom de la capacitat per assignar termes d'aquesta taxonomia."
+
+msgid "Assign Terms Capability"
+msgstr "Capacitat d'assignar termes"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "El nom de la capacitat per suprimir termes d'aquesta taxonomia."
+
+msgid "Delete Terms Capability"
+msgstr "Capacitat de suprimir termes"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "El nom de la capacitat per editar termes d'aquesta taxonomia."
+
+msgid "Edit Terms Capability"
+msgstr "Capacitat d'editar termes"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "El nom de la capacitat per gestionar termes d'aquesta taxonomia."
+
+msgid "Manage Terms Capability"
+msgstr "Gestiona la capacitat dels termes"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Estableix si les entrades s'han d'excloure dels resultats de la cerca i de les pàgines d'arxiu de taxonomia."
+
+msgid "More Tools from WP Engine"
+msgstr "Més eines de WP Engine"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "S'ha fet per als que construeixen amb el WordPress, per l'equip a %s"
+
+msgid "View Pricing & Upgrade"
+msgstr "Mostra els preus i actualitzacions"
+
+msgid "Learn More"
+msgstr "Més informació"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+"Accelera el flux de treball i desenvolupa millors llocs web amb funcions com ara blocs Next Fields i pàgines d'opcions, i tipus de camps sofisticats com repetidor, contingut flexible, clonar i galeria."
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr ""
+"Desbloqueja característiques avançades i construeix encara més amb Next Fields"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s camps"
+
+msgid "No terms"
+msgstr "No hi ha termes"
+
+msgid "No post types"
+msgstr "No existeixen tipus d'entrada"
+
+msgid "No posts"
+msgstr "Sense entrades"
+
+msgid "No taxonomies"
+msgstr "No hi ha taxonomies"
+
+msgid "No field groups"
+msgstr "No hi ha grups de camp"
+
+msgid "No fields"
+msgstr "No hi ha camps"
+
+msgid "No description"
+msgstr "No hi ha descripció"
+
+msgid "Any post status"
+msgstr "Qualsevol estat d'entrada"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Aquesta clau de taxonomia ja l'està utilitzant una altra taxonomia registrada fora d'Next Fields i no es pot utilitzar."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Aquesta clau de taxonomia ja l'està utilitzant una altra taxonomia a Next Fields i no es pot fer servir."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"La clau de taxonomia només ha de contenir caràcters alfanumèrics en minúscules, guions baixos o guions."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "La clau de taxonomia hauria de tenir menys de 20 caràcters"
+
+msgid "No Taxonomies found in Trash"
+msgstr "No s'ha trobat cap taxonomia a la paperera."
+
+msgid "No Taxonomies found"
+msgstr "No s'ha trobat cap taxonomia"
+
+msgid "Search Taxonomies"
+msgstr "Cerca taxonomies"
+
+msgid "View Taxonomy"
+msgstr "Visualitza la taxonomia"
+
+msgid "New Taxonomy"
+msgstr "Nova taxonomia"
+
+msgid "Edit Taxonomy"
+msgstr "Edita la taxonomia"
+
+msgid "Add New Taxonomy"
+msgstr "Afegeix una nova taxonomia"
+
+msgid "No Post Types found in Trash"
+msgstr "No s'ha trobat cap tipus de contingut a la paperera."
+
+msgid "No Post Types found"
+msgstr "No s'ha trobat cap tipus de contingut"
+
+msgid "Search Post Types"
+msgstr "Cerca tipus de contingut"
+
+msgid "View Post Type"
+msgstr "Visualitza el tipus de contingut"
+
+msgid "New Post Type"
+msgstr "Nou tipus de contingut"
+
+msgid "Edit Post Type"
+msgstr "Edita el tipus de contingut"
+
+msgid "Add New Post Type"
+msgstr "Afegeix un nou tipus de contingut"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Aquesta clau de tipus de contingut ja s'està utilitzant per un altre tipus de contingut registrat fora d'Next Fields i no es pot utilitzar."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Aquesta clau de tipus de contingut ja s'està utilitzant en un atre tipus de contingut d'Next Fields i no es pot utilitzar."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Aquest camp no ha de ser un <a href=\"%s\" target=\"_blank\">terme reservat</a> de WordPress."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"La clau de tipus d'entrada només ha de contenir caràcters alfanumèrics en minúscules, guions baixos o guions."
+
+msgid "The post type key must be under 20 characters."
+msgstr "La clau de tipus de contingut hauria de tenir menys de 20 caràcters."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "No recomanem fer servir aquest camp en el block d'Next Fields"
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"Mostra l'editor WYSIWYG de WordPress tal com es veu a publicacions i pàgines que permet una experiència d'edició de text rica i que també permet contingut multimèdia."
+
+msgid "WYSIWYG Editor"
+msgstr "Editor WYSIWYG"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Permet la selecció d'un o més usuaris que es poden utilitzar per crear relacions entre objectes de dades."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "Un camp de text dissenyat especificament per emmagatzemar adreces web."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"Un commutador que us permet triar un valor d'1 o 0 (activat o desactivat, cert o fals, etc.). Es pot presentar com un interruptor estilitzat o una casella de selecció."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Una interfície d'usuari interactiva per triar una hora. El format de l'hora es pot personalitzar mitjançant la configuració de camp."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "Un camp d'àrea de text bàsic per emmagatzemar paràgrafs de text."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr "Un camp bàsic de text, útil per emmagatzemar valors de cadena simple."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Permet la selecció d'un o més termes de taxonomia en funció dels criteris i opcions especificats a la configuració dels camps."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"Us permet agrupar camps en seccions amb pestanyes a la pantalla d'edició. Útil per mantenir els camps organitzats i estructurats."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "Una llista desplegable amb una selecció d'opcions que especifiqueu."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"Una interfície de dues columnes per seleccionar una o més entrades, pàgines o elements de tipus de contingut personalitzats per crear una relació amb l'element que esteu editant actualment. Inclou opcions per cercar i filtrar."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"Un camp per seleccionar un valor numèric dins d'un interval especificat mitjançant un element de control d'interval."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"Un grup de camps de botons d'opció que permet a l'usuari fer una selecció única dels valors que especifiqueu."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Una interfície d'usuari interactiva i personalitzable per escollir una o més publicacions, pàgines o elements de tipus d'entrada amb l'opció de cercar. "
+
+msgid "An input for providing a password using a masked field."
+msgstr ""
+"Un camp per proporcionar una contrasenya mitjançant un camp emmascarat."
+
+msgid "Filter by Post Status"
+msgstr "Filtra per estat d'entrada"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"Un menú desplegable interactiu per seleccionar una o més entrades, pàgines, elements de tipus de contingut personalitzats o URL d'arxiu, amb l'opció de cercar."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"Un component interactiu per incrustar vídeos, imatges, tuits, àudio i altres continguts fent ús de la funcionalitat nativa de WordPress oEmbed."
+
+msgid "An input limited to numerical values."
+msgstr "Un camp limitat per valors numèrics."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"S'utilitza per mostrar un missatge als editors juntament amb altres camps. Útil per proporcionar context o instruccions addicionals al voltant dels vostres camps."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"Us permet especificar un enllaç i les seves propietats, com ara el títol i l'objectiu mitjançant el selector d'enllaços natiu de WordPress."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr ""
+"Utilitza el selector de mitjans natiu de WordPress per pujar o triar imatges."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Proporciona una manera d'estructurar els camps en grups per organitzar millor les dades i la pantalla d'edició."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Una interfície d'usuari interactiva per seleccionar una ubicació mitjançant Google Maps. Requereix una clau de l'API de Google Maps i una configuració addicional per mostrar-se correctament."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr ""
+"Utilitza el selector multimèdia natiu de WordPress per pujar o triar fitxers."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr ""
+"Una camp de text dissenyat específicament per emmagatzemar adreces de correu electrònic."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Una interfície d'usuari interactiva per triar una data i una hora. El format de devolució de la data es pot personalitzar mitjançant la configuració de camp."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Una interfície d'usuari interactiva per triar una data. El format de devolució de la data es pot personalitzar mitjançant la configuració de camp."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr ""
+"Una interfície d'usuari interactiva per seleccionar un color o especificar un valor hexadecimal."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"Un grup de camps de caselles de selecció que permeten a l'usuari seleccionar un o diversos valors que especifiqueu."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"Un grup de botons amb valors que especifiqueu, els usuaris poden triar una opció entre els valors proporcionats."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"Us permet agrupar i organitzar camps personalitzats en panells plegables que es mostren mentre editeu el contingut. Útil per mantenir ordenats grans conjunts de dades."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"Això proporciona una solució per repetir contingut com ara diapositives, membres de l'equip i fitxes de crida d'acció, actuant com a pare d'un conjunt de subcamps que es poden repetir una i altra vegada."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"Això proporciona una interfície interactiva per gestionar una col·lecció de fitxers adjunts. La majoria de la configuració és similar al tipus de camp Imatge. La configuració addicional us permet especificar on s'afegeixen nous fitxers adjunts a la galeria i el nombre mínim/màxim de fitxers adjunts permesos."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"Proporciona un editor senzill, estructurat i basat en dissenys. El camp contingut flexible us permet definir, crear i gestionar contingut amb control total mitjançant l'ús de dissenys i subcamps per dissenyar els blocs disponibles."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"Us permet seleccionar i mostrar els camps existents. No duplica cap camp de la base de dades, sinó que carrega i mostra els camps seleccionats en temps d'execució. El camp Clonar pot substituir-se amb els camps seleccionats o mostrar els camps seleccionats com un grup de subcamps."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Clona"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Avançat"
+
+msgid "JSON (newer)"
+msgstr "JSON (més nou)"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Invalid post ID."
+msgstr "Identificador de l'entrada no vàlid."
+
+msgid "Invalid post type selected for review."
+msgstr "S'ha seleccionat un tipus de contingut no vàlid per a la revisió."
+
+msgid "More"
+msgstr "Més"
+
+msgid "Tutorial"
+msgstr "Tutorial"
+
+msgid "Select Field"
+msgstr "Camp selector"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Proveu un terme de cerca diferent o navegueu per %s"
+
+msgid "Popular fields"
+msgstr "Camps populars"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "No hi ha resultats de cerca per a '%s'"
+
+msgid "Search fields..."
+msgstr "Cerca camps"
+
+msgid "Select Field Type"
+msgstr "Selecciona un tipus de camp"
+
+msgid "Popular"
+msgstr "Popular"
+
+msgid "Add Taxonomy"
+msgstr "Afegeix taxonomia"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr ""
+"Crea taxonomies personalitzades per clasificar el contingut del tipus de contingut"
+
+msgid "Add Your First Taxonomy"
+msgstr "Afegeix la primera taxonomia"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr ""
+"Les taxonomies jeràrquiques poden tenir descendents (com les categories)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr ""
+"Fa que una taxonomia sigui visible a la part pública de la web i al tauler d'administració."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr ""
+"Un o varis tipus d'entrada que poden ser classificats amb aquesta taxonomia."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "gènere"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Gènere"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Gèneres"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"Controlador personalitzat opcional per utilitzar-lo en lloc del `WP_REST_Terms_Controller `."
+
+msgid "Expose this post type in the REST API."
+msgstr "Exposa aquest tipus d'entrada a la REST API."
+
+msgid "Customize the query variable name"
+msgstr "Personalitza el nom de la variable de consulta"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Es pot accedir als termes utilitzant l'enllaç permanent no bonic, per exemple, {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Termes pare-fill en URLs per a taxonomies jeràrquiques."
+
+msgid "Customize the slug used in the URL"
+msgstr "Personalitza el segment d'URL utilitzat a la URL"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Els enllaços permanents d'aquesta taxonomia estan desactivats."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+"Reescriu l'URL utilitzant la clau de la taxonomia com a segment d'URL. L'estructura de l'enllaç permanent serà"
+
+msgid "Taxonomy Key"
+msgstr "Clau de la taxonomia"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr ""
+"Seleccioneu el tipus d'enllaç permanent que voleu utilitzar per aquesta taxonomia."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr ""
+"Mostra una columna per a la taxonomia a les pantalles de llista de tipus de contingut."
+
+msgid "Show Admin Column"
+msgstr "Mostra la columna d'administració"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Mostra la taxonomia en el panell d'edició ràpida/massiva."
+
+msgid "Quick Edit"
+msgstr "Edició ràpida"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "Mostra la taxonomia als controls del giny núvol d'etiquetes."
+
+msgid "Tag Cloud"
+msgstr "Núvol d'etiquetes"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"El nom de la funció PHP que s'executarà per sanejar les dades de taxonomia desades a una meta box."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Crida de retorn de sanejament de la caixa meta"
+
+msgid "Register Meta Box Callback"
+msgstr "Registra la crida de retorn de la caixa meta"
+
+msgid "No Meta Box"
+msgstr "Sense caixa meta"
+
+msgid "Custom Meta Box"
+msgstr "Caixa meta personalitzada"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"Controla la meta caixa a la pantalla de l'editor de contingut. Per defecte, la meta caixa Categories es mostra per a taxonomies jeràrquiques i la meta caixa Etiquetes es mostra per a taxonomies no jeràrquiques."
+
+msgid "Meta Box"
+msgstr "Caixa meta"
+
+msgid "Categories Meta Box"
+msgstr "Caixa meta de categories"
+
+msgid "Tags Meta Box"
+msgstr "Caixa meta d'etiquetes"
+
+msgid "A link to a tag"
+msgstr "Un enllaç a una etiqueta"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+"Descriu una variació del bloc d'enllaços de navegació utilitzada a l'editor de blocs."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "Un enllaç a %s"
+
+msgid "Tag Link"
+msgstr "Enllaç de l'etiqueta"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+"Assigna un títol a la variació del bloc d'enllaços de navegació utilitzada a l'editor de blocs."
+
+msgid "← Go to tags"
+msgstr "← Ves a etiquetes"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"Assigna el text utilitzat per enllaçar de nou a l'índex principal després d'actualitzar un terme."
+
+msgid "Back To Items"
+msgstr "Torna a Elements"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← Anar a %s"
+
+msgid "Tags list"
+msgstr "Llista d'etiquetes"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "Assigna text a l'encapçalament ocult de la taula."
+
+msgid "Tags list navigation"
+msgstr "Navegació per la llista d'Etiquetes"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "Assigna text a la capçalera oculta de la paginació de la taula."
+
+msgid "Filter by category"
+msgstr "Filtra per Categoria"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "Assigna text al botó de filtre a la taula de llistes d'entrades."
+
+msgid "Filter By Item"
+msgstr "Filtra per element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "Filtra per %s"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"La descripció no es mostra per defecte; no obstant, hi ha alguns temes que poden mostrar-la."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "Descriu el camp descripció a la pantalla d'edició d'etiquetes."
+
+msgid "Description Field Description"
+msgstr "Descripció del camp descripció"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"Assigna un terme pare per crear una jerarquia. El terme Jazz, per exemple, seria el pare de Bebop i Big Band"
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "Descriu el camp superior de la pantalla Editar etiquetes."
+
+msgid "Parent Field Description"
+msgstr "Descripció del camp pare"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"El segment d’URL és la versió URL amigable del nom. Normalment està tot en minúscules i només conté lletres, números i guions."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Descriu el camp Segment d'URL de la pantalla Editar etiquetes."
+
+msgid "Slug Field Description"
+msgstr "Descripció del camp de l'àlies"
+
+msgid "The name is how it appears on your site"
+msgstr "El nom és tal com apareix al lloc web"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Descriu el camp Nom de la pantalla Editar etiquetes."
+
+msgid "Name Field Description"
+msgstr "Descripció del camp nom"
+
+msgid "No tags"
+msgstr "Sense etiquetes"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"Assigna el text que es mostra a les taules d'entrades i llista de mèdia quan no hi ha etiquetes o categories disponibles."
+
+msgid "No Terms"
+msgstr "No hi ha termes"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "No hi ha %s"
+
+msgid "No tags found"
+msgstr "No s'han trobat etiquetes"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"Assigna el text que es mostra quan es fa clic a \"tria entre els més utilitzats\" a la caixa meta de la taxonomia quan no hi ha etiquetes disponibles, i assigna el text utilitzat a la taula de llista de termes quan no hi ha elements per a una taxonomia."
+
+msgid "Not Found"
+msgstr "No s'ha trobat"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "Assigna text al camp Títol de la pestanya Més Utilitzat."
+
+msgid "Most Used"
+msgstr "Més utilitzats"
+
+msgid "Choose from the most used tags"
+msgstr "Tria entre les etiquetes més utilitzades"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"Assigna el text \"tria entre els més utilitzats\" que s'utilitza a la caixa meta quan JavaScript està desactivat. Només s'utilitza en taxonomies no jeràrquiques."
+
+msgid "Choose From Most Used"
+msgstr "Tria entre els més utilitzats"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "Tria entre els %s més utilitzats"
+
+msgid "Add or remove tags"
+msgstr "Afegeix o suprimeix etiquetes"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"Assigna el text d'afegir o suprimir elements utilitzat a la caixa meta quan JavaScript està desactivat. Només s'utilitza en taxonomies no jeràrquiques"
+
+msgid "Add Or Remove Items"
+msgstr "Afegeix o Suprimeix Elements"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "Afegeix o suprimeix %s"
+
+msgid "Separate tags with commas"
+msgstr "Separa les etiquetes amb comes"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"Assigna a l'element separat amb comes el text utilitzat a la caixa meta de taxonomia. Només s'utilitza en taxonomies no jeràrquiques."
+
+msgid "Separate Items With Commas"
+msgstr "Separa elements amb comes"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "Separa %s amb comes"
+
+msgid "Popular Tags"
+msgstr "Etiquetes populars"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+"Assigna text als elements populars. Només s'utilitza en taxonomies no jeràrquiques."
+
+msgid "Popular Items"
+msgstr "Elements populars"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "%s populars"
+
+msgid "Search Tags"
+msgstr "Cerca etiquetes"
+
+msgid "Assigns search items text."
+msgstr "Assigna el text de cercar elements."
+
+msgid "Parent Category:"
+msgstr "Categoria mare:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr ""
+"Assigna el text de l'element pare, però afegint dos punts (:) al final."
+
+msgid "Parent Item With Colon"
+msgstr "Element pare amb dos punts"
+
+msgid "Parent Category"
+msgstr "Categoria mare"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+"Assigna el text de l'element pare. Només s'utilitza en taxonomies jeràrquiques."
+
+msgid "Parent Item"
+msgstr "Element pare"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "%s pare"
+
+msgid "New Tag Name"
+msgstr "Nom de l'etiqueta nova"
+
+msgid "Assigns the new item name text."
+msgstr "Assigna el text del nom de l'element nou."
+
+msgid "New Item Name"
+msgstr "Nom de l'element nou"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Nom de la taxonomia %s nova"
+
+msgid "Add New Tag"
+msgstr "Afegeix una etiqueta nova"
+
+msgid "Assigns the add new item text."
+msgstr "Assigna el text d'afegir un element nou."
+
+msgid "Update Tag"
+msgstr "Actualitza l'etiqueta"
+
+msgid "Assigns the update item text."
+msgstr "Assigna el text d'actualitzar un element."
+
+msgid "Update Item"
+msgstr "Actualiza l'element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "Actualitza %s"
+
+msgid "View Tag"
+msgstr "Mostra l'etiqueta"
+
+msgid "In the admin bar to view term during editing."
+msgstr "A barra d'administració per a veure el terme durant l'edició."
+
+msgid "Edit Tag"
+msgstr "Edita l'etiqueta"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "A la part superior de la pantalla de l'editor, quan s'edita un terme."
+
+msgid "All Tags"
+msgstr "Totes les etiquetes"
+
+msgid "Assigns the all items text."
+msgstr "Assigna el text de tots els elements."
+
+msgid "Assigns the menu name text."
+msgstr "Assigna el text del nom del menú."
+
+msgid "Menu Label"
+msgstr "Etiqueta del menu"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Les taxonomies actives estan activades i registrades a WordPress."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "Un resum descriptiu de la taxonomia."
+
+msgid "A descriptive summary of the term."
+msgstr "Un resum descriptiu del terme."
+
+msgid "Term Description"
+msgstr "Descripció del terme"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr "Una sola paraula, sense espais. S’admeten barres baixes i guions."
+
+msgid "Term Slug"
+msgstr "Àlies del terme"
+
+msgid "The name of the default term."
+msgstr "El nom del terme per defecte."
+
+msgid "Term Name"
+msgstr "Nom del terme"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"Crea un terme per a la taxonomia que no es pugui suprimir. No serà seleccionada per defecte per a les entrades."
+
+msgid "Default Term"
+msgstr "Terme per defecte"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"Si els termes d'aquesta taxonomia s'han d'ordenar en l'ordre en què es proporciona a `wp_set_object_terms()`."
+
+msgid "Sort Terms"
+msgstr "Ordena termes"
+
+msgid "Add Post Type"
+msgstr "Afegeix un tipus d'entrada personalitzat"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Amplia la funcionalitat de WordPress més enllà de les entrades i pàgines estàndard amb tipus de contingut personalitzats."
+
+msgid "Add Your First Post Type"
+msgstr "Afegiu el vostre primer tipus de contingut"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Sé el que estic fent, mostra'm totes les opcions."
+
+msgid "Advanced Configuration"
+msgstr "Configuració avançada"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr ""
+"Els tipus de contingut jeràrquics poden tenir descendents (com les pàgines)."
+
+msgid "Hierarchical"
+msgstr "Jeràrquica"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Visible a la part pública de la web i al tauler d'administració."
+
+msgid "Public"
+msgstr "Públic"
+
+#. translators: example post type
+msgid "movie"
+msgstr "pel·lícula"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr "Només minúscules, guions baixos i guions, màxim 20 caràcters."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Pel·lícula"
+
+msgid "Singular Label"
+msgstr "Etiqueta singular"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Pel·lícules"
+
+msgid "Plural Label"
+msgstr "Etiqueta plural"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"Controlador personalitzat opcional per utilitzar-lo en lloc del `WP_REST_Posts_Controller`."
+
+msgid "Controller Class"
+msgstr "Classe de controlador"
+
+msgid "The namespace part of the REST API URL."
+msgstr "La part de l'espai de noms de la URL de la API REST."
+
+msgid "Namespace Route"
+msgstr "Ruta de l'espai de noms"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "URL base per als URL de la REST API del tipus de contingut."
+
+msgid "Base URL"
+msgstr "URL base"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Exposa aquest tipus de contingut a la REST API. Necessari per a utilitzar l'editor de blocs."
+
+msgid "Show In REST API"
+msgstr "Mostra a l'API REST"
+
+msgid "Customize the query variable name."
+msgstr "Personalitza el nom de la variable de consulta."
+
+msgid "Query Variable"
+msgstr "Variable de consulta"
+
+msgid "No Query Variable Support"
+msgstr "No admet variables de consulta"
+
+msgid "Custom Query Variable"
+msgstr "Variable de consulta personalitzada"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Es pot accedir als elements utilitzant l'enllaç permanent no bonic, per exemple {post_type}={post_slug}."
+
+msgid "Query Variable Support"
+msgstr "Admet variables de consulta"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+"Es pot accedir als URL d'un element i dels elements mitjançant una cadena de consulta."
+
+msgid "Publicly Queryable"
+msgstr "Consultable públicament"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Segment d'URL personalitzat per a la URL de l'arxiu."
+
+msgid "Archive Slug"
+msgstr "Segment d'URL de l'arxiu"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+"Té un arxiu d'elements que es pot personalitzar amb un fitxer de plantilla d'arxiu al tema."
+
+msgid "Archive"
+msgstr "Arxiu"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr "Suport de paginació per als URL dels elements, com els arxius."
+
+msgid "Pagination"
+msgstr "Paginació"
+
+msgid "RSS feed URL for the post type items."
+msgstr "URL del canal RSS per als elements del tipus de contingut."
+
+msgid "Feed URL"
+msgstr "URL del canal"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+"Altera l'estructura d'enllaços permanents per afegir el prefix `WP_Rewrite::$front` a les URLs."
+
+msgid "Front URL Prefix"
+msgstr "Prefix de les URLs"
+
+msgid "Customize the slug used in the URL."
+msgstr "Personalitza el segment d'URL utilitzat a la URL."
+
+msgid "URL Slug"
+msgstr "Àlies d'URL"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Els enllaços permanents d'aquest tipus de contingut estan desactivats."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"Reescriu l'URL utilitzant un segment d'URL personalitzat definit al camp de sota. L'estructura d'enllaç permanent serà"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "Sense enllaç permanent (evita la reescriptura de URL)"
+
+msgid "Custom Permalink"
+msgstr "Enllaç permanent personalitzat"
+
+msgid "Post Type Key"
+msgstr "Clau del tipus de contingut"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+"Reescriu l'URL utilitzant la clau del tipus de contingut com a segment d'URL. L'estructura d'enllaç permanent serà"
+
+msgid "Permalink Rewrite"
+msgstr "Reescriptura d'enllaç permanent"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr "Suprimeix els elements d'un usuari quan se suprimeixi."
+
+msgid "Delete With User"
+msgstr "Suprimeix amb usuari"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr ""
+"Permet que el tipus de contingut es pugui exportar des de 'Eines' > 'Exportar'."
+
+msgid "Can Export"
+msgstr "Es pot exportar"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr ""
+"Opcionalment, proporciona un plural per a utilitzar-lo a les capacitats."
+
+msgid "Plural Capability Name"
+msgstr "Nom de la capacitat en plural"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Tria un altre tipus de contingut per basar les capacitats d'aquest tipus de contingut."
+
+msgid "Singular Capability Name"
+msgstr "Nom de la capacitat en singular"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"Per defecte, les capacitats del tipus de contingut heretaran els noms de les capacitats 'Entrada', per exemple edit_post, delete_posts. Activa'l per utilitzar capacitats específiques del tipus de contingut, per exemple edit_{singular}, delete_{plural}."
+
+msgid "Rename Capabilities"
+msgstr "Canvia el nom de les capacitats"
+
+msgid "Exclude From Search"
+msgstr "Exclou de la cerca"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Permet afegir elements als menús a la pantalla 'Aparença' > 'Menús'. S'ha d'activar a 'Opcions de pantalla'."
+
+msgid "Appearance Menus Support"
+msgstr "Compatibilitat amb menús d'aparença"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Apareix com a un element al menú 'Nou' de la barra d'administració."
+
+msgid "Show In Admin Bar"
+msgstr "Mostra a la barra d'administració"
+
+msgid "Custom Meta Box Callback"
+msgstr "Crida de retorn de caixa meta personalitzada"
+
+msgid "Menu Icon"
+msgstr "Icona de menú"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "La posició al menú de la barra lateral al tauler d'administració."
+
+msgid "Menu Position"
+msgstr "Posició en el menú"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"Per defecte, el tipus de contingut obtindrà un element nou de nivell superior en el menú d'administració. Si aquí es proporciona un element de nivell superior existent, el tipus de contingut s'afegirà com a un element de submenú a sota."
+
+msgid "Admin Menu Parent"
+msgstr "Menú d'administració pare"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "Navegació de l'editor d'administració al menú de la barra lateral."
+
+msgid "Show In Admin Menu"
+msgstr "Mostra al menú d'administració"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "Els elements es poden editar i gestionar al tauler d'administració."
+
+msgid "Show In UI"
+msgstr "Mostra a l'UI"
+
+msgid "A link to a post."
+msgstr "Un enllaç a una entrada."
+
+msgid "Description for a navigation link block variation."
+msgstr "Descripció d'una variació del bloc d'enllaços de navegació."
+
+msgid "Item Link Description"
+msgstr "Descripció de l'enllaç de l'element"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "Un enllaç a %s."
+
+msgid "Post Link"
+msgstr "Enllaç de l'entrada"
+
+msgid "Title for a navigation link block variation."
+msgstr "Títol d'una variació del bloc d'enllaços de navegació."
+
+msgid "Item Link"
+msgstr "Enllaç de l'element"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "Enllaç de %s"
+
+msgid "Post updated."
+msgstr "S'ha actualitzat l'entrada."
+
+msgid "In the editor notice after an item is updated."
+msgstr "A l'avís de l'editor després d'actualitzar un element."
+
+msgid "Item Updated"
+msgstr "S'ha actualitzat l'element"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "S'ha actualitzat %s."
+
+msgid "Post scheduled."
+msgstr "S'ha programat l'entrada."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "A l'avís de l'editor després de programar un element."
+
+msgid "Item Scheduled"
+msgstr "S'ha programat l'element"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s programat."
+
+msgid "Post reverted to draft."
+msgstr "S'ha revertit l'entrada a esborrany."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr "A l'avís de l'editor després de revertir un element a esborrany."
+
+msgid "Item Reverted To Draft"
+msgstr "S'ha tornat l'element a esborrany"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "S'ha revertit %s a esborrany."
+
+msgid "Post published privately."
+msgstr "S'ha publicat l'entrada en privat."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "A l'avís de l'editor després de publicar un element privat."
+
+msgid "Item Published Privately"
+msgstr "S'ha publicat l'element en privat"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s publicats en privat."
+
+msgid "Post published."
+msgstr "S'ha publicat l'entrada."
+
+msgid "In the editor notice after publishing an item."
+msgstr "A l'avís de l'editor després de publicar un element."
+
+msgid "Item Published"
+msgstr "S'ha publicat l'element"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "S'ha publicat %s."
+
+msgid "Posts list"
+msgstr "Llista d'entrades"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"Utilitzat pels lectors de pantalla per a la llista d'elements a la pantalla de llista de tipus de contingut."
+
+msgid "Items List"
+msgstr "Llista d'elements"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "Llista de %s"
+
+msgid "Posts list navigation"
+msgstr "Navegació per la llista d'entrades"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"Utilitzat pels lectors de pantalla per a la paginació de la llista de filtres a la pantalla de llista de tipus de contingut."
+
+msgid "Items List Navigation"
+msgstr "Navegació per la llista d'elements"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "Navegació per la lista de %s"
+
+msgid "Filter posts by date"
+msgstr "Filtra les entrades per data"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"Utilitzat pels lectors de pantalla per a la capçalera de filtrar per data a la pantalla de llista de tipus de contingut."
+
+msgid "Filter Items By Date"
+msgstr "Filtra els elements per data"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "Filtra %s per data"
+
+msgid "Filter posts list"
+msgstr "Filtra la llista d'entrades"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"Utilitzat pels lectors de pantalla per a la capçalera dels enllaços de filtre a la pantalla de llista de tipus de contingut."
+
+msgid "Filter Items List"
+msgstr "Filtra la llista d'elements"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "Filtra la llista de %s"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+"A la finestra emergent de mèdia es mostra tota la mèdia pujada a aquest element."
+
+msgid "Uploaded To This Item"
+msgstr "S'ha penjat a aquest element"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "S'ha penjat a aquest %s"
+
+msgid "Insert into post"
+msgstr "Insereix a l'entrada"
+
+msgid "As the button label when adding media to content."
+msgstr "Com a etiqueta del botó quan s'afegeix mèdia al contingut."
+
+msgid "Insert Into Media Button"
+msgstr "Botó Insereix a mèdia"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "Insereix a %s"
+
+msgid "Use as featured image"
+msgstr "Utilitza com a imatge destacada"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr ""
+"Com a etiqueta del botó per a seleccionar l'ús d'una imatge com a imatge destacada."
+
+msgid "Use Featured Image"
+msgstr "Utilitza la imatge destacada"
+
+msgid "Remove featured image"
+msgstr "Suprimeix la imatge destacada"
+
+msgid "As the button label when removing the featured image."
+msgstr "Com a etiqueta del botó quan s'elimina la imatge destacada."
+
+msgid "Remove Featured Image"
+msgstr "Suprimeix la imatge destacada"
+
+msgid "Set featured image"
+msgstr "Estableix la imatge destacada"
+
+msgid "As the button label when setting the featured image."
+msgstr "Com a etiqueta del botó quan s'estableix la imatge destacada."
+
+msgid "Set Featured Image"
+msgstr "Estableix la imatge destacada"
+
+msgid "Featured image"
+msgstr "Imatge destacada"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr ""
+"A l'editor utilitzat per al títol de la caixa meta de la imatge destacada."
+
+msgid "Featured Image Meta Box"
+msgstr "Caixa meta d'imatge destacada"
+
+msgid "Post Attributes"
+msgstr "Atributs de l'entrada"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr ""
+"A l'editor utilitzat per al títol de la caixa meta d'atributs de l'entrada."
+
+msgid "Attributes Meta Box"
+msgstr "Caixa meta d'atributs"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "Atributs de %s"
+
+msgid "Post Archives"
+msgstr "Arxius d'entrades"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Afegeix elements \"Arxiu de tipus de contingut\" amb aquesta etiqueta a la llista d'entrades que es mostra quan s'afegeix elements a un menú existent a un CPT amb arxius activats. Només apareix quan s'editen menús en mode \"Vista prèvia en viu\" i s'ha proporcionat un segment d'URL d'arxiu personalitzat."
+
+msgid "Archives Nav Menu"
+msgstr "Menú de navegació d'arxius"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "Arxius de %s"
+
+msgid "No posts found in Trash"
+msgstr "No s'han trobat entrades a la paperera"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+"A la part superior de la pantalla de la llista de tipus de contingut quan no hi ha entrades a la paperera."
+
+msgid "No Items Found in Trash"
+msgstr "No s'han trobat entrades a la paperera"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "No s'han trobat %s a la paperera"
+
+msgid "No posts found"
+msgstr "No s'han trobat entrades"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"A la part superior de la pantalla de la llista de tipus de contingut quan no hi ha publicacions que mostrar."
+
+msgid "No Items Found"
+msgstr "No s'han trobat elements"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "No s'han trobat %s"
+
+msgid "Search Posts"
+msgstr "Cerca entrades"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr ""
+"A la part superior de la pantalla d'elements, quan es cerca un element."
+
+msgid "Search Items"
+msgstr "Cerca elements"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "Cerca %s"
+
+msgid "Parent Page:"
+msgstr "Pàgina mare:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr ""
+"Per als tipus jeràrquics a la pantalla de la llista de tipus de contingut."
+
+msgid "Parent Item Prefix"
+msgstr "Prefix de l'element superior"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "%s pare:"
+
+msgid "New Post"
+msgstr "Entrada nova"
+
+msgid "New Item"
+msgstr "Element nou"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "Nou %s"
+
+msgid "Add New Post"
+msgstr "Afegeix una nova entrada"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr ""
+"A la part superior de la pantalla de l'editor, quan s'afegeix un element nou."
+
+msgid "Add New Item"
+msgstr "Afegeix un element nou"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Afegeix nou %s"
+
+msgid "View Posts"
+msgstr "Mostra les entrades"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Apareix a la barra d'administració a la vista 'Totes les entrades', sempre que el tipus de contingut admeti arxius i la pàgina d'inici no sigui un arxiu d'aquell tipus de contingut."
+
+msgid "View Items"
+msgstr "Visualitza els elements"
+
+msgid "View Post"
+msgstr "Mostra l'entrada"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "A la barra d'administració per a visualitzar l'element en editar-lo."
+
+msgid "View Item"
+msgstr "Visualitza l'element"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "Mostra %s"
+
+msgid "Edit Post"
+msgstr "Edita l'entrada"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr ""
+"A la part superior de la pantalla de l'editor, quan s'edita un element."
+
+msgid "Edit Item"
+msgstr "Edita l'element"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "Edita %s"
+
+msgid "All Posts"
+msgstr "Totes les entrades"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "En el submenú de tipus de contingut del tauler d'administració."
+
+msgid "All Items"
+msgstr "Tots els elements"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Tots %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Nom del menú d'administració per al tipus de contingut."
+
+msgid "Menu Name"
+msgstr "Nom del menú"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr ""
+"Regenera totes les etiquetes utilitzant les etiquetes singular i plural"
+
+msgid "Regenerate"
+msgstr "Regenera"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr ""
+"Els tipus de contingut actius estan activats i registrats amb WordPress."
+
+msgid "A descriptive summary of the post type."
+msgstr "Un resum descriptiu del tipus de contingut."
+
+msgid "Add Custom"
+msgstr "Afegeix personalització"
+
+msgid "Enable various features in the content editor."
+msgstr "Habilita diverses característiques a l'editor de contingut."
+
+msgid "Post Formats"
+msgstr "Formats de les entrades"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Trackbacks"
+msgstr "Retroenllaços"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr ""
+"Selecciona les taxonomies existents per a classificar els elements del tipus de contingut."
+
+msgid "Browse Fields"
+msgstr "Cerca camps"
+
+msgid "Nothing to import"
+msgstr "Res a importar"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr "L'extensió Custom Post Type UI es pot desactivar."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "S'ha importat %d element de Custom Post Type UI -"
+msgstr[1] "S'ha importat %d elements de Custom Post Type UI -"
+
+msgid "Failed to import taxonomies."
+msgstr "No s'han pogut importar les taxonomies."
+
+msgid "Failed to import post types."
+msgstr "No s'han pogut importar els tipus de contingut."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr ""
+"No s'ha seleccionat res de l'extensió Custom Post Type UI per a importar."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "S'ha importat 1 element"
+msgstr[1] "S'han importat %s elements"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"La importació d'un tipus de contingut o taxonomia amb la mateixa clau que una que ja existeix sobreescriurà la configuració del tipus de contingut o taxonomia existents amb la de la importació."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Importar des de Custom Post Type UI"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"El codi següent es pot utilitzar per registrar una versió local dels elements seleccionats. L'emmagatzematge local de grups de camps, tipus de contingut o taxonomies pot proporcionar molts avantatges, com ara temps de càrrega més ràpids, control de versions i camps/configuracions dinàmiques. Simplement copia i enganxa el codi següent al fitxer functions.php del tema o inclou-lo dins d'un fitxer extern i, a continuació, desactiva o suprimeix els elements de l'administrador de l'Next Fields."
+
+msgid "Export - Generate PHP"
+msgstr "Exporta - Genera PHP"
+
+msgid "Export"
+msgstr "Exporta"
+
+msgid "Select Taxonomies"
+msgstr "Selecciona taxonomies"
+
+msgid "Select Post Types"
+msgstr "Selecciona els tipus de contingut"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "S'ha exportat 1 element."
+msgstr[1] "S'han exportat %s elements."
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid "Tag"
+msgstr "Etiqueta"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "S'ha creat la taxonomia %s"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "S'ha actualitzat la taxonomia %s"
+
+msgid "Taxonomy draft updated."
+msgstr "S'ha actualitzat l'esborrany de la taxonomia."
+
+msgid "Taxonomy scheduled for."
+msgstr "Taxonomia programada per a."
+
+msgid "Taxonomy submitted."
+msgstr "S'ha enviat la taxonomia."
+
+msgid "Taxonomy saved."
+msgstr "S'ha desat la taxonomia."
+
+msgid "Taxonomy deleted."
+msgstr "S'ha suprimit la taxonomia."
+
+msgid "Taxonomy updated."
+msgstr "S'ha actualitzat la taxonomia."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Aquesta taxonomia no s'ha pogut registrar perquè la seva clau s'està utilitzant a una altra taxonomia registrada per una altra extensió o tema."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Taxonomia sincronitzada."
+msgstr[1] "%s taxonomies sincronitzades."
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Taxonomia duplicada."
+msgstr[1] "%s taxonomies duplicades."
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Taxonomia desactivada."
+msgstr[1] "%s taxonomies desactivades."
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Taxonomia activada."
+msgstr[1] "%s taxonomies activades."
+
+msgid "Terms"
+msgstr "Termes"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Tipus de contingut sincronitzat."
+msgstr[1] "%s tipus de continguts sincronitzats."
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Tipus de contingut duplicat."
+msgstr[1] "%s tipus de continguts duplicats."
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Tipus de contingut desactivat."
+msgstr[1] "%s tipus de continguts desactivats."
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Tipus de contingut activat."
+msgstr[1] "%s tipus de continguts activats."
+
+msgid "Post Types"
+msgstr "Tipus de contingut"
+
+msgid "Advanced Settings"
+msgstr "Configuració avançada"
+
+msgid "Basic Settings"
+msgstr "Configuració bàsica"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Aquest tipus de contingut no s'ha pogut registrar perquè la seva clau s'està utilitzant a un altre tipus de contingut registrat per una altra extensió o tema."
+
+msgid "Pages"
+msgstr "Pàgines"
+
+msgid "Link Existing Field Groups"
+msgstr "Enllaça grups de camps existents"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "%s tipus de contingut creat"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "Afegeix camps a %s"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "Tipus de contingut %s actualitzat"
+
+msgid "Post type draft updated."
+msgstr "S'ha actualitzat l'esborrany del tipus de contingut."
+
+msgid "Post type scheduled for."
+msgstr "Tipus de contingut programat per."
+
+msgid "Post type submitted."
+msgstr "Tipus de contingut enviat."
+
+msgid "Post type saved."
+msgstr "Tipus de contingut desat."
+
+msgid "Post type updated."
+msgstr "Tipus de contingut actualitzat."
+
+msgid "Post type deleted."
+msgstr "Tipus de contingut suprimit."
+
+msgid "Type to search..."
+msgstr "Tecleja per cercar..."
+
+msgid "PRO Only"
+msgstr "Només a PRO"
+
+msgid "Field groups linked successfully."
+msgstr "Grups de camps enllaçats correctament."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Importa tipus de contingut i taxonomies registrades amb Custom Post Type UI i gestiona-les amb Next Fields. <a href=\"%s\">Comença</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "taxonomia"
+
+msgid "post type"
+msgstr "tipus de contingut"
+
+msgid "Done"
+msgstr "Fet"
+
+msgid "Field Group(s)"
+msgstr "Grup(s) de camp(s)"
+
+msgid "Select one or many field groups..."
+msgstr "Selecciona un o diversos grups de camps..."
+
+msgid "Please select the field groups to link."
+msgstr "Selecciona els grups de camps a enllaçar."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Grup de camps enllaçat correctament."
+msgstr[1] "Grups de camps enllaçats correctament."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Error de registre"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Aquest element no s'ha pogut registrar perquè la seva clau s'està utilitzant a un altre element registrat per una altra extensió o tema."
+
+msgid "REST API"
+msgstr "API REST"
+
+msgid "Permissions"
+msgstr "Permisos"
+
+msgid "URLs"
+msgstr "URLs"
+
+msgid "Visibility"
+msgstr "Visibilitat"
+
+msgid "Labels"
+msgstr "Etiquetes"
+
+msgid "Field Settings Tabs"
+msgstr "Pestanyes de configuracions de camps"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Valor del codi de substitució d'Next Fields desactivat a la previsualització]"
+
+msgid "Close Modal"
+msgstr "Tanca la finestra emergent"
+
+msgid "Field moved to other group"
+msgstr "Camp mogut a un altre grup"
+
+msgid "Close modal"
+msgstr "Tanca la finestra emergent"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Comença un nou grup de pestanyes en aquesta pestanya."
+
+msgid "New Tab Group"
+msgstr "Nou grup de pestanyes"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Utilitza una casella de selecció estilitzada utilitzant select2"
+
+msgid "Save Other Choice"
+msgstr "Desa l'opció «Altre»"
+
+msgid "Allow Other Choice"
+msgstr "Permitir l'opció «Altre»"
+
+msgid "Add Toggle All"
+msgstr "Afegeix un «Alternar tots»"
+
+msgid "Save Custom Values"
+msgstr "Desa els valors personalitzats"
+
+msgid "Allow Custom Values"
+msgstr "Permet valors personalitzats"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Els valors personalitzats de les caselles de selecció no poden estar buits. Desmarqueu els valors buits."
+
+msgid "Updates"
+msgstr "Actualitzacions"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Logotip de l'Next Custom Fields"
+
+msgid "Save Changes"
+msgstr "Desa els canvis"
+
+msgid "Field Group Title"
+msgstr "Títol del grup de camps"
+
+msgid "Add title"
+msgstr "Afegeix un títol"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Sou nou a l'Next Fields? Feu una ullada a la nostra <a href=\"%s\" target=\"_blank\">guia d'inici</a>."
+
+msgid "Add Field Group"
+msgstr "Afegeix un grup de camps"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"L'Next Fields utilitza <a href=\"%s\" target=\"_blank\">grups de camps</a> per agrupar camps personalitzats i, a continuació, adjuntar aquests camps per editar pantalles."
+
+msgid "Add Your First Field Group"
+msgstr "Afegiu el vostre primer grup de camps"
+
+msgid "Options Pages"
+msgstr "Pàgines d'opcions"
+
+msgid "Next Fields Blocks"
+msgstr "Blocs Next Fields"
+
+msgid "Gallery Field"
+msgstr "Camp de galeria"
+
+msgid "Flexible Content Field"
+msgstr "Camp de contingut flexible"
+
+msgid "Repeater Field"
+msgstr "Camp repetible"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Desbloquegeu característiques addicionals amb l'Next Fields"
+
+msgid "Delete Field Group"
+msgstr "Suprimeix el grup de camps"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "Creat el %1$s a les %2$s"
+
+msgid "Group Settings"
+msgstr "Configuració del grup"
+
+msgid "Location Rules"
+msgstr "Regles d'ubicació"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"Trieu entre més de 30 tipus de camps. <a href=\"%s\" target=\"_blank\">Més informació</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Comenceu a crear nous camps personalitzats per a les vostres entrades, pàgines, tipus de contingut personalitzats i altres continguts del WordPress."
+
+msgid "Add Your First Field"
+msgstr "Afegiu el vostre primer camp"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Afegeix un camp"
+
+msgid "Presentation"
+msgstr "Presentació"
+
+msgid "Validation"
+msgstr "Validació"
+
+msgid "General"
+msgstr "General"
+
+msgid "Import JSON"
+msgstr "Importa JSON"
+
+msgid "Export As JSON"
+msgstr "Exporta com a JSON"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "S'ha desactivat el grup de camps."
+msgstr[1] "S'han desactivat %s grups de camps."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "S'ha activat el grup de camps."
+msgstr[1] "S'han activat %s grups de camps."
+
+msgid "Deactivate"
+msgstr "Desactiva"
+
+msgid "Deactivate this item"
+msgstr "Desactiva aquest element"
+
+msgid "Activate"
+msgstr "Activa"
+
+msgid "Activate this item"
+msgstr "Activa aquest element"
+
+msgid "Move field group to trash?"
+msgstr "Voleu moure el grup de camps a la paperera?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Inactiva"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Next Custom Fields i Next Custom Fields no haurien d'estar actius al mateix temps. Hem desactivat Next Custom Fields automàticament."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Next Custom Fields i Next Custom Fields no haurien d'estar actius al mateix temps. Hem desactivat Next Custom Fields automàticament."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s ha de tenir un usuari amb el rol %2$s."
+msgstr[1] "%1$s ha de tenir un usuari amb un dels següents rols: %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s ha de tenir un identificador d'usuari vàlid."
+
+msgid "Invalid request."
+msgstr "Sol·licitud no vàlida."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s no és un dels %2$s"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s ha de tenir el terme %2$s."
+msgstr[1] "%1$s ha de tenir un dels següents termes: %2$s"
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s ha de ser del tipus de contingut %2$s."
+msgstr[1] "%1$s ha de ser d'un dels següents tipus de contingut: %2$s"
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s ha de tenir un identificador d'entrada vàlid."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s requereix un identificador d'adjunt vàlid."
+
+msgid "Show in REST API"
+msgstr "Mostra a l'API REST"
+
+msgid "Enable Transparency"
+msgstr "Activa la transparència"
+
+msgid "RGBA Array"
+msgstr "Matriu RGBA"
+
+msgid "RGBA String"
+msgstr "Cadena RGBA"
+
+msgid "Hex String"
+msgstr "Cadena hexadecimal"
+
+msgid "Upgrade to PRO"
+msgstr "Actualitza a la versió Pro"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Activa"
+
+msgid "'%s' is not a valid email address"
+msgstr "«%s» no és una adreça electrònica vàlida"
+
+msgid "Color value"
+msgstr "Valor de color"
+
+msgid "Select default color"
+msgstr "Seleccioneu el color per defecte"
+
+msgid "Clear color"
+msgstr "Neteja el color"
+
+msgid "Blocks"
+msgstr "Blocs"
+
+msgid "Options"
+msgstr "Opcions"
+
+msgid "Users"
+msgstr "Usuaris"
+
+msgid "Menu items"
+msgstr "Elements del menú"
+
+msgid "Widgets"
+msgstr "Ginys"
+
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgid "Taxonomies"
+msgstr "Taxonomies"
+
+msgid "Posts"
+msgstr "Entrades"
+
+msgid "Last updated: %s"
+msgstr "Darrera actualització: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr ""
+"Aquest grup de camps no està disponible per a la comparació de diferències."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Paràmetre/s del grup de camps no vàlids."
+
+msgid "Awaiting save"
+msgstr "Esperant desar"
+
+msgid "Saved"
+msgstr "S'ha desat"
+
+msgid "Import"
+msgstr "Importa"
+
+msgid "Review changes"
+msgstr "Revisa els canvis"
+
+msgid "Located in: %s"
+msgstr "Ubicat a: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Ubicat a l'extensió: %s"
+
+msgid "Located in theme: %s"
+msgstr "Ubicat al tema: %s"
+
+msgid "Various"
+msgstr "Diversos"
+
+msgid "Sync changes"
+msgstr "Sincronitza els canvis"
+
+msgid "Loading diff"
+msgstr "S'està carregant el diff"
+
+msgid "Review local JSON changes"
+msgstr "Revisa els canvis JSON locals"
+
+msgid "Visit website"
+msgstr "Visiteu el lloc web"
+
+msgid "View details"
+msgstr "Visualitza els detalls"
+
+msgid "Version %s"
+msgstr "Versió %s"
+
+msgid "Information"
+msgstr "Informació"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Servei d'ajuda</a>. Els professionals de suport al servei d'ajuda us ajudaran amb els problemes tècnics més profunds."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Debats</a>. Tenim una comunitat activa i amistosa als nostres fòrums comunitaris que pot ajudar-vos a descobrir com es fan les coses al món de l'Next Fields."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Documentació</a>. La nostra extensa documentació conté referències i guies per a la majoria de situacions que podeu trobar."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Som fanàtics del suport i volem que tragueu el màxim profit del vostre lloc web amb l'Next Fields. Si trobeu alguna dificultat, hi ha diversos llocs on podeu trobar ajuda:"
+
+msgid "Help & Support"
+msgstr "Ajuda i suport"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"Utilitzeu la pestanya d'ajuda i suport per posar-vos en contacte amb nosaltres si necessiteu ajuda."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"Abans de crear el vostre primer grup de camps recomanem llegir abans la nostra guia <a href=\"%s\" target=\"_blank\">Primers passos</a> per familiaritzar-vos amb la filosofia i les millors pràctiques de l'extensió."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"L'extensió Next Custom Fields proporciona un maquetador de formularis visual per personalitzar les pantalles d'edició del WordPress amb camps addicionals i una API intuïtiva per mostrar els valors dels camps personalitzats en qualsevol fitxer de plantilla de tema."
+
+msgid "Overview"
+msgstr "Resum"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "El tipus d'ubicació «%s» ja està registrat."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "La classe «%s» no existeix."
+
+msgid "Invalid nonce."
+msgstr "El nonce no és vàlid."
+
+msgid "Error loading field."
+msgstr "Error en carregar el camp."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Error</strong>: %s"
+
+msgid "Widget"
+msgstr "Giny"
+
+msgid "User Role"
+msgstr "Rol de l'usuari"
+
+msgid "Comment"
+msgstr "Comentari"
+
+msgid "Post Format"
+msgstr "Format de l'entrada"
+
+msgid "Menu Item"
+msgstr "Element del menú"
+
+msgid "Post Status"
+msgstr "Estat de l'entrada"
+
+msgid "Menus"
+msgstr "Menús"
+
+msgid "Menu Locations"
+msgstr "Ubicacions dels menús"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Post Taxonomy"
+msgstr "Taxonomia de l'entrada"
+
+msgid "Child Page (has parent)"
+msgstr "Pàgina filla (té mare)"
+
+msgid "Parent Page (has children)"
+msgstr "Pàgina mare (té filles)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Pàgina de primer nivell (no té mare)"
+
+msgid "Posts Page"
+msgstr "Pàgina de les entrades"
+
+msgid "Front Page"
+msgstr "Portada"
+
+msgid "Page Type"
+msgstr "Tipus de pàgina"
+
+msgid "Viewing back end"
+msgstr "Veient l’administració"
+
+msgid "Viewing front end"
+msgstr "Veient la part frontal"
+
+msgid "Logged in"
+msgstr "Connectat"
+
+msgid "Current User"
+msgstr "Usuari actual"
+
+msgid "Page Template"
+msgstr "Plantilla de la pàgina"
+
+msgid "Register"
+msgstr "Registra"
+
+msgid "Add / Edit"
+msgstr "Afegeix / Edita"
+
+msgid "User Form"
+msgstr "Formulari d'usuari"
+
+msgid "Page Parent"
+msgstr "Pàgina mare"
+
+msgid "Super Admin"
+msgstr "Superadministrador"
+
+msgid "Current User Role"
+msgstr "Rol de l'usuari actual"
+
+msgid "Default Template"
+msgstr "Plantilla per defecte"
+
+msgid "Post Template"
+msgstr "Plantilla de l'entrada"
+
+msgid "Post Category"
+msgstr "Categoria de l'entrada"
+
+msgid "All %s formats"
+msgstr "Tots els formats de %s"
+
+msgid "Attachment"
+msgstr "Adjunt"
+
+msgid "%s value is required"
+msgstr "Cal introduir un valor a %s"
+
+msgid "Show this field if"
+msgstr "Mostra aquest camp si"
+
+msgid "Conditional Logic"
+msgstr "Lògica condicional"
+
+msgid "and"
+msgstr "i"
+
+msgid "Local JSON"
+msgstr "JSON local"
+
+msgid "Clone Field"
+msgstr "Clona el camp"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Comproveu que tots els complements prèmium (%s) estan actualitzats a la darrera versió."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+"Aquesta versió inclou millores a la base de dades i necessita una actualització."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Gràcies per actualitzar a %1$s v%2$s!"
+
+msgid "Database Upgrade Required"
+msgstr "Cal actualitzar la base de dades"
+
+msgid "Options Page"
+msgstr "Pàgina d'opcions"
+
+msgid "Gallery"
+msgstr "Galeria"
+
+msgid "Flexible Content"
+msgstr "Contingut flexible"
+
+msgid "Repeater"
+msgstr "Repetible"
+
+msgid "Back to all tools"
+msgstr "Torna a totes les eines"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Si hi ha diversos grups de camps a la pantalla d'edició, s'utilitzaran les opcions del primer grup de camps (el que tingui el nombre d'ordre més baix)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr ""
+"<b>Seleccioneu</b> els elements a <b>amagar</b>de la pantalla d'edició."
+
+msgid "Hide on screen"
+msgstr "Amaga a la pantalla"
+
+msgid "Send Trackbacks"
+msgstr "Envia retroenllaços"
+
+msgid "Tags"
+msgstr "Etiquetes"
+
+msgid "Categories"
+msgstr "Categories"
+
+msgid "Page Attributes"
+msgstr "Atributs de la pàgina"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Slug"
+msgstr "Àlies"
+
+msgid "Revisions"
+msgstr "Revisions"
+
+msgid "Comments"
+msgstr "Comentaris"
+
+msgid "Discussion"
+msgstr "Debats"
+
+msgid "Excerpt"
+msgstr "Extracte"
+
+msgid "Content Editor"
+msgstr "Editor de contingut"
+
+msgid "Permalink"
+msgstr "Enllaç permanent"
+
+msgid "Shown in field group list"
+msgstr "Es mostra a la llista de grups de camps"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Els grups de camps amb un ordre més baix apareixeran primer"
+
+msgid "Order No."
+msgstr "Núm. d’ordre"
+
+msgid "Below fields"
+msgstr "Sota els camps"
+
+msgid "Below labels"
+msgstr "Sota les etiquetes"
+
+msgid "Instruction Placement"
+msgstr "Posició de les instruccions"
+
+msgid "Label Placement"
+msgstr "Posició de les etiquetes"
+
+msgid "Side"
+msgstr "Lateral"
+
+msgid "Normal (after content)"
+msgstr "Normal (després del contingut)"
+
+msgid "High (after title)"
+msgstr "Alta (després del títol)"
+
+msgid "Position"
+msgstr "Posició"
+
+msgid "Seamless (no metabox)"
+msgstr "Fluid (sense la caixa meta)"
+
+msgid "Standard (WP metabox)"
+msgstr "Estàndard (en una caixa meta de WP)"
+
+msgid "Style"
+msgstr "Estil"
+
+msgid "Type"
+msgstr "Tipus"
+
+msgid "Key"
+msgstr "Clau"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Ordre"
+
+msgid "Close Field"
+msgstr "Tanca el camp"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "classe"
+
+msgid "width"
+msgstr "amplada"
+
+msgid "Wrapper Attributes"
+msgstr "Atributs del contenidor"
+
+msgid "Required"
+msgstr "Obligatori"
+
+msgid "Instructions"
+msgstr "Instruccions"
+
+msgid "Field Type"
+msgstr "Tipus de camp"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr "Una sola paraula, sense espais. S’admeten barres baixes i guions"
+
+msgid "Field Name"
+msgstr "Nom del camp"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Aquest és el nom que apareixerà a la pàgina d'edició"
+
+msgid "Field Label"
+msgstr "Etiqueta del camp"
+
+msgid "Delete"
+msgstr "Suprimeix"
+
+msgid "Delete field"
+msgstr "Suprimeix el camp"
+
+msgid "Move"
+msgstr "Mou"
+
+msgid "Move field to another group"
+msgstr "Mou el camp a un altre grup"
+
+msgid "Duplicate field"
+msgstr "Duplica el camp"
+
+msgid "Edit field"
+msgstr "Edita el camp"
+
+msgid "Drag to reorder"
+msgstr "Arrossegueu per reordenar"
+
+msgid "Show this field group if"
+msgstr "Mostra aquest grup de camps si"
+
+msgid "No updates available."
+msgstr "No hi ha actualitzacions disponibles."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr ""
+"S'ha completat l'actualització de la base de dades. <a href=\"%s\">Feu una ullada a les novetats</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "S'estan llegint les tasques d'actualització…"
+
+msgid "Upgrade failed."
+msgstr "L'actualització ha fallat."
+
+msgid "Upgrade complete."
+msgstr "S'ha completat l'actualització."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "S'estan actualitzant les dades a la versió %s"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"És recomanable que feu una còpia de seguretat de la base de dades abans de continuar. Segur que voleu executar l'actualitzador ara?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Seleccioneu almenys un lloc web per actualitzar."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr ""
+"S'ha completat l'actualització de la base de dades. <a href=\"%s\">Torna al tauler de la xarxa</a>"
+
+msgid "Site is up to date"
+msgstr "El lloc web està actualitzat"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr ""
+"El lloc web requereix una actualització de la base de dades de %1$s a %2$s"
+
+msgid "Site"
+msgstr "Lloc"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Actualitza els llocs"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"Els següents llocs web necessiten una actualització de la base de dades. Marqueu els que voleu actualitzar i feu clic a %s."
+
+msgid "Add rule group"
+msgstr "Afegeix un grup de regles"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Crea un grup de regles que determinaran quines pantalles d’edició mostraran aquests camps personalitzats"
+
+msgid "Rules"
+msgstr "Regles"
+
+msgid "Copied"
+msgstr "Copiat"
+
+msgid "Copy to clipboard"
+msgstr "Copia-ho al porta-retalls"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Seleccioneu els grups de camps que voleu exportar i, a continuació, seleccioneu el mètode d'exportació. Exporteu com a JSON per exportar a un fitxer .json que després podeu importar a una altra instal·lació d'Next Fields. Genereu PHP per exportar a codi PHP que podeu col·locar al vostre tema."
+
+msgid "Select Field Groups"
+msgstr "Seleccioneu grups de camps"
+
+msgid "No field groups selected"
+msgstr "No s'ha seleccionat cap grup de camps"
+
+msgid "Generate PHP"
+msgstr "Genera PHP"
+
+msgid "Export Field Groups"
+msgstr "Exporta els grups de camps"
+
+msgid "Import file empty"
+msgstr "El fitxer d'importació és buit"
+
+msgid "Incorrect file type"
+msgstr "Tipus de fitxer incorrecte"
+
+msgid "Error uploading file. Please try again"
+msgstr "S'ha produït un error en penjar el fitxer. Torneu-ho a provar"
+
+msgid "Import Field Groups"
+msgstr "Importa grups de camps"
+
+msgid "Sync"
+msgstr "Sincronitza"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "Selecciona %s"
+
+msgid "Duplicate"
+msgstr "Duplica"
+
+msgid "Duplicate this item"
+msgstr "Duplica aquest element"
+
+msgid "Supports"
+msgstr "Suports"
+
+msgid "Documentation"
+msgstr "Documentació"
+
+msgid "Description"
+msgstr "Descripció"
+
+msgid "Sync available"
+msgstr "Sincronització disponible"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "S'ha sincronitzat el grup de camps."
+msgstr[1] "S'han sincronitzat %s grups de camps."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "S'ha duplicat el grup de camps."
+msgstr[1] "S'han duplicat %s grups de camps."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Actiu <span class=\"count\">(%s)</span>"
+msgstr[1] "Actius <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Revisa els llocs web i actualitza"
+
+msgid "Upgrade Database"
+msgstr "Actualitza la base de dades"
+
+msgid "Custom Fields"
+msgstr "Camps personalitzats"
+
+msgid "Move Field"
+msgstr "Mou el camp"
+
+msgid "Please select the destination for this field"
+msgstr "Seleccioneu la destinació d'aquest camp"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "El camp %1$s ara es pot trobar al grup de camps %2$s"
+
+msgid "Move Complete."
+msgstr "S’ha completat el moviment."
+
+msgid "Active"
+msgstr "Actiu"
+
+msgid "Field Keys"
+msgstr "Claus dels camps"
+
+msgid "Settings"
+msgstr "Configuració"
+
+msgid "Location"
+msgstr "Ubicació"
+
+msgid "Null"
+msgstr "Nul"
+
+msgid "copy"
+msgstr "copia"
+
+msgid "(this field)"
+msgstr "(aquest camp)"
+
+msgid "Checked"
+msgstr "Marcat"
+
+msgid "Move Custom Field"
+msgstr "Mou el grup de camps"
+
+msgid "No toggle fields available"
+msgstr "No hi ha camps commutables disponibles"
+
+msgid "Field group title is required"
+msgstr "El títol del grup de camps és obligatori"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr "Aquest camp no es pot moure fins que no se n’hagin desat els canvis"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "La cadena «field_» no es pot utilitzar al principi del nom d'un camp"
+
+msgid "Field group draft updated."
+msgstr "S'ha actualitzat l’esborrany del grup de camps."
+
+msgid "Field group scheduled for."
+msgstr "S'ha programat el grup de camps."
+
+msgid "Field group submitted."
+msgstr "S’ha tramès el grup de camps."
+
+msgid "Field group saved."
+msgstr "S'ha desat el grup de camps."
+
+msgid "Field group published."
+msgstr "S'ha publicat el grup de camps."
+
+msgid "Field group deleted."
+msgstr "S'ha suprimit el grup de camps."
+
+msgid "Field group updated."
+msgstr "S'ha actualitzat el grup de camps."
+
+msgid "Tools"
+msgstr "Eines"
+
+msgid "is not equal to"
+msgstr "no és igual a"
+
+msgid "is equal to"
+msgstr "és igual a"
+
+msgid "Forms"
+msgstr "Formularis"
+
+msgid "Page"
+msgstr "Pàgina"
+
+msgid "Post"
+msgstr "Entrada"
+
+msgid "Relational"
+msgstr "Relacional"
+
+msgid "Choice"
+msgstr "Elecció"
+
+msgid "Basic"
+msgstr "Bàsic"
+
+msgid "Unknown"
+msgstr "Desconegut"
+
+msgid "Field type does not exist"
+msgstr "El tipus de camp no existeix"
+
+msgid "Spam Detected"
+msgstr "S'ha detectat brossa"
+
+msgid "Post updated"
+msgstr "S'ha actualitzat l'entrada"
+
+msgid "Update"
+msgstr "Actualitza"
+
+msgid "Validate Email"
+msgstr "Valida el correu electrònic"
+
+msgid "Content"
+msgstr "Contingut"
+
+msgid "Title"
+msgstr "Títol"
+
+msgid "Edit field group"
+msgstr "Edita el grup de camps"
+
+msgid "Selection is less than"
+msgstr "La selecció és inferior a"
+
+msgid "Selection is greater than"
+msgstr "La selecció és superior a"
+
+msgid "Value is less than"
+msgstr "El valor és inferior a"
+
+msgid "Value is greater than"
+msgstr "El valor és superior a"
+
+msgid "Value contains"
+msgstr "El valor conté"
+
+msgid "Value matches pattern"
+msgstr "El valor coincideix amb el patró"
+
+msgid "Value is not equal to"
+msgstr "El valor no és igual a"
+
+msgid "Value is equal to"
+msgstr "El valor és igual a"
+
+msgid "Has no value"
+msgstr "No té cap valor"
+
+msgid "Has any value"
+msgstr "Té algun valor"
+
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgid "Are you sure?"
+msgstr "N'esteu segur?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "Cal revisar %d camps"
+
+msgid "1 field requires attention"
+msgstr "Cal revisar un camp"
+
+msgid "Validation failed"
+msgstr "La validació ha fallat"
+
+msgid "Validation successful"
+msgstr "Validació correcta"
+
+msgid "Restricted"
+msgstr "Restringit"
+
+msgid "Collapse Details"
+msgstr "Amaga els detalls"
+
+msgid "Expand Details"
+msgstr "Expandeix els detalls"
+
+msgid "Uploaded to this post"
+msgstr "S'ha penjat a aquesta entrada"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Actualitza"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Edita"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr "Perdreu els canvis que heu fet si abandoneu aquesta pàgina"
+
+msgid "File type must be %s."
+msgstr "El tipus de fitxer ha de ser %s."
+
+msgid "or"
+msgstr "o"
+
+msgid "File size must not exceed %s."
+msgstr "La mida del fitxer no ha de superar %s."
+
+msgid "File size must be at least %s."
+msgstr "La mida del fitxer ha de ser almenys %s."
+
+msgid "Image height must not exceed %dpx."
+msgstr "L'alçada de la imatge no pot ser superior a %dpx."
+
+msgid "Image height must be at least %dpx."
+msgstr "L'alçada de la imatge ha de ser almenys de %dpx."
+
+msgid "Image width must not exceed %dpx."
+msgstr "L'amplada de la imatge no pot ser superior a %dpx."
+
+msgid "Image width must be at least %dpx."
+msgstr "L'amplada de la imatge ha de ser almenys de %dpx."
+
+msgid "(no title)"
+msgstr "(sense títol)"
+
+msgid "Full Size"
+msgstr "Mida completa"
+
+msgid "Large"
+msgstr "Gran"
+
+msgid "Medium"
+msgstr "Mitjana"
+
+msgid "Thumbnail"
+msgstr "Miniatura"
+
+msgid "(no label)"
+msgstr "(sense etiqueta)"
+
+msgid "Sets the textarea height"
+msgstr "Estableix l'alçada de l'àrea de text"
+
+msgid "Rows"
+msgstr "Files"
+
+msgid "Text Area"
+msgstr "Àrea de text"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr ""
+"Afegeix una casella de selecció addicional per commutar totes les opcions"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "Desa els valors personalitzats a les opcions del camp"
+
+msgid "Allow 'custom' values to be added"
+msgstr "Permet afegir-hi valors personalitzats"
+
+msgid "Add new choice"
+msgstr "Afegeix una nova opció"
+
+msgid "Toggle All"
+msgstr "Commuta'ls tots"
+
+msgid "Allow Archives URLs"
+msgstr "Permet les URLs dels arxius"
+
+msgid "Archives"
+msgstr "Arxius"
+
+msgid "Page Link"
+msgstr "Enllaç de la pàgina"
+
+msgid "Add"
+msgstr "Afegeix"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "%s added"
+msgstr "%s afegit"
+
+msgid "%s already exists"
+msgstr "%s ja existeix"
+
+msgid "User unable to add new %s"
+msgstr "L'usuari no pot afegir nous %s"
+
+msgid "Term ID"
+msgstr "Identificador de terme"
+
+msgid "Term Object"
+msgstr "Objecte de terme"
+
+msgid "Load value from posts terms"
+msgstr "Carrega el valor dels termes de l’entrada"
+
+msgid "Load Terms"
+msgstr "Carrega els termes"
+
+msgid "Connect selected terms to the post"
+msgstr "Connecta els termes seleccionats a l'entrada"
+
+msgid "Save Terms"
+msgstr "Desa els termes"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Permet crear nous termes mentre s’està editant"
+
+msgid "Create Terms"
+msgstr "Crea els termes"
+
+msgid "Radio Buttons"
+msgstr "Botons d'opció"
+
+msgid "Single Value"
+msgstr "Un sol valor"
+
+msgid "Multi Select"
+msgstr "Selecció múltiple"
+
+msgid "Checkbox"
+msgstr "Casella de selecció"
+
+msgid "Multiple Values"
+msgstr "Múltiples valors"
+
+msgid "Select the appearance of this field"
+msgstr "Seleccioneu l'aparença d'aquest camp"
+
+msgid "Appearance"
+msgstr "Aparença"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Seleccioneu la taxonomia a mostrar"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "No hi ha %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "El valor ha de ser igual o inferior a %d"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "El valor ha de ser igual o superior a %d"
+
+msgid "Value must be a number"
+msgstr "El valor ha de ser un nombre"
+
+msgid "Number"
+msgstr "Número"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "Desa els valors d’’Altres’ a les opcions del camp"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "Afegeix l'opció «altres» per permetre valors personalitzats"
+
+msgid "Other"
+msgstr "Altres"
+
+msgid "Radio Button"
+msgstr "Botó d'opció"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Definiu un punt final per a aturar l’acordió previ. Aquest acordió no serà visible."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Permet que aquest acordió s'obri sense tancar els altres."
+
+msgid "Multi-Expand"
+msgstr "Expansió múltiple"
+
+msgid "Display this accordion as open on page load."
+msgstr "Mostra aquest acordió obert en carregar la pàgina."
+
+msgid "Open"
+msgstr "Obert"
+
+msgid "Accordion"
+msgstr "Acordió"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Restringeix quins fitxers es poden penjar"
+
+msgid "File ID"
+msgstr "Identificador de fitxer"
+
+msgid "File URL"
+msgstr "URL del fitxer"
+
+msgid "File Array"
+msgstr "Matriu de fitxer"
+
+msgid "Add File"
+msgstr "Afegeix un fitxer"
+
+msgid "No file selected"
+msgstr "No s'ha seleccionat cap fitxer"
+
+msgid "File name"
+msgstr "Nom del fitxer"
+
+msgid "Update File"
+msgstr "Actualitza el fitxer"
+
+msgid "Edit File"
+msgstr "Edita el fitxer"
+
+msgid "Select File"
+msgstr "Escull el fitxer"
+
+msgid "File"
+msgstr "Fitxer"
+
+msgid "Password"
+msgstr "Contrasenya"
+
+msgid "Specify the value returned"
+msgstr "Especifiqueu el valor a retornar"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "Usa AJAX per a carregar opcions de manera relaxada?"
+
+msgid "Enter each default value on a new line"
+msgstr "Introduïu cada valor per defecte en una línia nova"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Selecciona"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "No s'ha pogut carregar"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "S'està cercant&hellip;"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "S'estan carregant més resultats&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Només podeu seleccionar %d elements"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Només podeu seleccionar un element"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Suprimiu %d caràcters"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Suprimiu un caràcter"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Introduïu %d o més caràcters"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Introduïu un o més caràcters"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "No s'ha trobat cap coincidència"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr ""
+"Hi ha %d resultats disponibles, utilitzeu les fletxes amunt i avall per navegar-hi."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Hi ha un resultat disponible, premeu retorn per seleccionar-lo."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Selecció"
+
+msgid "User ID"
+msgstr "Identificador de l'usuari"
+
+msgid "User Object"
+msgstr "Objecte d'usuari"
+
+msgid "User Array"
+msgstr "Matriu d’usuari"
+
+msgid "All user roles"
+msgstr "Tots els rols d'usuari"
+
+msgid "Filter by Role"
+msgstr "Filtra per rol"
+
+msgid "User"
+msgstr "Usuari"
+
+msgid "Separator"
+msgstr "Separador"
+
+msgid "Select Color"
+msgstr "Escolliu un color"
+
+msgid "Default"
+msgstr "Predeterminat"
+
+msgid "Clear"
+msgstr "Neteja"
+
+msgid "Color Picker"
+msgstr "Selector de color"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Selecciona"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Fet"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Ara"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Fus horari"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Microsegon"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Mil·lisegon"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "Segon"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Minut"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Hora"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Hora"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Trieu l'hora"
+
+msgid "Date Time Picker"
+msgstr "Selector de data i hora"
+
+msgid "Endpoint"
+msgstr "Punt final"
+
+msgid "Left aligned"
+msgstr "Alineat a l'esquerra"
+
+msgid "Top aligned"
+msgstr "Alineat a la part superior"
+
+msgid "Placement"
+msgstr "Ubicació"
+
+msgid "Tab"
+msgstr "Pestanya"
+
+msgid "Value must be a valid URL"
+msgstr "El valor ha de ser un URL vàlid"
+
+msgid "Link URL"
+msgstr "URL de l'enllaç"
+
+msgid "Link Array"
+msgstr "Matriu d’enllaç"
+
+msgid "Opens in a new window/tab"
+msgstr "S'obre en una nova finestra/pestanya"
+
+msgid "Select Link"
+msgstr "Escolliu l’enllaç"
+
+msgid "Link"
+msgstr "Enllaç"
+
+msgid "Email"
+msgstr "Correu electrònic"
+
+msgid "Step Size"
+msgstr "Mida del pas"
+
+msgid "Maximum Value"
+msgstr "Valor màxim"
+
+msgid "Minimum Value"
+msgstr "Valor mínim"
+
+msgid "Range"
+msgstr "Interval"
+
+msgid "Both (Array)"
+msgstr "Ambdós (matriu)"
+
+msgid "Label"
+msgstr "Etiqueta"
+
+msgid "Value"
+msgstr "Valor"
+
+msgid "Vertical"
+msgstr "Vertical"
+
+msgid "Horizontal"
+msgstr "Horitzontal"
+
+msgid "red : Red"
+msgstr "vermell : Vermell"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"Per a més control, podeu especificar tant un valor com una etiqueta d'aquesta manera:"
+
+msgid "Enter each choice on a new line."
+msgstr "Introduïu cada opció en una línia nova."
+
+msgid "Choices"
+msgstr "Opcions"
+
+msgid "Button Group"
+msgstr "Grup de botons"
+
+msgid "Allow Null"
+msgstr "Permet nul?"
+
+msgid "Parent"
+msgstr "Pare"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "El TinyMCE no s'inicialitzarà fins que no es faci clic al camp"
+
+msgid "Delay Initialization"
+msgstr "Endarrereix la inicialització?"
+
+msgid "Show Media Upload Buttons"
+msgstr "Mostra els botons de penjar mèdia?"
+
+msgid "Toolbar"
+msgstr "Barra d'eines"
+
+msgid "Text Only"
+msgstr "Només Text"
+
+msgid "Visual Only"
+msgstr "Només visual"
+
+msgid "Visual & Text"
+msgstr "Visual i text"
+
+msgid "Tabs"
+msgstr "Pestanyes"
+
+msgid "Click to initialize TinyMCE"
+msgstr "Feu clic per inicialitzar el TinyMCE"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Text"
+
+msgid "Visual"
+msgstr "Visual"
+
+msgid "Value must not exceed %d characters"
+msgstr "El valor no ha de superar els %d caràcters"
+
+msgid "Leave blank for no limit"
+msgstr "Deixeu-lo en blanc per no establir cap límit"
+
+msgid "Character Limit"
+msgstr "Límit de caràcters"
+
+msgid "Appears after the input"
+msgstr "Apareix després del camp"
+
+msgid "Append"
+msgstr "Afegeix al final"
+
+msgid "Appears before the input"
+msgstr "Apareix abans del camp"
+
+msgid "Prepend"
+msgstr "Afegeix al principi"
+
+msgid "Appears within the input"
+msgstr "Apareix a dins del camp"
+
+msgid "Placeholder Text"
+msgstr "Text de mostra"
+
+msgid "Appears when creating a new post"
+msgstr "Apareix quan es crea una nova entrada"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s requereix com a mínim %2$s selecció"
+msgstr[1] "%1$s requereix com a mínim %2$s seleccions"
+
+msgid "Post ID"
+msgstr "ID de l’entrada"
+
+msgid "Post Object"
+msgstr "Objecte de l'entrada"
+
+msgid "Maximum Posts"
+msgstr "Màxim d'entrades"
+
+msgid "Minimum Posts"
+msgstr "Mínim d'entrades"
+
+msgid "Featured Image"
+msgstr "Imatge destacada"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Els elements seleccionats es mostraran a cada resultat"
+
+msgid "Elements"
+msgstr "Elements"
+
+msgid "Taxonomy"
+msgstr "Taxonomia"
+
+msgid "Post Type"
+msgstr "Tipus de contingut"
+
+msgid "Filters"
+msgstr "Filtres"
+
+msgid "All taxonomies"
+msgstr "Totes les taxonomies"
+
+msgid "Filter by Taxonomy"
+msgstr "Filtra per taxonomia"
+
+msgid "All post types"
+msgstr "Tots els tipus de contingut"
+
+msgid "Filter by Post Type"
+msgstr "Filtra per tipus de contingut"
+
+msgid "Search..."
+msgstr "Cerca…"
+
+msgid "Select taxonomy"
+msgstr "Seleccioneu una taxonomia"
+
+msgid "Select post type"
+msgstr "Seleccioneu el tipus de contingut"
+
+msgid "No matches found"
+msgstr "No s'ha trobat cap coincidència"
+
+msgid "Loading"
+msgstr "S'està carregant"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "S’ha arribat al màxim de valors ({max} valors)"
+
+msgid "Relationship"
+msgstr "Relació"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Llista separada per comes. Deixeu-ho en blanc per a tots els tipus"
+
+msgid "Allowed File Types"
+msgstr "Tipus de fitxers permesos"
+
+msgid "Maximum"
+msgstr "Màxim"
+
+msgid "File size"
+msgstr "Mida del fitxer"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Restringeix quines imatges es poden penjar"
+
+msgid "Minimum"
+msgstr "Mínim"
+
+msgid "Uploaded to post"
+msgstr "S'ha penjat a l'entrada"
+
+msgid "All"
+msgstr "Tots"
+
+msgid "Limit the media library choice"
+msgstr "Limita l'elecció d'elements de la mediateca"
+
+msgid "Library"
+msgstr "Mediateca"
+
+msgid "Preview Size"
+msgstr "Mida de la vista prèvia"
+
+msgid "Image ID"
+msgstr "ID de la imatge"
+
+msgid "Image URL"
+msgstr "URL de la imatge"
+
+msgid "Image Array"
+msgstr "Matriu d'imatges"
+
+msgid "Specify the returned value on front end"
+msgstr "Especifiqueu el valor a retornar a la interfície frontal"
+
+msgid "Return Value"
+msgstr "Valor de retorn"
+
+msgid "Add Image"
+msgstr "Afegeix imatge"
+
+msgid "No image selected"
+msgstr "No s'ha seleccionat cap imatge"
+
+msgid "Remove"
+msgstr "Suprimeix"
+
+msgid "Edit"
+msgstr "Edita"
+
+msgid "All images"
+msgstr "Totes les imatges"
+
+msgid "Update Image"
+msgstr "Actualitza la imatge"
+
+msgid "Edit Image"
+msgstr "Edita la imatge"
+
+msgid "Select Image"
+msgstr "Escolliu una imatge"
+
+msgid "Image"
+msgstr "Imatge"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr ""
+"Permet que el marcat HTML es mostri com a text visible en comptes de renderitzat"
+
+msgid "Escape HTML"
+msgstr "Escapa l’HTML"
+
+msgid "No Formatting"
+msgstr "Sense format"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Afegeix &lt;br&gt; automàticament"
+
+msgid "Automatically add paragraphs"
+msgstr "Afegeix paràgrafs automàticament"
+
+msgid "Controls how new lines are rendered"
+msgstr "Controla com es mostren les noves línies"
+
+msgid "New Lines"
+msgstr "Noves línies"
+
+msgid "Week Starts On"
+msgstr "La setmana comença el"
+
+msgid "The format used when saving a value"
+msgstr "El format que s’usarà en desar el valor"
+
+msgid "Save Format"
+msgstr "Format de desat"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Stm"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Anterior"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Següent"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "Avui"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Fet"
+
+msgid "Date Picker"
+msgstr "Selector de data"
+
+msgid "Width"
+msgstr "Amplada"
+
+msgid "Embed Size"
+msgstr "Mida de la incrustació"
+
+msgid "Enter URL"
+msgstr "Introduïu la URL"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "El text que es mostrarà quan està inactiu"
+
+msgid "Off Text"
+msgstr "Text d’inactiu"
+
+msgid "Text shown when active"
+msgstr "El text que es mostrarà quan està actiu"
+
+msgid "On Text"
+msgstr "Text d’actiu"
+
+msgid "Stylized UI"
+msgstr "IU estilitzada"
+
+msgid "Default Value"
+msgstr "Valor per defecte"
+
+msgid "Displays text alongside the checkbox"
+msgstr "Mostra el text al costat de la casella de selecció"
+
+msgid "Message"
+msgstr "Missatge"
+
+msgid "No"
+msgstr "No"
+
+msgid "Yes"
+msgstr "Sí"
+
+msgid "True / False"
+msgstr "Cert / Fals"
+
+msgid "Row"
+msgstr "Fila"
+
+msgid "Table"
+msgstr "Taula"
+
+msgid "Block"
+msgstr "Bloc"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Especifiqueu l’estil usat per a mostrar els camps escollits"
+
+msgid "Layout"
+msgstr "Disposició"
+
+msgid "Sub Fields"
+msgstr "Sub camps"
+
+msgid "Group"
+msgstr "Grup"
+
+msgid "Customize the map height"
+msgstr "Personalitzeu l'alçada del mapa"
+
+msgid "Height"
+msgstr "Alçada"
+
+msgid "Set the initial zoom level"
+msgstr "Estableix el valor inicial de zoom"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Center the initial map"
+msgstr "Centra el mapa inicial"
+
+msgid "Center"
+msgstr "Centra"
+
+msgid "Search for address..."
+msgstr "Cerca l'adreça…"
+
+msgid "Find current location"
+msgstr "Cerca la ubicació actual"
+
+msgid "Clear location"
+msgstr "Neteja la ubicació"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Aquest navegador no és compatible amb la geolocalització"
+
+msgid "Google Map"
+msgstr "Mapa de Google"
+
+msgid "The format returned via template functions"
+msgstr "El format que es retornarà a través de les funcions del tema"
+
+msgid "Return Format"
+msgstr "Format de retorn"
+
+msgid "Custom:"
+msgstr "Personalitzat:"
+
+msgid "The format displayed when editing a post"
+msgstr "El format que es mostrarà quan editeu una entrada"
+
+msgid "Display Format"
+msgstr "Format a mostrar"
+
+msgid "Time Picker"
+msgstr "Selector d'hora"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "Inactiu <span class=\"count\">(%s)</span>"
+msgstr[1] "Inactius <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "No s'ha trobat cap camp a la paperera"
+
+msgid "No Fields found"
+msgstr "No s'ha trobat cap camp"
+
+msgid "Search Fields"
+msgstr "Cerca camps"
+
+msgid "View Field"
+msgstr "Visualitza el camp"
+
+msgid "New Field"
+msgstr "Nou camp"
+
+msgid "Edit Field"
+msgstr "Edita el camp"
+
+msgid "Add New Field"
+msgstr "Afegeix un nou camp"
+
+msgid "Field"
+msgstr "Camp"
+
+msgid "Fields"
+msgstr "Camps"
+
+msgid "No Field Groups found in Trash"
+msgstr "No s'ha trobat cap grup de camps a la paperera"
+
+msgid "No Field Groups found"
+msgstr "No s'ha trobat cap grup de camps"
+
+msgid "Search Field Groups"
+msgstr "Cerca grups de camps"
+
+msgid "View Field Group"
+msgstr "Visualitza el grup de camps"
+
+msgid "New Field Group"
+msgstr "Nou grup de camps"
+
+msgid "Edit Field Group"
+msgstr "Edita el grup de camps"
+
+msgid "Add New Field Group"
+msgstr "Afegeix un nou grup de camps"
+
+msgid "Add New"
+msgstr "Afegeix"
+
+msgid "Field Group"
+msgstr "Grup de camps"
+
+msgid "Field Groups"
+msgstr "Grups de camps"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr ""
+"Personalitzeu el WordPress amb camps potents, professionals i intuïtius."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "Cal introduir un valor a %s"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr "Canvia a edició"
+
+msgid "Switch to Preview"
+msgstr "Canvia a previsualització"
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "Settings"
+msgid "%s settings"
+msgstr "Paràmetres"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "S’han actualitzat les opcions"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Per a activar les actualitzacions, introduïu la clau de llicència a la pàgina d’<a href=\"%s\">Actualitzacions</a>. Si no teniu cap clau de llicència, vegeu-ne els<a href=\"%s\">detalls i preu</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>Error</b>. No s’ha pogut connectar al servidor d’actualitzacions"
+
+msgid "Check Again"
+msgstr "Torneu-ho a comprovar"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Error</b>. No s’ha pogut connectar al servidor d’actualitzacions"
+
+msgid "Publish"
+msgstr "Publica"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"No s’han trobat grups de camps personalitzats per a aquesta pàgina d’opcions. <a href=\"%s\">Creeu un grup de camps nou</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Error</b>. No s’ha pogut connectar al servidor d’actualitzacions"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Error</b>. No s’ha pogut verificar el paquet d’actualització. Torneu-ho a intentar o desactiveu i torneu a activar la vostra llicència de l’Next Fields."
+
+#, fuzzy
+#| msgid ""
+#| "<b>Error</b>. Could not authenticate update package. Please check again "
+#| "or deactivate and reactivate your Next Fields PRO license."
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Error</b>. No s’ha pogut verificar el paquet d’actualització. Torneu-ho a intentar o desactiveu i torneu a activar la vostra llicència de l’Next Fields."
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Escolliu un o més camps a clonar"
+
+msgid "Display"
+msgstr "Mostra"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Indiqueu l’estil que s’usarà per a mostrar el camp clonat"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "Grup (mostra els camps escollits en un grup dins d’aquest camp)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Fluid (reemplaça aquest camp amb els camps escollits)"
+
+msgid "Labels will be displayed as %s"
+msgstr "Les etiquetes es mostraran com a %s"
+
+msgid "Prefix Field Labels"
+msgstr "Prefixa les etiquetes dels camps"
+
+msgid "Values will be saved as %s"
+msgstr "Els valors es desaran com a %s"
+
+msgid "Prefix Field Names"
+msgstr "Prefixa els noms dels camps"
+
+msgid "Unknown field"
+msgstr "Camp desconegut"
+
+msgid "Unknown field group"
+msgstr "Grup de camps desconegut"
+
+msgid "All fields from %s field group"
+msgstr "Tots els camps del grup de camps %s"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Afegeix una fila"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "disposició"
+msgstr[1] "disposicions"
+
+msgid "layouts"
+msgstr "disposicions"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Aquest camp requereix almenys {min} {label} de {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Aquest camp té un límit de {max} {label} de {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} de {identifier} disponible (màx {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} de {identifier} necessari (mín {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "El contingut flexible necessita almenys una disposició"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Feu clic al botó “%s” de sota per a començar a crear el vostre disseny"
+
+msgid "Add layout"
+msgstr "Afegeix una disposició"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "Duplica la disposició"
+
+msgid "Remove layout"
+msgstr "Esborra la disposició"
+
+msgid "Click to toggle"
+msgstr "Feu clic per alternar"
+
+msgid "Delete Layout"
+msgstr "Esborra la disposició"
+
+msgid "Duplicate Layout"
+msgstr "Duplica la disposició"
+
+msgid "Add New Layout"
+msgstr "Afegeix una disposició"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Afegeix una disposició"
+
+msgid "Min"
+msgstr "Mín"
+
+msgid "Max"
+msgstr "Màx"
+
+msgid "Minimum Layouts"
+msgstr "Mínim de disposicions"
+
+msgid "Maximum Layouts"
+msgstr "Màxim de disposicions"
+
+msgid "Button Label"
+msgstr "Etiqueta del botó"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Afegeix una imatge a la galeria"
+
+msgid "Maximum selection reached"
+msgstr "S’ha arribat al màxim d’elements seleccionats"
+
+msgid "Length"
+msgstr "Llargada"
+
+msgid "Caption"
+msgstr "Llegenda"
+
+msgid "Alt Text"
+msgstr "Text alternatiu"
+
+msgid "Add to gallery"
+msgstr "Afegeix a la galeria"
+
+msgid "Bulk actions"
+msgstr "Accions massives"
+
+msgid "Sort by date uploaded"
+msgstr "Ordena per la data de càrrega"
+
+msgid "Sort by date modified"
+msgstr "Ordena per la data de modificació"
+
+msgid "Sort by title"
+msgstr "Ordena pel títol"
+
+msgid "Reverse current order"
+msgstr "Inverteix l’ordre actual"
+
+msgid "Close"
+msgstr "Tanca"
+
+msgid "Minimum Selection"
+msgstr "Selecció mínima"
+
+msgid "Maximum Selection"
+msgstr "Selecció màxima"
+
+msgid "Allowed file types"
+msgstr "Tipus de fitxers permesos"
+
+msgid "Insert"
+msgstr "Insereix"
+
+msgid "Specify where new attachments are added"
+msgstr "Especifiqueu on s’afegeixen els nous fitxers adjunts"
+
+msgid "Append to the end"
+msgstr "Afegeix-los al final"
+
+msgid "Prepend to the beginning"
+msgstr "Afegeix-los al principi"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "No s’ha arribat al mínim de files ({min} files)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "S’ha superat el màxim de files ({max} files)"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Pàgina de les entrades"
+
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "Escolliu la taxonomia a mostrar"
+
+msgid "Minimum Rows"
+msgstr "Mínim de files"
+
+msgid "Maximum Rows"
+msgstr "Màxim de files"
+
+msgid "Collapsed"
+msgstr "Replegat"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Escull un subcamp per a mostrar quan la fila estigui replegada"
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Arrossegueu per a reordenar"
+
+msgid "Add row"
+msgstr "Afegeix una fila"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "Duplica"
+
+msgid "Remove row"
+msgstr "Esborra la fila"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "Usuari actual"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Portada"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Pàgina de les entrades"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Portada"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Pàgina de les entrades"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "No hi ha pàgines d’opcions"
+
+msgid "No options pages exist"
+msgstr "No hi ha pàgines d’opcions"
+
+msgid "Deactivate License"
+msgstr "Desactiva la llicència"
+
+msgid "Activate License"
+msgstr "Activa la llicència"
+
+msgid "License Information"
+msgstr "Informació de la llicència"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Per a desbloquejar les actualitzacions, introduïu la clau de llicència a continuació. Si no teniu cap clau de llicència, vegeu els <a href=\"%s\">detalls i preu</a>."
+
+msgid "License Key"
+msgstr "Clau de llicència"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "Validació millorada"
+
+msgid "Update Information"
+msgstr "Informació de l'actualització"
+
+msgid "Current Version"
+msgstr "Versió actual"
+
+msgid "Latest Version"
+msgstr "Darrera versió"
+
+msgid "Update Available"
+msgstr "Actualització disponible"
+
+msgid "Upgrade Notice"
+msgstr "Avís d’actualització"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr ""
+"Introduïu la clau de llicència al damunt per a desbloquejar les actualitzacions"
+
+msgid "Update Plugin"
+msgstr "Actualitza l’extensió"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr ""
+"Introduïu la clau de llicència al damunt per a desbloquejar les actualitzacions"

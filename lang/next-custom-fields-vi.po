@@ -1,0 +1,5554 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Edit image"
+msgstr ""
+
+msgid "Selected image. Press tab to access image options."
+msgstr ""
+
+msgid "Remove file"
+msgstr ""
+
+msgid "Edit file"
+msgstr ""
+
+msgid "Selected file. Press tab to access file options."
+msgstr ""
+
+msgid "Show Color Wheel"
+msgstr ""
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+
+msgid "Custom Palette"
+msgstr ""
+
+msgid "Use colors from theme.json"
+msgstr ""
+
+msgid "Specify custom colors"
+msgstr ""
+
+msgid "Custom Palette Source"
+msgstr ""
+
+msgid "Show Custom Palette"
+msgstr ""
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+
+msgid "Display Title"
+msgstr ""
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+
+msgid "Select JSON File"
+msgstr ""
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+
+msgid "Use the current date as the default value for this field."
+msgstr "Sử dụng ngày hiện tại làm giá trị mặc định cho trường này."
+
+msgid "Default to the current date"
+msgstr "Mặc định là ngày hiện tại"
+
+msgid "Toggle panel"
+msgstr "Bật/tắt bảng điều khiển"
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"%1$s Chúng tôi đã phát hiện rằng trang web này được cấu hình để sử dụng phiên bản v3 của thư viện jQuery Select2, phiên bản này đã bị ngừng hỗ trợ để chuyển sang phiên bản v4 và sẽ bị gỡ bỏ trong một phiên bản tương lai của Next Fields. <a href=\"%2$s\" target=\"_blank\">Tìm hiểu thêm</a>."
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+"Lưu các tùy chọn đã tạo trở lại phần cài đặt \"Lựa chọn\" trong định nghĩa trường."
+
+msgid "Save Options"
+msgstr "Lưu tùy chọn"
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+"Cho phép các biên tập viên nội dung tạo các tuỳ chọn mới bằng cách gõ vào ô chọn. Nhiều tuỳ chọn có thể được tạo từ một chuỗi phân tách bằng dấu phẩy."
+
+msgid "Create Options"
+msgstr "Tạo tuỳ chọn"
+
+msgid "Edit Next Fields Field Groups"
+msgstr "Sửa nhóm trường Next Fields"
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr "Nhận 4 tháng miễn phí trên bất kỳ gói WP Engine nào"
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr "Số lượng nhóm trường có khối và các vị trí khác"
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr "Số lượng nhóm trường có nhiều vị trí khối"
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr "Số lượng nhóm trường có vị trí khối đơn"
+
+msgid "All Location Rules"
+msgstr "Tất cả các quy tắc vị trí"
+
+msgid "Learn more"
+msgstr "Tìm hiểu thêm"
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+"Next Fields không thể thực hiện xác thực vì nonce được cung cấp không xác minh được."
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr "Next Fields không thể thực hiện xác thực vì máy chủ không nhận được mã nonce."
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr "được phát triển và duy trì bởi"
+
+msgid "Update Source"
+msgstr "Cập nhật nguồn"
+
+msgid "By default only admin users can edit this setting."
+msgstr "Mặc định chỉ có người dùng quản trị mới có thể sửa cài đặt này."
+
+msgid "By default only super admin users can edit this setting."
+msgstr "Mặc định chỉ có người dùng siêu quản trị mới có thể sửa cài đặt này."
+
+msgid "Close and Add Field"
+msgstr "Đóng và thêm trường"
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Một tên hàm PHP sẽ được gọi để xử lý nội dung của một meta box trên taxonomy của bạn. Để đảm bảo an toàn, callback này sẽ được thực thi trong một ngữ cảnh đặc biệt mà không có quyền truy cập vào bất kỳ superglobal nào như $_POST hoặc $_GET."
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Một tên hàm PHP sẽ được gọi khi thiết lập các hộp meta cho trang sửa. Để đảm bảo an toàn, hàm gọi lại này sẽ được thực thi trong một ngữ cảnh đặc biệt mà không có quyền truy cập vào bất kỳ siêu toàn cục nào như $_POST hoặc $_GET."
+
+msgid "wordpress.org"
+msgstr "wordpress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr "Cho phép truy cập giá trị trong giao diện trình chỉnh sửa"
+
+msgid "Learn more."
+msgstr "Xem thêm."
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+"Cho phép người chỉnh sửa nội dung truy cập và hiển thị giá trị của trường trong giao diện trình chỉnh sửa bằng cách sử dụng Block Bindings hoặc Next Fields Shortcode. %s"
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+"Loại trường Next Fields được yêu cầu không hỗ trợ xuất trong Block Bindings hoặc Next Fields Shortcode."
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Trường Next Fields được yêu cầu không được phép xuất trong bindings hoặc Next Fields Shortcode."
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Loại trường Next Fields được yêu cầu không hỗ trợ xuất trong bindings hoặc Next Fields Shortcode."
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr ""
+"[Shortcode Next Fields không thể hiển thị các trường từ các bài viết không công khai]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[Shortcode Next Fields đã bị tắt trên trang web này]"
+
+msgid "Businessman Icon"
+msgstr "Biểu tượng doanh nhân"
+
+msgid "Forums Icon"
+msgstr "Biểu tượng diễn đàn"
+
+msgid "YouTube Icon"
+msgstr "Biểu tượng YouTube"
+
+msgid "Yes (alt) Icon"
+msgstr "Biểu tượng có (thay thế)"
+
+msgid "Xing Icon"
+msgstr "Biểu tượng Xing"
+
+msgid "WordPress (alt) Icon"
+msgstr "Biểu tượng WordPress (thay thế)"
+
+msgid "WhatsApp Icon"
+msgstr "Biểu tượng WhatsApp"
+
+msgid "Write Blog Icon"
+msgstr "Biểu tượng viết Blog"
+
+msgid "Widgets Menus Icon"
+msgstr "Biểu tượng Menu tiện ích"
+
+msgid "View Site Icon"
+msgstr "Xem biểu tượng trang web"
+
+msgid "Learn More Icon"
+msgstr "Biểu tượng tìm hiểu thêm"
+
+msgid "Add Page Icon"
+msgstr "Thêm biểu tượng trang"
+
+msgid "Video (alt3) Icon"
+msgstr "Biểu tượng Video (alt3)"
+
+msgid "Video (alt2) Icon"
+msgstr "Biểu tượng Video (alt2)"
+
+msgid "Video (alt) Icon"
+msgstr "Biểu tượng video (thay thế)"
+
+msgid "Update (alt) Icon"
+msgstr "Cập nhật biểu tượng (thay thế)"
+
+msgid "Universal Access (alt) Icon"
+msgstr "Biểu tượng truy cập toàn diện (alt)"
+
+msgid "Twitter (alt) Icon"
+msgstr "Biểu tượng Twitter (thay thế)"
+
+msgid "Twitch Icon"
+msgstr "Biểu tượng Twitch"
+
+msgid "Tide Icon"
+msgstr "Biểu tượng Tide"
+
+msgid "Tickets (alt) Icon"
+msgstr "Biểu tượng Tickets (thay thế)"
+
+msgid "Text Page Icon"
+msgstr "Biểu tượng trang văn bản"
+
+msgid "Table Row Delete Icon"
+msgstr "Biểu tượng xoá hàng trong bảng"
+
+msgid "Table Row Before Icon"
+msgstr "Biểu tượng trước hàng trong bảng"
+
+msgid "Table Row After Icon"
+msgstr "Biểu tượng sau hàng trong bảng"
+
+msgid "Table Col Delete Icon"
+msgstr "Biểu tượng xoá cột trong bảng"
+
+msgid "Table Col Before Icon"
+msgstr "Biểu tượng thêm cột trước"
+
+msgid "Table Col After Icon"
+msgstr "Biểu tượng thêm cột sau"
+
+msgid "Superhero (alt) Icon"
+msgstr "Biểu tượng siêu anh hùng (thay thế)"
+
+msgid "Superhero Icon"
+msgstr "Biểu tượng siêu anh hùng"
+
+msgid "Spotify Icon"
+msgstr "Biểu tượng Spotify"
+
+msgid "Shortcode Icon"
+msgstr "Biểu tượng mã ngắn (shortcode)"
+
+msgid "Shield (alt) Icon"
+msgstr "Biểu tượng khiên (thay thế)"
+
+msgid "Share (alt2) Icon"
+msgstr "Biểu tượng chia sẻ (alt2)"
+
+msgid "Share (alt) Icon"
+msgstr "Biểu tượng chia sẻ (thay thế)"
+
+msgid "Saved Icon"
+msgstr "Biểu tượng đã lưu"
+
+msgid "RSS Icon"
+msgstr "Biểu tượng RSS"
+
+msgid "REST API Icon"
+msgstr "Biểu tượng REST API"
+
+msgid "Remove Icon"
+msgstr "Xóa biểu tượng"
+
+msgid "Reddit Icon"
+msgstr "Biểu tượng Reddit"
+
+msgid "Privacy Icon"
+msgstr "Biểu tượng quyền riêng tư"
+
+msgid "Printer Icon"
+msgstr "Biểu tượng máy in"
+
+msgid "Podio Icon"
+msgstr "Biểu tượng Podio"
+
+msgid "Plus (alt2) Icon"
+msgstr "Biểu tượng dấu cộng (alt2)"
+
+msgid "Plus (alt) Icon"
+msgstr "Biểu tượng dấu cộng (thay thế)"
+
+msgid "Plugins Checked Icon"
+msgstr "Biểu tượng đã kiểm tra plugin"
+
+msgid "Pinterest Icon"
+msgstr "Biểu tượng Pinterest"
+
+msgid "Pets Icon"
+msgstr "Biểu tượng thú cưng"
+
+msgid "PDF Icon"
+msgstr "Biểu tượng PDF"
+
+msgid "Palm Tree Icon"
+msgstr "Biểu tượng cây cọ"
+
+msgid "Open Folder Icon"
+msgstr "Biểu tượng mở thư mục"
+
+msgid "No (alt) Icon"
+msgstr "Không có biểu tượng (thay thế)"
+
+msgid "Money (alt) Icon"
+msgstr "Biểu tượng tiền (thay thế)"
+
+msgid "Menu (alt3) Icon"
+msgstr "Biểu tượng Menu (alt3)"
+
+msgid "Menu (alt2) Icon"
+msgstr "Biểu tượng Menu (alt2)"
+
+msgid "Menu (alt) Icon"
+msgstr "Biểu tượng Menu (alt)"
+
+msgid "Spreadsheet Icon"
+msgstr "Biểu tượng bảng tính"
+
+msgid "Interactive Icon"
+msgstr "Biểu tượng tương tác"
+
+msgid "Document Icon"
+msgstr "Biểu tượng tài liệu"
+
+msgid "Default Icon"
+msgstr "Biểu tượng mặc định"
+
+msgid "Location (alt) Icon"
+msgstr "Biểu tượng vị trí (thay thế)"
+
+msgid "LinkedIn Icon"
+msgstr "Biểu tượng LinkedIn"
+
+msgid "Instagram Icon"
+msgstr "Biểu tượng Instagram"
+
+msgid "Insert Before Icon"
+msgstr "Chèn trước biểu tượng"
+
+msgid "Insert After Icon"
+msgstr "Chèn sau biểu tượng"
+
+msgid "Insert Icon"
+msgstr "Thêm Icon"
+
+msgid "Info Outline Icon"
+msgstr "Biểu tượng đường viền thông tin"
+
+msgid "Images (alt2) Icon"
+msgstr "Biểu tượng ảnh (alt2)"
+
+msgid "Images (alt) Icon"
+msgstr "Biểu tượng ảnh (alt)"
+
+msgid "Rotate Right Icon"
+msgstr "Biểu tượng xoay phải"
+
+msgid "Rotate Left Icon"
+msgstr "Biểu tượng xoay trái"
+
+msgid "Rotate Icon"
+msgstr "Xoay biểu tượng"
+
+msgid "Flip Vertical Icon"
+msgstr "Biểu tượng lật dọc"
+
+msgid "Flip Horizontal Icon"
+msgstr "Biểu tượng lật ngang"
+
+msgid "Crop Icon"
+msgstr "Biểu tượng cắt"
+
+msgid "ID (alt) Icon"
+msgstr "Biểu tượng ID (thay thế)"
+
+msgid "HTML Icon"
+msgstr "Biểu tượng HTML"
+
+msgid "Hourglass Icon"
+msgstr "Biểu tượng đồng hồ cát"
+
+msgid "Heading Icon"
+msgstr "Biểu tượng tiêu đề"
+
+msgid "Google Icon"
+msgstr "Biểu tượng Google"
+
+msgid "Games Icon"
+msgstr "Biểu tượng trò chơi"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "Biểu tượng thoát toàn màn hình (alt)"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "Biểu tượng toàn màn hình (alt)"
+
+msgid "Status Icon"
+msgstr "Biểu tượng trạng thái"
+
+msgid "Image Icon"
+msgstr "Biểu tượng ảnh"
+
+msgid "Gallery Icon"
+msgstr "Biểu tượng album ảnh"
+
+msgid "Chat Icon"
+msgstr "Biểu tượng trò chuyện"
+
+msgid "Audio Icon"
+msgstr "Biểu tượng âm thanh"
+
+msgid "Aside Icon"
+msgstr "Biểu tượng Aside"
+
+msgid "Food Icon"
+msgstr "Biểu tượng ẩm thực"
+
+msgid "Exit Icon"
+msgstr "Biểu tượng thoát"
+
+msgid "Excerpt View Icon"
+msgstr "Biểu tượng xem tóm tắt"
+
+msgid "Embed Video Icon"
+msgstr "Biểu tượng nhúng video"
+
+msgid "Embed Post Icon"
+msgstr "Biểu tượng nhúng bài viết"
+
+msgid "Embed Photo Icon"
+msgstr "Biểu tượng nhúng ảnh"
+
+msgid "Embed Generic Icon"
+msgstr "Biểu tượng nhúng chung"
+
+msgid "Embed Audio Icon"
+msgstr "Biểu tượng nhúng âm thanh"
+
+msgid "Email (alt2) Icon"
+msgstr "Biểu tượng Email (alt2)"
+
+msgid "Ellipsis Icon"
+msgstr "Biểu tượng dấu ba chấm"
+
+msgid "Unordered List Icon"
+msgstr "Biểu tượng danh sách không thứ tự"
+
+msgid "RTL Icon"
+msgstr "Biểu tượng RTL"
+
+msgid "Ordered List RTL Icon"
+msgstr "Biểu tượng danh sách thứ tự RTL"
+
+msgid "Ordered List Icon"
+msgstr "Biểu tượng danh sách có thứ tự"
+
+msgid "LTR Icon"
+msgstr "Biểu tượng LTR"
+
+msgid "Custom Character Icon"
+msgstr "Biểu tượng ký tự tùy chỉnh"
+
+msgid "Edit Page Icon"
+msgstr "Sửa biểu tượng trang"
+
+msgid "Edit Large Icon"
+msgstr "Sửa biểu tượng lớn"
+
+msgid "Drumstick Icon"
+msgstr "Biểu tượng dùi trống"
+
+msgid "Database View Icon"
+msgstr "Biểu tượng xem cơ sở dữ liệu"
+
+msgid "Database Remove Icon"
+msgstr "Biểu tượng gỡ bỏ cơ sở dữ liệu"
+
+msgid "Database Import Icon"
+msgstr "Biểu tượng nhập cơ sở dữ liệu"
+
+msgid "Database Export Icon"
+msgstr "Biểu tượng xuất cơ sở dữ liệu"
+
+msgid "Database Add Icon"
+msgstr "Biểu tượng thêm cơ sở dữ liệu"
+
+msgid "Database Icon"
+msgstr "Biểu tượng cơ sở dữ liệu"
+
+msgid "Cover Image Icon"
+msgstr "Biểu tượng ảnh bìa"
+
+msgid "Volume On Icon"
+msgstr "Biểu tượng bật âm lượng"
+
+msgid "Volume Off Icon"
+msgstr "Biểu tượng tắt âm lượng"
+
+msgid "Skip Forward Icon"
+msgstr "Biểu tượng bỏ qua chuyển tiếp"
+
+msgid "Skip Back Icon"
+msgstr "Biểu tượng quay lại"
+
+msgid "Repeat Icon"
+msgstr "Biểu tượng lặp lại"
+
+msgid "Play Icon"
+msgstr "Biểu tượng Play"
+
+msgid "Pause Icon"
+msgstr "Biểu tượng tạm dừng"
+
+msgid "Forward Icon"
+msgstr "Biểu tượng chuyển tiếp"
+
+msgid "Back Icon"
+msgstr "Biểu tượng quay lại"
+
+msgid "Columns Icon"
+msgstr "Biểu tượng cột"
+
+msgid "Color Picker Icon"
+msgstr "Biểu tượng chọn màu"
+
+msgid "Coffee Icon"
+msgstr "Biểu tượng cà phê"
+
+msgid "Code Standards Icon"
+msgstr "Biểu tượng tiêu chuẩn mã"
+
+msgid "Cloud Upload Icon"
+msgstr "Biểu tượng tải lên đám mây"
+
+msgid "Cloud Saved Icon"
+msgstr "Biểu tượng lưu trên đám mây"
+
+msgid "Car Icon"
+msgstr "Biểu tượng xe hơi"
+
+msgid "Camera (alt) Icon"
+msgstr "Biểu tượng máy ảnh (thay thế)"
+
+msgid "Calculator Icon"
+msgstr "Biểu tượng máy tính (calculator)"
+
+msgid "Button Icon"
+msgstr "Biểu tượng nút"
+
+msgid "Businessperson Icon"
+msgstr "Biểu tượng doanh nhân"
+
+msgid "Tracking Icon"
+msgstr "Biểu tượng theo dõi"
+
+msgid "Topics Icon"
+msgstr "Biểu tượng chủ đề"
+
+msgid "Replies Icon"
+msgstr "Biểu tượng trả lời"
+
+msgid "PM Icon"
+msgstr "Biểu tượng PM"
+
+msgid "Friends Icon"
+msgstr "Biểu tượng bạn bè"
+
+msgid "Community Icon"
+msgstr "Biểu tượng cộng đồng"
+
+msgid "BuddyPress Icon"
+msgstr "Biểu tượng BuddyPress"
+
+msgid "bbPress Icon"
+msgstr "Biểu tượng BbPress"
+
+msgid "Activity Icon"
+msgstr "Biểu tượng hoạt động"
+
+msgid "Book (alt) Icon"
+msgstr "Biểu tượng sách (thay thế)"
+
+msgid "Block Default Icon"
+msgstr "Biểu tượng khối mặc định"
+
+msgid "Bell Icon"
+msgstr "Biểu tượng chuông"
+
+msgid "Beer Icon"
+msgstr "Biểu tượng bia"
+
+msgid "Bank Icon"
+msgstr "Biểu tượng ngân hàng"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "Biểu tượng mũi tên lên (alt2)"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "Biểu tượng mũi tên lên (alt)"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "Biểu tượng mũi tên phải (alt2)"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "Biểu tượng mũi tên sang phải (thay thế)"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "Biểu tượng mũi tên trái (alt2)"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "Biểu tượng mũi tên trái (alt)"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "Biểu tượng mũi tên xuống (alt2)"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "Biểu tượng mũi tên xuống (alt)"
+
+msgid "Amazon Icon"
+msgstr "Biểu tượng Amazon"
+
+msgid "Align Wide Icon"
+msgstr "Biểu tượng căn rộng"
+
+msgid "Align Pull Right Icon"
+msgstr "Biểu tượng căn phải"
+
+msgid "Align Pull Left Icon"
+msgstr "Căn chỉnh biểu tượng kéo sang trái"
+
+msgid "Align Full Width Icon"
+msgstr "Biểu tượng căn chỉnh toàn chiều rộng"
+
+msgid "Airplane Icon"
+msgstr "Biểu tượng máy bay"
+
+msgid "Site (alt3) Icon"
+msgstr "Biểu tượng trang web (alt3)"
+
+msgid "Site (alt2) Icon"
+msgstr "Biểu tượng trang web (alt2)"
+
+msgid "Site (alt) Icon"
+msgstr "Biểu tượng trang web (thay thế)"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr ""
+"Cập nhật lên Next Fields pro để tạo các Trang cài đặt chỉ trong vài cú nhấp chuột"
+
+msgid "Invalid request args."
+msgstr "Yêu cầu không hợp lệ của Args."
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "Xin lỗi, bạn không được phép làm điều đó."
+
+msgid "Blocks Using Post Meta"
+msgstr "Các bài viết sử dụng Post Meta"
+
+msgid "Next Fields PRO logo"
+msgstr "Lời bài hát: NextCF Pro Logo"
+
+msgid "Next Fields PRO Logo"
+msgstr "Lời bài hát: NextCF Pro Logo"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr "%s yêu cầu ID đính kèm hợp lệ khi loại được đặt thành media_library."
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s là thuộc tính bắt buộc của nextcf."
+
+msgid "The value of icon to save."
+msgstr "Giá trị của biểu tượng cần lưu."
+
+msgid "The type of icon to save."
+msgstr "Loại biểu tượng để lưu."
+
+msgid "Yes Icon"
+msgstr "Biểu tượng có"
+
+msgid "WordPress Icon"
+msgstr "Biểu tượng WordPress"
+
+msgid "Warning Icon"
+msgstr "Biểu tượng cảnh báo"
+
+msgid "Visibility Icon"
+msgstr "Biểu tượng hiển thị"
+
+msgid "Vault Icon"
+msgstr "Biểu tượng két sắt"
+
+msgid "Upload Icon"
+msgstr "Biểu tượng tải lên"
+
+msgid "Update Icon"
+msgstr "Biểu tượng cập nhật"
+
+msgid "Unlock Icon"
+msgstr "Biểu tượng mở khóa"
+
+msgid "Universal Access Icon"
+msgstr "Biểu tượng truy cập toàn cầu"
+
+msgid "Undo Icon"
+msgstr "Biểu tượng hoàn tác"
+
+msgid "Twitter Icon"
+msgstr "Biểu tượng Twitter"
+
+msgid "Trash Icon"
+msgstr "Biểu tượng thùng rác"
+
+msgid "Translation Icon"
+msgstr "Biểu tượng dịch"
+
+msgid "Tickets Icon"
+msgstr "Biểu tượng vé Ticket"
+
+msgid "Thumbs Up Icon"
+msgstr "Biểu tượng thích"
+
+msgid "Thumbs Down Icon"
+msgstr "Biểu tượng ngón tay cái chỉ xuống"
+
+msgid "Text Icon"
+msgstr "Biểu tượng văn bản"
+
+msgid "Testimonial Icon"
+msgstr "Biểu tượng lời chứng thực"
+
+msgid "Tagcloud Icon"
+msgstr "Biểu tượng mây thẻ"
+
+msgid "Tag Icon"
+msgstr "Biểu tượng thẻ"
+
+msgid "Tablet Icon"
+msgstr "Biểu tượng máy tính bảng"
+
+msgid "Store Icon"
+msgstr "Biểu tượng cửa hàng"
+
+msgid "Sticky Icon"
+msgstr "Biểu tượng dính (sticky)"
+
+msgid "Star Half Icon"
+msgstr "Biểu tượng nửa ngôi sao"
+
+msgid "Star Filled Icon"
+msgstr "Biểu tượng đầy sao"
+
+msgid "Star Empty Icon"
+msgstr "Biểu tượng ngôi sao trống"
+
+msgid "Sos Icon"
+msgstr "Biểu tượng SOS"
+
+msgid "Sort Icon"
+msgstr "Biểu tượng sắp xếp"
+
+msgid "Smiley Icon"
+msgstr "Biểu tượng mặt cười"
+
+msgid "Smartphone Icon"
+msgstr "Biểu tượng điện thoại thông minh"
+
+msgid "Slides Icon"
+msgstr "Biểu tượng Slides"
+
+msgid "Shield Icon"
+msgstr "Biểu tượng khiên"
+
+msgid "Share Icon"
+msgstr "Biểu tượng chia sẻ"
+
+msgid "Search Icon"
+msgstr "Biểu tượng tìm kiếm"
+
+msgid "Screen Options Icon"
+msgstr "Biểu tượng tuỳ chọn trang"
+
+msgid "Schedule Icon"
+msgstr "Biểu tượng lịch trình"
+
+msgid "Redo Icon"
+msgstr "Biểu tượng làm lại"
+
+msgid "Randomize Icon"
+msgstr "Biểu tượng ngẫu nhiên"
+
+msgid "Products Icon"
+msgstr "Biểu tượng sản phẩm"
+
+msgid "Pressthis Icon"
+msgstr "Nhấn vào biểu tượng này"
+
+msgid "Post Status Icon"
+msgstr "Biểu tượng trạng thái bài viết"
+
+msgid "Portfolio Icon"
+msgstr "Biểu tượng danh mục đầu tư"
+
+msgid "Plus Icon"
+msgstr "Biểu tượng dấu cộng"
+
+msgid "Playlist Video Icon"
+msgstr "Biểu tượng danh sách video"
+
+msgid "Playlist Audio Icon"
+msgstr "Biểu tượng danh sách phát âm thanh"
+
+msgid "Phone Icon"
+msgstr "Biểu tượng điện thoại"
+
+msgid "Performance Icon"
+msgstr "Biểu tượng hiệu suất"
+
+msgid "Paperclip Icon"
+msgstr "Biểu tượng kẹp giấy"
+
+msgid "No Icon"
+msgstr "Không có biểu tượng"
+
+msgid "Networking Icon"
+msgstr "Biểu tượng mạng"
+
+msgid "Nametag Icon"
+msgstr "Biểu tượng thẻ tên"
+
+msgid "Move Icon"
+msgstr "Biểu tượng di chuyển"
+
+msgid "Money Icon"
+msgstr "Biểu tượng tiền"
+
+msgid "Minus Icon"
+msgstr "Biểu tượng trừ"
+
+msgid "Migrate Icon"
+msgstr "Biểu tượng di chuyển"
+
+msgid "Microphone Icon"
+msgstr "Biểu tượng Microphone"
+
+msgid "Megaphone Icon"
+msgstr "Biểu tượng loa phóng thanh"
+
+msgid "Marker Icon"
+msgstr "Biểu tượng đánh dấu"
+
+msgid "Lock Icon"
+msgstr "Biểu tượng khóa"
+
+msgid "Location Icon"
+msgstr "Biểu tượng vị trí"
+
+msgid "List View Icon"
+msgstr "Biểu tượng xem danh sách"
+
+msgid "Lightbulb Icon"
+msgstr "Biểu tượng bóng đèn"
+
+msgid "Left Right Icon"
+msgstr "Biểu tượng trái phải"
+
+msgid "Layout Icon"
+msgstr "Biểu tượng bố cục"
+
+msgid "Laptop Icon"
+msgstr "Biểu tượng Laptop"
+
+msgid "Info Icon"
+msgstr "Biểu tượng thông tin"
+
+msgid "Index Card Icon"
+msgstr "Biểu tượng thẻ chỉ mục"
+
+msgid "ID Icon"
+msgstr "Biểu tượng ID"
+
+msgid "Hidden Icon"
+msgstr "Biểu tượng ẩn"
+
+msgid "Heart Icon"
+msgstr "Biểu tượng trái tim"
+
+msgid "Hammer Icon"
+msgstr "Biểu tượng búa"
+
+msgid "Groups Icon"
+msgstr "Biểu tượng nhóm"
+
+msgid "Grid View Icon"
+msgstr "Biểu tượng xem lưới"
+
+msgid "Forms Icon"
+msgstr "Biểu tượng biểu mẫu"
+
+msgid "Flag Icon"
+msgstr "Biểu tượng lá cờ"
+
+msgid "Filter Icon"
+msgstr "Biểu tượng bộ lọc"
+
+msgid "Feedback Icon"
+msgstr "Biểu tượng phản hồi"
+
+msgid "Facebook (alt) Icon"
+msgstr "Biểu tượng Facebook (thay thế)"
+
+msgid "Facebook Icon"
+msgstr "Biểu tượng Facebook"
+
+msgid "External Icon"
+msgstr "Biểu tượng bên ngoài"
+
+msgid "Email (alt) Icon"
+msgstr "Biểu tượng Email (thay thế)"
+
+msgid "Email Icon"
+msgstr "Biểu tượng Email"
+
+msgid "Video Icon"
+msgstr "Biểu tượng video"
+
+msgid "Unlink Icon"
+msgstr "Biểu tượng hủy liên kết"
+
+msgid "Underline Icon"
+msgstr "Biểu tượng gạch dưới"
+
+msgid "Text Color Icon"
+msgstr "Biểu tượng màu văn bản"
+
+msgid "Table Icon"
+msgstr "Biểu tượng bảng"
+
+msgid "Strikethrough Icon"
+msgstr "Biểu tượng gạch ngang"
+
+msgid "Spellcheck Icon"
+msgstr "Biểu tượng kiểm tra chính tả"
+
+msgid "Remove Formatting Icon"
+msgstr "Biểu tượng gỡ bỏ định dạng"
+
+msgid "Quote Icon"
+msgstr "Biểu tượng trích dẫn"
+
+msgid "Paste Word Icon"
+msgstr "Biểu tượng dán từ word"
+
+msgid "Paste Text Icon"
+msgstr "Biểu tượng dán văn bản"
+
+msgid "Paragraph Icon"
+msgstr "Biểu tượng đoạn văn"
+
+msgid "Outdent Icon"
+msgstr "Biểu tượng thụt lề trái"
+
+msgid "Kitchen Sink Icon"
+msgstr "Biểu tượng bồn rửa chén"
+
+msgid "Justify Icon"
+msgstr "Biểu tượng căn chỉnh đều"
+
+msgid "Italic Icon"
+msgstr "Biểu tượng in nghiêng"
+
+msgid "Insert More Icon"
+msgstr "Chèn thêm biểu tượng"
+
+msgid "Indent Icon"
+msgstr "Biểu tượng thụt lề"
+
+msgid "Help Icon"
+msgstr "Biểu tượng trợ giúp"
+
+msgid "Expand Icon"
+msgstr "Mở rộng biểu tượng"
+
+msgid "Contract Icon"
+msgstr "Biểu tượng hợp đồng"
+
+msgid "Code Icon"
+msgstr "Biểu tượng mã Code"
+
+msgid "Break Icon"
+msgstr "Biểu tượng nghỉ"
+
+msgid "Bold Icon"
+msgstr "Biểu tượng đậm"
+
+msgid "Edit Icon"
+msgstr "Biểu tượng sửa"
+
+msgid "Download Icon"
+msgstr "Biểu tượng tải về"
+
+msgid "Dismiss Icon"
+msgstr "Biểu tượng loại bỏ"
+
+msgid "Desktop Icon"
+msgstr "Biểu tượng màn hình chính"
+
+msgid "Dashboard Icon"
+msgstr "Biểu tượng bảng điều khiển"
+
+msgid "Cloud Icon"
+msgstr "Biểu tượng đám mây"
+
+msgid "Clock Icon"
+msgstr "Biểu tượng đồng hồ"
+
+msgid "Clipboard Icon"
+msgstr "Biểu tượng bảng ghi nhớ"
+
+msgid "Chart Pie Icon"
+msgstr "Biểu tượng biểu đồ tròn"
+
+msgid "Chart Line Icon"
+msgstr "Biểu tượng đường biểu đồ"
+
+msgid "Chart Bar Icon"
+msgstr "Biểu tượng biểu đồ cột"
+
+msgid "Chart Area Icon"
+msgstr "Biểu tượng khu vực biểu đồ"
+
+msgid "Category Icon"
+msgstr "Biểu tượng danh mục"
+
+msgid "Cart Icon"
+msgstr "Biểu tượng giỏ hàng"
+
+msgid "Carrot Icon"
+msgstr "Biểu tượng cà rốt"
+
+msgid "Camera Icon"
+msgstr "Biểu tượng máy ảnh"
+
+msgid "Calendar (alt) Icon"
+msgstr "Biểu tượng lịch (thay thế)"
+
+msgid "Calendar Icon"
+msgstr "Biểu tượng Lịch"
+
+msgid "Businesswoman Icon"
+msgstr "Biểu tượng nữ doanh nhân"
+
+msgid "Building Icon"
+msgstr "Biểu tượng tòa nhà"
+
+msgid "Book Icon"
+msgstr "Biểu tượng sách"
+
+msgid "Backup Icon"
+msgstr "Biểu tượng sao lưu"
+
+msgid "Awards Icon"
+msgstr "Biểu tượng giải thưởng"
+
+msgid "Art Icon"
+msgstr "Biểu tượng nghệ thuật"
+
+msgid "Arrow Up Icon"
+msgstr "Biểu tượng mũi tên Lên"
+
+msgid "Arrow Right Icon"
+msgstr "Biểu tượng mũi tên phải"
+
+msgid "Arrow Left Icon"
+msgstr "Biểu tượng mũi tên trái"
+
+msgid "Arrow Down Icon"
+msgstr "Biểu tượng mũi tên xuống"
+
+msgid "Archive Icon"
+msgstr "Biểu tượng lưu trữ"
+
+msgid "Analytics Icon"
+msgstr "Biểu tượng phân tích"
+
+msgid "Align Right Icon"
+msgstr "Biểu tượng căn phải"
+
+msgid "Align None Icon"
+msgstr "Biểu tượng Căn chỉnh không"
+
+msgid "Align Left Icon"
+msgstr "Biểu tượng căn trái"
+
+msgid "Align Center Icon"
+msgstr "Biểu tượng căn giữa"
+
+msgid "Album Icon"
+msgstr "Biểu tượng Album"
+
+msgid "Users Icon"
+msgstr "Biểu tượng người dùng"
+
+msgid "Tools Icon"
+msgstr "Biểu tượng công cụ"
+
+msgid "Site Icon"
+msgstr "Biểu tượng trang web"
+
+msgid "Settings Icon"
+msgstr "Biểu tượng cài đặt"
+
+msgid "Post Icon"
+msgstr "Biểu tượng bài viết"
+
+msgid "Plugins Icon"
+msgstr "Biểu tượng Plugin"
+
+msgid "Page Icon"
+msgstr "Biểu tượng trang"
+
+msgid "Network Icon"
+msgstr "Biểu tượng mạng"
+
+msgid "Multisite Icon"
+msgstr "Biểu tượng nhiều trang web"
+
+msgid "Media Icon"
+msgstr "Biểu tượng media"
+
+msgid "Links Icon"
+msgstr "Biểu tượng liên kết"
+
+msgid "Home Icon"
+msgstr "Biểu tượng trang chủ"
+
+msgid "Customizer Icon"
+msgstr "Biểu tượng công cụ tùy chỉnh"
+
+msgid "Comments Icon"
+msgstr "Biểu tượng bình luận"
+
+msgid "Collapse Icon"
+msgstr "Biểu tượng thu gọn"
+
+msgid "Appearance Icon"
+msgstr "Biểu tượng giao diện"
+
+msgid "Generic Icon"
+msgstr "Biểu tượng chung"
+
+msgid "Icon picker requires a value."
+msgstr "Bộ chọn biểu tượng yêu cầu một giá trị."
+
+msgid "Icon picker requires an icon type."
+msgstr "Bộ chọn biểu tượng yêu cầu loại biểu tượng."
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+"Các biểu tượng có sẵn phù hợp với truy vấn tìm kiếm của bạn đã được cập nhật trong bộ chọn biểu tượng bên dưới."
+
+msgid "No results found for that search term"
+msgstr "Không tìm thấy kết quả cho thời gian tìm kiếm đó"
+
+msgid "Array"
+msgstr "Array"
+
+msgid "String"
+msgstr "Chuỗi"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "Chọn định dạng trở lại cho biểu tượng. %s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr "Chọn nơi các trình chỉnh sửa nội dung có thể chọn biểu tượng từ."
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr "URL cho biểu tượng bạn muốn sử dụng, hoặc Svg như dữ liệu Uri"
+
+msgid "Browse Media Library"
+msgstr "Duyệt thư viện Media"
+
+msgid "The currently selected image preview"
+msgstr "Xem trước hình ảnh hiện đang được chọn"
+
+msgid "Click to change the icon in the Media Library"
+msgstr "Click để thay đổi biểu tượng trong thư viện Media"
+
+msgid "Search icons..."
+msgstr "Biểu tượng tìm kiếm..."
+
+msgid "Media Library"
+msgstr "Thư viện media"
+
+msgid "Dashicons"
+msgstr "Dashicons"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+"Một UI tương tác để chọn một biểu tượng. Chọn từ Dashicons, thư viện phương tiện Media, hoặc nhập URL độc lập."
+
+msgid "Icon Picker"
+msgstr "Bộ chọn biểu tượng"
+
+msgid "JSON Load Paths"
+msgstr "Json tải đường"
+
+msgid "JSON Save Paths"
+msgstr "Đường dẫn lưu JSON"
+
+msgid "Registered Next Fields Forms"
+msgstr "Các mẫu Next Fields đăng ký"
+
+msgid "Shortcode Enabled"
+msgstr "Shortcode được kích hoạt"
+
+msgid "Field Settings Tabs Enabled"
+msgstr "Bảng cài đặt trường được bật"
+
+msgid "Field Type Modal Enabled"
+msgstr "Chất loại hộp cửa sổ được kích hoạt"
+
+msgid "Admin UI Enabled"
+msgstr "Giao diện quản trị đã bật"
+
+msgid "Block Preloading Enabled"
+msgstr "Tải trước khối đã bật"
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr "Các khối theo phiên bản khối Next Fields"
+
+msgid "Blocks Per API Version"
+msgstr "Khóa theo phiên bản API"
+
+msgid "Registered Next Fields Blocks"
+msgstr "Các khối Next Fields đã đăng ký"
+
+msgid "Light"
+msgstr "Sáng"
+
+msgid "Standard"
+msgstr "Tiêu chuẩn"
+
+msgid "REST API Format"
+msgstr "Khởi động API"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "Trang cài đặt đăng ký (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "Trang cài đặt đăng ký (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "Trang cài đặt đăng ký (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr "Giao diện trang cài đặt đã bật"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "Phân loại đã đăng ký (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "Phân loại đã đăng ký (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "Loại nội dung đã đăng ký (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "Loại nội dung đã đăng ký (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "Loại nội dung và phân loại đã được bật"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr "Số trường bên thứ ba theo loại trường"
+
+msgid "Number of Fields by Field Type"
+msgstr "Số trường theo loại trường"
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "Nhóm trường đã được kích hoạt cho GraphQL"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "Nhóm trường đã được kích hoạt cho REST API"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "Nhóm trường đã đăng ký (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "Nhóm trường đã đăng ký (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "Nhóm trường đã đăng ký (UI)"
+
+msgid "Active Plugins"
+msgstr "Plugin hoạt động"
+
+msgid "Parent Theme"
+msgstr "Giao diện cha"
+
+msgid "Active Theme"
+msgstr "Giao diện hoạt động"
+
+msgid "Is Multisite"
+msgstr "Là nhiều trang"
+
+msgid "MySQL Version"
+msgstr "Phiên bản MySQL"
+
+msgid "WordPress Version"
+msgstr "Phiên bản WordPress"
+
+msgid "Subscription Expiry Date"
+msgstr "Đăng ký ngày hết hạn"
+
+msgid "License Status"
+msgstr "Trạng thái bản quyền"
+
+msgid "License Type"
+msgstr "Loại bản quyền"
+
+msgid "Licensed URL"
+msgstr "URL được cấp phép"
+
+msgid "License Activated"
+msgstr "Bản quyền được kích hoạt"
+
+msgid "Free"
+msgstr "Miễn phí"
+
+msgid "Plugin Type"
+msgstr "Plugin loại"
+
+msgid "Plugin Version"
+msgstr "Phiên bản plugin"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+"Phần này chứa thông tin gỡ lỗi về cấu hình Next Fields của bạn, có thể hữu ích để cung cấp cho bộ phận hỗ trợ."
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr "Một khối Next Fields trên trang này cần được chú ý trước khi bạn có thể lưu."
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+"Dữ liệu này được ghi lại khi chúng tôi phát hiện các giá trị đã bị thay đổi trong quá trình xuất. %1$sXóa nhật ký và đóng thông báo%2$s sau khi bạn đã thoát các giá trị trong mã của mình. Thông báo sẽ xuất hiện lại nếu chúng tôi phát hiện các giá trị bị thay đổi lần nữa."
+
+msgid "Dismiss permanently"
+msgstr "Xóa vĩnh viễn"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr ""
+"Hướng dẫn dành cho người trình chỉnh sửa nội dung. Hiển thị khi gửi dữ liệu."
+
+msgid "Has no term selected"
+msgstr "Không có thời hạn được chọn"
+
+msgid "Has any term selected"
+msgstr "Có bất kỳ mục phân loại nào được chọn"
+
+msgid "Terms do not contain"
+msgstr "Các mục phân loại không chứa"
+
+msgid "Terms contain"
+msgstr "Mục phân loại chứa"
+
+msgid "Term is not equal to"
+msgstr "Thời gian không tương đương với"
+
+msgid "Term is equal to"
+msgstr "Thời gian tương đương với"
+
+msgid "Has no user selected"
+msgstr "Không có người dùng được chọn"
+
+msgid "Has any user selected"
+msgstr "Có người dùng đã chọn"
+
+msgid "Users do not contain"
+msgstr "Người dùng không chứa"
+
+msgid "Users contain"
+msgstr "Người dùng có chứa"
+
+msgid "User is not equal to"
+msgstr "Người dùng không bình đẳng với"
+
+msgid "User is equal to"
+msgstr "Người dùng cũng giống như"
+
+msgid "Has no page selected"
+msgstr "Không có trang được chọn"
+
+msgid "Has any page selected"
+msgstr "Có bất kỳ trang nào được chọn"
+
+msgid "Pages do not contain"
+msgstr "Các trang không chứa"
+
+msgid "Pages contain"
+msgstr "Các trang chứa"
+
+msgid "Page is not equal to"
+msgstr "Trang không tương đương với"
+
+msgid "Page is equal to"
+msgstr "Trang này tương đương với"
+
+msgid "Has no relationship selected"
+msgstr "Không có mối quan hệ được chọn"
+
+msgid "Has any relationship selected"
+msgstr "Có bất kỳ mối quan hệ nào được chọn"
+
+msgid "Has no post selected"
+msgstr "Không có bài viết được chọn"
+
+msgid "Has any post selected"
+msgstr "Có bất kỳ bài viết nào được chọn"
+
+msgid "Posts do not contain"
+msgstr "Các bài viết không chứa"
+
+msgid "Posts contain"
+msgstr "Bài viết chứa"
+
+msgid "Post is not equal to"
+msgstr "Bài viết không bằng với"
+
+msgid "Post is equal to"
+msgstr "Bài viết tương đương với"
+
+msgid "Relationships do not contain"
+msgstr "Mối quan hệ không chứa"
+
+msgid "Relationships contain"
+msgstr "Mối quan hệ bao gồm"
+
+msgid "Relationship is not equal to"
+msgstr "Mối quan hệ không tương đương với"
+
+msgid "Relationship is equal to"
+msgstr "Mối quan hệ tương đương với"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Các trường Next Fields"
+
+msgid "Next Fields PRO Feature"
+msgstr "Tính năng Next Fields"
+
+msgid "Renew PRO to Unlock"
+msgstr "Gia hạn PRO để mở khóa"
+
+msgid "Renew PRO License"
+msgstr "Gia hạn giấy phép PRO"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "Không thể chỉnh sửa các trường PRO mà không có giấy phép hoạt động."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Vui lòng kích hoạt giấy phép Next Fields của bạn để chỉnh sửa các nhóm trường được gán cho một Khối Next Fields."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr ""
+"Vui lòng kích hoạt giấy phép Next Fields của bạn để chỉnh sửa Trang cài đặt này."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"Chỉ có thể trả lại các giá trị HTML đã thoát khi format_value cũng là đúng. Các giá trị trường chưa được trả lại vì lý do bảo mật."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"Chỉ có thể trả lại một giá trị HTML đã thoát khi format_value cũng là đúng. Giá trị trường chưa được trả lại vì lý do bảo mật."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+"%1$s Next Fields giờ đây tự động thoát HTML không an toàn khi được hiển thị bởi <code>the_field</code> hoặc mã ngắn Next Fields. Chúng tôi đã phát hiện đầu ra của một số trường của bạn đã được sửa đổi bởi thay đổi này, nhưng đây có thể không phải là một thay đổi đột ngột. %2$s."
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Vui lòng liên hệ với quản trị viên hoặc nhà phát triển trang web của bạn để biết thêm chi tiết."
+
+msgid "Learn&nbsp;more"
+msgstr "Tìm hiểu thêm"
+
+msgid "Hide&nbsp;details"
+msgstr "Ẩn&nbsp;chi tiết"
+
+msgid "Show&nbsp;details"
+msgstr "Hiển thị&nbsp;chi tiết"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - được hiển thị qua %3$s"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Gia hạn bản quyền Next Fields"
+
+msgid "Renew License"
+msgstr "Gia hạn bản quyền"
+
+msgid "Manage License"
+msgstr "Quản lý bản quyền"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "'Vị trí cao' không được hỗ trợ trong Trình chỉnh sửa Khối"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Nâng cấp lên Next Fields"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+"Trang cài đặt Next Fields <a href=\"%s\" target=\"_blank\"></a> là các trang quản trị tùy chỉnh để quản lý cài đặt toàn cầu thông qua các trường. Bạn có thể tạo nhiều trang và trang con."
+
+msgid "Add Options Page"
+msgstr "Thêm trang cài đặt"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "Trong trình chỉnh sửa được sử dụng như là văn bản gọi ý của tiêu đề."
+
+msgid "Title Placeholder"
+msgstr "Văn bản gợi ý cho tiêu đề"
+
+msgid "4 Months Free"
+msgstr "Miễn phí 4 tháng"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(Đã sao chép từ %s)"
+
+msgid "Select Options Pages"
+msgstr "Chọn trang cài đặt"
+
+msgid "Duplicate taxonomy"
+msgstr "Sao chép phân loại"
+
+msgid "Create taxonomy"
+msgstr "Tạo phân loại"
+
+msgid "Duplicate post type"
+msgstr "Sao chép loại nội dung"
+
+msgid "Create post type"
+msgstr "Tạo loại nội dung"
+
+msgid "Link field groups"
+msgstr "Liên kết nhóm trường"
+
+msgid "Add fields"
+msgstr "Thêm trường"
+
+msgid "This Field"
+msgstr "Trường này"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields"
+
+msgid "Feedback"
+msgstr "Phản hồi"
+
+msgid "Support"
+msgstr "Hỗ trợ"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "được phát triển và duy trì bởi"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr "Thêm %s này vào quy tắc vị trí của các nhóm trường đã chọn."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+"Kích hoạt cài đặt hai chiều cho phép bạn cập nhật một giá trị trong các trường mục tiêu cho mỗi giá trị được chọn cho trường này, thêm hoặc xóa ID bài viết, ID phân loại hoặc ID người dùng của mục đang được cập nhật. Để biết thêm thông tin, vui lòng đọc <a href=\"%s\" target=\"_blank\">tài liệu</a>."
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"Chọn trường để lưu trữ tham chiếu trở lại mục đang được cập nhật. Bạn có thể chọn trường này. Các trường mục tiêu phải tương thích với nơi trường này được hiển thị. Ví dụ, nếu trường này được hiển thị trên một Phân loại, trường mục tiêu của bạn nên là loại Phân loại"
+
+msgid "Target Field"
+msgstr "Trường mục tiêu"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr ""
+"Cập nhật một trường trên các giá trị đã chọn, tham chiếu trở lại ID này"
+
+msgid "Bidirectional"
+msgstr "Hai chiều"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "Trường %s"
+
+msgid "Select Multiple"
+msgstr "Chọn nhiều"
+
+msgid "WP Engine logo"
+msgstr "Logo WP Engine"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr ""
+"Chỉ sử dụng chữ cái thường, dấu gạch dưới và dấu gạch ngang, tối đa 32 ký tự."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "Tên khả năng để gán các mục phân loại của phân loại này."
+
+msgid "Assign Terms Capability"
+msgstr "Khả năng gán mục phân loại"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "Tên khả năng để xóa các mục phân loại của phân loại này."
+
+msgid "Delete Terms Capability"
+msgstr "Khả năng xóa mục phân loại"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "Tên khả năng để chỉnh sửa các mục phân loại của phân loại này."
+
+msgid "Edit Terms Capability"
+msgstr "Khả năng chỉnh sửa mục phân loại"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "Tên khả năng để quản lý các mục phân loại của phân loại này."
+
+msgid "Manage Terms Capability"
+msgstr "Khả năng quản lý mục phân loại"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Đặt xem các bài viết có nên được loại khỏi kết quả tìm kiếm và trang lưu trữ phân loại hay không."
+
+msgid "More Tools from WP Engine"
+msgstr "Thêm công cụ từ WP Engine"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "Được tạo cho những người xây dựng với WordPress, bởi đội ngũ %s"
+
+msgid "View Pricing & Upgrade"
+msgstr "Xem giá & Nâng cấp"
+
+msgid "Learn More"
+msgstr "Tìm hiểu thêm"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+"Tăng tốc độ công việc và phát triển các trang web tốt hơn với các tính năng như Khối Next Fields và Trang cài đặt, và Các loại trường phức tạp như Lặp lại, Nội dung linh hoạt, Tạo bản sao và Album ảnh."
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr "Mở khóa các tính năng nâng cao và xây dựng thêm nhiều hơn với Next Fields"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "Các trường %s"
+
+msgid "No terms"
+msgstr "Không có mục phân loại"
+
+msgid "No post types"
+msgstr "Không có loại nội dung"
+
+msgid "No posts"
+msgstr "Không có bài viết"
+
+msgid "No taxonomies"
+msgstr "Không có phân loại"
+
+msgid "No field groups"
+msgstr "Không có nhóm trường"
+
+msgid "No fields"
+msgstr "Không có trường"
+
+msgid "No description"
+msgstr "Không có mô tả"
+
+msgid "Any post status"
+msgstr "Bất kỳ trạng thái bài viết nào"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Khóa phân loại này đã được sử dụng bởi một phân loại khác đã đăng ký bên ngoài Next Fields và không thể sử dụng."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Khóa phân loại này đã được sử dụng bởi một phân loại khác trong Next Fields và không thể sử dụng."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Khóa phân loại chỉ được chứa các ký tự chữ và số viết thường, dấu gạch dưới hoặc dấu gạch ngang."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "Khóa phân loại phải dưới 32 ký tự."
+
+msgid "No Taxonomies found in Trash"
+msgstr "Không tìm thấy phân loại nào trong thùng rác"
+
+msgid "No Taxonomies found"
+msgstr "Không tìm thấy phân loại"
+
+msgid "Search Taxonomies"
+msgstr "Tìm kiếm phân loại"
+
+msgid "View Taxonomy"
+msgstr "Xem phân loại"
+
+msgid "New Taxonomy"
+msgstr "Phân loại mới"
+
+msgid "Edit Taxonomy"
+msgstr "Chỉnh sửa phân loại"
+
+msgid "Add New Taxonomy"
+msgstr "Thêm phân loại mới"
+
+msgid "No Post Types found in Trash"
+msgstr "Không tìm thấy loại nội dung trong thùng rác"
+
+msgid "No Post Types found"
+msgstr "Không tìm thấy loại nội dung"
+
+msgid "Search Post Types"
+msgstr "Tìm kiếm loại nội dung"
+
+msgid "View Post Type"
+msgstr "Xem loại nội dung"
+
+msgid "New Post Type"
+msgstr "Loại nội dung mới"
+
+msgid "Edit Post Type"
+msgstr "Chỉnh sửa loại nội dung"
+
+msgid "Add New Post Type"
+msgstr "Thêm loại nội dung mới"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Khóa loại nội dung này đã được sử dụng bởi một loại nội dung khác đã được đăng ký bên ngoài Next Fields và không thể sử dụng."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Khóa loại nội dung này đã được sử dụng bởi một loại nội dung khác trong Next Fields và không thể sử dụng."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Trường này không được là một <a href=\"%s\" target=\"_blank\">mục phân loại dành riêng</a> của WordPress."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Khóa loại nội dung chỉ được chứa các ký tự chữ và số viết thường, dấu gạch dưới hoặc dấu gạch ngang."
+
+msgid "The post type key must be under 20 characters."
+msgstr "Khóa loại nội dung phải dưới 20 ký tự."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Chúng tôi không khuyến nghị sử dụng trường này trong Next Fields Blocks."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"Hiển thị trình soạn thảo WYSIWYG của WordPress như được thấy trong Bài viết và Trang cho phép trải nghiệm chỉnh sửa văn bản phong phú cũng như cho phép nội dung đa phương tiện."
+
+msgid "WYSIWYG Editor"
+msgstr "Trình soạn thảo trực quan"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Cho phép chọn một hoặc nhiều người dùng có thể được sử dụng để tạo mối quan hệ giữa các đối tượng dữ liệu."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "Một đầu vào văn bản được thiết kế đặc biệt để lưu trữ địa chỉ web."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"Một công tắc cho phép bạn chọn một giá trị 1 hoặc 0 (bật hoặc tắt, đúng hoặc sai, v.v.). Có thể được trình bày dưới dạng một công tắc hoặc hộp kiểm có kiểu."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Giao diện người dùng tương tác để chọn thời gian. Định dạng thời gian có thể được tùy chỉnh bằng cách sử dụng cài đặt trường."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "Một ô nhập liệu dạng văn bản cơ bản để lưu trữ các đoạn văn bản."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr "Một đầu vào văn bản cơ bản, hữu ích để lưu trữ các giá trị chuỗi đơn."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Cho phép chọn một hoặc nhiều mục phân loại phân loại dựa trên tiêu chí và tùy chọn được chỉ định trong cài đặt trường."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"Cho phép bạn nhóm các trường vào các phần có tab trong màn hình chỉnh sửa. Hữu ích để giữ cho các trường được tổ chức và có cấu trúc."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "Một danh sách thả xuống với một lựa chọn các lựa chọn mà bạn chỉ định."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"Giao diện hai cột để chọn một hoặc nhiều bài viết, trang hoặc mục loại nội dung tùy chỉnh để tạo mối quan hệ với mục bạn đang chỉnh sửa. Bao gồm các tùy chọn để tìm kiếm và lọc."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"Một đầu vào để chọn một giá trị số trong một phạm vi đã chỉ định bằng cách sử dụng một phần tử thanh trượt phạm vi."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"Một nhóm các đầu vào nút radio cho phép người dùng thực hiện một lựa chọn duy nhất từ các giá trị mà bạn chỉ định."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Giao diện người dùng tương tác và tùy chỉnh để chọn một hoặc nhiều bài viết, trang hoặc mục loại nội dung với tùy chọn tìm kiếm. "
+
+msgid "An input for providing a password using a masked field."
+msgstr ""
+"Một đầu vào để cung cấp mật khẩu bằng cách sử dụng một trường đã được che."
+
+msgid "Filter by Post Status"
+msgstr "Lọc theo Trạng thái Bài viết"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"Một danh sách thả xuống tương tác để chọn một hoặc nhiều bài viết, trang, mục loại nội dung tùy chỉnh hoặc URL lưu trữ, với tùy chọn tìm kiếm."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"Một thành phần tương tác để nhúng video, hình ảnh, tweet, âm thanh và nội dung khác bằng cách sử dụng chức năng oEmbed gốc của WordPress."
+
+msgid "An input limited to numerical values."
+msgstr "Một đầu vào giới hạn cho các giá trị số."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"Được sử dụng để hiển thị một thông điệp cho các trình chỉnh sửa cùng với các trường khác. Hữu ích để cung cấp ngữ cảnh hoặc hướng dẫn bổ sung xung quanh các trường của bạn."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"Cho phép bạn chỉ định một liên kết và các thuộc tính của nó như tiêu đề và mục tiêu bằng cách sử dụng công cụ chọn liên kết gốc của WordPress."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr ""
+"Sử dụng công cụ chọn phương tiện gốc của WordPress để tải lên hoặc chọn hình ảnh."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Cung cấp một cách để cấu trúc các trường thành các nhóm để tổ chức dữ liệu và màn hình chỉnh sửa tốt hơn."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Giao diện người dùng tương tác để chọn một vị trí bằng cách sử dụng Google Maps. Yêu cầu một khóa API Google Maps và cấu hình bổ sung để hiển thị chính xác."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr ""
+"Sử dụng công cụ chọn phương tiện gốc của WordPress để tải lên hoặc chọn tệp."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr "Một đầu vào văn bản được thiết kế đặc biệt để lưu trữ địa chỉ email."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Giao diện người dùng tương tác để chọn ngày và giờ. Định dạng trả về ngày có thể được tùy chỉnh bằng cách sử dụng cài đặt trường."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Giao diện người dùng tương tác để chọn ngày. Định dạng trả về ngày có thể được tùy chỉnh bằng cách sử dụng cài đặt trường."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr "Giao diện người dùng tương tác để chọn màu hoặc chỉ định giá trị Hex."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"Một nhóm các đầu vào hộp kiểm cho phép người dùng chọn một hoặc nhiều giá trị mà bạn chỉ định."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"Một nhóm các nút với các giá trị mà bạn chỉ định, người dùng có thể chọn một tùy chọn từ các giá trị được cung cấp."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"Cho phép bạn nhóm và tổ chức các trường tùy chỉnh vào các bảng có thể thu gọn được hiển thị trong khi chỉnh sửa nội dung. Hữu ích để giữ cho các tập dữ liệu lớn gọn gàng."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"Điều này cung cấp một giải pháp để lặp lại nội dung như slide, thành viên nhóm và ô kêu gọi hành động, bằng cách hoạt động như một cha cho một tập hợp các trường con có thể được lặp lại đi lặp lại."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"Điều này cung cấp một giao diện tương tác để quản lý một bộ sưu tập các tệp đính kèm. Hầu hết các cài đặt tương tự như loại trường Hình ảnh. Cài đặt bổ sung cho phép bạn chỉ định nơi thêm tệp đính kèm mới trong thư viện và số lượng tệp đính kèm tối thiểu / tối đa được cho phép."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"Điều này cung cấp một trình soạn thảo dựa trên bố cục, có cấu trúc, đơn giản. Trường nội dung linh hoạt cho phép bạn định nghĩa, tạo và quản lý nội dung với quyền kiểm soát tuyệt đối bằng cách sử dụng bố cục và trường con để thiết kế các khối có sẵn."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"Điều này cho phép bạn chọn và hiển thị các trường hiện có. Nó không sao chép bất kỳ trường nào trong cơ sở dữ liệu, nhưng tải và hiển thị các trường đã chọn tại thời gian chạy. Trường Clone có thể thay thế chính nó bằng các trường đã chọn hoặc hiển thị các trường đã chọn dưới dạng một nhóm trường con."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Sao chép"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Nâng cao"
+
+msgid "JSON (newer)"
+msgstr "JSON (mới hơn)"
+
+msgid "Original"
+msgstr "Gốc"
+
+msgid "Invalid post ID."
+msgstr "ID bài viết không hợp lệ."
+
+msgid "Invalid post type selected for review."
+msgstr "Loại nội dung được chọn để xem xét không hợp lệ."
+
+msgid "More"
+msgstr "Xem thêm"
+
+msgid "Tutorial"
+msgstr "Hướng dẫn"
+
+msgid "Select Field"
+msgstr "Chọn trường"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Thử một từ khóa tìm kiếm khác hoặc duyệt %s"
+
+msgid "Popular fields"
+msgstr "Các trường phổ biến"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "Không có kết quả tìm kiếm cho '%s'"
+
+msgid "Search fields..."
+msgstr "Tìm kiếm trường..."
+
+msgid "Select Field Type"
+msgstr "Chọn loại trường"
+
+msgid "Popular"
+msgstr "Phổ biến"
+
+msgid "Add Taxonomy"
+msgstr "Thêm phân loại"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr "Tạo phân loại tùy chỉnh để phân loại nội dung loại nội dung"
+
+msgid "Add Your First Taxonomy"
+msgstr "Thêm phân loại đầu tiên của bạn"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "Phân loại theo hệ thống có thể có các mục con (như các danh mục)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr ""
+"Hiển thị phân loại trên giao diện người dùng và trên bảng điều khiển quản trị."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr "Một hoặc nhiều loại nội dung có thể được phân loại bằng phân loại này."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "thể loại"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Thể loại"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Các thể loại"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"Bộ điều khiển tùy chỉnh tùy chọn để sử dụng thay vì `WP_REST_Terms_Controller `."
+
+msgid "Expose this post type in the REST API."
+msgstr "Tiết lộ loại nội dung này trong REST API."
+
+msgid "Customize the query variable name"
+msgstr "Tùy chỉnh tên biến truy vấn"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Các mục phân loại có thể được truy cập bằng cách sử dụng đường dẫn cố định không đẹp, ví dụ, {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Các mục phân loại cha-con trong URL cho các phân loại theo hệ thống."
+
+msgid "Customize the slug used in the URL"
+msgstr "Tùy chỉnh đường dẫn cố định được sử dụng trong URL"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Liên kết cố định cho phân loại này đã bị vô hiệu hóa."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+"Thay đổi URL bằng cách sử dụng khóa phân loại làm đường dẫn cố định. Cấu trúc đường dẫn cố định của bạn sẽ là"
+
+msgid "Taxonomy Key"
+msgstr "Liên kết phân loại"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "Chọn loại liên kết cố định để sử dụng cho phân loại này."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr "Hiển thị một cột cho phân loại trên màn hình liệt kê loại nội dung."
+
+msgid "Show Admin Column"
+msgstr "Hiển thị cột quản trị"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Hiển thị phân loại trong bảng chỉnh sửa nhanh / hàng loạt."
+
+msgid "Quick Edit"
+msgstr "Chỉnh sửa nhanh"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "Liệt kê phân loại trong các điều khiển Widget mây thẻ."
+
+msgid "Tag Cloud"
+msgstr "Mây thẻ"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"Tên hàm PHP sẽ được gọi để làm sạch dữ liệu phân loại được lưu từ một hộp meta."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Hàm Gọi lại Làm sạch Hộp Meta"
+
+msgid "Register Meta Box Callback"
+msgstr "Đăng ký Hàm Gọi lại Hộp Meta"
+
+msgid "No Meta Box"
+msgstr "Không có Hộp Meta"
+
+msgid "Custom Meta Box"
+msgstr "Hộp Meta tùy chỉnh"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"Điều khiển hộp meta trên màn hình trình chỉnh sửa nội dung. Theo mặc định, hộp meta danh mục được hiển thị cho các phân loại theo hệ thống, và hộp meta Thẻ được hiển thị cho các phân loại không theo hệ thống."
+
+msgid "Meta Box"
+msgstr "Hộp Meta"
+
+msgid "Categories Meta Box"
+msgstr "Hộp Meta danh mục"
+
+msgid "Tags Meta Box"
+msgstr "Hộp Meta Thẻ"
+
+msgid "A link to a tag"
+msgstr "Một liên kết đến một thẻ"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+"Mô tả một biến thể khối liên kết điều hướng được sử dụng trong trình chỉnh sửa khối."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "Một liên kết đến một %s"
+
+msgid "Tag Link"
+msgstr "Liên kết Thẻ"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+"Gán một tiêu đề cho biến thể khối liên kết điều hướng được sử dụng trong trình chỉnh sửa khối."
+
+msgid "← Go to tags"
+msgstr "← Đi đến thẻ"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"Gán văn bản được sử dụng để liên kết trở lại chỉ mục chính sau khi cập nhật một mục phân loại."
+
+msgid "Back To Items"
+msgstr "Quay lại mục"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← Quay lại %s"
+
+msgid "Tags list"
+msgstr "Danh sách thẻ"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "Gán văn bản cho tiêu đề bảng ẩn."
+
+msgid "Tags list navigation"
+msgstr "Danh sách điều hướng thẻ"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "Gán văn bản cho tiêu đề ẩn của phân trang bảng."
+
+msgid "Filter by category"
+msgstr "Lọc theo danh mục"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "Gán văn bản cho nút lọc trong bảng danh sách bài viết."
+
+msgid "Filter By Item"
+msgstr "Lọc theo mục"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "Lọc theo %s"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Mô tả không nổi bật theo mặc định; tuy nhiên, một số chủ đề có thể hiển thị nó."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "Thông tin về trường mô tả trên màn hình chỉnh sửa thẻ."
+
+msgid "Description Field Description"
+msgstr "Thông tin về trường mô tả"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"Gán một mục phân loại cha để tạo ra một hệ thống phân cấp. Thuật ngữ Jazz, ví dụ, sẽ là cha của Bebop và Big Band"
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "Mô tả trường cha trên màn hình chỉnh sửa thẻ."
+
+msgid "Parent Field Description"
+msgstr "Mô tả trường cha"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"\"Đường dẫn cố định\" là phiên bản thân thiện với URL của tên. Nó thường là tất cả chữ thường và chỉ chứa các chữ cái, số và dấu gạch ngang."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Mô tả trường đường dẫn cố định trên màn hình chỉnh sửa thẻ."
+
+msgid "Slug Field Description"
+msgstr "Mô tả trường đường dẫn cố định"
+
+msgid "The name is how it appears on your site"
+msgstr "Tên là cách nó xuất hiện trên trang web của bạn"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Mô tả trường tên trên màn hình chỉnh sửa thẻ."
+
+msgid "Name Field Description"
+msgstr "Mô tả trường Tên"
+
+msgid "No tags"
+msgstr "Không có thẻ"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"Gán văn bản hiển thị trong bảng danh sách bài viết và phương tiện khi không có thẻ hoặc danh mục nào có sẵn."
+
+msgid "No Terms"
+msgstr "Không có mục phân loại"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "Không có %s"
+
+msgid "No tags found"
+msgstr "Không tìm thấy thẻ"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"Gán văn bản hiển thị khi nhấp vào văn bản 'chọn từ những thẻ được sử dụng nhiều nhất' trong hộp meta phân loại khi không có thẻ nào có sẵn, và gán văn bản được sử dụng trong bảng danh sách mục phân loại khi không có mục nào cho một phân loại."
+
+msgid "Not Found"
+msgstr "Không tìm thấy"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "Gán văn bản cho trường Tiêu đề của tab Được sử dụng nhiều nhất."
+
+msgid "Most Used"
+msgstr "Được sử dụng nhiều nhất"
+
+msgid "Choose from the most used tags"
+msgstr "Chọn từ những thẻ được sử dụng nhiều nhất"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"Gán văn bản 'chọn từ những thẻ được sử dụng nhiều nhất' được sử dụng trong hộp meta khi JavaScript bị vô hiệu hóa. Chỉ được sử dụng trên các phân loại không phân cấp."
+
+msgid "Choose From Most Used"
+msgstr "Chọn từ những thẻ được sử dụng nhiều nhất"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "Chọn từ những %s được sử dụng nhiều nhất"
+
+msgid "Add or remove tags"
+msgstr "Thêm hoặc xóa thẻ"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"Gán văn bản thêm hoặc xóa mục được sử dụng trong hộp meta khi JavaScript bị vô hiệu hóa. Chỉ được sử dụng trên các phân loại không phân cấp."
+
+msgid "Add Or Remove Items"
+msgstr "Thêm hoặc xóa mục"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "Thêm hoặc xóa %s"
+
+msgid "Separate tags with commas"
+msgstr "Tách các thẻ bằng dấu phẩy"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"Gán văn bản tách mục bằng dấu phẩy được sử dụng trong hộp meta phân loại. Chỉ được sử dụng trên các phân loại không phân cấp."
+
+msgid "Separate Items With Commas"
+msgstr "Tách các mục bằng dấu phẩy"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "Tách %s bằng dấu phẩy"
+
+msgid "Popular Tags"
+msgstr "Thẻ phổ biến"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+"Gán văn bản mục phổ biến. Chỉ được sử dụng cho các phân loại không phân cấp."
+
+msgid "Popular Items"
+msgstr "Mục phổ biến"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "%s phổ biến"
+
+msgid "Search Tags"
+msgstr "Tìm kiếm thẻ"
+
+msgid "Assigns search items text."
+msgstr "Gán văn bản tìm kiếm mục."
+
+msgid "Parent Category:"
+msgstr "Danh mục cha:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr "Gán văn bản mục cha, nhưng với dấu hai chấm (:) được thêm vào cuối."
+
+msgid "Parent Item With Colon"
+msgstr "Mục cha với dấu hai chấm"
+
+msgid "Parent Category"
+msgstr "Danh mục cha"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr "Gán văn bản mục cha. Chỉ được sử dụng trên các phân loại phân cấp."
+
+msgid "Parent Item"
+msgstr "Mục cha"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "%s cha"
+
+msgid "New Tag Name"
+msgstr "Tên thẻ mới"
+
+msgid "Assigns the new item name text."
+msgstr "Gán văn bản tên mục mới."
+
+msgid "New Item Name"
+msgstr "Tên mục mới"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Tên mới %s"
+
+msgid "Add New Tag"
+msgstr "Thêm thẻ mới"
+
+msgid "Assigns the add new item text."
+msgstr "Gán văn bản thêm mục mới."
+
+msgid "Update Tag"
+msgstr "Cập nhật thẻ"
+
+msgid "Assigns the update item text."
+msgstr "Gán văn bản cập nhật mục."
+
+msgid "Update Item"
+msgstr "Cập nhật mục"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "Cập nhật %s"
+
+msgid "View Tag"
+msgstr "Xem thẻ"
+
+msgid "In the admin bar to view term during editing."
+msgstr "Trong thanh quản trị để xem mục phân loại trong quá trình chỉnh sửa."
+
+msgid "Edit Tag"
+msgstr "Chỉnh sửa thẻ"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "Ở đầu màn hình trình chỉnh sửa khi sửa một mục phân loại."
+
+msgid "All Tags"
+msgstr "Tất cả thẻ"
+
+msgid "Assigns the all items text."
+msgstr "Gán văn bản tất cả mục."
+
+msgid "Assigns the menu name text."
+msgstr "Gán văn bản tên menu."
+
+msgid "Menu Label"
+msgstr "Nhãn menu"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Các phân loại đang hoạt động được kích hoạt và đăng ký với WordPress."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "Một tóm tắt mô tả về phân loại."
+
+msgid "A descriptive summary of the term."
+msgstr "Một tóm tắt mô tả về mục phân loại."
+
+msgid "Term Description"
+msgstr "Mô tả mục phân loại"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr ""
+"Một từ, không có khoảng trắng. Cho phép dấu gạch dưới và dấu gạch ngang."
+
+msgid "Term Slug"
+msgstr "Đường dẫn cố định mục phân loại"
+
+msgid "The name of the default term."
+msgstr "Tên của mục phân loại mặc định."
+
+msgid "Term Name"
+msgstr "Tên mục phân loại"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"Tạo một mục cho phân loại không thể bị xóa. Nó sẽ không được chọn cho bài viết theo mặc định."
+
+msgid "Default Term"
+msgstr "Mục phân loại mặc định"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"Có nên sắp xếp các mục phân loại trong phân loại này theo thứ tự chúng được cung cấp cho `wp_set_object_terms()` hay không."
+
+msgid "Sort Terms"
+msgstr "Sắp xếp mục phân loại"
+
+msgid "Add Post Type"
+msgstr "Thêm loại nội dung"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Mở rộng chức năng của WordPress vượt ra khỏi bài viết và trang tiêu chuẩn với các loại nội dung tùy chỉnh."
+
+msgid "Add Your First Post Type"
+msgstr "Thêm loại nội dung đầu tiên của bạn"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Tôi biết tôi đang làm gì, hãy cho tôi xem tất cả các tùy chọn."
+
+msgid "Advanced Configuration"
+msgstr "Cấu hình nâng cao"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "Tùy chọn này giúp loại nội dung có thể tạo các mục con (như trang)."
+
+msgid "Hierarchical"
+msgstr "Phân cấp"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Hiển thị trên giao diện người dùng và trên bảng điều khiển quản trị."
+
+msgid "Public"
+msgstr "Công khai"
+
+#. translators: example post type
+msgid "movie"
+msgstr "phim"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr ""
+"Chỉ sử dụng chữ cái thường, dấu gạch dưới và dấu gạch ngang, tối đa 20 ký tự."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Phim"
+
+msgid "Singular Label"
+msgstr "Tên số ít"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Phim"
+
+msgid "Plural Label"
+msgstr "Tên số nhiều"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"Tùy chọn sử dụng bộ điều khiển tùy chỉnh thay vì `WP_REST_Posts_Controller`."
+
+msgid "Controller Class"
+msgstr "Lớp điều khiển"
+
+msgid "The namespace part of the REST API URL."
+msgstr "Phần không gian tên của URL REST API."
+
+msgid "Namespace Route"
+msgstr "Namespace Route"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "URL cơ sở cho các URL API REST của loại nội dung."
+
+msgid "Base URL"
+msgstr "Base URL"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Tiết lộ loại nội dung này trong API REST. Yêu cầu sử dụng trình soạn thảo khối."
+
+msgid "Show In REST API"
+msgstr "Hiển thị trong REST API"
+
+msgid "Customize the query variable name."
+msgstr "Tùy chỉnh tên biến truy vấn."
+
+msgid "Query Variable"
+msgstr "Biến truy Vấn"
+
+msgid "No Query Variable Support"
+msgstr "Không hỗ trợ biến truy vấn"
+
+msgid "Custom Query Variable"
+msgstr "Biến truy vấn tùy chỉnh"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Các mục có thể được truy cập bằng cách sử dụng đường dẫn cố định không đẹp, ví dụ: {post_type}={post_slug}."
+
+msgid "Query Variable Support"
+msgstr "Hỗ trợ biến truy vấn"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+"URL cho một mục và các mục có thể được truy cập bằng một chuỗi truy vấn."
+
+msgid "Publicly Queryable"
+msgstr "Có thể truy vấn công khai"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Đường dẫn cố định tùy chỉnh cho URL trang lưu trữ."
+
+msgid "Archive Slug"
+msgstr "Slug trang lưu trữ"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+"Có một kho lưu trữ mục có thể được tùy chỉnh với một tệp mẫu lưu trữ trong giao diện của bạn."
+
+msgid "Archive"
+msgstr "Trang lưu trữ"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr "Hỗ trợ phân trang cho các URL mục như lưu trữ."
+
+msgid "Pagination"
+msgstr "Phân trang"
+
+msgid "RSS feed URL for the post type items."
+msgstr "URL nguồn cấp dữ liệu RSS cho các mục loại nội dung."
+
+msgid "Feed URL"
+msgstr "URL nguồn cấp dữ liệu"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+"Thay đổi cấu trúc liên kết cố định để thêm tiền tố `WP_Rewrite::$front` vào URL."
+
+msgid "Front URL Prefix"
+msgstr "Tiền tố URL phía trước"
+
+msgid "Customize the slug used in the URL."
+msgstr "Tùy chỉnh đường dẫn cố định được sử dụng trong URL."
+
+msgid "URL Slug"
+msgstr "Đường dẫn cố định URL"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Liên kết cố định cho loại nội dung này đã bị vô hiệu hóa."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"Thay đổi URL bằng cách sử dụng đường dẫn cố định tùy chỉnh được định nghĩa trong đầu vào dưới đây. Cấu trúc đường dẫn cố định của bạn sẽ là"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "Không có liên kết cố định (ngăn chặn việc viết lại URL)"
+
+msgid "Custom Permalink"
+msgstr "Liên kết tĩnh tùy chỉnh"
+
+msgid "Post Type Key"
+msgstr "Khóa loại nội dung"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+"Thay đổi URL bằng cách sử dụng khóa loại nội dung làm đường dẫn cố định. Cấu trúc liên kết cố định của bạn sẽ là"
+
+msgid "Permalink Rewrite"
+msgstr "Thay đổi liên kết cố định"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr "Xóa các mục của một người dùng khi người dùng đó bị xóa."
+
+msgid "Delete With User"
+msgstr "Xóa với người dùng"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr "Cho phép loại nội dung được xuất từ 'Công cụ' > 'Xuất'."
+
+msgid "Can Export"
+msgstr "Có thể xuất"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr "Tùy chọn cung cấp một số nhiều để sử dụng trong khả năng."
+
+msgid "Plural Capability Name"
+msgstr "Tên khả năng số nhiều"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Chọn một loại nội dung khác để cơ sở các khả năng cho loại nội dung này."
+
+msgid "Singular Capability Name"
+msgstr "Tên khả năng số ít"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"Theo mặc định, các khả năng của loại nội dung sẽ kế thừa tên khả năng 'Bài viết', ví dụ: edit_post, delete_posts. Kích hoạt để sử dụng khả năng cụ thể của loại nội dung, ví dụ: edit_{singular}, delete_{plural}."
+
+msgid "Rename Capabilities"
+msgstr "Đổi tên quyền người dùng"
+
+msgid "Exclude From Search"
+msgstr "Loại trừ khỏi tìm kiếm"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Cho phép các mục được thêm vào menu trong màn hình 'Giao diện' > 'Menu'. Phải được bật trong 'Tùy chọn màn hình'."
+
+msgid "Appearance Menus Support"
+msgstr "Hỗ trợ menu giao diện"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Xuất hiện như một mục trong menu 'Mới' trên thanh quản trị."
+
+msgid "Show In Admin Bar"
+msgstr "Hiển thị trong thanh quản trị"
+
+msgid "Custom Meta Box Callback"
+msgstr "Hàm gọi lại hộp meta tùy chỉnh"
+
+msgid "Menu Icon"
+msgstr "Biểu tượng menu"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "Vị trí trong menu thanh bên trên bảng điều khiển quản trị."
+
+msgid "Menu Position"
+msgstr "Vị trí menu"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"Theo mặc định, loại nội dung sẽ nhận được một mục cấp cao mới trong menu quản trị. Nếu một mục cấp cao hiện có được cung cấp ở đây, loại bài viết sẽ được thêm dưới dạng mục con dưới nó."
+
+msgid "Admin Menu Parent"
+msgstr "Menu quản trị cấp trên"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "Điều hướng trình chỉnh sửa của quản trị trong menu thanh bên."
+
+msgid "Show In Admin Menu"
+msgstr "Hiển thị trong menu quản trị"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr ""
+"Các mục có thể được chỉnh sửa và quản lý trong bảng điều khiển quản trị."
+
+msgid "Show In UI"
+msgstr "Hiển thị trong giao diện người dùng"
+
+msgid "A link to a post."
+msgstr "Một liên kết đến một bài viết."
+
+msgid "Description for a navigation link block variation."
+msgstr "Mô tả cho biến thể khối liên kết điều hướng."
+
+msgid "Item Link Description"
+msgstr "Mô tả liên kết mục"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "Một liên kết đến %s."
+
+msgid "Post Link"
+msgstr "Liên kết bài viết"
+
+msgid "Title for a navigation link block variation."
+msgstr "Tiêu đề cho biến thể khối liên kết điều hướng."
+
+msgid "Item Link"
+msgstr "Liên kết mục"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "Liên kết %s"
+
+msgid "Post updated."
+msgstr "Bài viết đã được cập nhật."
+
+msgid "In the editor notice after an item is updated."
+msgstr "Trong thông báo trình soạn thảo sau khi một mục được cập nhật."
+
+msgid "Item Updated"
+msgstr "Mục đã được cập nhật"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s đã được cập nhật."
+
+msgid "Post scheduled."
+msgstr "Bài viết đã được lên lịch."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "Trong thông báo trình soạn thảo sau khi lên lịch một mục."
+
+msgid "Item Scheduled"
+msgstr "Mục đã được lên lịch"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s đã được lên lịch."
+
+msgid "Post reverted to draft."
+msgstr "Bài viết đã được chuyển về nháp."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr "Trong thông báo trình soạn thảo sau khi chuyển một mục về nháp."
+
+msgid "Item Reverted To Draft"
+msgstr "Mục đã được chuyển về nháp"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s đã được chuyển về nháp."
+
+msgid "Post published privately."
+msgstr "Bài viết đã được xuất bản riêng tư."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "Trong thông báo trình soạn thảo sau khi xuất bản một mục riêng tư."
+
+msgid "Item Published Privately"
+msgstr "Mục đã được xuất bản riêng tư"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s đã được xuất bản riêng tư."
+
+msgid "Post published."
+msgstr "Bài viết đã được xuất bản."
+
+msgid "In the editor notice after publishing an item."
+msgstr "Trong thông báo trình soạn thảo sau khi xuất bản một mục."
+
+msgid "Item Published"
+msgstr "Mục đã được xuất bản"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s đã được xuất bản."
+
+msgid "Posts list"
+msgstr "Danh sách bài viết"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"Được sử dụng bởi máy đọc màn hình cho danh sách mục trên màn hình danh sách loại nội dung."
+
+msgid "Items List"
+msgstr "Danh sách mục"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "Danh sách %s"
+
+msgid "Posts list navigation"
+msgstr "Điều hướng danh sách bài viết"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"Được sử dụng bởi máy đọc màn hình cho phân trang danh sách bộ lọc trên màn hình danh sách loại nội dung."
+
+msgid "Items List Navigation"
+msgstr "Điều hướng danh sách mục"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "Điều hướng danh sách %s"
+
+msgid "Filter posts by date"
+msgstr "Lọc bài viết theo ngày"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"Được sử dụng bởi máy đọc màn hình cho tiêu đề lọc theo ngày trên màn hình danh sách loại nội dung."
+
+msgid "Filter Items By Date"
+msgstr "Lọc mục theo ngày"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "Lọc %s theo ngày"
+
+msgid "Filter posts list"
+msgstr "Lọc danh sách bài viết"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"Được sử dụng bởi máy đọc màn hình cho tiêu đề liên kết bộ lọc trên màn hình danh sách loại nội dung."
+
+msgid "Filter Items List"
+msgstr "Lọc danh sách mục"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "Lọc danh sách %s"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+"Trong modal phương tiện hiển thị tất cả phương tiện đã tải lên cho mục này."
+
+msgid "Uploaded To This Item"
+msgstr "Đã tải lên mục này"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "Đã tải lên %s này"
+
+msgid "Insert into post"
+msgstr "Chèn vào bài viết"
+
+msgid "As the button label when adding media to content."
+msgstr "Như nhãn nút khi thêm phương tiện vào nội dung."
+
+msgid "Insert Into Media Button"
+msgstr "Chèn vào nút Media"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "Chèn vào %s"
+
+msgid "Use as featured image"
+msgstr "Sử dụng làm hình ảnh nổi bật"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr "Như nhãn nút để chọn sử dụng hình ảnh làm hình ảnh nổi bật."
+
+msgid "Use Featured Image"
+msgstr "Sử dụng hình ảnh nổi bật"
+
+msgid "Remove featured image"
+msgstr "Xóa hình ảnh nổi bật"
+
+msgid "As the button label when removing the featured image."
+msgstr "Như nhãn nút khi xóa hình ảnh nổi bật."
+
+msgid "Remove Featured Image"
+msgstr "Xóa hình ảnh nổi bật"
+
+msgid "Set featured image"
+msgstr "Đặt hình ảnh nổi bật"
+
+msgid "As the button label when setting the featured image."
+msgstr "Như nhãn nút khi đặt hình ảnh nổi bật."
+
+msgid "Set Featured Image"
+msgstr "Đặt hình ảnh nổi bật"
+
+msgid "Featured image"
+msgstr "Hình ảnh nổi bật"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr ""
+"Trong trình soạn thảo được sử dụng cho tiêu đề của hộp meta hình ảnh nổi bật."
+
+msgid "Featured Image Meta Box"
+msgstr "Hộp meta hình ảnh nổi bật"
+
+msgid "Post Attributes"
+msgstr "Thuộc tính bài viết"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr ""
+"Trong trình soạn thảo được sử dụng cho tiêu đề của hộp meta thuộc tính bài viết."
+
+msgid "Attributes Meta Box"
+msgstr "Hộp meta thuộc tính"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "Thuộc tính %s"
+
+msgid "Post Archives"
+msgstr "Lưu trữ bài viết"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Thêm các mục 'Lưu trữ loại nội dung' với nhãn này vào danh sách bài viết hiển thị khi thêm mục vào menu hiện tại trong CPT có kích hoạt lưu trữ. Chỉ xuất hiện khi chỉnh sửa menu trong chế độ 'Xem trước trực tiếp' và đã cung cấp đường dẫn cố định lưu trữ tùy chỉnh."
+
+msgid "Archives Nav Menu"
+msgstr "Menu điều hướng trang lưu trữ"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "%s Trang lưu trữ"
+
+msgid "No posts found in Trash"
+msgstr "Không tìm thấy bài viết nào trong thùng rác"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+"Ở đầu màn hình danh sách loại nội dung khi không có bài viết nào trong thùng rác."
+
+msgid "No Items Found in Trash"
+msgstr "Không tìm thấy mục nào trong thùng rác"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "Không tìm thấy %s trong thùng rác"
+
+msgid "No posts found"
+msgstr "Không tìm thấy bài viết nào"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"Ở đầu màn hình danh sách loại nội dung khi không có bài viết nào để hiển thị."
+
+msgid "No Items Found"
+msgstr "Không tìm thấy mục nào"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "Không tìm thấy %s"
+
+msgid "Search Posts"
+msgstr "Tìm kiếm bài viết"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "Ở đầu màn hình mục khi tìm kiếm một mục."
+
+msgid "Search Items"
+msgstr "Tìm kiếm mục"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "Tìm kiếm %s"
+
+msgid "Parent Page:"
+msgstr "Trang cha:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "Đối với các loại phân cấp trong màn hình danh sách loại nội dung."
+
+msgid "Parent Item Prefix"
+msgstr "Tiền tố mục cha"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "Cha %s:"
+
+msgid "New Post"
+msgstr "Bài viết mới"
+
+msgid "New Item"
+msgstr "Mục mới"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "%s mới"
+
+msgid "Add New Post"
+msgstr "Thêm bài viết mới"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "Ở đầu màn hình trình chỉnh sửa khi thêm một mục mới."
+
+msgid "Add New Item"
+msgstr "Thêm mục mới"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Thêm %s mới"
+
+msgid "View Posts"
+msgstr "Xem bài viết"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Xuất hiện trong thanh quản trị trong chế độ xem 'Tất cả bài viết', miễn là loại nội dung hỗ trợ lưu trữ và trang chủ không phải là lưu trữ của loại nội dung đó."
+
+msgid "View Items"
+msgstr "Xem mục"
+
+msgid "View Post"
+msgstr "Xem bài viết"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "Trong thanh quản trị để xem mục khi đang chỉnh sửa nó."
+
+msgid "View Item"
+msgstr "Xem mục"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "Xem %s"
+
+msgid "Edit Post"
+msgstr "Chỉnh sửa bài viết"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "Ở đầu màn hình trình chỉnh sửa khi sửa một mục."
+
+msgid "Edit Item"
+msgstr "Chỉnh sửa mục"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "Chỉnh sửa %s"
+
+msgid "All Posts"
+msgstr "Tất cả bài viết"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "Trong submenu loại nội dung trong bảng điều khiển quản trị."
+
+msgid "All Items"
+msgstr "Tất cả mục"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Tất cả %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Tên menu quản trị cho loại nội dung."
+
+msgid "Menu Name"
+msgstr "Tên menu"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr "Tạo lại tất cả các tên bằng cách sử dụng tên số ít và tên số nhiều"
+
+msgid "Regenerate"
+msgstr "Tạo lại"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr ""
+"Các loại nội dung đang hoạt động đã được kích hoạt và đăng ký với WordPress."
+
+msgid "A descriptive summary of the post type."
+msgstr "Một tóm tắt mô tả về loại nội dung."
+
+msgid "Add Custom"
+msgstr "Thêm tùy chỉnh"
+
+msgid "Enable various features in the content editor."
+msgstr "Kích hoạt các tính năng khác nhau trong trình chỉnh sửa nội dung."
+
+msgid "Post Formats"
+msgstr "Định dạng bài viết"
+
+msgid "Editor"
+msgstr "Trình chỉnh sửa"
+
+msgid "Trackbacks"
+msgstr "Theo dõi liên kết"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr "Chọn các phân loại hiện có để phân loại các mục của loại nội dung."
+
+msgid "Browse Fields"
+msgstr "Duyệt các trường"
+
+msgid "Nothing to import"
+msgstr "Không có gì để nhập"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ""
+". Plugin Giao diện người dùng loại nội dung tùy chỉnh có thể được hủy kích hoạt."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "Đã nhập %d mục từ giao diện người dùng loại nội dung tùy chỉnh -"
+
+msgid "Failed to import taxonomies."
+msgstr "Không thể nhập phân loại."
+
+msgid "Failed to import post types."
+msgstr "Không thể nhập loại nội dung."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr ""
+"Không có gì từ plugin Giao diện người dùng loại nội dung tùy chỉnh được chọn để nhập."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "Đã nhập %s mục"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"Nhập một loại nội dung hoặc Phân loại với khóa giống như một cái đã tồn tại sẽ ghi đè các cài đặt cho loại nội dung hoặc Phân loại hiện tại với những cái của nhập khẩu."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Nhập từ Giao diện người dùng loại nội dung Tùy chỉnh"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"Mã sau đây có thể được sử dụng để đăng ký một phiên bản địa phương của các mục đã chọn. Lưu trữ nhóm trường, loại nội dung hoặc phân loại một cách địa phương có thể mang lại nhiều lợi ích như thời gian tải nhanh hơn, kiểm soát phiên bản và trường/cài đặt động. Chỉ cần sao chép và dán mã sau vào tệp functions.php giao diện của bạn hoặc bao gồm nó trong một tệp bên ngoài, sau đó hủy kích hoạt hoặc xóa các mục từ quản trị Next Fields."
+
+msgid "Export - Generate PHP"
+msgstr "Xuất - Tạo PHP"
+
+msgid "Export"
+msgstr "Xuất"
+
+msgid "Select Taxonomies"
+msgstr "Chọn Phân loại"
+
+msgid "Select Post Types"
+msgstr "Chọn loại nội dung"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "Đã xuất %s mục."
+
+msgid "Category"
+msgstr "Danh mục"
+
+msgid "Tag"
+msgstr "Thẻ"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "%s đã tạo phân loại"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "%s đã cập nhật phân loại"
+
+msgid "Taxonomy draft updated."
+msgstr "Bản nháp phân loại đã được cập nhật."
+
+msgid "Taxonomy scheduled for."
+msgstr "Phân loại được lên lịch cho."
+
+msgid "Taxonomy submitted."
+msgstr "Phân loại đã được gửi."
+
+msgid "Taxonomy saved."
+msgstr "Phân loại đã được lưu."
+
+msgid "Taxonomy deleted."
+msgstr "Phân loại đã được xóa."
+
+msgid "Taxonomy updated."
+msgstr "Phân loại đã được cập nhật."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Phân loại này không thể được đăng ký vì khóa của nó đang được sử dụng bởi một phân loại khác được đăng ký bởi một plugin hoặc giao diện khác."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Đã đồng bộ hóa %s phân loại."
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Đã nhân đôi %s phân loại."
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Đã hủy kích hoạt %s phân loại."
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Đã kích hoạt %s phân loại."
+
+msgid "Terms"
+msgstr "Mục phân loại"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Đã đồng bộ hóa %s loại nội dung."
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Đã nhân đôi %s loại nội dung."
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Đã hủy kích hoạt %s loại nội dung."
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Đã kích hoạt %s loại nội dung."
+
+msgid "Post Types"
+msgstr "Loại nội dung"
+
+msgid "Advanced Settings"
+msgstr "Cài đặt nâng cao"
+
+msgid "Basic Settings"
+msgstr "Cài đặt cơ bản"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Loại nội dung này không thể được đăng ký vì khóa của nó đang được sử dụng bởi một loại nội dung khác được đăng ký bởi một plugin hoặc giao diện khác."
+
+msgid "Pages"
+msgstr "Trang"
+
+msgid "Link Existing Field Groups"
+msgstr "Liên kết Nhóm Trường Hiện tại"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "%s Đã tạo loại nội dung"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "Thêm trường vào %s"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "%s Đã cập nhật loại nội dung"
+
+msgid "Post type draft updated."
+msgstr "Bản nháp loại nội dung đã được cập nhật."
+
+msgid "Post type scheduled for."
+msgstr "Loại nội dung được lên lịch cho."
+
+msgid "Post type submitted."
+msgstr "Loại nội dung đã được gửi."
+
+msgid "Post type saved."
+msgstr "Loại nội dung đã được lưu."
+
+msgid "Post type updated."
+msgstr "Loại nội dung đã được cập nhật."
+
+msgid "Post type deleted."
+msgstr "Loại nội dung đã được xóa."
+
+msgid "Type to search..."
+msgstr "Nhập để tìm kiếm..."
+
+msgid "PRO Only"
+msgstr "Chỉ dành cho PRO"
+
+msgid "Field groups linked successfully."
+msgstr "Nhóm trường đã được liên kết thành công."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Nhập loại nội dung và Phân loại đã đăng ký với Giao diện người dùng loại nội dung Tùy chỉnh và quản lý chúng với Next Fields. <a href=\"%s\">Bắt đầu</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "phân loại"
+
+msgid "post type"
+msgstr "loại nội dung"
+
+msgid "Done"
+msgstr "Hoàn tất"
+
+msgid "Field Group(s)"
+msgstr "Nhóm trường"
+
+msgid "Select one or many field groups..."
+msgstr "Chọn một hoặc nhiều nhóm trường..."
+
+msgid "Please select the field groups to link."
+msgstr "Vui lòng chọn nhóm trường để liên kết."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Nhóm trường đã được liên kết thành công."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Đăng ký Thất bại"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Mục này không thể được đăng ký vì khóa của nó đang được sử dụng bởi một mục khác được đăng ký bởi một plugin hoặc giao diện khác."
+
+msgid "REST API"
+msgstr "REST API"
+
+msgid "Permissions"
+msgstr "Quyền"
+
+msgid "URLs"
+msgstr "URL"
+
+msgid "Visibility"
+msgstr "Khả năng hiển thị"
+
+msgid "Labels"
+msgstr "Nhãn"
+
+msgid "Field Settings Tabs"
+msgstr "Thẻ thiết lập trường"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Giá trị shortcode Next Fields bị tắt xem trước]"
+
+msgid "Close Modal"
+msgstr "Thoát hộp cửa sổ"
+
+msgid "Field moved to other group"
+msgstr "Trường được chuyển đến nhóm khác"
+
+msgid "Close modal"
+msgstr "Thoát hộp cửa sổ"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Bắt đầu một nhóm mới của các tab tại tab này."
+
+msgid "New Tab Group"
+msgstr "Nhóm Tab mới"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Sử dụng hộp kiểm được tạo kiểu bằng select2"
+
+msgid "Save Other Choice"
+msgstr "Lưu Lựa chọn khác"
+
+msgid "Allow Other Choice"
+msgstr "Cho phép lựa chọn khác"
+
+msgid "Add Toggle All"
+msgstr "Thêm chuyển đổi tất cả"
+
+msgid "Save Custom Values"
+msgstr "Lưu Giá trị Tùy chỉnh"
+
+msgid "Allow Custom Values"
+msgstr "Cho phép giá trị tùy chỉnh"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Giá trị tùy chỉnh của hộp kiểm không thể trống. Bỏ chọn bất kỳ giá trị trống nào."
+
+msgid "Updates"
+msgstr "Cập nhật"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Logo Next Custom Fields"
+
+msgid "Save Changes"
+msgstr "Lưu thay đổi"
+
+msgid "Field Group Title"
+msgstr "Tiêu đề nhóm trường"
+
+msgid "Add title"
+msgstr "Thêm tiêu đề"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Mới sử dụng Next Fields? Hãy xem qua <a href=\"%s\" target=\"_blank\">hướng dẫn bắt đầu của chúng tôi</a>."
+
+msgid "Add Field Group"
+msgstr "Thêm nhóm trường"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields sử dụng <a href=\"%s\" target=\"_blank\">nhóm trường</a> để nhóm các trường tùy chỉnh lại với nhau, sau đó gắn các trường đó vào màn hình chỉnh sửa."
+
+msgid "Add Your First Field Group"
+msgstr "Thêm nhóm trường đầu tiên của bạn"
+
+msgid "Options Pages"
+msgstr "Trang cài đặt"
+
+msgid "Next Fields Blocks"
+msgstr "Khối Next Fields"
+
+msgid "Gallery Field"
+msgstr "Trường Album ảnh"
+
+msgid "Flexible Content Field"
+msgstr "Trường nội dung linh hoạt"
+
+msgid "Repeater Field"
+msgstr "Trường lặp lại"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Mở khóa tính năng mở rộng với Next Fields"
+
+msgid "Delete Field Group"
+msgstr "Xóa nhóm trường"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "Được tạo vào %1$s lúc %2$s"
+
+msgid "Group Settings"
+msgstr "Cài đặt nhóm"
+
+msgid "Location Rules"
+msgstr "Quy tắc vị trí"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"Chọn từ hơn 30 loại trường. <a href=\"%s\" target=\"_blank\">Tìm hiểu thêm</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Bắt đầu tạo các trường tùy chỉnh mới cho bài viết, trang, loại nội dung tùy chỉnh và nội dung WordPress khác của bạn."
+
+msgid "Add Your First Field"
+msgstr "Thêm trường đầu tiên của bạn"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Thêm trường"
+
+msgid "Presentation"
+msgstr "Trình bày"
+
+msgid "Validation"
+msgstr "Xác thực"
+
+msgid "General"
+msgstr "Tổng quan"
+
+msgid "Import JSON"
+msgstr "Nhập JSON"
+
+msgid "Export As JSON"
+msgstr "Xuất JSON"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "Nhóm trường %s đã bị ngừng kích hoạt."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "Nhóm trường %s đã được kích hoạt."
+
+msgid "Deactivate"
+msgstr "Ngừng kích hoạt"
+
+msgid "Deactivate this item"
+msgstr "Ngừng kích hoạt mục này"
+
+msgid "Activate"
+msgstr "Kích hoạt"
+
+msgid "Activate this item"
+msgstr "Kích hoạt mục này"
+
+msgid "Move field group to trash?"
+msgstr "Chuyển nhóm trường vào thùng rác?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Không hoạt động"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Next Custom Fields và Next Custom Fields không nên hoạt động cùng một lúc. Chúng tôi đã tự động tắt Next Custom Fields."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Next Custom Fields và Next Custom Fields không nên hoạt động cùng một lúc. Chúng tôi đã tự động tắt Next Custom Fields."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s phải có một người dùng với vai trò %2$s."
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s phải có một ID người dùng hợp lệ."
+
+msgid "Invalid request."
+msgstr "Yêu cầu không hợp lệ."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s không phải là một trong %2$s"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s phải có mục phân loại %2$s."
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s phải là loại nội dung %2$s."
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s phải có một ID bài viết hợp lệ."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s yêu cầu một ID đính kèm hợp lệ."
+
+msgid "Show in REST API"
+msgstr "Hiển thị trong REST API"
+
+msgid "Enable Transparency"
+msgstr "Kích hoạt tính trong suốt"
+
+msgid "RGBA Array"
+msgstr "Array RGBA"
+
+msgid "RGBA String"
+msgstr "Chuỗi RGBA"
+
+msgid "Hex String"
+msgstr "Chuỗi Hex"
+
+msgid "Upgrade to PRO"
+msgstr "Nâng cấp lên PRO"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Hoạt động"
+
+msgid "'%s' is not a valid email address"
+msgstr "'%s' không phải là một địa chỉ email hợp lệ"
+
+msgid "Color value"
+msgstr "Giá trị màu"
+
+msgid "Select default color"
+msgstr "Chọn màu mặc định"
+
+msgid "Clear color"
+msgstr "Xóa màu"
+
+msgid "Blocks"
+msgstr "Khối"
+
+msgid "Options"
+msgstr "Tùy chọn"
+
+msgid "Users"
+msgstr "Người dùng"
+
+msgid "Menu items"
+msgstr "Mục menu"
+
+msgid "Widgets"
+msgstr "Tiện ích"
+
+msgid "Attachments"
+msgstr "Đính kèm các tệp"
+
+msgid "Taxonomies"
+msgstr "Phân loại"
+
+msgid "Posts"
+msgstr "Bài viết"
+
+msgid "Last updated: %s"
+msgstr "Cập nhật lần cuối: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr "Xin lỗi, bài viết này không khả dụng để so sánh diff."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Tham số nhóm trường không hợp lệ."
+
+msgid "Awaiting save"
+msgstr "Đang chờ lưu"
+
+msgid "Saved"
+msgstr "Đã lưu"
+
+msgid "Import"
+msgstr "Nhập"
+
+msgid "Review changes"
+msgstr "Xem xét thay đổi"
+
+msgid "Located in: %s"
+msgstr "Đặt tại: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Đặt trong plugin: %s"
+
+msgid "Located in theme: %s"
+msgstr "Đặt trong giao diện: %s"
+
+msgid "Various"
+msgstr "Đa dạng"
+
+msgid "Sync changes"
+msgstr "Đồng bộ hóa thay đổi"
+
+msgid "Loading diff"
+msgstr "Đang tải diff"
+
+msgid "Review local JSON changes"
+msgstr "Xem xét thay đổi JSON cục bộ"
+
+msgid "Visit website"
+msgstr "Truy cập trang web"
+
+msgid "View details"
+msgstr "Xem chi tiết"
+
+msgid "Version %s"
+msgstr "Phiên bản %s"
+
+msgid "Information"
+msgstr "Thông tin"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Bàn Giúp đỡ</a>. Các chuyên viên hỗ trợ tại Bàn Giúp đỡ của chúng tôi sẽ giúp bạn giải quyết các thách thức kỹ thuật sâu hơn."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Thảo luận</a>. Chúng tôi có một cộng đồng năng động và thân thiện trên Diễn đàn Cộng đồng của chúng tôi, có thể giúp bạn tìm hiểu 'cách làm' trong thế giới Next Fields."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Tài liệu</a>. Tài liệu rộng lớn của chúng tôi chứa các tài liệu tham khảo và hướng dẫn cho hầu hết các tình huống bạn có thể gặp phải."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Chúng tôi rất cuồng nhiệt về hỗ trợ, và muốn bạn có được những điều tốt nhất từ trang web của bạn với Next Fields. Nếu bạn gặp bất kỳ khó khăn nào, có một số nơi bạn có thể tìm kiếm sự giúp đỡ:"
+
+msgid "Help & Support"
+msgstr "Giúp đỡ & Hỗ trợ"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"Vui lòng sử dụng tab Giúp đỡ & Hỗ trợ để liên hệ nếu bạn cần sự hỗ trợ."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"Trước khi tạo Nhóm Trường đầu tiên của bạn, chúng tôi khuyên bạn nên đọc hướng dẫn <a href=\"%s\" target=\"_blank\">Bắt đầu</a> của chúng tôi để làm quen với triết lý và các phương pháp tốt nhất của plugin."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"Plugin Next Custom Fields cung cấp một trình xây dựng form trực quan để tùy chỉnh màn hình chỉnh sửa WordPress với các trường bổ sung, và một API trực quan để hiển thị giá trị trường tùy chỉnh trong bất kỳ tệp mẫu giao diện nào."
+
+msgid "Overview"
+msgstr "Tổng quan"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "Loại vị trí \"%s\" đã được đăng ký."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "Lớp \"%s\" không tồn tại."
+
+msgid "Invalid nonce."
+msgstr "Số lần không hợp lệ."
+
+msgid "Error loading field."
+msgstr "Lỗi tải trường."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Lỗi</strong>: %s"
+
+msgid "Widget"
+msgstr "Tiện ích"
+
+msgid "User Role"
+msgstr "Vai trò người dùng"
+
+msgid "Comment"
+msgstr "Bình luận"
+
+msgid "Post Format"
+msgstr "Định dạng bài viết"
+
+msgid "Menu Item"
+msgstr "Mục menu"
+
+msgid "Post Status"
+msgstr "Trang thái bài viết"
+
+msgid "Menus"
+msgstr "Menus"
+
+msgid "Menu Locations"
+msgstr "Vị trí menu"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Post Taxonomy"
+msgstr "Phân loại bài viết"
+
+msgid "Child Page (has parent)"
+msgstr "Trang con (có trang cha)"
+
+msgid "Parent Page (has children)"
+msgstr "Trang cha (có trang con)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Trang cấp cao nhất (không có trang cha)"
+
+msgid "Posts Page"
+msgstr "Trang bài viết"
+
+msgid "Front Page"
+msgstr "Trang chủ"
+
+msgid "Page Type"
+msgstr "Loại trang"
+
+msgid "Viewing back end"
+msgstr "Đang xem phía sau"
+
+msgid "Viewing front end"
+msgstr "Đang xem phía trước"
+
+msgid "Logged in"
+msgstr "Đã đăng nhập"
+
+msgid "Current User"
+msgstr "Người dùng hiện tại"
+
+msgid "Page Template"
+msgstr "Mẫu trang"
+
+msgid "Register"
+msgstr "Register"
+
+msgid "Add / Edit"
+msgstr "Thêm / Chỉnh sửa"
+
+msgid "User Form"
+msgstr "Form người dùng"
+
+msgid "Page Parent"
+msgstr "Trang cha"
+
+msgid "Super Admin"
+msgstr "Quản trị viên cấp cao"
+
+msgid "Current User Role"
+msgstr "Vai trò người dùng hiện tại"
+
+msgid "Default Template"
+msgstr "Mẫu mặc định"
+
+msgid "Post Template"
+msgstr "Mẫu bài viết"
+
+msgid "Post Category"
+msgstr "Danh mục bài viết"
+
+msgid "All %s formats"
+msgstr "Tất cả %s các định dạng"
+
+msgid "Attachment"
+msgstr "Đính kèm tệp"
+
+msgid "%s value is required"
+msgstr "%s giá trị là bắt buộc"
+
+msgid "Show this field if"
+msgstr "Hiển thị trường này nếu"
+
+msgid "Conditional Logic"
+msgstr "Điều kiện logic"
+
+msgid "and"
+msgstr "và"
+
+msgid "Local JSON"
+msgstr "JSON cục bộ"
+
+msgid "Clone Field"
+msgstr "Trường tạo bản sao"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Vui lòng cũng kiểm tra tất cả các tiện ích mở rộng cao cấp (%s) đã được cập nhật lên phiên bản mới nhất."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+"Phiên bản này chứa các cải tiến cho cơ sở dữ liệu của bạn và yêu cầu nâng cấp."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Cảm ơn bạn đã cập nhật lên %1$s v%2$s!"
+
+msgid "Database Upgrade Required"
+msgstr "Yêu cầu Nâng cấp Cơ sở dữ liệu"
+
+msgid "Options Page"
+msgstr "Trang cài đặt"
+
+msgid "Gallery"
+msgstr "Album ảnh"
+
+msgid "Flexible Content"
+msgstr "Nội dung linh hoạt"
+
+msgid "Repeater"
+msgstr "Lặp lại"
+
+msgid "Back to all tools"
+msgstr "Quay lại tất cả các công cụ"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Nếu nhiều nhóm trường xuất hiện trên màn hình chỉnh sửa, các tùy chọn của nhóm trường đầu tiên sẽ được sử dụng (nhóm có số thứ tự thấp nhất)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr "<b>Chọn</b> các mục để <b>ẩn</b> chúng khỏi màn hình chỉnh sửa."
+
+msgid "Hide on screen"
+msgstr "Ẩn trên màn hình"
+
+msgid "Send Trackbacks"
+msgstr "Gửi theo dõi liên kết"
+
+msgid "Tags"
+msgstr "Thẻ tag"
+
+msgid "Categories"
+msgstr "Danh mục"
+
+msgid "Page Attributes"
+msgstr "Thuộc tính trang"
+
+msgid "Format"
+msgstr "Định dạng"
+
+msgid "Author"
+msgstr "Tác giả"
+
+msgid "Slug"
+msgstr "Đường dẫn cố định"
+
+msgid "Revisions"
+msgstr "Bản sửa đổi"
+
+msgid "Comments"
+msgstr "Bình luận"
+
+msgid "Discussion"
+msgstr "Thảo luận"
+
+msgid "Excerpt"
+msgstr "Tóm tắt"
+
+msgid "Content Editor"
+msgstr "Trình chỉnh sửa nội dung"
+
+msgid "Permalink"
+msgstr "Liên kết cố định"
+
+msgid "Shown in field group list"
+msgstr "Hiển thị trong danh sách nhóm trường"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Nhóm trường có thứ tự thấp hơn sẽ xuất hiện đầu tiên"
+
+msgid "Order No."
+msgstr "Số thứ tự"
+
+msgid "Below fields"
+msgstr "Các trường bên dưới"
+
+msgid "Below labels"
+msgstr "Dưới các nhãn"
+
+msgid "Instruction Placement"
+msgstr "Vị trí hướng dẫn"
+
+msgid "Label Placement"
+msgstr "Vị trí nhãn"
+
+msgid "Side"
+msgstr "Thanh bên"
+
+msgid "Normal (after content)"
+msgstr "Bình thường (sau nội dung)"
+
+msgid "High (after title)"
+msgstr "Cao (sau tiêu đề)"
+
+msgid "Position"
+msgstr "Vị trí"
+
+msgid "Seamless (no metabox)"
+msgstr "Liền mạch (không có metabox)"
+
+msgid "Standard (WP metabox)"
+msgstr "Tiêu chuẩn (WP metabox)"
+
+msgid "Style"
+msgstr "Kiểu"
+
+msgid "Type"
+msgstr "Loại"
+
+msgid "Key"
+msgstr "Khóa"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Đặt hàng"
+
+msgid "Close Field"
+msgstr "Thoát trường"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "lớp"
+
+msgid "width"
+msgstr "chiều rộng"
+
+msgid "Wrapper Attributes"
+msgstr "Thuộc tính bao bọc"
+
+msgid "Required"
+msgstr "Yêu cầu"
+
+msgid "Instructions"
+msgstr "Hướng dẫn"
+
+msgid "Field Type"
+msgstr "Loại trường"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr ""
+"Một từ, không có khoảng trắng. Cho phép dấu gạch dưới và dấu gạch ngang"
+
+msgid "Field Name"
+msgstr "Tên trường"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Đây là tên sẽ xuất hiện trên trang CHỈNH SỬA"
+
+msgid "Field Label"
+msgstr "Nhãn trường"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Delete field"
+msgstr "Xóa trường"
+
+msgid "Move"
+msgstr "Di chuyển"
+
+msgid "Move field to another group"
+msgstr "Di chuyển trường sang nhóm khác"
+
+msgid "Duplicate field"
+msgstr "Trường Tạo bản sao"
+
+msgid "Edit field"
+msgstr "Chỉnh sửa trường"
+
+msgid "Drag to reorder"
+msgstr "Kéo để sắp xếp lại"
+
+msgid "Show this field group if"
+msgstr "Hiển thị nhóm trường này nếu"
+
+msgid "No updates available."
+msgstr "Không có bản cập nhật nào."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr "Nâng cấp cơ sở dữ liệu hoàn tất. <a href=\"%s\">Xem những gì mới</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "Đang đọc các tác vụ nâng cấp..."
+
+msgid "Upgrade failed."
+msgstr "Nâng cấp thất bại."
+
+msgid "Upgrade complete."
+msgstr "Nâng cấp hoàn tất."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "Đang nâng cấp dữ liệu lên phiên bản %s"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"Chúng tôi khuyến nghị bạn nên sao lưu cơ sở dữ liệu trước khi tiếp tục. Bạn có chắc chắn muốn chạy trình cập nhật ngay bây giờ không?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Vui lòng chọn ít nhất một trang web để nâng cấp."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr ""
+"Nâng cấp Cơ sở dữ liệu hoàn tất. <a href=\"%s\">Quay lại bảng điều khiển mạng</a>"
+
+msgid "Site is up to date"
+msgstr "Trang web đã được cập nhật"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "Trang web yêu cầu nâng cấp cơ sở dữ liệu từ %1$s lên %2$s"
+
+msgid "Site"
+msgstr "Trang web"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Nâng cấp trang web"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"Các trang web sau đây yêu cầu nâng cấp DB. Kiểm tra những trang web bạn muốn cập nhật và sau đó nhấp %s."
+
+msgid "Add rule group"
+msgstr "Thêm nhóm quy tắc"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Tạo một tập quy tắc để xác định màn hình chỉnh sửa nào sẽ sử dụng các trường tùy chỉnh nâng cao này"
+
+msgid "Rules"
+msgstr "Quy tắc"
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Copy to clipboard"
+msgstr "Sao chép vào bảng nhớ tạm"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Chọn các mục bạn muốn xuất và sau đó chọn phương pháp xuất của bạn. Xuất dưới dạng JSON để xuất ra tệp .json mà sau đó bạn có thể nhập vào cài đặt Next Fields khác. Tạo PHP để xuất ra mã PHP mà bạn có thể đặt trong giao diện của mình."
+
+msgid "Select Field Groups"
+msgstr "Chọn nhóm trường"
+
+msgid "No field groups selected"
+msgstr "Không có nhóm trường nào được chọn"
+
+msgid "Generate PHP"
+msgstr "Xuất PHP"
+
+msgid "Export Field Groups"
+msgstr "Xuất nhóm trường"
+
+msgid "Import file empty"
+msgstr "Tệp nhập trống"
+
+msgid "Incorrect file type"
+msgstr "Loại tệp không chính xác"
+
+msgid "Error uploading file. Please try again"
+msgstr "Lỗi tải lên tệp. Vui lòng thử lại"
+
+msgid "Import Field Groups"
+msgstr "Nhập nhóm trường"
+
+msgid "Sync"
+msgstr "Đồng bộ"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "Lự chọn %s"
+
+msgid "Duplicate"
+msgstr "Tạo bản sao"
+
+msgid "Duplicate this item"
+msgstr "Tạo bản sao mục này"
+
+msgid "Supports"
+msgstr "Hỗ trợ"
+
+msgid "Documentation"
+msgstr "Tài liệu hướng dẫn"
+
+msgid "Description"
+msgstr "Mô tả"
+
+msgid "Sync available"
+msgstr "Đồng bộ hóa có sẵn"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "Các nhóm trường %s đã được đồng bộ hóa."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "%s nhóm trường bị trùng lặp."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Kích hoạt <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Xem xét các trang web & nâng cấp"
+
+msgid "Upgrade Database"
+msgstr "Nâng cấp cơ sở dữ liệu"
+
+msgid "Custom Fields"
+msgstr "Trường tùy chỉnh"
+
+msgid "Move Field"
+msgstr "Di chuyển trường"
+
+msgid "Please select the destination for this field"
+msgstr "Vui lòng chọn điểm đến cho trường này"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "Trường %1$s giờ đây có thể được tìm thấy trong nhóm trường %2$s"
+
+msgid "Move Complete."
+msgstr "Di chuyển hoàn tất."
+
+msgid "Active"
+msgstr "Hoạt động"
+
+msgid "Field Keys"
+msgstr "Khóa trường"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Location"
+msgstr "Vị trí"
+
+msgid "Null"
+msgstr "Giá trị rỗng"
+
+msgid "copy"
+msgstr "sao chép"
+
+msgid "(this field)"
+msgstr "(trường này)"
+
+msgid "Checked"
+msgstr "Đã kiểm tra"
+
+msgid "Move Custom Field"
+msgstr "Di chuyển trường tùy chỉnh"
+
+msgid "No toggle fields available"
+msgstr "Không có trường chuyển đổi nào"
+
+msgid "Field group title is required"
+msgstr "Tiêu đề nhóm trường là bắt buộc"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr ""
+"Trường này không thể di chuyển cho đến khi các thay đổi của nó đã được lưu"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "Chuỗi \"field_\" không được sử dụng ở đầu tên trường"
+
+msgid "Field group draft updated."
+msgstr "Bản nháp nhóm trường đã được cập nhật."
+
+msgid "Field group scheduled for."
+msgstr "Nhóm trường đã được lên lịch."
+
+msgid "Field group submitted."
+msgstr "Nhóm trường đã được gửi."
+
+msgid "Field group saved."
+msgstr "Nhóm trường đã được lưu."
+
+msgid "Field group published."
+msgstr "Nhóm trường đã được xuất bản."
+
+msgid "Field group deleted."
+msgstr "Nhóm trường đã bị xóa."
+
+msgid "Field group updated."
+msgstr "Nhóm trường đã được cập nhật."
+
+msgid "Tools"
+msgstr "Công cụ"
+
+msgid "is not equal to"
+msgstr "không bằng với"
+
+msgid "is equal to"
+msgstr "bằng với"
+
+msgid "Forms"
+msgstr "Biểu mẫu"
+
+msgid "Page"
+msgstr "Trang"
+
+msgid "Post"
+msgstr "Bài viết"
+
+msgid "Relational"
+msgstr "Quan hệ"
+
+msgid "Choice"
+msgstr "Lựa chọn"
+
+msgid "Basic"
+msgstr "Cơ bản"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "Field type does not exist"
+msgstr "Loại trường không tồn tại"
+
+msgid "Spam Detected"
+msgstr "Phát hiện spam"
+
+msgid "Post updated"
+msgstr "Bài viết đã được cập nhật"
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Validate Email"
+msgstr "Xác thực Email"
+
+msgid "Content"
+msgstr "Nội dung"
+
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Edit field group"
+msgstr "Chỉnh sửa nhóm trường"
+
+msgid "Selection is less than"
+msgstr "Lựa chọn ít hơn"
+
+msgid "Selection is greater than"
+msgstr "Lựa chọn nhiều hơn"
+
+msgid "Value is less than"
+msgstr "Giá trị nhỏ hơn"
+
+msgid "Value is greater than"
+msgstr "Giá trị lớn hơn"
+
+msgid "Value contains"
+msgstr "Giá trị chứa"
+
+msgid "Value matches pattern"
+msgstr "Giá trị phù hợp với mô hình"
+
+msgid "Value is not equal to"
+msgstr "Giá trị không bằng với"
+
+msgid "Value is equal to"
+msgstr "Giá trị bằng với"
+
+msgid "Has no value"
+msgstr "Không có giá trị"
+
+msgid "Has any value"
+msgstr "Có bất kỳ giá trị nào"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Are you sure?"
+msgstr "Bạn có chắc không?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d trường cần chú ý"
+
+msgid "1 field requires attention"
+msgstr "1 trường cần chú ý"
+
+msgid "Validation failed"
+msgstr "Xác thực thất bại"
+
+msgid "Validation successful"
+msgstr "Xác thực thành công"
+
+msgid "Restricted"
+msgstr "Bị hạn chế"
+
+msgid "Collapse Details"
+msgstr "Thu gọn chi tiết"
+
+msgid "Expand Details"
+msgstr "Mở rộng chi tiết"
+
+msgid "Uploaded to this post"
+msgstr "Đã tải lên bài viết này"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Cập nhật"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr ""
+"Những thay đổi bạn đã thực hiện sẽ bị mất nếu bạn điều hướng ra khỏi trang này"
+
+msgid "File type must be %s."
+msgstr "Loại tệp phải là %s."
+
+msgid "or"
+msgstr "hoặc"
+
+msgid "File size must not exceed %s."
+msgstr "Kích thước tệp không được vượt quá %s."
+
+msgid "File size must be at least %s."
+msgstr "Kích thước tệp phải ít nhất là %s."
+
+msgid "Image height must not exceed %dpx."
+msgstr "Chiều cao hình ảnh không được vượt quá %dpx."
+
+msgid "Image height must be at least %dpx."
+msgstr "Chiều cao hình ảnh phải ít nhất là %dpx."
+
+msgid "Image width must not exceed %dpx."
+msgstr "Chiều rộng hình ảnh không được vượt quá %dpx."
+
+msgid "Image width must be at least %dpx."
+msgstr "Chiều rộng hình ảnh phải ít nhất là %dpx."
+
+msgid "(no title)"
+msgstr "(không tiêu đề)"
+
+msgid "Full Size"
+msgstr "Kích thước đầy đủ"
+
+msgid "Large"
+msgstr "Lớn"
+
+msgid "Medium"
+msgstr "Trung bình"
+
+msgid "Thumbnail"
+msgstr "Hình thu nhỏ"
+
+msgid "(no label)"
+msgstr "(không nhãn)"
+
+msgid "Sets the textarea height"
+msgstr "Đặt chiều cao của ô nhập liệu dạng văn bản"
+
+msgid "Rows"
+msgstr "Hàng"
+
+msgid "Text Area"
+msgstr "Vùng chứa văn bản"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr "Thêm vào một hộp kiểm phụ để chuyển đổi tất cả các lựa chọn"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "Lưu giá trị 'tùy chỉnh' vào các lựa chọn của trường"
+
+msgid "Allow 'custom' values to be added"
+msgstr "Cho phép thêm giá trị 'tùy chỉnh'"
+
+msgid "Add new choice"
+msgstr "Thêm lựa chọn mới"
+
+msgid "Toggle All"
+msgstr "Chọn tất cả"
+
+msgid "Allow Archives URLs"
+msgstr "Cho phép URL lưu trữ"
+
+msgid "Archives"
+msgstr "Trang lưu trữ"
+
+msgid "Page Link"
+msgstr "Liên kết trang"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "%s added"
+msgstr "%s đã được thêm"
+
+msgid "%s already exists"
+msgstr "%s đã tồn tại"
+
+msgid "User unable to add new %s"
+msgstr "Người dùng không thể thêm mới %s"
+
+msgid "Term ID"
+msgstr "ID mục phân loại"
+
+msgid "Term Object"
+msgstr "Đối tượng mục phân loại"
+
+msgid "Load value from posts terms"
+msgstr "Tải giá trị từ các mục phân loại bài viết"
+
+msgid "Load Terms"
+msgstr "Tải mục phân loại"
+
+msgid "Connect selected terms to the post"
+msgstr "Kết nối các mục phân loại đã chọn với bài viết"
+
+msgid "Save Terms"
+msgstr "Lưu mục phân loại"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Cho phép tạo mục phân loại mới trong khi chỉnh sửa"
+
+msgid "Create Terms"
+msgstr "Tạo mục phân loại"
+
+msgid "Radio Buttons"
+msgstr "Các nút chọn"
+
+msgid "Single Value"
+msgstr "Giá trị đơn"
+
+msgid "Multi Select"
+msgstr "Chọn nhiều mục"
+
+msgid "Checkbox"
+msgstr "Hộp kiểm"
+
+msgid "Multiple Values"
+msgstr "Nhiều giá trị"
+
+msgid "Select the appearance of this field"
+msgstr "Chọn hiển thị của trường này"
+
+msgid "Appearance"
+msgstr "Hiển thị"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Chọn phân loại để hiển thị"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "Không %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "Giá trị phải bằng hoặc thấp hơn %d"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "Giá trị phải bằng hoặc cao hơn %d"
+
+msgid "Value must be a number"
+msgstr "Giá trị phải là một số"
+
+msgid "Number"
+msgstr "Dạng số"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "Lưu các giá trị 'khác' vào lựa chọn của trường"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "Thêm lựa chọn 'khác' để cho phép các giá trị tùy chỉnh"
+
+msgid "Other"
+msgstr "Khác"
+
+msgid "Radio Button"
+msgstr "Nút chọn"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Xác định một điểm cuối để accordion trước đó dừng lại. Accordion này sẽ không hiển thị."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Cho phép accordion này mở mà không đóng các accordion khác."
+
+msgid "Multi-Expand"
+msgstr "Mở rộng đa dạng"
+
+msgid "Display this accordion as open on page load."
+msgstr "Hiển thị accordion này như đang mở khi tải trang."
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Accordion"
+msgstr "Mở rộng & Thu gọn"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Hạn chế các tệp có thể tải lên"
+
+msgid "File ID"
+msgstr "ID tệp"
+
+msgid "File URL"
+msgstr "URL tệp"
+
+msgid "File Array"
+msgstr "Array tập tin"
+
+msgid "Add File"
+msgstr "Thêm tệp"
+
+msgid "No file selected"
+msgstr "Không có tệp nào được chọn"
+
+msgid "File name"
+msgstr "Tên tệp"
+
+msgid "Update File"
+msgstr "Cập nhật tệp tin"
+
+msgid "Edit File"
+msgstr "Sửa tệp tin"
+
+msgid "Select File"
+msgstr "Chọn tệp tin"
+
+msgid "File"
+msgstr "Tệp tin"
+
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "Specify the value returned"
+msgstr "Chỉ định giá trị trả về"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "Sử dụng AJAX để tải lựa chọn một cách lười biếng?"
+
+msgid "Enter each default value on a new line"
+msgstr "Nhập mỗi giá trị mặc định trên một dòng mới"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Lựa chọn"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "Tải thất bại"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "Đang tìm kiếm&hellip;"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "Đang tải thêm kết quả&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Bạn chỉ có thể chọn %d mục"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Bạn chỉ có thể chọn 1 mục"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Vui lòng xóa %d ký tự"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Vui lòng xóa 1 ký tự"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Vui lòng nhập %d ký tự hoặc nhiều hơn"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Vui lòng nhập 1 ký tự hoặc nhiều hơn"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "Không tìm thấy kết quả phù hợp"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr ""
+"%d kết quả có sẵn, sử dụng các phím mũi tên lên và xuống để điều hướng."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Có một kết quả, nhấn enter để chọn."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Lựa chọn"
+
+msgid "User ID"
+msgstr "ID Người dùng"
+
+msgid "User Object"
+msgstr "Đối tượng người dùng"
+
+msgid "User Array"
+msgstr "Array người dùng"
+
+msgid "All user roles"
+msgstr "Tất cả vai trò người dùng"
+
+msgid "Filter by Role"
+msgstr "Lọc theo Vai trò"
+
+msgid "User"
+msgstr "Người dùng"
+
+msgid "Separator"
+msgstr "Dấu phân cách"
+
+msgid "Select Color"
+msgstr "Chọn màu"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Clear"
+msgstr "Xóa"
+
+msgid "Color Picker"
+msgstr "Bộ chọn màu"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "CH"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "SA"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Chọn"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Hoàn tất"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Bây giờ"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Múi giờ"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Micro giây"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Mili giây"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "Giây"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Phút"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Giờ"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Thời gian"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Chọn thời gian"
+
+msgid "Date Time Picker"
+msgstr "Công cụ chọn ngày giờ"
+
+msgid "Endpoint"
+msgstr "Điểm cuối"
+
+msgid "Left aligned"
+msgstr "Căn lề trái"
+
+msgid "Top aligned"
+msgstr "Căn lề trên"
+
+msgid "Placement"
+msgstr "Vị trí"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Value must be a valid URL"
+msgstr "Giá trị phải là URL hợp lệ"
+
+msgid "Link URL"
+msgstr "URL liên kết"
+
+msgid "Link Array"
+msgstr "Array liên kết"
+
+msgid "Opens in a new window/tab"
+msgstr "Mở trong cửa sổ/tab mới"
+
+msgid "Select Link"
+msgstr "Chọn liên kết"
+
+msgid "Link"
+msgstr "Liên kết"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Step Size"
+msgstr "Kích thước bước"
+
+msgid "Maximum Value"
+msgstr "Giá trị tối đa"
+
+msgid "Minimum Value"
+msgstr "Giá trị tối thiểu"
+
+msgid "Range"
+msgstr "Thanh trượt phạm vi"
+
+msgid "Both (Array)"
+msgstr "Cả hai (Array)"
+
+msgid "Label"
+msgstr "Nhãn"
+
+msgid "Value"
+msgstr "Giá trị"
+
+msgid "Vertical"
+msgstr "Dọc"
+
+msgid "Horizontal"
+msgstr "Ngang"
+
+msgid "red : Red"
+msgstr "red : Đỏ"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"Để kiểm soát nhiều hơn, bạn có thể chỉ định cả giá trị và nhãn như thế này:"
+
+msgid "Enter each choice on a new line."
+msgstr "Nhập mỗi lựa chọn trên một dòng mới."
+
+msgid "Choices"
+msgstr "Lựa chọn"
+
+msgid "Button Group"
+msgstr "Nhóm nút"
+
+msgid "Allow Null"
+msgstr "Cho phép để trống"
+
+msgid "Parent"
+msgstr "Cha"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "TinyMCE sẽ không được khởi tạo cho đến khi trường được nhấp"
+
+msgid "Delay Initialization"
+msgstr "Trì hoãn khởi tạo"
+
+msgid "Show Media Upload Buttons"
+msgstr "Hiển thị nút tải lên Media"
+
+msgid "Toolbar"
+msgstr "Thanh công cụ"
+
+msgid "Text Only"
+msgstr "Chỉ văn bản"
+
+msgid "Visual Only"
+msgstr "Chỉ hình ảnh"
+
+msgid "Visual & Text"
+msgstr "Trực quan & văn bản"
+
+msgid "Tabs"
+msgstr "Tab"
+
+msgid "Click to initialize TinyMCE"
+msgstr "Nhấp để khởi tạo TinyMCE"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Visual"
+msgstr "Trực quan"
+
+msgid "Value must not exceed %d characters"
+msgstr "Giá trị không được vượt quá %d ký tự"
+
+msgid "Leave blank for no limit"
+msgstr "Để trống nếu không giới hạn"
+
+msgid "Character Limit"
+msgstr "Giới hạn ký tự"
+
+msgid "Appears after the input"
+msgstr "Xuất hiện sau khi nhập"
+
+msgid "Append"
+msgstr "Thêm vào"
+
+msgid "Appears before the input"
+msgstr "Xuất hiện trước đầu vào"
+
+msgid "Prepend"
+msgstr "Thêm vào đầu"
+
+msgid "Appears within the input"
+msgstr "Xuất hiện trong đầu vào"
+
+msgid "Placeholder Text"
+msgstr "Văn bản gợi ý"
+
+msgid "Appears when creating a new post"
+msgstr "Xuất hiện khi tạo một bài viết mới"
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s yêu cầu ít nhất %2$s lựa chọn"
+
+msgid "Post ID"
+msgstr "ID bài viết"
+
+msgid "Post Object"
+msgstr "Đối tượng bài viết"
+
+msgid "Maximum Posts"
+msgstr "Số bài viết tối đa"
+
+msgid "Minimum Posts"
+msgstr "Số bài viết tối thiểu"
+
+msgid "Featured Image"
+msgstr "Ảnh đại diện"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Các phần tử đã chọn sẽ được hiển thị trong mỗi kết quả"
+
+msgid "Elements"
+msgstr "Các phần tử"
+
+msgid "Taxonomy"
+msgstr "Phân loại"
+
+msgid "Post Type"
+msgstr "Loại nội dung"
+
+msgid "Filters"
+msgstr "Bộ lọc"
+
+msgid "All taxonomies"
+msgstr "Tất cả các phân loại"
+
+msgid "Filter by Taxonomy"
+msgstr "Lọc theo phân loại"
+
+msgid "All post types"
+msgstr "Tất cả loại nội dung"
+
+msgid "Filter by Post Type"
+msgstr "Lọc theo loại nội dung"
+
+msgid "Search..."
+msgstr "Tìm kiếm..."
+
+msgid "Select taxonomy"
+msgstr "Chọn phân loại"
+
+msgid "Select post type"
+msgstr "Chọn loại nội dung"
+
+msgid "No matches found"
+msgstr "Không tìm thấy kết quả nào"
+
+msgid "Loading"
+msgstr "Đang tải"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "Đã đạt giá trị tối đa ( {max} giá trị )"
+
+msgid "Relationship"
+msgstr "Mối quan hệ"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Danh sách được phân tách bằng dấu phẩy. Để trống cho tất cả các loại"
+
+msgid "Allowed File Types"
+msgstr "Loại tệp được phép"
+
+msgid "Maximum"
+msgstr "Tối đa"
+
+msgid "File size"
+msgstr "Kích thước tệp"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Hạn chế hình ảnh nào có thể được tải lên"
+
+msgid "Minimum"
+msgstr "Tối thiểu"
+
+msgid "Uploaded to post"
+msgstr "Đã tải lên bài viết"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "Limit the media library choice"
+msgstr "Giới hạn lựa chọn thư viện phương tiện"
+
+msgid "Library"
+msgstr "Thư viện"
+
+msgid "Preview Size"
+msgstr "Kích thước xem trước"
+
+msgid "Image ID"
+msgstr "ID Hình ảnh"
+
+msgid "Image URL"
+msgstr "URL Hình ảnh"
+
+msgid "Image Array"
+msgstr "Array hình ảnh"
+
+msgid "Specify the returned value on front end"
+msgstr "Chỉ định giá trị trả về ở phía trước"
+
+msgid "Return Value"
+msgstr "Giá trị trả về"
+
+msgid "Add Image"
+msgstr "Thêm hình ảnh"
+
+msgid "No image selected"
+msgstr "Không có hình ảnh được chọn"
+
+msgid "Remove"
+msgstr "Xóa"
+
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+msgid "All images"
+msgstr "Tất cả hình ảnh"
+
+msgid "Update Image"
+msgstr "Cập nhật hình ảnh"
+
+msgid "Edit Image"
+msgstr "Chỉnh sửa hình ảnh"
+
+msgid "Select Image"
+msgstr "Chọn hình ảnh"
+
+msgid "Image"
+msgstr "Hình ảnh"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr ""
+"Cho phép đánh dấu HTML hiển thị dưới dạng văn bản hiển thị thay vì hiển thị"
+
+msgid "Escape HTML"
+msgstr "Escape HTML"
+
+msgid "No Formatting"
+msgstr "Không định dạng"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Tự động thêm &lt;br&gt;"
+
+msgid "Automatically add paragraphs"
+msgstr "Tự động thêm đoạn văn"
+
+msgid "Controls how new lines are rendered"
+msgstr "Điều khiển cách hiển thị các dòng mới"
+
+msgid "New Lines"
+msgstr "Dòng mới"
+
+msgid "Week Starts On"
+msgstr "Tuần bắt đầu vào"
+
+msgid "The format used when saving a value"
+msgstr "Định dạng được sử dụng khi lưu một giá trị"
+
+msgid "Save Format"
+msgstr "Định dạng lưu"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Tuần"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Trước"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Tiếp theo"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "Hôm nay"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Hoàn tất"
+
+msgid "Date Picker"
+msgstr "Công cụ chọn ngày"
+
+msgid "Width"
+msgstr "Chiều rộng"
+
+msgid "Embed Size"
+msgstr "Kích thước nhúng"
+
+msgid "Enter URL"
+msgstr "Nhập URL"
+
+msgid "oEmbed"
+msgstr "Nhúng"
+
+msgid "Text shown when inactive"
+msgstr "Văn bản hiển thị khi không hoạt động"
+
+msgid "Off Text"
+msgstr "Văn bản tắt"
+
+msgid "Text shown when active"
+msgstr "Văn bản hiển thị khi hoạt động"
+
+msgid "On Text"
+msgstr "Văn bản bật"
+
+msgid "Stylized UI"
+msgstr "Giao diện người dùng được tạo kiểu"
+
+msgid "Default Value"
+msgstr "Giá trị mặc định"
+
+msgid "Displays text alongside the checkbox"
+msgstr "Hiển thị văn bản cùng với hộp kiểm"
+
+msgid "Message"
+msgstr "Hiển thị thông điệp"
+
+msgid "No"
+msgstr "Không"
+
+msgid "Yes"
+msgstr "Có"
+
+msgid "True / False"
+msgstr "Đúng / Sai"
+
+msgid "Row"
+msgstr "Hàng"
+
+msgid "Table"
+msgstr "Bảng"
+
+msgid "Block"
+msgstr "Khối"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Chỉ định kiểu được sử dụng để hiển thị các trường đã chọn"
+
+msgid "Layout"
+msgstr "Bố cục"
+
+msgid "Sub Fields"
+msgstr "Các trường phụ"
+
+msgid "Group"
+msgstr "Nhóm"
+
+msgid "Customize the map height"
+msgstr "Tùy chỉnh chiều cao bản đồ"
+
+msgid "Height"
+msgstr "Chiều cao"
+
+msgid "Set the initial zoom level"
+msgstr "Đặt mức zoom ban đầu"
+
+msgid "Zoom"
+msgstr "Phóng to"
+
+msgid "Center the initial map"
+msgstr "Trung tâm bản đồ ban đầu"
+
+msgid "Center"
+msgstr "Trung tâm"
+
+msgid "Search for address..."
+msgstr "Tìm kiếm địa chỉ..."
+
+msgid "Find current location"
+msgstr "Tìm vị trí hiện tại"
+
+msgid "Clear location"
+msgstr "Xóa vị trí"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Xin lỗi, trình duyệt này không hỗ trợ định vị"
+
+msgid "Google Map"
+msgstr "Bản đồ Google"
+
+msgid "The format returned via template functions"
+msgstr "Định dạng được trả về qua các hàm mẫu"
+
+msgid "Return Format"
+msgstr "Định dạng trả về"
+
+msgid "Custom:"
+msgstr "Tùy chỉnh:"
+
+msgid "The format displayed when editing a post"
+msgstr "Định dạng hiển thị khi chỉnh sửa bài viết"
+
+msgid "Display Format"
+msgstr "Định dạng hiển thị"
+
+msgid "Time Picker"
+msgstr "Công cụ chọn thời gian"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "<span class=\"count\">(%s)</span> không hoạt động"
+
+msgid "No Fields found in Trash"
+msgstr "Không tìm thấy trường nào trong thùng rác"
+
+msgid "No Fields found"
+msgstr "Không tìm thấy trường nào"
+
+msgid "Search Fields"
+msgstr "Tìm kiếm các trường"
+
+msgid "View Field"
+msgstr "Xem trường"
+
+msgid "New Field"
+msgstr "Trường mới"
+
+msgid "Edit Field"
+msgstr "Chỉnh sửa trường"
+
+msgid "Add New Field"
+msgstr "Thêm trường mới"
+
+msgid "Field"
+msgstr "Trường"
+
+msgid "Fields"
+msgstr "Các trường"
+
+msgid "No Field Groups found in Trash"
+msgstr "Không tìm thấy nhóm trường nào trong thùng rác"
+
+msgid "No Field Groups found"
+msgstr "Không tìm thấy nhóm trường nào"
+
+msgid "Search Field Groups"
+msgstr "Tìm kiếm nhóm trường"
+
+msgid "View Field Group"
+msgstr "Xem nhóm trường"
+
+msgid "New Field Group"
+msgstr "Nhóm trường mới"
+
+msgid "Edit Field Group"
+msgstr "Chỉnh sửa nhóm trường"
+
+msgid "Add New Field Group"
+msgstr "Thêm nhóm trường mới"
+
+msgid "Add New"
+msgstr "Thêm mới"
+
+msgid "Field Group"
+msgstr "Nhóm trường"
+
+msgid "Field Groups"
+msgstr "Nhóm trường"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr ""
+"Tùy chỉnh WordPress với các trường mạnh mẽ, chuyên nghiệp và trực quan."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"

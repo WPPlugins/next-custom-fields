@@ -1,0 +1,5965 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-03T15:31:58+00:00\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Edit image"
+msgstr ""
+
+msgid "Selected image. Press tab to access image options."
+msgstr ""
+
+msgid "Remove file"
+msgstr ""
+
+msgid "Edit file"
+msgstr ""
+
+msgid "Selected file. Press tab to access file options."
+msgstr ""
+
+msgid "Show Color Wheel"
+msgstr ""
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+
+msgid "Custom Palette"
+msgstr ""
+
+msgid "Use colors from theme.json"
+msgstr ""
+
+msgid "Specify custom colors"
+msgstr ""
+
+msgid "Custom Palette Source"
+msgstr ""
+
+msgid "Show Custom Palette"
+msgstr ""
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+
+msgid "Display Title"
+msgstr ""
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+
+msgid "Select JSON File"
+msgstr ""
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+
+msgid "Use the current date as the default value for this field."
+msgstr ""
+
+msgid "Default to the current date"
+msgstr ""
+
+msgid "Toggle panel"
+msgstr ""
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+
+msgid "Save Options"
+msgstr ""
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+
+msgid "Create Options"
+msgstr ""
+
+msgid "Edit Next Fields Field Groups"
+msgstr ""
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr ""
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr ""
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr ""
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr ""
+
+msgid "All Location Rules"
+msgstr ""
+
+msgid "Learn more"
+msgstr "Weitere Informationen"
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr ""
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr ""
+
+msgid "Update Source"
+msgstr "Quelle aktualisieren"
+
+msgid "By default only admin users can edit this setting."
+msgstr ""
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+
+msgid "Close and Add Field"
+msgstr "Schließen und Feld hinzufügen"
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+
+msgid "wordpress.org"
+msgstr "de.wordpress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr ""
+
+msgid "Learn more."
+msgstr "Mehr erfahren."
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr ""
+"[Der Next Fields-Shortcode kann keine Felder von nicht-öffentlichen Beiträgen anzeigen]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[Der AFC-Shortcode ist auf dieser Website deaktiviert]"
+
+msgid "Businessman Icon"
+msgstr "Geschäftsmann-Icon"
+
+msgid "Forums Icon"
+msgstr "Foren-Icon"
+
+msgid "YouTube Icon"
+msgstr "YouTube-Icon"
+
+msgid "Yes (alt) Icon"
+msgstr ""
+
+msgid "Xing Icon"
+msgstr "Xing-Icon"
+
+msgid "WordPress (alt) Icon"
+msgstr ""
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp-Icon"
+
+msgid "Write Blog Icon"
+msgstr "Blog-schreiben-Icon"
+
+msgid "Widgets Menus Icon"
+msgstr "Widgets-Menü-Icon"
+
+msgid "View Site Icon"
+msgstr "Website-anzeigen-Icon"
+
+msgid "Learn More Icon"
+msgstr "Mehr-erfahren-Icon"
+
+msgid "Add Page Icon"
+msgstr "Seite-hinzufügen-Icon"
+
+msgid "Video (alt3) Icon"
+msgstr ""
+
+msgid "Video (alt2) Icon"
+msgstr ""
+
+msgid "Video (alt) Icon"
+msgstr ""
+
+msgid "Update (alt) Icon"
+msgstr ""
+
+msgid "Universal Access (alt) Icon"
+msgstr ""
+
+msgid "Twitter (alt) Icon"
+msgstr ""
+
+msgid "Twitch Icon"
+msgstr "Twitch-Icon"
+
+msgid "Tide Icon"
+msgstr "Tide-Icon"
+
+msgid "Tickets (alt) Icon"
+msgstr ""
+
+msgid "Text Page Icon"
+msgstr "Textseite-Icon"
+
+msgid "Table Row Delete Icon"
+msgstr "Tabellenzeile-löschen-Icon"
+
+msgid "Table Row Before Icon"
+msgstr "Tabellenzeile-davor-Icon"
+
+msgid "Table Row After Icon"
+msgstr "Tabellenzeile-danach-Icon"
+
+msgid "Table Col Delete Icon"
+msgstr "Tabellenspalte-löschen-Icon"
+
+msgid "Table Col Before Icon"
+msgstr "Tabellenspalte-davor-Icon"
+
+msgid "Table Col After Icon"
+msgstr "Tabellenspalte-danach-Icon"
+
+msgid "Superhero (alt) Icon"
+msgstr ""
+
+msgid "Superhero Icon"
+msgstr "Superheld-Icon"
+
+msgid "Spotify Icon"
+msgstr "Spotify-Icon"
+
+msgid "Shortcode Icon"
+msgstr "Shortcode-Icon"
+
+msgid "Shield (alt) Icon"
+msgstr ""
+
+msgid "Share (alt2) Icon"
+msgstr ""
+
+msgid "Share (alt) Icon"
+msgstr ""
+
+msgid "Saved Icon"
+msgstr "Gespeichert-Icon"
+
+msgid "RSS Icon"
+msgstr "RSS-Icon"
+
+msgid "REST API Icon"
+msgstr "REST-API-Icon"
+
+msgid "Remove Icon"
+msgstr "Entfernen-Icon"
+
+msgid "Reddit Icon"
+msgstr "Reddit-Icon"
+
+msgid "Privacy Icon"
+msgstr "Datenschutz-Icon"
+
+msgid "Printer Icon"
+msgstr "Drucker-Icon"
+
+msgid "Podio Icon"
+msgstr "Podio-Icon"
+
+msgid "Plus (alt2) Icon"
+msgstr ""
+
+msgid "Plus (alt) Icon"
+msgstr ""
+
+msgid "Plugins Checked Icon"
+msgstr "Plugins-geprüft-Icon"
+
+msgid "Pinterest Icon"
+msgstr "Pinterest-Icon"
+
+msgid "Pets Icon"
+msgstr "Haustiere-Icon"
+
+msgid "PDF Icon"
+msgstr "PDF-Icon"
+
+msgid "Palm Tree Icon"
+msgstr "Palme-Icon"
+
+msgid "Open Folder Icon"
+msgstr "Offener-Ordner-Icon"
+
+msgid "No (alt) Icon"
+msgstr ""
+
+msgid "Money (alt) Icon"
+msgstr ""
+
+msgid "Menu (alt3) Icon"
+msgstr ""
+
+msgid "Menu (alt2) Icon"
+msgstr ""
+
+msgid "Menu (alt) Icon"
+msgstr ""
+
+msgid "Spreadsheet Icon"
+msgstr ""
+
+msgid "Interactive Icon"
+msgstr "Interaktiv-Icon"
+
+msgid "Document Icon"
+msgstr "Dokument-Icon"
+
+msgid "Default Icon"
+msgstr "Standard-Icon"
+
+msgid "Location (alt) Icon"
+msgstr ""
+
+msgid "LinkedIn Icon"
+msgstr "LinkedIn-Icon"
+
+msgid "Instagram Icon"
+msgstr "Instagram-Icon"
+
+msgid "Insert Before Icon"
+msgstr "Davor-einfügen-Icon"
+
+msgid "Insert After Icon"
+msgstr "Danach-einfügen-Icon"
+
+msgid "Insert Icon"
+msgstr "Einfügen-Icon"
+
+msgid "Info Outline Icon"
+msgstr ""
+
+msgid "Images (alt2) Icon"
+msgstr ""
+
+msgid "Images (alt) Icon"
+msgstr ""
+
+msgid "Rotate Right Icon"
+msgstr "Nach-rechts-drehen-Icon"
+
+msgid "Rotate Left Icon"
+msgstr "Nach-links-drehen-Icon"
+
+msgid "Rotate Icon"
+msgstr "Drehen-Icon"
+
+msgid "Flip Vertical Icon"
+msgstr "Vertikal-spiegeln-Icon"
+
+msgid "Flip Horizontal Icon"
+msgstr "Horizontal-spiegeln-Icon"
+
+msgid "Crop Icon"
+msgstr "Zuschneiden-Icon"
+
+msgid "ID (alt) Icon"
+msgstr ""
+
+msgid "HTML Icon"
+msgstr "HTML-Icon"
+
+msgid "Hourglass Icon"
+msgstr "Sanduhr-Icon"
+
+msgid "Heading Icon"
+msgstr "Überschrift-Icon"
+
+msgid "Google Icon"
+msgstr "Google-Icon"
+
+msgid "Games Icon"
+msgstr "Spiele-Icon"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr ""
+
+msgid "Fullscreen (alt) Icon"
+msgstr ""
+
+msgid "Status Icon"
+msgstr "Status-Icon"
+
+msgid "Image Icon"
+msgstr "Bild-Icon"
+
+msgid "Gallery Icon"
+msgstr "Galerie-Icon"
+
+msgid "Chat Icon"
+msgstr "Chat-Icon"
+
+msgid "Audio Icon"
+msgstr "Audio-Icon"
+
+msgid "Aside Icon"
+msgstr ""
+
+msgid "Food Icon"
+msgstr "Essen-Icon"
+
+msgid "Exit Icon"
+msgstr "Verlassen-Icon"
+
+msgid "Excerpt View Icon"
+msgstr "Textauszug-anzeigen-Icon"
+
+msgid "Embed Video Icon"
+msgstr "Video-einbetten-Icon"
+
+msgid "Embed Post Icon"
+msgstr "Beitrag-einbetten-Icon"
+
+msgid "Embed Photo Icon"
+msgstr "Foto-einbetten-Icon"
+
+msgid "Embed Generic Icon"
+msgstr "Einbetten-Icon"
+
+msgid "Embed Audio Icon"
+msgstr "Audio-einbetten-Icon"
+
+msgid "Email (alt2) Icon"
+msgstr ""
+
+msgid "Ellipsis Icon"
+msgstr ""
+
+msgid "Unordered List Icon"
+msgstr ""
+
+msgid "RTL Icon"
+msgstr ""
+
+msgid "Ordered List RTL Icon"
+msgstr ""
+
+msgid "Ordered List Icon"
+msgstr ""
+
+msgid "LTR Icon"
+msgstr ""
+
+msgid "Custom Character Icon"
+msgstr "Individuelles-Zeichen-Icon"
+
+msgid "Edit Page Icon"
+msgstr "Seite-bearbeiten-Icon"
+
+msgid "Edit Large Icon"
+msgstr ""
+
+msgid "Drumstick Icon"
+msgstr "Hähnchenkeule-Icon"
+
+msgid "Database View Icon"
+msgstr "Datenbank-anzeigen-Icon"
+
+msgid "Database Remove Icon"
+msgstr "Datenbank-entfernen-Icon"
+
+msgid "Database Import Icon"
+msgstr "Datenbank-importieren-Icon"
+
+msgid "Database Export Icon"
+msgstr "Datenbank-exportieren-Icon"
+
+msgid "Database Add Icon"
+msgstr "Datenbank-hinzufügen-Icon"
+
+msgid "Database Icon"
+msgstr "Datenbank-Icon"
+
+msgid "Cover Image Icon"
+msgstr "Titelbild-Icon"
+
+msgid "Volume On Icon"
+msgstr ""
+
+msgid "Volume Off Icon"
+msgstr ""
+
+msgid "Skip Forward Icon"
+msgstr ""
+
+msgid "Skip Back Icon"
+msgstr ""
+
+msgid "Repeat Icon"
+msgstr "Wiederholen-Icon"
+
+msgid "Play Icon"
+msgstr "Abspielen-Icon"
+
+msgid "Pause Icon"
+msgstr "Pause-Icon"
+
+msgid "Forward Icon"
+msgstr ""
+
+msgid "Back Icon"
+msgstr "Zurück-Icon"
+
+msgid "Columns Icon"
+msgstr "Spalten-Icon"
+
+msgid "Color Picker Icon"
+msgstr "Farbwähler-Icon"
+
+msgid "Coffee Icon"
+msgstr "Kaffee-Icon"
+
+msgid "Code Standards Icon"
+msgstr "Code-Standards-Icon"
+
+msgid "Cloud Upload Icon"
+msgstr ""
+
+msgid "Cloud Saved Icon"
+msgstr ""
+
+msgid "Car Icon"
+msgstr "Auto-Icon"
+
+msgid "Camera (alt) Icon"
+msgstr ""
+
+msgid "Calculator Icon"
+msgstr "Rechner-Icon"
+
+msgid "Button Icon"
+msgstr "Button-Icon"
+
+msgid "Businessperson Icon"
+msgstr ""
+
+msgid "Tracking Icon"
+msgstr ""
+
+msgid "Topics Icon"
+msgstr "Themen-Icon"
+
+msgid "Replies Icon"
+msgstr "Antworten-Icon"
+
+msgid "PM Icon"
+msgstr ""
+
+msgid "Friends Icon"
+msgstr "Freunde-Icon"
+
+msgid "Community Icon"
+msgstr "Community-Icon"
+
+msgid "BuddyPress Icon"
+msgstr "BuddyPress-Icon"
+
+msgid "bbPress Icon"
+msgstr "bbPress-Icon"
+
+msgid "Activity Icon"
+msgstr "Aktivität-Icon"
+
+msgid "Book (alt) Icon"
+msgstr ""
+
+msgid "Block Default Icon"
+msgstr "Block-Standard-Icon"
+
+msgid "Bell Icon"
+msgstr "Glocke-Icon"
+
+msgid "Beer Icon"
+msgstr "Bier-Icon"
+
+msgid "Bank Icon"
+msgstr "Bank-Icon"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Up (alt) Icon"
+msgstr ""
+
+msgid "Arrow Right (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Right (alt) Icon"
+msgstr ""
+
+msgid "Arrow Left (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Left (alt) Icon"
+msgstr ""
+
+msgid "Arrow Down (alt2) Icon"
+msgstr ""
+
+msgid "Arrow Down (alt) Icon"
+msgstr ""
+
+msgid "Amazon Icon"
+msgstr "Amazon-Icon"
+
+msgid "Align Wide Icon"
+msgstr ""
+
+msgid "Align Pull Right Icon"
+msgstr ""
+
+msgid "Align Pull Left Icon"
+msgstr ""
+
+msgid "Align Full Width Icon"
+msgstr ""
+
+msgid "Airplane Icon"
+msgstr "Flugzeug-Icon"
+
+msgid "Site (alt3) Icon"
+msgstr ""
+
+msgid "Site (alt2) Icon"
+msgstr ""
+
+msgid "Site (alt) Icon"
+msgstr ""
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr ""
+
+msgid "Invalid request args."
+msgstr ""
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "Du bist leider nicht berechtigt, diese Aktion durchzuführen."
+
+msgid "Blocks Using Post Meta"
+msgstr ""
+
+msgid "Next Fields PRO logo"
+msgstr "Next Fields-PRO-Logo"
+
+msgid "Next Fields PRO Logo"
+msgstr "Next Fields-PRO-Logo"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr ""
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr ""
+
+msgid "The value of icon to save."
+msgstr ""
+
+msgid "The type of icon to save."
+msgstr ""
+
+msgid "Yes Icon"
+msgstr "Ja-Icon"
+
+msgid "WordPress Icon"
+msgstr "WordPress-Icon"
+
+msgid "Warning Icon"
+msgstr "Warnung-Icon"
+
+msgid "Visibility Icon"
+msgstr "Sichtbarkeit-Icon"
+
+msgid "Vault Icon"
+msgstr "Tresorraum-Icon"
+
+msgid "Upload Icon"
+msgstr "Upload-Icon"
+
+msgid "Update Icon"
+msgstr "Aktualisieren-Icon"
+
+msgid "Unlock Icon"
+msgstr "Schloss-offen-Icon"
+
+msgid "Universal Access Icon"
+msgstr ""
+
+msgid "Undo Icon"
+msgstr "Rückgängig-Icon"
+
+msgid "Twitter Icon"
+msgstr "Twitter-Icon"
+
+msgid "Trash Icon"
+msgstr "Papierkorb-Icon"
+
+msgid "Translation Icon"
+msgstr "Übersetzung-Icon"
+
+msgid "Tickets Icon"
+msgstr "Tickets-Icon"
+
+msgid "Thumbs Up Icon"
+msgstr "Daumen-hoch-Icon"
+
+msgid "Thumbs Down Icon"
+msgstr "Daumen-runter-Icon"
+
+msgid "Text Icon"
+msgstr "Text-Icon"
+
+msgid "Testimonial Icon"
+msgstr ""
+
+msgid "Tagcloud Icon"
+msgstr "Schlagwortwolke-Icon"
+
+msgid "Tag Icon"
+msgstr "Schlagwort-Icon"
+
+msgid "Tablet Icon"
+msgstr "Tablet-Icon"
+
+msgid "Store Icon"
+msgstr "Shop-Icon"
+
+msgid "Sticky Icon"
+msgstr ""
+
+msgid "Star Half Icon"
+msgstr ""
+
+msgid "Star Filled Icon"
+msgstr ""
+
+msgid "Star Empty Icon"
+msgstr ""
+
+msgid "Sos Icon"
+msgstr "SOS-Icon"
+
+msgid "Sort Icon"
+msgstr "Sortieren-Icon"
+
+msgid "Smiley Icon"
+msgstr "Smiley-Icon"
+
+msgid "Smartphone Icon"
+msgstr "Smartphone-Icon"
+
+msgid "Slides Icon"
+msgstr "Slides-Icon"
+
+msgid "Shield Icon"
+msgstr "Schild-Icon"
+
+msgid "Share Icon"
+msgstr "Teilen-Icon"
+
+msgid "Search Icon"
+msgstr "Such-Icon"
+
+msgid "Screen Options Icon"
+msgstr ""
+
+msgid "Schedule Icon"
+msgstr "Zeitplan-Icon"
+
+msgid "Redo Icon"
+msgstr "Wiederholen-Icon"
+
+msgid "Randomize Icon"
+msgstr ""
+
+msgid "Products Icon"
+msgstr "Produkte-Icon"
+
+msgid "Pressthis Icon"
+msgstr "Pressthis-Icon"
+
+msgid "Post Status Icon"
+msgstr "Beitragsstatus-Icon"
+
+msgid "Portfolio Icon"
+msgstr "Portfolio-Icon"
+
+msgid "Plus Icon"
+msgstr "Plus-Icon"
+
+msgid "Playlist Video Icon"
+msgstr "Video-Wiedergabeliste-Icon"
+
+msgid "Playlist Audio Icon"
+msgstr "Audio-Wiedergabeliste-Icon"
+
+msgid "Phone Icon"
+msgstr "Telefon-Icon"
+
+msgid "Performance Icon"
+msgstr "Leistung-Icon"
+
+msgid "Paperclip Icon"
+msgstr "Büroklammer-Icon"
+
+msgid "No Icon"
+msgstr "Nein-Icon"
+
+msgid "Networking Icon"
+msgstr ""
+
+msgid "Nametag Icon"
+msgstr "Namensschild-Icon"
+
+msgid "Move Icon"
+msgstr "Verschieben-Icon"
+
+msgid "Money Icon"
+msgstr "Geld-Icon"
+
+msgid "Minus Icon"
+msgstr "Minus-Icon"
+
+msgid "Migrate Icon"
+msgstr "Migrieren-Icon"
+
+msgid "Microphone Icon"
+msgstr "Mikrofon-Icon"
+
+msgid "Megaphone Icon"
+msgstr "Megafon-Icon"
+
+msgid "Marker Icon"
+msgstr "Marker-Icon"
+
+msgid "Lock Icon"
+msgstr "Schloss-Icon"
+
+msgid "Location Icon"
+msgstr ""
+
+msgid "List View Icon"
+msgstr "Listenansicht-Icon"
+
+msgid "Lightbulb Icon"
+msgstr "Glühbirnen-Icon"
+
+msgid "Left Right Icon"
+msgstr "Links-Rechts-Icon"
+
+msgid "Layout Icon"
+msgstr "Layout-Icon"
+
+msgid "Laptop Icon"
+msgstr "Laptop-Icon"
+
+msgid "Info Icon"
+msgstr "Info-Icon"
+
+msgid "Index Card Icon"
+msgstr "Karteikarte-Icon"
+
+msgid "ID Icon"
+msgstr "ID-Icon"
+
+msgid "Hidden Icon"
+msgstr ""
+
+msgid "Heart Icon"
+msgstr "Herz-Icon"
+
+msgid "Hammer Icon"
+msgstr "Hammer-Icon"
+
+msgid "Groups Icon"
+msgstr "Gruppen-Icon"
+
+msgid "Grid View Icon"
+msgstr "Rasteransicht-Icon"
+
+msgid "Forms Icon"
+msgstr "Formulare-Icon"
+
+msgid "Flag Icon"
+msgstr "Flagge-Icon"
+
+msgid "Filter Icon"
+msgstr "Filter-Icon"
+
+msgid "Feedback Icon"
+msgstr "Feedback-Icon"
+
+msgid "Facebook (alt) Icon"
+msgstr ""
+
+msgid "Facebook Icon"
+msgstr "Facebook-Icon"
+
+msgid "External Icon"
+msgstr ""
+
+msgid "Email (alt) Icon"
+msgstr ""
+
+msgid "Email Icon"
+msgstr "E-Mail-Icon"
+
+msgid "Video Icon"
+msgstr "Video-Icon"
+
+msgid "Unlink Icon"
+msgstr "Link-entfernen-Icon"
+
+msgid "Underline Icon"
+msgstr "Unterstreichen-Icon"
+
+msgid "Text Color Icon"
+msgstr "Textfarbe-Icon"
+
+msgid "Table Icon"
+msgstr "Tabelle-Icon"
+
+msgid "Strikethrough Icon"
+msgstr "Durchgestrichen-Icon"
+
+msgid "Spellcheck Icon"
+msgstr "Rechtschreibprüfung-Icon"
+
+msgid "Remove Formatting Icon"
+msgstr "Formatierung-entfernen-Icon"
+
+msgid "Quote Icon"
+msgstr "Zitat-Icon"
+
+msgid "Paste Word Icon"
+msgstr ""
+
+msgid "Paste Text Icon"
+msgstr ""
+
+msgid "Paragraph Icon"
+msgstr "Absatz-Icon"
+
+msgid "Outdent Icon"
+msgstr "Ausrücken-Icon"
+
+msgid "Kitchen Sink Icon"
+msgstr ""
+
+msgid "Justify Icon"
+msgstr "Blocksatz-Icon"
+
+msgid "Italic Icon"
+msgstr "Kursiv-Icon"
+
+msgid "Insert More Icon"
+msgstr ""
+
+msgid "Indent Icon"
+msgstr "Einrücken-Icon"
+
+msgid "Help Icon"
+msgstr "Hilfe-Icon"
+
+msgid "Expand Icon"
+msgstr ""
+
+msgid "Contract Icon"
+msgstr "Vertrag-Icon"
+
+msgid "Code Icon"
+msgstr "Code-Icon"
+
+msgid "Break Icon"
+msgstr "Umbruch-Icon"
+
+msgid "Bold Icon"
+msgstr "Fett-Icon"
+
+msgid "Edit Icon"
+msgstr "Bearbeiten-Icon"
+
+msgid "Download Icon"
+msgstr "Download-Icon"
+
+msgid "Dismiss Icon"
+msgstr "Abweisen-Icon"
+
+msgid "Desktop Icon"
+msgstr "Desktop-Icon"
+
+msgid "Dashboard Icon"
+msgstr "Dashboard-Icon"
+
+msgid "Cloud Icon"
+msgstr ""
+
+msgid "Clock Icon"
+msgstr "Uhr-Icon"
+
+msgid "Clipboard Icon"
+msgstr ""
+
+msgid "Chart Pie Icon"
+msgstr "Tortendiagramm-Icon"
+
+msgid "Chart Line Icon"
+msgstr "Liniendiagramm-Icon"
+
+msgid "Chart Bar Icon"
+msgstr "Balkendiagramm-Icon"
+
+msgid "Chart Area Icon"
+msgstr "Flächendiagramm-Icon"
+
+msgid "Category Icon"
+msgstr "Kategorie-Icon"
+
+msgid "Cart Icon"
+msgstr "Warenkorb-Icon"
+
+msgid "Carrot Icon"
+msgstr "Karotte-Icon"
+
+msgid "Camera Icon"
+msgstr "Kamera-Icon"
+
+msgid "Calendar (alt) Icon"
+msgstr ""
+
+msgid "Calendar Icon"
+msgstr "Kalender-Icon"
+
+msgid "Businesswoman Icon"
+msgstr "Geschäftsfrau-Icon"
+
+msgid "Building Icon"
+msgstr "Gebäude-Icon"
+
+msgid "Book Icon"
+msgstr "Buch-Icon"
+
+msgid "Backup Icon"
+msgstr "Backup-Icon"
+
+msgid "Awards Icon"
+msgstr "Auszeichnungen-Icon"
+
+msgid "Art Icon"
+msgstr "Kunst-Icon"
+
+msgid "Arrow Up Icon"
+msgstr "Pfeil-nach-oben-Icon"
+
+msgid "Arrow Right Icon"
+msgstr "Pfeil-nach-rechts-Icon"
+
+msgid "Arrow Left Icon"
+msgstr "Pfeil-nach-links-Icon"
+
+msgid "Arrow Down Icon"
+msgstr "Pfeil-nach-unten-Icon"
+
+msgid "Archive Icon"
+msgstr "Archiv-Icon"
+
+msgid "Analytics Icon"
+msgstr "Analyse-Icon"
+
+msgid "Align Right Icon"
+msgstr "Rechtsbündig-Icon"
+
+msgid "Align None Icon"
+msgstr ""
+
+msgid "Align Left Icon"
+msgstr "Linksbündig-Icon"
+
+msgid "Align Center Icon"
+msgstr "Zentriert-Icon"
+
+msgid "Album Icon"
+msgstr "Album-Icon"
+
+msgid "Users Icon"
+msgstr "Benutzer-Icon"
+
+msgid "Tools Icon"
+msgstr "Werkzeuge-Icon"
+
+msgid "Site Icon"
+msgstr "Website-Icon"
+
+msgid "Settings Icon"
+msgstr "Einstellungen-Icon"
+
+msgid "Post Icon"
+msgstr "Beitrag-Icon"
+
+msgid "Plugins Icon"
+msgstr "Plugins-Icon"
+
+msgid "Page Icon"
+msgstr "Seite-Icon"
+
+msgid "Network Icon"
+msgstr "Netzwerk-Icon"
+
+msgid "Multisite Icon"
+msgstr "Multisite-Icon"
+
+msgid "Media Icon"
+msgstr "Medien-Icon"
+
+msgid "Links Icon"
+msgstr "Links-Icon"
+
+msgid "Home Icon"
+msgstr "Home-Icon"
+
+msgid "Customizer Icon"
+msgstr "Customizer-Icon"
+
+msgid "Comments Icon"
+msgstr "Kommentare-Icon"
+
+msgid "Collapse Icon"
+msgstr ""
+
+msgid "Appearance Icon"
+msgstr ""
+
+msgid "Generic Icon"
+msgstr ""
+
+msgid "Icon picker requires a value."
+msgstr ""
+
+msgid "Icon picker requires an icon type."
+msgstr ""
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+
+msgid "No results found for that search term"
+msgstr "Es wurden keine Ergebnisse für diesen Suchbegriff gefunden."
+
+msgid "Array"
+msgstr "Array"
+
+msgid "String"
+msgstr "Zeichenfolge"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr ""
+
+msgid "Select where content editors can choose the icon from."
+msgstr ""
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr ""
+
+msgid "Browse Media Library"
+msgstr "Mediathek durchsuchen"
+
+msgid "The currently selected image preview"
+msgstr ""
+
+msgid "Click to change the icon in the Media Library"
+msgstr ""
+
+msgid "Search icons..."
+msgstr "Icons suchen …"
+
+msgid "Media Library"
+msgstr "Mediathek"
+
+msgid "Dashicons"
+msgstr "Dashicons"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+
+msgid "Icon Picker"
+msgstr "Icon-Wähler"
+
+msgid "JSON Load Paths"
+msgstr ""
+
+msgid "JSON Save Paths"
+msgstr ""
+
+msgid "Registered Next Fields Forms"
+msgstr "Registrierte Next Fields-Formulare"
+
+msgid "Shortcode Enabled"
+msgstr "Shortcode aktiviert"
+
+msgid "Field Settings Tabs Enabled"
+msgstr ""
+
+msgid "Field Type Modal Enabled"
+msgstr ""
+
+msgid "Admin UI Enabled"
+msgstr ""
+
+msgid "Block Preloading Enabled"
+msgstr ""
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr ""
+
+msgid "Blocks Per API Version"
+msgstr ""
+
+msgid "Registered Next Fields Blocks"
+msgstr "Registrierte Next Fields-Blöcke"
+
+msgid "Light"
+msgstr "Leicht"
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "REST API Format"
+msgstr "REST-API-Format"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "Registrierte Optionsseiten (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "Registrierte Optionsseiten (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "Registrierte Optionsseiten (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr ""
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "Registrierte Taxonomien (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "Registrierte Taxonomien (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "Registrierte Inhaltstypen (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "Registrierte Inhaltstypen (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr ""
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr ""
+
+msgid "Number of Fields by Field Type"
+msgstr ""
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr ""
+
+msgid "Field Groups Enabled for REST API"
+msgstr ""
+
+msgid "Registered Field Groups (JSON)"
+msgstr "Registrierte Feldgruppen (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "Registrierte Feldgruppen (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "Registrierte Feldgruppen (UI)"
+
+msgid "Active Plugins"
+msgstr "Aktive Plugins"
+
+msgid "Parent Theme"
+msgstr "Übergeordnetes Theme"
+
+msgid "Active Theme"
+msgstr "Aktives Theme"
+
+msgid "Is Multisite"
+msgstr "Ist Multisite"
+
+msgid "MySQL Version"
+msgstr "MySQL-Version"
+
+msgid "WordPress Version"
+msgstr "WordPress-Version"
+
+msgid "Subscription Expiry Date"
+msgstr "Ablaufdatum des Abonnements"
+
+msgid "License Status"
+msgstr "Lizenzstatus"
+
+msgid "License Type"
+msgstr "Lizenz-Typ"
+
+msgid "Licensed URL"
+msgstr "Lizensierte URL"
+
+msgid "License Activated"
+msgstr "Lizenz aktiviert"
+
+msgid "Free"
+msgstr "Kostenlos"
+
+msgid "Plugin Type"
+msgstr "Plugin-Typ"
+
+msgid "Plugin Version"
+msgstr "Plugin-Version"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr ""
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+
+msgid "Dismiss permanently"
+msgstr "Dauerhaft verwerfen"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr ""
+
+msgid "Has no term selected"
+msgstr ""
+
+msgid "Has any term selected"
+msgstr ""
+
+msgid "Terms do not contain"
+msgstr "Begriffe enthalten nicht"
+
+msgid "Terms contain"
+msgstr "Begriffe enthalten"
+
+msgid "Term is not equal to"
+msgstr "Begriff ist ungleich"
+
+msgid "Term is equal to"
+msgstr "Begriff ist gleich"
+
+msgid "Has no user selected"
+msgstr ""
+
+msgid "Has any user selected"
+msgstr ""
+
+msgid "Users do not contain"
+msgstr "Benutzer enthalten nicht"
+
+msgid "Users contain"
+msgstr "Benutzer enthalten"
+
+msgid "User is not equal to"
+msgstr "Benutzer ist ungleich"
+
+msgid "User is equal to"
+msgstr "Benutzer ist gleich"
+
+msgid "Has no page selected"
+msgstr ""
+
+msgid "Has any page selected"
+msgstr ""
+
+msgid "Pages do not contain"
+msgstr "Seiten enthalten nicht"
+
+msgid "Pages contain"
+msgstr "Seiten enthalten"
+
+msgid "Page is not equal to"
+msgstr "Seite ist ungleich"
+
+msgid "Page is equal to"
+msgstr "Seite ist gleich"
+
+msgid "Has no relationship selected"
+msgstr ""
+
+msgid "Has any relationship selected"
+msgstr ""
+
+msgid "Has no post selected"
+msgstr ""
+
+msgid "Has any post selected"
+msgstr ""
+
+msgid "Posts do not contain"
+msgstr "Beiträge enthalten nicht"
+
+msgid "Posts contain"
+msgstr "Beiträge enthalten"
+
+msgid "Post is not equal to"
+msgstr "Beitrag ist ungleich"
+
+msgid "Post is equal to"
+msgstr "Beitrag ist gleich"
+
+msgid "Relationships do not contain"
+msgstr "Beziehungen enthalten nicht"
+
+msgid "Relationships contain"
+msgstr "Beziehungen enthalten"
+
+msgid "Relationship is not equal to"
+msgstr "Beziehung ist ungleich"
+
+msgid "Relationship is equal to"
+msgstr "Beziehung ist gleich"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Next Fields-Felder"
+
+msgid "Next Fields PRO Feature"
+msgstr "Next Fields-PRO-Funktion"
+
+msgid "Renew PRO to Unlock"
+msgstr "PRO-Lizenz zum Freischalten erneuern"
+
+msgid "Renew PRO License"
+msgstr "PRO-Lizenz erneuern"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "PRO-Felder können ohne aktive Lizenz nicht bearbeitet werden."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Bitte aktiviere deine Next Fields-PRO-Lizenz, um Feldgruppen bearbeiten zu können, die einem Next Fields-Block zugewiesen wurden."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr ""
+"Bitte aktiviere deine Next Fields-PRO-Lizenz, um diese Optionsseite zu bearbeiten."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Bitte kontaktiere den Administrator oder Entwickler deiner Website für mehr Details."
+
+msgid "Learn&nbsp;more"
+msgstr "Mehr&nbsp;erfahren"
+
+msgid "Hide&nbsp;details"
+msgstr "Details&nbsp;verbergen"
+
+msgid "Show&nbsp;details"
+msgstr "Details&nbsp;anzeigen"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - gerendert via %3$s"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Next Fields-PRO-Lizenz erneuern"
+
+msgid "Renew License"
+msgstr "Lizenz verlängern"
+
+msgid "Manage License"
+msgstr "Lizenz verwalten"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "Die „Hoch“-Position wird im Block-Editor nicht unterstützt"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Upgrade auf Next Fields"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+
+msgid "Add Options Page"
+msgstr "Optionen-Seite hinzufügen"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "Wird im Editor als Platzhalter für den Titel verwendet."
+
+msgid "Title Placeholder"
+msgstr "Titel-Platzhalter"
+
+msgid "4 Months Free"
+msgstr "4 Monate kostenlos"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(Duplikat von %s)"
+
+msgid "Select Options Pages"
+msgstr "Options-Seite auswählen"
+
+msgid "Duplicate taxonomy"
+msgstr "Taxonomie duplizieren"
+
+msgid "Create taxonomy"
+msgstr "Taxonomie erstellen"
+
+msgid "Duplicate post type"
+msgstr "Inhalttyp duplizieren"
+
+msgid "Create post type"
+msgstr "Inhaltstyp erstellen"
+
+msgid "Link field groups"
+msgstr "Feldgruppen verlinken"
+
+msgid "Add fields"
+msgstr "Felder hinzufügen"
+
+msgid "This Field"
+msgstr "Dieses Feld"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Support"
+msgstr "Hilfe"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "wird entwickelt und gewartet von"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr "Füge %s zu den Positions-Optionen der ausgewählten Feldgruppen hinzu."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+
+msgid "Target Field"
+msgstr "Ziel-Feld"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr ""
+"Ein Feld mit den ausgewählten Werten aktualisieren, auf diese ID zurückverweisend"
+
+msgid "Bidirectional"
+msgstr "Bidirektional"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "%s Feld"
+
+msgid "Select Multiple"
+msgstr "Mehrere auswählen"
+
+msgid "WP Engine logo"
+msgstr "Logo von WP Engine"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr ""
+"Erlaubt sind Kleinbuchstaben, Unterstriche (_) und Striche (-), maximal 32 Zeichen."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "Der Name der Berechtigung, um Begriffe dieser Taxonomie zuzuordnen."
+
+msgid "Assign Terms Capability"
+msgstr "Begriffs-Berechtigung zuordnen"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "Der Name der Berechtigung, um Begriffe dieser Taxonomie zu löschen."
+
+msgid "Delete Terms Capability"
+msgstr "Begriffs-Berechtigung löschen"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "Der Name der Berechtigung, um Begriffe dieser Taxonomie zu bearbeiten."
+
+msgid "Edit Terms Capability"
+msgstr "Begriffs-Berechtigung bearbeiten"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "Der Name der Berechtigung, um Begriffe dieser Taxonomie zu verwalten."
+
+msgid "Manage Terms Capability"
+msgstr "Begriffs-Berechtigung verwalten"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Legt fest, ob Beiträge von den Suchergebnissen und Taxonomie-Archivseiten ausgeschlossen werden sollen."
+
+msgid "More Tools from WP Engine"
+msgstr "Mehr Werkzeuge von WP Engine"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "Gebaut für alle, die mit WordPress bauen, vom Team bei %s"
+
+msgid "View Pricing & Upgrade"
+msgstr "Preise anzeigen und Upgrade installieren"
+
+msgid "Learn More"
+msgstr "Weitere Informationen"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr "Schalte erweiterte Funktionen frei und erschaffe noch mehr mit Next Fields"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s Felder"
+
+msgid "No terms"
+msgstr "Keine Begriffe"
+
+msgid "No post types"
+msgstr "Keine Inhaltstypen"
+
+msgid "No posts"
+msgstr "Keine Beiträge"
+
+msgid "No taxonomies"
+msgstr "Keine Taxonomien"
+
+msgid "No field groups"
+msgstr "Keine Feldgruppen"
+
+msgid "No fields"
+msgstr "Keine Felder"
+
+msgid "No description"
+msgstr "Keine Beschreibung"
+
+msgid "Any post status"
+msgstr "Jeder Beitragsstatus"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Dieser Taxonomie-Schlüssel stammt von einer anderen Taxonomie außerhalb von Next Fields und kann nicht verwendet werden."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Dieser Taxonomie-Schlüssel stammt von einer anderen Taxonomie in Next Fields und kann nicht verwendet werden."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Der Taxonomie-Schlüssel darf nur Kleinbuchstaben, Unterstriche und Trennstriche enthalten."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "Der Taxonomie-Schlüssel muss kürzer als 32 Zeichen sein."
+
+msgid "No Taxonomies found in Trash"
+msgstr "Es wurden keine Taxonomien im Papierkorb gefunden"
+
+msgid "No Taxonomies found"
+msgstr "Es wurden keine Taxonomien gefunden"
+
+msgid "Search Taxonomies"
+msgstr "Taxonomien suchen"
+
+msgid "View Taxonomy"
+msgstr "Taxonomie anzeigen"
+
+msgid "New Taxonomy"
+msgstr "Neue Taxonomie"
+
+msgid "Edit Taxonomy"
+msgstr "Taxonomie bearbeiten"
+
+msgid "Add New Taxonomy"
+msgstr "Neue Taxonomie hinzufügen"
+
+msgid "No Post Types found in Trash"
+msgstr "Es wurden keine Inhaltstypen im Papierkorb gefunden"
+
+msgid "No Post Types found"
+msgstr "Es wurden keine Inhaltstypen gefunden"
+
+msgid "Search Post Types"
+msgstr "Inhaltstypen suchen"
+
+msgid "View Post Type"
+msgstr "Inhaltstyp anzeigen"
+
+msgid "New Post Type"
+msgstr "Neuer Inhaltstyp"
+
+msgid "Edit Post Type"
+msgstr "Inhaltstyp bearbeiten"
+
+msgid "Add New Post Type"
+msgstr "Neuen Inhaltstyp hinzufügen"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Dieser Inhaltstyp-Schlüssel stammt von einem anderen Inhaltstyp außerhalb von Next Fields und kann nicht verwendet werden."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Dieser Inhaltstyp-Schlüssel stammt von einem anderen Inhaltstyp in Next Fields und kann nicht verwendet werden."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Dieses Feld darf kein von WordPress <a href=\"%s\" target=\"_blank\">reservierter Begriff</a> sein."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Der Inhaltstyp-Schlüssel darf nur Kleinbuchstaben, Unterstriche und Trennstriche enthalten."
+
+msgid "The post type key must be under 20 characters."
+msgstr "Der Inhaltstyp-Schlüssel muss kürzer als 20 Zeichen sein."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Es wird nicht empfohlen, dieses Feld in Next Fields-Blöcken zu verwenden."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"Zeigt den WordPress-WYSIWYG-Editor an, wie er in Beiträgen und Seiten zu sehen ist, und ermöglicht so eine umfangreiche Textbearbeitung, die auch Multimedia-Inhalte zulässt."
+
+msgid "WYSIWYG Editor"
+msgstr "WYSIWYG-Editor"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Ermöglicht die Auswahl von einem oder mehreren Benutzern, die zur Erstellung von Beziehungen zwischen Datenobjekten verwendet werden können."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr ""
+"Eine Texteingabe, die speziell für die Speicherung von Webadressen entwickelt wurde."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"Ein Schalter, mit dem ein Wert von 1 oder 0 (ein oder aus, wahr oder falsch usw.) auswählt werden kann. Kann als stilisierter Schalter oder Kontrollkästchen dargestellt werden."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Eine interaktive Benutzeroberfläche zum Auswählen einer Zeit. Das Zeitformat kann in den Feldeinstellungen angepasst werden."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr ""
+"Eine einfache Eingabe in Form eines Textbereiches zum Speichern von Textabsätzen."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr ""
+"Eine einfache Texteingabe, nützlich für die Speicherung einzelner Zeichenfolgen."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Ermöglicht die Auswahl von einem oder mehreren Taxonomiebegriffen auf der Grundlage der in den Feldeinstellungen angegebenen Kriterien und Optionen."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr ""
+"Eine Dropdown-Liste mit einer von dir angegebenen Auswahl an Wahlmöglichkeiten."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"Ein Schieberegler-Eingabefeld für numerische Zahlenwerte in einem festgelegten Bereich."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"Eine Gruppe von Radiobuttons, die es dem Benutzer ermöglichen, eine einzelne Auswahl aus von dir angegebenen Werten zu treffen."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Eine interaktive und anpassbare Benutzeroberfläche zur Auswahl einer beliebigen Anzahl von Beiträgen, Seiten oder Inhaltstypen-Elemente mit der Option zum Suchen. "
+
+msgid "An input for providing a password using a masked field."
+msgstr "Ein Passwort-Feld, das die Eingabe maskiert."
+
+msgid "Filter by Post Status"
+msgstr "Nach Beitragsstatus filtern"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"Ein interaktives Drop-down-Menü zur Auswahl von einem oder mehreren Beiträgen, Seiten, individuellen Inhaltstypen oder Archiv-URLs mit der Option zur Suche."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"Ein interaktives Feld zum Einbetten von Videos, Bildern, Tweets, Audio und anderen Inhalten unter Verwendung der nativen WordPress-oEmbed-Funktionalität."
+
+msgid "An input limited to numerical values."
+msgstr "Eine auf numerische Werte beschränkte Eingabe."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr ""
+"Nutzt den nativen WordPress-Mediendialog zum Hochladen oder Auswählen von Bildern."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Bietet die Möglichkeit zur Gruppierung von Feldern, um Daten und den Bearbeiten-Bildschirm besser zu strukturieren."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Eine interaktive Benutzeroberfläche zur Auswahl eines Standortes unter Verwendung von Google Maps. Benötigt einen Google-Maps-API-Schlüssel und eine zusätzliche Konfiguration für eine korrekte Anzeige."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr ""
+"Nutzt den nativen WordPress-Mediendialog zum Hochladen oder Auswählen von Dateien."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr ""
+"Ein Texteingabefeld, das speziell für die Speicherung von E-Mail-Adressen entwickelt wurde."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Eine interaktive Benutzeroberfläche zur Auswahl von Datum und Uhrzeit. Das zurückgegebene Datumsformat kann in den Feldeinstellungen angepasst werden."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Eine interaktive Benutzeroberfläche zur Auswahl eines Datums. Das zurückgegebene Datumsformat kann in den Feldeinstellungen angepasst werden."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr ""
+"Eine interaktive Benutzeroberfläche zur Auswahl einer Farbe, oder zur Eingabe eines Hex-Wertes."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"Eine Gruppe von Auswahlkästchen, die du festlegst, aus denen der Benutzer einen oder mehrere Werte auswählen kann."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"Eine Gruppe von Buttons mit von dir festgelegten Werten. Die Benutzer können eine Option aus den angegebenen Werten auswählen."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Klon"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Erweitert"
+
+msgid "JSON (newer)"
+msgstr "JSON (neuer)"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Invalid post ID."
+msgstr "Die Beitrags-ID ist ungültig."
+
+msgid "Invalid post type selected for review."
+msgstr "Der für die Betrachtung ausgewählte Inhaltstyp ist ungültig."
+
+msgid "More"
+msgstr "Mehr"
+
+msgid "Tutorial"
+msgstr "Anleitung"
+
+msgid "Select Field"
+msgstr "Feld auswählen"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Probiere es mit einem anderen Suchbegriff oder durchsuche %s"
+
+msgid "Popular fields"
+msgstr "Beliebte Felder"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "Es wurden keine Suchergebnisse für ‚%s‘ gefunden"
+
+msgid "Search fields..."
+msgstr "Felder suchen ..."
+
+msgid "Select Field Type"
+msgstr "Feldtyp auswählen"
+
+msgid "Popular"
+msgstr "Beliebt"
+
+msgid "Add Taxonomy"
+msgstr "Taxonomie hinzufügen"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr ""
+"Erstelle individuelle Taxonomien, um die Inhalte von Inhaltstypen zu kategorisieren"
+
+msgid "Add Your First Taxonomy"
+msgstr "Deine erste Taxonomie hinzufügen"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "Hierarchische Taxonomien können untergeordnete haben (wie Kategorien)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr "Macht eine Taxonomie sichtbar im Frontend und im Admin-Dashboard."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr ""
+"Einer oder mehrere Inhaltstypen, die mit dieser Taxonomie kategorisiert werden können."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "genre"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Genre"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Genres"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"Optionalen individuellen Controller verwenden anstelle von „WP_REST_Terms_Controller“."
+
+msgid "Expose this post type in the REST API."
+msgstr "Diesen Inhaltstyp in der REST-API anzeigen."
+
+msgid "Customize the query variable name"
+msgstr "Den Namen der Abfrage-Variable anpassen"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Begriffe können über den unschicken Permalink abgerufen werden, z. B. {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Über-/untergeordnete Begriffe in URLs von hierarchischen Taxonomien."
+
+msgid "Customize the slug used in the URL"
+msgstr "Passe die Titelform an, die in der URL genutzt wird"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Permalinks sind für diese Taxonomie deaktiviert."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+
+msgid "Taxonomy Key"
+msgstr "Taxonomie-Schlüssel"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "Wähle den Permalink-Typ, der für diese Taxonomie genutzt werden soll."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr ""
+"Anzeigen einer Spalte für die Taxonomie in der Listenansicht der Inhaltstypen."
+
+msgid "Show Admin Column"
+msgstr "Admin-Spalte anzeigen"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Die Taxonomie im Schnell- und Mehrfach-Bearbeitungsbereich anzeigen."
+
+msgid "Quick Edit"
+msgstr "Schnellbearbeitung"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr ""
+"Listet die Taxonomie in den Steuerelementen des Schlagwortwolke-Widgets auf."
+
+msgid "Tag Cloud"
+msgstr "Schlagwort-Wolke"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"Ein PHP-Funktionsname, der zum Bereinigen von Taxonomiedaten aufgerufen werden soll, die von einer Metabox gespeichert wurden."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Metabox-Bereinigungs-Callback"
+
+msgid "Register Meta Box Callback"
+msgstr "Metabox-Callback registrieren"
+
+msgid "No Meta Box"
+msgstr "Keine Metabox"
+
+msgid "Custom Meta Box"
+msgstr "Individuelle Metabox"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Meta Box"
+msgstr "Metabox"
+
+msgid "Categories Meta Box"
+msgstr "Kategorien-Metabox"
+
+msgid "Tags Meta Box"
+msgstr "Schlagwörter-Metabox"
+
+msgid "A link to a tag"
+msgstr "Ein Link zu einem Schlagwort"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "Ein Link zu einer Taxonomie %s"
+
+msgid "Tag Link"
+msgstr "Schlagwort-Link"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+
+msgid "← Go to tags"
+msgstr "← Zu Schlagwörtern gehen"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+
+msgid "Back To Items"
+msgstr "Zurück zu den Elementen"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← Zu %s gehen"
+
+msgid "Tags list"
+msgstr "Schlagwörter-Liste"
+
+msgid "Assigns text to the table hidden heading."
+msgstr ""
+
+msgid "Tags list navigation"
+msgstr "Navigation der Schlagwörterliste"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr ""
+
+msgid "Filter by category"
+msgstr "Nach Kategorie filtern"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr ""
+
+msgid "Filter By Item"
+msgstr "Filtern nach Element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "Nach %s filtern"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr ""
+"Beschreibt das Beschreibungsfeld in der Schlagwörter-bearbeiten-Ansicht."
+
+msgid "Description Field Description"
+msgstr "Beschreibung des Beschreibungfeldes"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr ""
+"Beschreibt das übergeordnete Feld in der Schlagwörter-bearbeiten-Ansicht."
+
+msgid "Parent Field Description"
+msgstr "Beschreibung des übergeordneten Feldes"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"Die Titelform ist die URL-freundliche Version des Namens. Sie besteht üblicherweise aus Kleinbuchstaben und zudem nur aus Buchstaben, Zahlen und Bindestrichen."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Beschreibt das Titelform-Feld in der Schlagwörter-bearbeiten-Ansicht."
+
+msgid "Slug Field Description"
+msgstr "Beschreibung des Titelformfeldes"
+
+msgid "The name is how it appears on your site"
+msgstr "Der Name ist das, was auf deiner Website angezeigt wird"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Beschreibt das Namensfeld in der Schlagwörter-bearbeiten-Ansicht."
+
+msgid "Name Field Description"
+msgstr "Beschreibung des Namenfeldes"
+
+msgid "No tags"
+msgstr "Keine Schlagwörter"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+
+msgid "No Terms"
+msgstr "Keine Begriffe"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "Keine %s-Taxonomien"
+
+msgid "No tags found"
+msgstr "Es wurden keine Schlagwörter gefunden"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+
+msgid "Not Found"
+msgstr "Nicht gefunden"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr ""
+
+msgid "Most Used"
+msgstr "Am häufigsten verwendet"
+
+msgid "Choose from the most used tags"
+msgstr "Wähle aus den meistgenutzten Schlagwörtern"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Choose From Most Used"
+msgstr "Wähle aus den Meistgenutzten"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "Wähle aus den meistgenutzten %s"
+
+msgid "Add or remove tags"
+msgstr "Schlagwörter hinzufügen oder entfernen"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+
+msgid "Add Or Remove Items"
+msgstr "Elemente hinzufügen oder entfernen"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "%s hinzufügen oder entfernen"
+
+msgid "Separate tags with commas"
+msgstr "Schlagwörter durch Kommas trennen"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+
+msgid "Separate Items With Commas"
+msgstr "Trenne Elemente mit Kommas"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "Trenne %s durch Kommas"
+
+msgid "Popular Tags"
+msgstr "Beliebte Schlagwörter"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+"Zugeordneter Text für beliebte Elemente. Wird nur für nicht-hierarchische Taxonomien verwendet."
+
+msgid "Popular Items"
+msgstr "Beliebte Elemente"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "Beliebte %s"
+
+msgid "Search Tags"
+msgstr "Schlagwörter suchen"
+
+msgid "Assigns search items text."
+msgstr ""
+
+msgid "Parent Category:"
+msgstr "Übergeordnete Kategorie:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr ""
+"Den Text des übergeordneten Elements zuordnen, aber mit einem Doppelpunkt (:) am Ende."
+
+msgid "Parent Item With Colon"
+msgstr "Übergeordnetes Element mit Doppelpunkt"
+
+msgid "Parent Category"
+msgstr "Übergeordnete Kategorie"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+"Zugeordneter Text für übergeordnete Elemente. Wird nur für hierarchische Taxonomien verwendet."
+
+msgid "Parent Item"
+msgstr "Übergeordnetes Element"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "Übergeordnete Taxonomie %s"
+
+msgid "New Tag Name"
+msgstr "Neuer Schlagwortname"
+
+msgid "Assigns the new item name text."
+msgstr ""
+
+msgid "New Item Name"
+msgstr "Name des neuen Elements"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Neuer %s-Name"
+
+msgid "Add New Tag"
+msgstr "Ein neues Schlagwort hinzufügen"
+
+msgid "Assigns the add new item text."
+msgstr ""
+
+msgid "Update Tag"
+msgstr "Schlagwort aktualisieren"
+
+msgid "Assigns the update item text."
+msgstr ""
+
+msgid "Update Item"
+msgstr "Element aktualisieren"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "%s aktualisieren"
+
+msgid "View Tag"
+msgstr "Schlagwort anzeigen"
+
+msgid "In the admin bar to view term during editing."
+msgstr ""
+
+msgid "Edit Tag"
+msgstr "Schlagwort bearbeiten"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "Oben in der Editoransicht, wenn ein Begriff bearbeitet wird."
+
+msgid "All Tags"
+msgstr "Alle Schlagwörter"
+
+msgid "Assigns the all items text."
+msgstr ""
+
+msgid "Assigns the menu name text."
+msgstr ""
+
+msgid "Menu Label"
+msgstr "Menü-Beschriftung"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Aktive Taxonomien sind aktiviert und in WordPress registriert."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "Eine beschreibende Zusammenfassung der Taxonomie."
+
+msgid "A descriptive summary of the term."
+msgstr "Eine beschreibende Zusammenfassung des Begriffs."
+
+msgid "Term Description"
+msgstr "Beschreibung des Begriffs"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr ""
+"Einzelnes Wort, keine Leerzeichen. Unterstriche und Bindestriche erlaubt."
+
+msgid "Term Slug"
+msgstr "Begriffs-Titelform"
+
+msgid "The name of the default term."
+msgstr "Der Name des Standardbegriffs."
+
+msgid "Term Name"
+msgstr "Name des Begriffs"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+
+msgid "Default Term"
+msgstr "Standardbegriff"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+
+msgid "Sort Terms"
+msgstr "Begriffe sortieren"
+
+msgid "Add Post Type"
+msgstr "Inhaltstyp hinzufügen"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Erweitere die Funktionalität von WordPress über Standard-Beiträge und -Seiten hinaus mit individuellen Inhaltstypen."
+
+msgid "Add Your First Post Type"
+msgstr "Deinen ersten Inhaltstyp hinzufügen"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Ich weiß, was ich tue, zeig mir alle Optionen."
+
+msgid "Advanced Configuration"
+msgstr "Erweiterte Konfiguration"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "Hierarchische Inhaltstypen können untergeordnete haben (wie Seiten)."
+
+msgid "Hierarchical"
+msgstr "Hierarchisch"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Sichtbar im Frontend und im Admin-Dashboard."
+
+msgid "Public"
+msgstr "Öffentlich"
+
+#. translators: example post type
+msgid "movie"
+msgstr "Film"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr ""
+"Nur Kleinbuchstaben, Unterstriche und Bindestriche, maximal 20 Zeichen."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Film"
+
+msgid "Singular Label"
+msgstr "Beschriftung (Einzahl)"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Filme"
+
+msgid "Plural Label"
+msgstr "Beschriftung (Mehrzahl)"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"Optionalen individuellen Controller verwenden anstelle von „WP_REST_Posts_Controller“."
+
+msgid "Controller Class"
+msgstr "Controller-Klasse"
+
+msgid "The namespace part of the REST API URL."
+msgstr "Der Namensraum-Teil der REST-API-URL."
+
+msgid "Namespace Route"
+msgstr "Namensraum-Route"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "Die Basis-URL für REST-API-URLs des Inhalttyps."
+
+msgid "Base URL"
+msgstr "Basis-URL"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Zeigt diesen Inhalttyp in der REST-API. Wird zur Verwendung im Block-Editor benötigt."
+
+msgid "Show In REST API"
+msgstr "In der REST-API anzeigen"
+
+msgid "Customize the query variable name."
+msgstr "Den Namen der Abfrage-Variable anpassen."
+
+msgid "Query Variable"
+msgstr "Abfrage-Variable"
+
+msgid "No Query Variable Support"
+msgstr "Keine Unterstützung von Abfrage-Variablen"
+
+msgid "Custom Query Variable"
+msgstr "Individuelle Abfrage-Variable"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Elemente können über den unschicken Permalink abgerufen werden, z. B. {post_type}={post_slug}."
+
+msgid "Query Variable Support"
+msgstr "Unterstützung von Abfrage-Variablen"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+
+msgid "Publicly Queryable"
+msgstr "Öffentlich abfragbar"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Individuelle Titelform für die Archiv-URL."
+
+msgid "Archive Slug"
+msgstr "Archiv-Titelform"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+
+msgid "Archive"
+msgstr "Archiv"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr ""
+"Unterstützung für Seitennummerierung der Element-URLs, wie bei Archiven."
+
+msgid "Pagination"
+msgstr "Seitennummerierung"
+
+msgid "RSS feed URL for the post type items."
+msgstr "RSS-Feed-URL für Inhaltstyp-Elemente."
+
+msgid "Feed URL"
+msgstr "Feed-URL"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+
+msgid "Front URL Prefix"
+msgstr ""
+
+msgid "Customize the slug used in the URL."
+msgstr "Passe die Titelform an, die in der URL genutzt wird."
+
+msgid "URL Slug"
+msgstr "URL-Titelform"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Permalinks sind für diesen Inhaltstyp deaktiviert."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr ""
+
+msgid "Custom Permalink"
+msgstr "Individueller Permalink"
+
+msgid "Post Type Key"
+msgstr "Inhaltstyp-Schlüssel"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+
+msgid "Permalink Rewrite"
+msgstr "Permalink neu schreiben"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr "Elemente eines Benutzers löschen, wenn der Benutzer gelöscht wird."
+
+msgid "Delete With User"
+msgstr "Zusammen mit dem Benutzer löschen"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr "Erlaubt den Inhaltstyp zu exportieren unter „Werkzeuge“ > „Export“."
+
+msgid "Can Export"
+msgstr "Kann exportieren"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr "Du kannst optional eine Mehrzahl für Berechtigungen angeben."
+
+msgid "Plural Capability Name"
+msgstr "Name der Berechtigung (Mehrzahl)"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Wähle einen anderen Inhaltstyp aus als Basis der Berechtigungen für diesen Inhaltstyp."
+
+msgid "Singular Capability Name"
+msgstr "Name der Berechtigung (Einzahl)"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+
+msgid "Rename Capabilities"
+msgstr "Berechtigungen umbenennen"
+
+msgid "Exclude From Search"
+msgstr "Von der Suche ausschließen"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Erlaubt das Hinzufügen von Elementen zu Menüs unter „Design“ > „Menüs“. Muss aktiviert werden unter „Ansicht anpassen“."
+
+msgid "Appearance Menus Support"
+msgstr "Unterstützung für Design-Menüs"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Erscheint als Eintrag im „Neu“-Menü der Adminleiste."
+
+msgid "Show In Admin Bar"
+msgstr "In der Adminleiste anzeigen"
+
+msgid "Custom Meta Box Callback"
+msgstr "Individueller Metabox-Callback"
+
+msgid "Menu Icon"
+msgstr "Menü-Icon"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "Die Position im Seitenleisten-Menü des Admin-Dashboards."
+
+msgid "Menu Position"
+msgstr "Menü-Position"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+
+msgid "Admin Menu Parent"
+msgstr "Übergeordnetes Admin-Menü"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr ""
+
+msgid "Show In Admin Menu"
+msgstr "Im Admin-Menü anzeigen"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "Elemente können im Admin-Dashboard bearbeitet und verwaltet werden."
+
+msgid "Show In UI"
+msgstr "In der Benutzeroberfläche anzeigen"
+
+msgid "A link to a post."
+msgstr "Ein Link zu einem Beitrag."
+
+msgid "Description for a navigation link block variation."
+msgstr ""
+
+msgid "Item Link Description"
+msgstr "Beschreibung des Element-Links"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "Ein Link zu einem Inhaltstyp %s"
+
+msgid "Post Link"
+msgstr "Beitragslink"
+
+msgid "Title for a navigation link block variation."
+msgstr ""
+
+msgid "Item Link"
+msgstr "Element-Link"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "%s-Link"
+
+msgid "Post updated."
+msgstr "Der Beitrag wurde aktualisiert."
+
+msgid "In the editor notice after an item is updated."
+msgstr "Im Editor-Hinweis, nachdem ein Element aktualisiert wurde."
+
+msgid "Item Updated"
+msgstr "Das Element wurde aktualisiert"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s wurde aktualisiert."
+
+msgid "Post scheduled."
+msgstr "Der Beitrag wurde geplant."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "Im Editor-Hinweis, nachdem ein Element geplant wurde."
+
+msgid "Item Scheduled"
+msgstr "Das Element wurde geplant"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s wurde geplant."
+
+msgid "Post reverted to draft."
+msgstr "Der Beitrag wurde auf Entwurf zurückgesetzt."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr ""
+"Im Editor-Hinweis, nachdem ein Element auf Entwurf zurückgesetzt wurde."
+
+msgid "Item Reverted To Draft"
+msgstr "Das Element wurde auf Entwurf zurückgesetzt"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s wurde auf Entwurf zurückgesetzt."
+
+msgid "Post published privately."
+msgstr "Der Beitrag wurde privat veröffentlicht."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "Im Editor-Hinweis, nachdem ein Element privat veröffentlicht wurde."
+
+msgid "Item Published Privately"
+msgstr "Das Element wurde privat veröffentlicht"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s wurde privat veröffentlicht."
+
+msgid "Post published."
+msgstr "Der Beitrag wurde veröffentlicht."
+
+msgid "In the editor notice after publishing an item."
+msgstr "Im Editor-Hinweis, nachdem ein Element veröffentlicht wurde."
+
+msgid "Item Published"
+msgstr "Das Element wurde veröffentlicht"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s wurde veröffentlicht."
+
+msgid "Posts list"
+msgstr "Liste der Beiträge"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+
+msgid "Items List"
+msgstr "Elementliste"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "%s-Liste"
+
+msgid "Posts list navigation"
+msgstr "Navigation der Beiträge-Liste"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+
+msgid "Items List Navigation"
+msgstr "Navigation der Elementliste"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "%s-Listen-Navigation"
+
+msgid "Filter posts by date"
+msgstr "Beiträge nach Datum filtern"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+
+msgid "Filter Items By Date"
+msgstr "Elemente nach Datum filtern"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "%s nach Datum filtern"
+
+msgid "Filter posts list"
+msgstr "Liste mit Beiträgen filtern"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+
+msgid "Filter Items List"
+msgstr "Elemente-Liste filtern"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "%s-Liste filtern"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+
+msgid "Uploaded To This Item"
+msgstr "Zu diesem Element hochgeladen"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "Zu diesem %s hochgeladen"
+
+msgid "Insert into post"
+msgstr "In den Beitrag einfügen"
+
+msgid "As the button label when adding media to content."
+msgstr "Als Button-Beschriftung, wenn Medien zum Inhalt hinzugefügt werden."
+
+msgid "Insert Into Media Button"
+msgstr ""
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "In %s einfügen"
+
+msgid "Use as featured image"
+msgstr "Als Beitragsbild verwenden"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr ""
+"Als Button-Beschriftung, wenn ein Bild als Beitragsbild ausgewählt wird."
+
+msgid "Use Featured Image"
+msgstr "Beitragsbild verwenden"
+
+msgid "Remove featured image"
+msgstr "Beitragsbild entfernen"
+
+msgid "As the button label when removing the featured image."
+msgstr "Als Button-Beschriftung, wenn das Beitragsbild entfernt wird."
+
+msgid "Remove Featured Image"
+msgstr "Beitragsbild entfernen"
+
+msgid "Set featured image"
+msgstr "Beitragsbild festlegen"
+
+msgid "As the button label when setting the featured image."
+msgstr "Als Button-Beschriftung, wenn das Beitragsbild festgelegt wird."
+
+msgid "Set Featured Image"
+msgstr "Beitragsbild festlegen"
+
+msgid "Featured image"
+msgstr "Beitragsbild"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr ""
+
+msgid "Featured Image Meta Box"
+msgstr "Beitragsbild-Metabox"
+
+msgid "Post Attributes"
+msgstr "Beitrags-Attribute"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr ""
+"In dem Editor, der für den Titel der Beitragsattribute-Metabox verwendet wird."
+
+msgid "Attributes Meta Box"
+msgstr "Metabox-Attribute"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "%s-Attribute"
+
+msgid "Post Archives"
+msgstr "Beitragsarchiv"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Fügt ‚Inhaltstyp-Archiv‘-Elemente mit dieser Beschriftung zur Liste der Beiträge hinzu, die beim Hinzufügen von Elementen zu einem bestehenden Menü in einem individuellen Inhaltstyp mit aktivierten Archiven angezeigt werden. Erscheint nur, wenn Menüs im Modus „Live-Vorschau“ bearbeitet werden und eine individuelle Archiv-Titelform angegeben wurde."
+
+msgid "Archives Nav Menu"
+msgstr "Navigations-Menü der Archive"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "%s-Archiv"
+
+msgid "No posts found in Trash"
+msgstr "Es wurden keine Beiträge im Papierkorb gefunden"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+"Oben in der Listen-Ansicht des Inhaltstyps, wenn keine Beiträge im Papierkorb vorhanden sind."
+
+msgid "No Items Found in Trash"
+msgstr "Es wurden keine Elemente im Papierkorb gefunden"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "%s konnten nicht im Papierkorb gefunden werden"
+
+msgid "No posts found"
+msgstr "Es wurden keine Beiträge gefunden"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"Oben in der Listenansicht für Inhaltstypen, wenn es keine Beiträge zum Anzeigen gibt."
+
+msgid "No Items Found"
+msgstr "Es wurden keine Elemente gefunden"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "%s konnten nicht gefunden werden"
+
+msgid "Search Posts"
+msgstr "Beiträge suchen"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "Oben in der Elementansicht, während der Suche nach einem Element."
+
+msgid "Search Items"
+msgstr "Elemente suchen"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "%s suchen"
+
+msgid "Parent Page:"
+msgstr "Übergeordnete Seite:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "Für hierarchische Typen in der Listenansicht der Inhaltstypen."
+
+msgid "Parent Item Prefix"
+msgstr "Präfix des übergeordneten Elementes"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "%s, übergeordnet:"
+
+msgid "New Post"
+msgstr "Neuer Beitrag"
+
+msgid "New Item"
+msgstr "Neues Element"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "Neuer Inhaltstyp %s"
+
+msgid "Add New Post"
+msgstr "Neuen Beitrag hinzufügen"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "Oben in der Editoransicht, wenn ein neues Element hinzugefügt wird."
+
+msgid "Add New Item"
+msgstr "Neues Element hinzufügen"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Neu hinzufügen: %s"
+
+msgid "View Posts"
+msgstr "Beiträge anzeigen"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Wird in der Adminleiste in der Ansicht „Alle Beiträge“ angezeigt, sofern der Inhaltstyp Archive unterstützt und die Homepage kein Archiv dieses Inhaltstyps ist."
+
+msgid "View Items"
+msgstr "Elemente anzeigen"
+
+msgid "View Post"
+msgstr "Beitrag anzeigen"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "In der Adminleiste, um das Element beim Bearbeiten anzuzeigen."
+
+msgid "View Item"
+msgstr "Element anzeigen"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "%s anzeigen"
+
+msgid "Edit Post"
+msgstr "Beitrag bearbeiten"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "Oben in der Editoransicht, wenn ein Element bearbeitet wird."
+
+msgid "Edit Item"
+msgstr "Element bearbeiten"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "%s bearbeiten"
+
+msgid "All Posts"
+msgstr "Alle Beiträge"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "Im Untermenü des Inhaltstyps im Admin-Dashboard."
+
+msgid "All Items"
+msgstr "Alle Elemente"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Alle %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Name des Admin-Menüs für den Inhaltstyp."
+
+msgid "Menu Name"
+msgstr "Menüname"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr ""
+"Alle Beschriftungen unter Verwendung der Einzahl- und Mehrzahl-Beschriftungen neu generieren"
+
+msgid "Regenerate"
+msgstr "Neu generieren"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "Aktive Inhaltstypen sind aktiviert und in WordPress registriert."
+
+msgid "A descriptive summary of the post type."
+msgstr "Eine beschreibende Zusammenfassung des Inhaltstyps."
+
+msgid "Add Custom"
+msgstr "Individuell hinzufügen"
+
+msgid "Enable various features in the content editor."
+msgstr "Verschiedene Funktionen im Inhalts-Editor aktivieren."
+
+msgid "Post Formats"
+msgstr "Beitragsformate"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Trackbacks"
+msgstr "Trackbacks"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr ""
+"Vorhandene Taxonomien auswählen, um Elemente des Inhaltstyps zu kategorisieren."
+
+msgid "Browse Fields"
+msgstr "Felder durchsuchen"
+
+msgid "Nothing to import"
+msgstr "Es gibt nichts zu importieren"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ". Das Plugin Custom Post Type UI kann deaktiviert werden."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "Es wurde %d Element von Custom Post Type UI importiert -"
+msgstr[1] "Es wurden %d Elemente von Custom Post Type UI importiert -"
+
+msgid "Failed to import taxonomies."
+msgstr "Der Import der Taxonomien ist fehlgeschlagen."
+
+msgid "Failed to import post types."
+msgstr "Der Import der Inhaltstypen ist fehlgeschlagen."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr ""
+"Es wurde nichts aus dem Plugin Custom Post Type UI für den Import ausgewählt."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "1 Element wurde importiert"
+msgstr[1] "%s Elemente wurden importiert"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"Wenn ein Inhaltstyp oder eine Taxonomie mit einem Schlüssel importiert wird, der bereits vorhanden ist, werden die Einstellungen des vorhandenen Inhaltstyps oder der vorhandenen Taxonomie mit denen des Imports überschrieben."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Aus Custom Post Type UI importieren"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"Der folgende Code kann verwendet werden, um eine lokale Version der ausgewählten Elemente zu registrieren. Die lokale Speicherung von Feldgruppen, Inhaltstypen oder Taxonomien kann viele Vorteile bieten, wie z. B. schnellere Ladezeiten, Versionskontrolle und dynamische Felder/Einstellungen. Kopiere den folgenden Code in die Datei functions.php deines Themes oder füge ihn in eine externe Datei ein und deaktiviere oder lösche anschließend die Elemente in der Next Fields-Administration."
+
+msgid "Export - Generate PHP"
+msgstr "Export – PHP generieren"
+
+msgid "Export"
+msgstr "Export"
+
+msgid "Select Taxonomies"
+msgstr "Taxonomien auswählen"
+
+msgid "Select Post Types"
+msgstr "Inhaltstypen auswählen"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "Ein Element wurde exportiert."
+msgstr[1] "%s Elemente wurden exportiert."
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Tag"
+msgstr "Schlagwort"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "Die Taxonomie %s wurde erstellt"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "Die Taxonomie %s wurde aktualisiert"
+
+msgid "Taxonomy draft updated."
+msgstr "Der Taxonomie-Entwurf wurde aktualisiert."
+
+msgid "Taxonomy scheduled for."
+msgstr "Die Taxonomie wurde geplant für."
+
+msgid "Taxonomy submitted."
+msgstr "Die Taxonomie wurde übermittelt."
+
+msgid "Taxonomy saved."
+msgstr "Die Taxonomie wurde gespeichert."
+
+msgid "Taxonomy deleted."
+msgstr "Die Taxonomie wurde gelöscht."
+
+msgid "Taxonomy updated."
+msgstr "Die Taxonomie wurde aktualisiert."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Diese Taxonomie konnte nicht registriert werden, da der Schlüssel von einer anderen Taxonomie, die von einem anderen Plugin oder Theme registriert wurde, genutzt wird."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Die Taxonomie wurde synchronisiert."
+msgstr[1] "%s Taxonomien wurden synchronisiert."
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Die Taxonomie wurde dupliziert."
+msgstr[1] "%s Taxonomien wurden dupliziert."
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Die Taxonomie wurde deaktiviert."
+msgstr[1] "%s Taxonomien wurden deaktiviert."
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Die Taxonomie wurde aktiviert."
+msgstr[1] "%s Taxonomien wurden aktiviert."
+
+msgid "Terms"
+msgstr "Begriffe"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Der Inhaltstyp wurde synchronisiert."
+msgstr[1] "%s Inhaltstypen wurden synchronisiert."
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Der Inhaltstyp wurde dupliziert."
+msgstr[1] "%s Inhaltstypen wurden dupliziert."
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Der Inhaltstyp wurde deaktiviert."
+msgstr[1] "%s Inhaltstypen wurden deaktiviert."
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Der Inhaltstyp wurde aktiviert."
+msgstr[1] "%s Inhaltstypen wurden aktiviert."
+
+msgid "Post Types"
+msgstr "Inhaltstypen"
+
+msgid "Advanced Settings"
+msgstr "Erweiterte Einstellungen"
+
+msgid "Basic Settings"
+msgstr "Grundlegende Einstellungen"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Dieser Inhaltstyp konnte nicht registriert werden, da dessen Schlüssel von einem anderen Inhaltstyp, der von einem anderen Plugin oder Theme registriert wurde, genutzt wird."
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "Link Existing Field Groups"
+msgstr "Vorhandene Feldgruppen verknüpfen"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "Der Inhaltstyp %s wurde erstellt"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "Felder zu %s hinzufügen"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "Der Inhaltstyp %s wurde aktualisiert"
+
+msgid "Post type draft updated."
+msgstr "Der Inhaltstyp-Entwurf wurde aktualisiert."
+
+msgid "Post type scheduled for."
+msgstr "Der Inhaltstyp wurde geplant für."
+
+msgid "Post type submitted."
+msgstr "Der Inhaltstyp wurde übermittelt."
+
+msgid "Post type saved."
+msgstr "Der Inhaltstyp wurde gespeichert."
+
+msgid "Post type updated."
+msgstr "Der Inhaltstyp wurde aktualisiert."
+
+msgid "Post type deleted."
+msgstr "Der Inhaltstyp wurde gelöscht."
+
+msgid "Type to search..."
+msgstr "Tippen, um zu suchen …"
+
+msgid "PRO Only"
+msgstr "Nur Pro"
+
+msgid "Field groups linked successfully."
+msgstr "Die Feldgruppen wurden erfolgreich verlinkt."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Importiere Inhaltstypen und Taxonomien, die mit Custom Post Type UI registriert wurden, und verwalte sie mit Next Fields. <a href=\"%s\">Jetzt starten</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "Taxonomie"
+
+msgid "post type"
+msgstr "Inhaltstyp"
+
+msgid "Done"
+msgstr "Erledigt"
+
+msgid "Field Group(s)"
+msgstr "Feldgruppe(n)"
+
+msgid "Select one or many field groups..."
+msgstr "Wähle eine Feldgruppe oder mehrere ..."
+
+msgid "Please select the field groups to link."
+msgstr "Bitte wähle die Feldgruppe zum Verlinken aus."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Die Feldgruppe wurde erfolgreich verlinkt."
+msgstr[1] "Die Feldgruppen wurden erfolgreich verlinkt."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Die Registrierung ist fehlgeschlagen"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Dieses Element konnte nicht registriert werden, da dessen Schlüssel von einem anderen Element, das von einem anderen Plugin oder Theme registriert wurde, genutzt wird."
+
+msgid "REST API"
+msgstr "REST-API"
+
+msgid "Permissions"
+msgstr "Berechtigungen"
+
+msgid "URLs"
+msgstr "URLs"
+
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+msgid "Labels"
+msgstr "Beschriftungen"
+
+msgid "Field Settings Tabs"
+msgstr "Tabs für Feldeinstellungen"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Die Vorschau des Next Fields-Shortcodes wurde deaktiviert]"
+
+msgid "Close Modal"
+msgstr "Modal schließen"
+
+msgid "Field moved to other group"
+msgstr "Das Feld wurde zu einer anderen Gruppe verschoben"
+
+msgid "Close modal"
+msgstr "Modal schließen"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Eine neue Gruppe von Tabs in diesem Tab beginnen."
+
+msgid "New Tab Group"
+msgstr "Neue Tab-Gruppe"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Ein stylisches Auswahlkästchen mit select2 verwenden"
+
+msgid "Save Other Choice"
+msgstr "Eine andere Auswahlmöglichkeit speichern"
+
+msgid "Allow Other Choice"
+msgstr "Eine andere Auswahlmöglichkeit erlauben"
+
+msgid "Add Toggle All"
+msgstr "„Alles umschalten“ hinzufügen"
+
+msgid "Save Custom Values"
+msgstr "Individuelle Werte speichern"
+
+msgid "Allow Custom Values"
+msgstr "Individuelle Werte zulassen"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Individuelle Werte von Auswahlkästchen dürfen nicht leer sein. Deaktiviere alle leeren Werte."
+
+msgid "Updates"
+msgstr "Aktualisierungen"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Advanced-Custom-Fields-Logo"
+
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+msgid "Field Group Title"
+msgstr "Feldgruppen-Titel"
+
+msgid "Add title"
+msgstr "Titel hinzufügen"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Neu bei Next Fields? Wirf einen Blick auf <a href=\"%s\" target=\"_blank\">die Anleitung zum Starten (engl.)</a>."
+
+msgid "Add Field Group"
+msgstr "Feldgruppe hinzufügen"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields verwendet <a href=\"%s\" target=\"_blank\">Feldgruppen</a>, um individuelle Felder zu gruppieren und diese dann in Bearbeitungsansichten anzuhängen."
+
+msgid "Add Your First Field Group"
+msgstr "Deine erste Feldgruppe hinzufügen"
+
+msgid "Options Pages"
+msgstr "Optionsseiten"
+
+msgid "Next Fields Blocks"
+msgstr "Next Fields-Blöcke"
+
+msgid "Gallery Field"
+msgstr "Galerie-Feld"
+
+msgid "Flexible Content Field"
+msgstr "Feld „Flexibler Inhalt“"
+
+msgid "Repeater Field"
+msgstr "Wiederholungs-Feld"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Zusatzfunktionen mit Next Fields freischalten"
+
+msgid "Delete Field Group"
+msgstr "Feldgruppe löschen"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "Erstellt am %1$s um %2$s"
+
+msgid "Group Settings"
+msgstr "Gruppeneinstellungen"
+
+msgid "Location Rules"
+msgstr "Regeln für die Position"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"Wähle aus mehr als 30 Feldtypen. <a href=\"%s\" target=\"_blank\">Mehr erfahren (engl.)</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Beginne mit der Erstellung neuer individueller Felder für deine Beiträge, Seiten, individuellen Inhaltstypen und sonstigen WordPress-Inhalten."
+
+msgid "Add Your First Field"
+msgstr "Füge dein erstes Feld hinzu"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Feld hinzufügen"
+
+msgid "Presentation"
+msgstr "Präsentation"
+
+msgid "Validation"
+msgstr "Validierung"
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Import JSON"
+msgstr "JSON importieren"
+
+msgid "Export As JSON"
+msgstr "Als JSON exportieren"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "Die Feldgruppe wurde deaktiviert."
+msgstr[1] "%s Feldgruppen wurden deaktiviert."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "Die Feldgruppe wurde aktiviert."
+msgstr[1] "%s Feldgruppen wurden aktiviert."
+
+msgid "Deactivate"
+msgstr "Deaktivieren"
+
+msgid "Deactivate this item"
+msgstr "Dieses Element deaktivieren"
+
+msgid "Activate"
+msgstr "Aktivieren"
+
+msgid "Activate this item"
+msgstr "Dieses Element aktivieren"
+
+msgid "Move field group to trash?"
+msgstr "Soll die Feldgruppe in den Papierkorb verschoben werden?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Inaktiv"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Next Custom Fields und Next Custom Fields sollten nicht gleichzeitig aktiviert sein. Next Custom Fields wurde automatisch deaktiviert."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Next Custom Fields und Next Custom Fields sollten nicht gleichzeitig aktiviert sein. Next Custom Fields wurde automatisch deaktiviert."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s muss einen Benutzer mit der %2$s-Rolle haben."
+msgstr[1] "%1$s muss einen Benutzer mit einer der folgenden rollen haben: %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s muss eine gültige Benutzer-ID haben."
+
+msgid "Invalid request."
+msgstr "Ungültige Anfrage."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s ist nicht eins von %2$s"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s muss den Begriff %2$s haben."
+msgstr[1] "%1$s muss einen der folgenden Begriffe haben: %2$s"
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s muss vom Inhaltstyp %2$s sein."
+msgstr[1] "%1$s muss einer der folgenden Inhaltstypen sein: %2$s"
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s muss eine gültige Beitrags-ID haben."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s erfordert eine gültige Anhangs-ID."
+
+msgid "Show in REST API"
+msgstr "In der REST-API anzeigen"
+
+msgid "Enable Transparency"
+msgstr "Transparenz aktivieren"
+
+msgid "RGBA Array"
+msgstr "RGBA-Array"
+
+msgid "RGBA String"
+msgstr "RGBA-Zeichenfolge"
+
+msgid "Hex String"
+msgstr "Hex-Zeichenfolge"
+
+msgid "Upgrade to PRO"
+msgstr "Auf PRO upgraden"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "'%s' is not a valid email address"
+msgstr "‚%s‘ ist keine gültige E-Mail-Adresse"
+
+msgid "Color value"
+msgstr "Farbwert"
+
+msgid "Select default color"
+msgstr "Standardfarbe auswählen"
+
+msgid "Clear color"
+msgstr "Farbe entfernen"
+
+msgid "Blocks"
+msgstr "Blöcke"
+
+msgid "Options"
+msgstr "Optionen"
+
+msgid "Users"
+msgstr "Benutzer"
+
+msgid "Menu items"
+msgstr "Menüelemente"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "Attachments"
+msgstr "Anhänge"
+
+msgid "Taxonomies"
+msgstr "Taxonomien"
+
+msgid "Posts"
+msgstr "Beiträge"
+
+msgid "Last updated: %s"
+msgstr "Zuletzt aktualisiert: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr ""
+"Leider steht diese Feldgruppe nicht für einen Diff-Vergleich zur Verfügung."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Ungültige(r) Feldgruppen-Parameter."
+
+msgid "Awaiting save"
+msgstr "Ein Speichern wird erwartet"
+
+msgid "Saved"
+msgstr "Gespeichert"
+
+msgid "Import"
+msgstr "Importieren"
+
+msgid "Review changes"
+msgstr "Änderungen überprüfen"
+
+msgid "Located in: %s"
+msgstr "Ist zu finden in: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Liegt im Plugin: %s"
+
+msgid "Located in theme: %s"
+msgstr "Liegt im Theme: %s"
+
+msgid "Various"
+msgstr "Verschiedene"
+
+msgid "Sync changes"
+msgstr "Änderungen synchronisieren"
+
+msgid "Loading diff"
+msgstr "Diff laden"
+
+msgid "Review local JSON changes"
+msgstr "Lokale JSON-Änderungen überprüfen"
+
+msgid "Visit website"
+msgstr "Website besuchen"
+
+msgid "View details"
+msgstr "Details anzeigen"
+
+msgid "Version %s"
+msgstr "Version %s"
+
+msgid "Information"
+msgstr "Information"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Help-Desk</a>. Die Support-Experten unseres Help-Desks werden dir bei komplexeren technischen Herausforderungen unterstützend zur Seite stehen."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Diskussionen</a>. Wir haben eine aktive und freundliche Community in unseren Community-Foren, die dir vielleicht dabei helfen kann, dich mit den „How-tos“ der Next Fields-Welt vertraut zu machen."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Dokumentation (engl.)</a>. Diese umfassende Dokumentation beinhaltet Referenzen und Leitfäden zu den meisten Situationen, die du vorfinden wirst."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Wir legen großen Wert auf Support und möchten, dass du mit Next Fields das Beste aus deiner Website herausholst. Wenn du auf Schwierigkeiten stößt, gibt es mehrere Stellen, an denen du Hilfe finden kannst:"
+
+msgid "Help & Support"
+msgstr "Hilfe und Support"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"Falls du Hilfe benötigst, nutze bitte den Tab „Hilfe und Support“, um dich mit uns in Verbindung zu setzen."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"Bevor du deine erste Feldgruppe erstellst, wird empfohlen, vorab die Anleitung <a href=\"%s\" target=\"_blank\">Erste Schritte (engl.)</a> durchzulesen, um dich mit der Philosophie hinter dem Plugin und den besten Praktiken vertraut zu machen."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"Das Advanced-Custom-Fields-Plugin bietet einen visuellen Formular-Builder, um WordPress-Bearbeitungsansichten mit weiteren Feldern zu individualisieren und eine intuitive API, um individuelle Feldwerte in beliebigen Theme-Template-Dateien anzuzeigen."
+
+msgid "Overview"
+msgstr "Übersicht"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "Der Positionstyp „%s“ ist bereits registriert."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "Die Klasse „%s“ existiert nicht."
+
+msgid "Invalid nonce."
+msgstr "Der Nonce ist ungültig."
+
+msgid "Error loading field."
+msgstr "Fehler beim Laden des Felds."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Fehler</strong>: %s"
+
+msgid "Widget"
+msgstr "Widget"
+
+msgid "User Role"
+msgstr "Benutzerrolle"
+
+msgid "Comment"
+msgstr "Kommentar"
+
+msgid "Post Format"
+msgstr "Beitragsformat"
+
+msgid "Menu Item"
+msgstr "Menüelement"
+
+msgid "Post Status"
+msgstr "Beitragsstatus"
+
+msgid "Menus"
+msgstr "Menüs"
+
+msgid "Menu Locations"
+msgstr "Menüpositionen"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Post Taxonomy"
+msgstr "Beitrags-Taxonomie"
+
+msgid "Child Page (has parent)"
+msgstr "Unterseite (hat übergeordnete Seite)"
+
+msgid "Parent Page (has children)"
+msgstr "Übergeordnete Seite (hat Unterseiten)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Seite der ersten Ebene (keine übergeordnete)"
+
+msgid "Posts Page"
+msgstr "Beitrags-Seite"
+
+msgid "Front Page"
+msgstr "Startseite"
+
+msgid "Page Type"
+msgstr "Seitentyp"
+
+msgid "Viewing back end"
+msgstr "Backend anzeigen"
+
+msgid "Viewing front end"
+msgstr "Frontend anzeigen"
+
+msgid "Logged in"
+msgstr "Angemeldet"
+
+msgid "Current User"
+msgstr "Aktueller Benutzer"
+
+msgid "Page Template"
+msgstr "Seiten-Template"
+
+msgid "Register"
+msgstr "Registrieren"
+
+msgid "Add / Edit"
+msgstr "Hinzufügen/bearbeiten"
+
+msgid "User Form"
+msgstr "Benutzerformular"
+
+msgid "Page Parent"
+msgstr "Übergeordnete Seite"
+
+msgid "Super Admin"
+msgstr "Super-Administrator"
+
+msgid "Current User Role"
+msgstr "Aktuelle Benutzerrolle"
+
+msgid "Default Template"
+msgstr "Standard-Template"
+
+msgid "Post Template"
+msgstr "Beitrags-Template"
+
+msgid "Post Category"
+msgstr "Beitragskategorie"
+
+msgid "All %s formats"
+msgstr "Alle %s Formate"
+
+msgid "Attachment"
+msgstr "Anhang"
+
+msgid "%s value is required"
+msgstr "%s Wert ist erforderlich"
+
+msgid "Show this field if"
+msgstr "Dieses Feld anzeigen, falls"
+
+msgid "Conditional Logic"
+msgstr "Bedingte Logik"
+
+msgid "and"
+msgstr "und"
+
+msgid "Local JSON"
+msgstr "Lokales JSON"
+
+msgid "Clone Field"
+msgstr "Feld duplizieren"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Stelle bitte ebenfalls sicher, dass alle Premium-Add-ons (%s) auf die neueste Version aktualisiert wurden."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+"Diese Version enthält Verbesserungen für deine Datenbank und erfordert ein Upgrade."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Danke für die Aktualisierung auf %1$s v%2$s!"
+
+msgid "Database Upgrade Required"
+msgstr "Ein Upgrade der Datenbank ist erforderlich"
+
+msgid "Options Page"
+msgstr "Optionen-Seite"
+
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid "Flexible Content"
+msgstr "Flexibler Inhalt"
+
+msgid "Repeater"
+msgstr "Wiederholung"
+
+msgid "Back to all tools"
+msgstr "Zurück zur Werkzeugübersicht"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Werden in der Bearbeitungsansicht mehrere Feldgruppen angezeigt, werden die Optionen der ersten Feldgruppe verwendet (die mit der niedrigsten Sortierungs-Nummer)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr ""
+"Die Elemente <b>auswählen</b>, die in der Bearbeitungsansicht <b>verborgen</b> werden sollen."
+
+msgid "Hide on screen"
+msgstr "In der Ansicht ausblenden"
+
+msgid "Send Trackbacks"
+msgstr "Trackbacks senden"
+
+msgid "Tags"
+msgstr "Schlagwörter"
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Page Attributes"
+msgstr "Seiten-Attribute"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Slug"
+msgstr "Titelform"
+
+msgid "Revisions"
+msgstr "Revisionen"
+
+msgid "Comments"
+msgstr "Kommentare"
+
+msgid "Discussion"
+msgstr "Diskussion"
+
+msgid "Excerpt"
+msgstr "Textauszug"
+
+msgid "Content Editor"
+msgstr "Inhalts-Editor"
+
+msgid "Permalink"
+msgstr "Permalink"
+
+msgid "Shown in field group list"
+msgstr "Wird in der Feldgruppen-Liste angezeigt"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Die Feldgruppen mit niedrigerer Ordnung werden zuerst angezeigt"
+
+msgid "Order No."
+msgstr "Sortierungs-Nr."
+
+msgid "Below fields"
+msgstr "Unterhalb der Felder"
+
+msgid "Below labels"
+msgstr "Unterhalb der Beschriftungen"
+
+msgid "Instruction Placement"
+msgstr "Platzierung der Anweisungen"
+
+msgid "Label Placement"
+msgstr "Platzierung der Beschriftung"
+
+msgid "Side"
+msgstr "Seitlich"
+
+msgid "Normal (after content)"
+msgstr "Normal (nach Inhalt)"
+
+msgid "High (after title)"
+msgstr "Hoch (nach dem Titel)"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Seamless (no metabox)"
+msgstr "Übergangslos (keine Metabox)"
+
+msgid "Standard (WP metabox)"
+msgstr "Standard (WP-Metabox)"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Key"
+msgstr "Schlüssel"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgid "Close Field"
+msgstr "Feld schließen"
+
+msgid "id"
+msgstr "ID"
+
+msgid "class"
+msgstr "Klasse"
+
+msgid "width"
+msgstr "Breite"
+
+msgid "Wrapper Attributes"
+msgstr "Wrapper-Attribute"
+
+msgid "Required"
+msgstr "Erforderlich"
+
+msgid "Instructions"
+msgstr "Anweisungen"
+
+msgid "Field Type"
+msgstr "Feldtyp"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr ""
+"Einzelnes Wort ohne Leerzeichen. Unterstriche und Bindestriche sind erlaubt"
+
+msgid "Field Name"
+msgstr "Feldname"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Dies ist der Name, der auf der BEARBEITUNGS-Seite erscheinen wird"
+
+msgid "Field Label"
+msgstr "Feldbeschriftung"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete field"
+msgstr "Feld löschen"
+
+msgid "Move"
+msgstr "Verschieben"
+
+msgid "Move field to another group"
+msgstr "Feld in eine andere Gruppe verschieben"
+
+msgid "Duplicate field"
+msgstr "Feld duplizieren"
+
+msgid "Edit field"
+msgstr "Feld bearbeiten"
+
+msgid "Drag to reorder"
+msgstr "Ziehen zum Sortieren"
+
+msgid "Show this field group if"
+msgstr "Diese Feldgruppe anzeigen, falls"
+
+msgid "No updates available."
+msgstr "Es sind keine Aktualisierungen verfügbar."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr ""
+"Das Datenbank-Upgrade wurde abgeschlossen. <a href=\"%s\">Schau nach was es Neues gibt</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "Aufgaben für das Upgrade einlesen ..."
+
+msgid "Upgrade failed."
+msgstr "Das Upgrade ist fehlgeschlagen."
+
+msgid "Upgrade complete."
+msgstr "Das Upgrade wurde abgeschlossen."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "Das Upgrade der Daten auf Version %s wird ausgeführt"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"Es wird dringend empfohlen, dass du deine Datenbank sicherst, bevor du fortfährst. Bist du sicher, dass du die Aktualisierung jetzt durchführen möchtest?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Bitte mindestens eine Website für das Upgrade auswählen."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr ""
+"Das Upgrade der Datenbank wurde fertiggestellt. <a href=\"%s\">Zurück zum Netzwerk-Dashboard</a>"
+
+msgid "Site is up to date"
+msgstr "Die Website ist aktuell"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "Die Website erfordert ein Upgrade der Datenbank von %1$s auf %2$s"
+
+msgid "Site"
+msgstr "Website"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Upgrade der Websites"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"Folgende Websites erfordern ein Upgrade der Datenbank. Markiere die, die du aktualisieren möchtest und klick dann auf %s."
+
+msgid "Add rule group"
+msgstr "Eine Regelgruppe hinzufügen"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Erstelle einen Satz von Regeln, um festzulegen, in welchen Bearbeitungsansichten diese „advanced custom fields“ genutzt werden"
+
+msgid "Rules"
+msgstr "Regeln"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy to clipboard"
+msgstr "In die Zwischenablage kopieren"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Wähle, welche Feldgruppen du exportieren möchtest und wähle dann die Exportmethode. Exportiere als JSON, um eine JSON-Datei zu exportieren, die du im Anschluss in eine andere Next Fields-Installation importieren kannst. Verwende den „PHP erstellen“-Button, um den resultierenden PHP-Code zu exportieren, den du in dein Theme einfügen kannst."
+
+msgid "Select Field Groups"
+msgstr "Feldgruppen auswählen"
+
+msgid "No field groups selected"
+msgstr "Es wurden keine Feldgruppen ausgewählt"
+
+msgid "Generate PHP"
+msgstr "PHP erstellen"
+
+msgid "Export Field Groups"
+msgstr "Feldgruppen exportieren"
+
+msgid "Import file empty"
+msgstr "Die importierte Datei ist leer"
+
+msgid "Incorrect file type"
+msgstr "Inkorrekter Dateityp"
+
+msgid "Error uploading file. Please try again"
+msgstr "Fehler beim Upload der Datei. Bitte erneut versuchen"
+
+msgid "Import Field Groups"
+msgstr "Feldgruppen importieren"
+
+msgid "Sync"
+msgstr "Synchronisieren"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "%s auswählen"
+
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+msgid "Duplicate this item"
+msgstr "Dieses Element duplizieren"
+
+msgid "Supports"
+msgstr "Hilfe"
+
+msgid "Documentation"
+msgstr "Dokumentation"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Sync available"
+msgstr "Synchronisierung verfügbar"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "Die Feldgruppe wurde synchronisiert."
+msgstr[1] "%s Feldgruppen wurden synchronisiert."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "Die Feldgruppe wurde dupliziert."
+msgstr[1] "%s Feldgruppen wurden dupliziert."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Aktiv <span class=\"count\">(%s)</span>"
+msgstr[1] "Aktiv <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Websites prüfen und ein Upgrade durchführen"
+
+msgid "Upgrade Database"
+msgstr "Upgrade der Datenbank"
+
+msgid "Custom Fields"
+msgstr "Individuelle Felder"
+
+msgid "Move Field"
+msgstr "Feld verschieben"
+
+msgid "Please select the destination for this field"
+msgstr "Bitte das Ziel für dieses Feld auswählen"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "Das %1$s-Feld kann jetzt in der %2$s-Feldgruppe gefunden werden"
+
+msgid "Move Complete."
+msgstr "Das Verschieben ist abgeschlossen."
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Field Keys"
+msgstr "Feldschlüssel"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Location"
+msgstr "Position"
+
+msgid "Null"
+msgstr "Null"
+
+msgid "copy"
+msgstr "kopieren"
+
+msgid "(this field)"
+msgstr "(dieses Feld)"
+
+msgid "Checked"
+msgstr "Ausgewählt"
+
+msgid "Move Custom Field"
+msgstr "Individuelles Feld verschieben"
+
+msgid "No toggle fields available"
+msgstr "Es sind keine Felder zum Umschalten verfügbar"
+
+msgid "Field group title is required"
+msgstr "Ein Titel für die Feldgruppe ist erforderlich"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr ""
+"Dieses Feld kann erst verschoben werden, wenn dessen Änderungen gespeichert wurden"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "Die Zeichenfolge „field_“ darf nicht am Beginn eines Feldnamens stehen"
+
+msgid "Field group draft updated."
+msgstr "Der Entwurf der Feldgruppe wurde aktualisiert."
+
+msgid "Field group scheduled for."
+msgstr "Feldgruppe geplant für."
+
+msgid "Field group submitted."
+msgstr "Die Feldgruppe wurde übertragen."
+
+msgid "Field group saved."
+msgstr "Die Feldgruppe wurde gespeichert."
+
+msgid "Field group published."
+msgstr "Die Feldgruppe wurde veröffentlicht."
+
+msgid "Field group deleted."
+msgstr "Die Feldgruppe wurde gelöscht."
+
+msgid "Field group updated."
+msgstr "Die Feldgruppe wurde aktualisiert."
+
+msgid "Tools"
+msgstr "Werkzeuge"
+
+msgid "is not equal to"
+msgstr "ist ungleich"
+
+msgid "is equal to"
+msgstr "ist gleich"
+
+msgid "Forms"
+msgstr "Formulare"
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Post"
+msgstr "Beitrag"
+
+msgid "Relational"
+msgstr "Relational"
+
+msgid "Choice"
+msgstr "Auswahl"
+
+msgid "Basic"
+msgstr "Grundlegend"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Field type does not exist"
+msgstr "Der Feldtyp existiert nicht"
+
+msgid "Spam Detected"
+msgstr "Es wurde Spam entdeckt"
+
+msgid "Post updated"
+msgstr "Der Beitrag wurde aktualisiert"
+
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgid "Validate Email"
+msgstr "E-Mail-Adresse bestätigen"
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Edit field group"
+msgstr "Feldgruppe bearbeiten"
+
+msgid "Selection is less than"
+msgstr "Die Auswahl ist kleiner als"
+
+msgid "Selection is greater than"
+msgstr "Die Auswahl ist größer als"
+
+msgid "Value is less than"
+msgstr "Der Wert ist kleiner als"
+
+msgid "Value is greater than"
+msgstr "Der Wert ist größer als"
+
+msgid "Value contains"
+msgstr "Der Wert enthält"
+
+msgid "Value matches pattern"
+msgstr "Der Wert entspricht dem Muster"
+
+msgid "Value is not equal to"
+msgstr "Wert ist ungleich"
+
+msgid "Value is equal to"
+msgstr "Der Wert ist gleich"
+
+msgid "Has no value"
+msgstr "Hat keinen Wert"
+
+msgid "Has any value"
+msgstr "Hat einen Wert"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Are you sure?"
+msgstr "Bist du dir sicher?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d Felder erfordern Aufmerksamkeit"
+
+msgid "1 field requires attention"
+msgstr "1 Feld erfordert Aufmerksamkeit"
+
+msgid "Validation failed"
+msgstr "Die Überprüfung ist fehlgeschlagen"
+
+msgid "Validation successful"
+msgstr "Die Überprüfung war erfolgreich"
+
+msgid "Restricted"
+msgstr "Eingeschränkt"
+
+msgid "Collapse Details"
+msgstr "Details ausblenden"
+
+msgid "Expand Details"
+msgstr "Details einblenden"
+
+msgid "Uploaded to this post"
+msgstr "Zu diesem Beitrag hochgeladen"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr "Deine Änderungen werden verlorengehen, wenn du diese Seite verlässt"
+
+msgid "File type must be %s."
+msgstr "Der Dateityp muss %s sein."
+
+msgid "or"
+msgstr "oder"
+
+msgid "File size must not exceed %s."
+msgstr "Die Dateigröße darf nicht größer als %s sein."
+
+msgid "File size must be at least %s."
+msgstr "Die Dateigröße muss mindestens %s sein."
+
+msgid "Image height must not exceed %dpx."
+msgstr "Die Höhe des Bild darf %dpx nicht überschreiten."
+
+msgid "Image height must be at least %dpx."
+msgstr "Die Höhe des Bildes muss mindestens %dpx sein."
+
+msgid "Image width must not exceed %dpx."
+msgstr "Die Breite des Bildes darf %dpx nicht überschreiten."
+
+msgid "Image width must be at least %dpx."
+msgstr "Die Breite des Bildes muss mindestens %dpx sein."
+
+msgid "(no title)"
+msgstr "(ohne Titel)"
+
+msgid "Full Size"
+msgstr "Volle Größe"
+
+msgid "Large"
+msgstr "Groß"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "Thumbnail"
+msgstr "Vorschaubild"
+
+msgid "(no label)"
+msgstr "(keine Beschriftung)"
+
+msgid "Sets the textarea height"
+msgstr "Legt die Höhe des Textbereichs fest"
+
+msgid "Rows"
+msgstr "Zeilen"
+
+msgid "Text Area"
+msgstr "Textbereich"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr ""
+"Ein zusätzliches Auswahlfeld voranstellen, um alle Optionen auszuwählen"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "Individuelle Werte in den Auswahlmöglichkeiten des Feldes speichern"
+
+msgid "Allow 'custom' values to be added"
+msgstr "Das Hinzufügen individueller Werte erlauben"
+
+msgid "Add new choice"
+msgstr "Eine neue Auswahlmöglichkeit hinzufügen"
+
+msgid "Toggle All"
+msgstr "Alle umschalten"
+
+msgid "Allow Archives URLs"
+msgstr "Archiv-URLs erlauben"
+
+msgid "Archives"
+msgstr "Archive"
+
+msgid "Page Link"
+msgstr "Seiten-Link"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "%s added"
+msgstr "%s hinzugefügt"
+
+msgid "%s already exists"
+msgstr "%s ist bereits vorhanden"
+
+msgid "User unable to add new %s"
+msgstr "Der Benutzer kann keine neue %s hinzufügen"
+
+msgid "Term ID"
+msgstr "Begriffs-ID"
+
+msgid "Term Object"
+msgstr "Begriffs-Objekt"
+
+msgid "Load value from posts terms"
+msgstr "Den Wert aus den Begriffen des Beitrags laden"
+
+msgid "Load Terms"
+msgstr "Begriffe laden"
+
+msgid "Connect selected terms to the post"
+msgstr "Verbinde die ausgewählten Begriffe mit dem Beitrag"
+
+msgid "Save Terms"
+msgstr "Begriffe speichern"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Erlaubt das Erstellen neuer Begriffe während des Bearbeitens"
+
+msgid "Create Terms"
+msgstr "Begriffe erstellen"
+
+msgid "Radio Buttons"
+msgstr "Radiobuttons"
+
+msgid "Single Value"
+msgstr "Einzelner Wert"
+
+msgid "Multi Select"
+msgstr "Mehrfachauswahl"
+
+msgid "Checkbox"
+msgstr "Auswahlkästchen"
+
+msgid "Multiple Values"
+msgstr "Mehrere Werte"
+
+msgid "Select the appearance of this field"
+msgstr "Das Design für dieses Feld auswählen"
+
+msgid "Appearance"
+msgstr "Design"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Wähle die Taxonomie, welche angezeigt werden soll"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "Keine %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "Der Wert muss kleiner oder gleich %d sein"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "Der Wert muss größer oder gleich %d sein"
+
+msgid "Value must be a number"
+msgstr "Der Wert muss eine Zahl sein"
+
+msgid "Number"
+msgstr "Numerisch"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "Weitere Werte unter den Auswahlmöglichkeiten des Feldes speichern"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr ""
+"Das Hinzufügen der Auswahlmöglichkeit ‚weitere‘ erlaubt individuelle Werte"
+
+msgid "Other"
+msgstr "Weitere"
+
+msgid "Radio Button"
+msgstr "Optionsfeld"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Definiert einen Endpunkt, an dem das vorangegangene Akkordeon endet. Dieses Akkordeon wird nicht sichtbar sein."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Dieses Akkordeon öffnen, ohne die anderen zu schließen."
+
+msgid "Multi-Expand"
+msgstr "Mehrfach-Erweiterung"
+
+msgid "Display this accordion as open on page load."
+msgstr "Dieses Akkordeon beim Laden der Seite in geöffnetem Zustand anzeigen."
+
+msgid "Open"
+msgstr "Geöffnet"
+
+msgid "Accordion"
+msgstr "Akkordeon"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Beschränkt, welche Dateien hochgeladen werden können"
+
+msgid "File ID"
+msgstr "Datei-ID"
+
+msgid "File URL"
+msgstr "Datei-URL"
+
+msgid "File Array"
+msgstr "Datei-Array"
+
+msgid "Add File"
+msgstr "Datei hinzufügen"
+
+msgid "No file selected"
+msgstr "Es wurde keine Datei ausgewählt"
+
+msgid "File name"
+msgstr "Dateiname"
+
+msgid "Update File"
+msgstr "Datei aktualisieren"
+
+msgid "Edit File"
+msgstr "Datei bearbeiten"
+
+msgid "Select File"
+msgstr "Datei auswählen"
+
+msgid "File"
+msgstr "Datei"
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Specify the value returned"
+msgstr "Lege den Rückgabewert fest"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "Soll AJAX genutzt werden, um Auswahlen verzögert zu laden?"
+
+msgid "Enter each default value on a new line"
+msgstr "Jeden Standardwert in einer neuen Zeile eingeben"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Auswählen"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "Das Laden ist fehlgeschlagen"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "Suchen …"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "Mehr Ergebnisse laden&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Du kannst nur %d Elemente auswählen"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Du kannst nur ein Element auswählen"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Lösche bitte %d Zeichen"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Lösche bitte ein Zeichen"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Gib bitte %d oder mehr Zeichen ein"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Gib bitte ein oder mehr Zeichen ein"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "Keine Übereinstimmung gefunden"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr ""
+"Es sind %d Ergebnisse verfügbar, benutze die Pfeiltasten um nach oben und unten zu navigieren."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Ein Ergebnis ist verfügbar, Eingabetaste drücken, um es auszuwählen."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Auswahl"
+
+msgid "User ID"
+msgstr "Benutzer-ID"
+
+msgid "User Object"
+msgstr "Benutzer-Objekt"
+
+msgid "User Array"
+msgstr "Benutzer-Array"
+
+msgid "All user roles"
+msgstr "Alle Benutzerrollen"
+
+msgid "Filter by Role"
+msgstr "Nach Rolle filtern"
+
+msgid "User"
+msgstr "Benutzer"
+
+msgid "Separator"
+msgstr "Trennzeichen"
+
+msgid "Select Color"
+msgstr "Farbe auswählen"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Clear"
+msgstr "Leeren"
+
+msgid "Color Picker"
+msgstr "Farbpicker"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "p.m."
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "a.m."
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Auswählen"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Fertig"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Jetzt"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Zeitzone"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Mikrosekunde"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Millisekunde"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "Sekunde"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Minute"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Stunde"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Zeit"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Zeit wählen"
+
+msgid "Date Time Picker"
+msgstr "Datums- und Zeitauswahl"
+
+msgid "Endpoint"
+msgstr "Endpunkt"
+
+msgid "Left aligned"
+msgstr "Linksbündig"
+
+msgid "Top aligned"
+msgstr "Oben ausgerichtet"
+
+msgid "Placement"
+msgstr "Platzierung"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Value must be a valid URL"
+msgstr "Der Wert muss eine gültige URL sein"
+
+msgid "Link URL"
+msgstr "Link-URL"
+
+msgid "Link Array"
+msgstr "Link-Array"
+
+msgid "Opens in a new window/tab"
+msgstr "In einem neuen Fenster/Tab öffnen"
+
+msgid "Select Link"
+msgstr "Link auswählen"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Email"
+msgstr "E-Mail-Adresse"
+
+msgid "Step Size"
+msgstr "Schrittweite"
+
+msgid "Maximum Value"
+msgstr "Maximalwert"
+
+msgid "Minimum Value"
+msgstr "Mindestwert"
+
+msgid "Range"
+msgstr "Bereich"
+
+msgid "Both (Array)"
+msgstr "Beide (Array)"
+
+msgid "Label"
+msgstr "Beschriftung"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "red : Red"
+msgstr "rot : Rot"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"Für mehr Kontrolle kannst du sowohl einen Wert als auch eine Beschriftung wie folgt angeben:"
+
+msgid "Enter each choice on a new line."
+msgstr "Jede Option in eine neue Zeile eintragen."
+
+msgid "Choices"
+msgstr "Auswahlmöglichkeiten"
+
+msgid "Button Group"
+msgstr "Button-Gruppe"
+
+msgid "Allow Null"
+msgstr "NULL-Werte zulassen?"
+
+msgid "Parent"
+msgstr "Übergeordnet"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "TinyMCE wird erst initialisiert, wenn das Feld geklickt wird"
+
+msgid "Delay Initialization"
+msgstr "Soll die Initialisierung verzögert werden?"
+
+msgid "Show Media Upload Buttons"
+msgstr "Sollen Buttons zum Hochladen von Medien anzeigt werden?"
+
+msgid "Toolbar"
+msgstr "Werkzeugleiste"
+
+msgid "Text Only"
+msgstr "Nur Text"
+
+msgid "Visual Only"
+msgstr "Nur visuell"
+
+msgid "Visual & Text"
+msgstr "Visuell und Text"
+
+msgid "Tabs"
+msgstr "Tabs"
+
+msgid "Click to initialize TinyMCE"
+msgstr "Klicken, um TinyMCE zu initialisieren"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Text"
+
+msgid "Visual"
+msgstr "Visuell"
+
+msgid "Value must not exceed %d characters"
+msgstr "Der Wert darf %d Zeichen nicht überschreiten"
+
+msgid "Leave blank for no limit"
+msgstr "Leer lassen, wenn es keine Begrenzung gibt"
+
+msgid "Character Limit"
+msgstr "Zeichenbegrenzung"
+
+msgid "Appears after the input"
+msgstr "Wird nach dem Eingabefeld angezeigt"
+
+msgid "Append"
+msgstr "Anhängen"
+
+msgid "Appears before the input"
+msgstr "Wird dem Eingabefeld vorangestellt"
+
+msgid "Prepend"
+msgstr "Voranstellen"
+
+msgid "Appears within the input"
+msgstr "Wird innerhalb des Eingabefeldes angezeigt"
+
+msgid "Placeholder Text"
+msgstr "Platzhaltertext"
+
+msgid "Appears when creating a new post"
+msgstr "Wird bei der Erstellung eines neuen Beitrags angezeigt"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s erfordert mindestens %2$s Auswahl"
+msgstr[1] "%1$s erfordert mindestens %2$s Auswahlen"
+
+msgid "Post ID"
+msgstr "Beitrags-ID"
+
+msgid "Post Object"
+msgstr "Beitrags-Objekt"
+
+msgid "Maximum Posts"
+msgstr "Höchstzahl an Beiträgen"
+
+msgid "Minimum Posts"
+msgstr "Mindestzahl an Beiträgen"
+
+msgid "Featured Image"
+msgstr "Beitragsbild"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Die ausgewählten Elemente werden in jedem Ergebnis angezeigt"
+
+msgid "Elements"
+msgstr "Elemente"
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Post Type"
+msgstr "Inhaltstyp"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "All taxonomies"
+msgstr "Alle Taxonomien"
+
+msgid "Filter by Taxonomy"
+msgstr "Nach Taxonomie filtern"
+
+msgid "All post types"
+msgstr "Alle Inhaltstypen"
+
+msgid "Filter by Post Type"
+msgstr "Nach Inhaltstyp filtern"
+
+msgid "Search..."
+msgstr "Suchen …"
+
+msgid "Select taxonomy"
+msgstr "Taxonomie auswählen"
+
+msgid "Select post type"
+msgstr "Inhaltstyp auswählen"
+
+msgid "No matches found"
+msgstr "Keine Übereinstimmung gefunden"
+
+msgid "Loading"
+msgstr "Wird geladen"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "Die maximal möglichen Werte wurden erreicht ({max} Werte)"
+
+msgid "Relationship"
+msgstr "Beziehung"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr ""
+"Eine durch Kommata getrennte Liste. Leer lassen, um alle Typen zu erlauben"
+
+msgid "Allowed File Types"
+msgstr "Erlaubte Dateiformate"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "File size"
+msgstr "Dateigröße"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Beschränkt, welche Bilder hochgeladen werden können"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Uploaded to post"
+msgstr "Wurde zum Beitrag hochgeladen"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Limit the media library choice"
+msgstr "Beschränkt die Auswahl in der Mediathek"
+
+msgid "Library"
+msgstr "Mediathek"
+
+msgid "Preview Size"
+msgstr "Vorschau-Größe"
+
+msgid "Image ID"
+msgstr "Bild-ID"
+
+msgid "Image URL"
+msgstr "Bild-URL"
+
+msgid "Image Array"
+msgstr "Bild-Array"
+
+msgid "Specify the returned value on front end"
+msgstr "Legt den Rückgabewert für das Frontend fest"
+
+msgid "Return Value"
+msgstr "Rückgabewert"
+
+msgid "Add Image"
+msgstr "Bild hinzufügen"
+
+msgid "No image selected"
+msgstr "Es wurde kein Bild ausgewählt"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "All images"
+msgstr "Alle Bilder"
+
+msgid "Update Image"
+msgstr "Bild aktualisieren"
+
+msgid "Edit Image"
+msgstr "Bild bearbeiten"
+
+msgid "Select Image"
+msgstr "Bild auswählen"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr "HTML-Markup als sichtbaren Text anzeigen, anstatt es zu rendern"
+
+msgid "Escape HTML"
+msgstr "HTML maskieren"
+
+msgid "No Formatting"
+msgstr "Keine Formatierung"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Automatisches Hinzufügen von &lt;br&gt;"
+
+msgid "Automatically add paragraphs"
+msgstr "Absätze automatisch hinzufügen"
+
+msgid "Controls how new lines are rendered"
+msgstr "Legt fest, wie Zeilenumbrüche gerendert werden"
+
+msgid "New Lines"
+msgstr "Zeilenumbrüche"
+
+msgid "Week Starts On"
+msgstr "Erster Wochentag"
+
+msgid "The format used when saving a value"
+msgstr "Das Format für das Speichern eines Wertes"
+
+msgid "Save Format"
+msgstr "Format speichern"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "W"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Vorheriges"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Nächstes"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "Heute"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Date Picker"
+msgstr "Datumspicker"
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "Embed Size"
+msgstr "Einbettungs-Größe"
+
+msgid "Enter URL"
+msgstr "URL eingeben"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "Der Text, der im inaktiven Zustand angezeigt wird"
+
+msgid "Off Text"
+msgstr "Wenn inaktiv"
+
+msgid "Text shown when active"
+msgstr "Der Text, der im aktiven Zustand angezeigt wird"
+
+msgid "On Text"
+msgstr "Wenn aktiv"
+
+msgid "Stylized UI"
+msgstr "Gestylte UI"
+
+msgid "Default Value"
+msgstr "Standardwert"
+
+msgid "Displays text alongside the checkbox"
+msgstr "Zeigt den Text neben dem Auswahlkästchen an"
+
+msgid "Message"
+msgstr "Mitteilung"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "True / False"
+msgstr "Wahr/falsch"
+
+msgid "Row"
+msgstr "Reihe"
+
+msgid "Table"
+msgstr "Tabelle"
+
+msgid "Block"
+msgstr "Block"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Lege den Stil für die Darstellung der ausgewählten Felder fest"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Sub Fields"
+msgstr "Untergeordnete Felder"
+
+msgid "Group"
+msgstr "Gruppe"
+
+msgid "Customize the map height"
+msgstr "Kartenhöhe anpassen"
+
+msgid "Height"
+msgstr "Höhe"
+
+msgid "Set the initial zoom level"
+msgstr "Den Anfangswert für Zoom einstellen"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Center the initial map"
+msgstr "Ausgangskarte zentrieren"
+
+msgid "Center"
+msgstr "Zentriert"
+
+msgid "Search for address..."
+msgstr "Nach der Adresse suchen ..."
+
+msgid "Find current location"
+msgstr "Aktuelle Position finden"
+
+msgid "Clear location"
+msgstr "Position löschen"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Dieser Browser unterstützt leider keine Standortbestimmung"
+
+msgid "Google Map"
+msgstr "Google Maps"
+
+msgid "The format returned via template functions"
+msgstr "Das über Template-Funktionen zurückgegebene Format"
+
+msgid "Return Format"
+msgstr "Rückgabeformat"
+
+msgid "Custom:"
+msgstr "Individuell:"
+
+msgid "The format displayed when editing a post"
+msgstr "Das angezeigte Format beim Bearbeiten eines Beitrags"
+
+msgid "Display Format"
+msgstr "Darstellungsformat"
+
+msgid "Time Picker"
+msgstr "Zeitpicker"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "Deaktiviert <span class=\"count\">(%s)</span>"
+msgstr[1] "Deaktiviert <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "Es wurden keine Felder im Papierkorb gefunden"
+
+msgid "No Fields found"
+msgstr "Es wurden keine Felder gefunden"
+
+msgid "Search Fields"
+msgstr "Felder suchen"
+
+msgid "View Field"
+msgstr "Feld anzeigen"
+
+msgid "New Field"
+msgstr "Neues Feld"
+
+msgid "Edit Field"
+msgstr "Feld bearbeiten"
+
+msgid "Add New Field"
+msgstr "Neues Feld hinzufügen"
+
+msgid "Field"
+msgstr "Feld"
+
+msgid "Fields"
+msgstr "Felder"
+
+msgid "No Field Groups found in Trash"
+msgstr "Es wurden keine Feldgruppen im Papierkorb gefunden"
+
+msgid "No Field Groups found"
+msgstr "Es wurden keine Feldgruppen gefunden"
+
+msgid "Search Field Groups"
+msgstr "Feldgruppen durchsuchen"
+
+msgid "View Field Group"
+msgstr "Feldgruppe anzeigen"
+
+msgid "New Field Group"
+msgstr "Neue Feldgruppe"
+
+msgid "Edit Field Group"
+msgstr "Feldgruppe bearbeiten"
+
+msgid "Add New Field Group"
+msgstr "Neue Feldgruppe hinzufügen"
+
+msgid "Add New"
+msgstr "Neu hinzufügen"
+
+msgid "Field Group"
+msgstr "Feldgruppe"
+
+msgid "Field Groups"
+msgstr "Feldgruppen"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr ""
+"WordPress durch leistungsfähige, professionelle und zugleich intuitive Felder erweitern."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+msgid "Block type name is required."
+msgstr "Name des Block-Typs wird benötigt."
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr "Block-Typ „%s“ ist bereits registriert."
+
+msgid "Switch to Edit"
+msgstr "Zum Bearbeiten wechseln"
+
+msgid "Switch to Preview"
+msgstr "Zur Vorschau wechseln"
+
+msgid "Change content alignment"
+msgstr "Ausrichtung des Inhalts ändern"
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr "%s Einstellungen"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "Optionen aktualisiert"
+
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr ""
+
+msgid "Check Again"
+msgstr "Erneut suchen"
+
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr ""
+
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Keine Feldgruppen für diese Options-Seite gefunden. <a href=\"%s\">Eine Feldgruppe erstellen</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr ""
+"<b>Fehler</b>. Es konnte keine Verbindung zum Aktualisierungsserver hergestellt werden"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Fehler</b>. Das Aktualisierungspaket konnte nicht authentifiziert werden. Bitte probiere es nochmal oder deaktiviere und reaktiviere deine Next Fields-Lizenz."
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Wähle ein oder mehrere Felder aus die Du klonen möchtest"
+
+msgid "Display"
+msgstr "Anzeige"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Gib den Stil an mit dem das Klon-Feld angezeigt werden soll"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+"Gruppe (zeigt die ausgewählten Felder in einer Gruppe innerhalb dieses Feldes an)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Nahtlos (ersetzt dieses Feld mit den ausgewählten Feldern)"
+
+msgid "Labels will be displayed as %s"
+msgstr "Beschriftungen werden als %s angezeigt"
+
+msgid "Prefix Field Labels"
+msgstr "Präfix für Feldbeschriftungen"
+
+msgid "Values will be saved as %s"
+msgstr "Werte werden als %s gespeichert"
+
+msgid "Prefix Field Names"
+msgstr "Präfix für Feldnamen"
+
+msgid "Unknown field"
+msgstr "Unbekanntes Feld"
+
+msgid "Unknown field group"
+msgstr "Unbekannte Feldgruppe"
+
+msgid "All fields from %s field group"
+msgstr "Alle Felder der Feldgruppe %s"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Eintrag hinzufügen"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "Layout"
+msgstr[1] "Layouts"
+
+msgid "layouts"
+msgstr "Einträge"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Dieses Feld erfordert mindestens {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Dieses Feld erlaubt höchstens {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} möglich (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} erforderlich (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Flexibler Inhalt benötigt mindestens ein Layout"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Klicke \"%s\" zum Erstellen des Layouts"
+
+msgid "Add layout"
+msgstr "Layout hinzufügen"
+
+msgid "Duplicate layout"
+msgstr "Layout duplizieren"
+
+msgid "Remove layout"
+msgstr "Layout entfernen"
+
+msgid "Click to toggle"
+msgstr "Zum Auswählen anklicken"
+
+msgid "Delete Layout"
+msgstr "Layout löschen"
+
+msgid "Duplicate Layout"
+msgstr "Layout duplizieren"
+
+msgid "Add New Layout"
+msgstr "Neues Layout hinzufügen"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Layout hinzufügen"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Minimum Layouts"
+msgstr "Mindestzahl an Layouts"
+
+msgid "Maximum Layouts"
+msgstr "Höchstzahl an Layouts"
+
+msgid "Button Label"
+msgstr "Button-Beschriftung"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Bild zur Galerie hinzufügen"
+
+msgid "Maximum selection reached"
+msgstr "Maximale Auswahl erreicht"
+
+msgid "Length"
+msgstr "Länge"
+
+msgid "Caption"
+msgstr "Bildunterschrift"
+
+msgid "Alt Text"
+msgstr "Alt Text"
+
+msgid "Add to gallery"
+msgstr "Zur Galerie hinzufügen"
+
+msgid "Bulk actions"
+msgstr "Massenverarbeitung"
+
+msgid "Sort by date uploaded"
+msgstr "Sortiere nach Upload-Datum"
+
+msgid "Sort by date modified"
+msgstr "Sortiere nach Änderungs-Datum"
+
+msgid "Sort by title"
+msgstr "Sortiere nach Titel"
+
+msgid "Reverse current order"
+msgstr "Aktuelle Sortierung umkehren"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Minimum Selection"
+msgstr "Minimale Auswahl"
+
+msgid "Maximum Selection"
+msgstr "Maximale Auswahl"
+
+msgid "Allowed file types"
+msgstr "Erlaubte Dateiformate"
+
+msgid "Insert"
+msgstr "Einfügen"
+
+msgid "Specify where new attachments are added"
+msgstr "Gib an wo neue Anhänge hinzugefügt werden sollen"
+
+msgid "Append to the end"
+msgstr "Anhängen"
+
+msgid "Prepend to the beginning"
+msgstr "Voranstellen"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Mindestzahl der Einträge hat ({min} Reihen) erreicht"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Höchstzahl der Einträge hat ({max} Reihen) erreicht"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+msgid "Rows Per Page"
+msgstr ""
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "Mindestzahl der Einträge"
+
+msgid "Maximum Rows"
+msgstr "Höchstzahl der Einträge"
+
+msgid "Collapsed"
+msgstr "Zugeklappt"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr ""
+"Wähle ein Unterfelder welches im zugeklappten Zustand angezeigt werden soll"
+
+#, fuzzy
+#| msgid "Invalid field group ID."
+msgid "Invalid field key or name."
+msgstr "Ungültige Feldgruppen-ID."
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Ziehen zum Sortieren"
+
+msgid "Add row"
+msgstr "Eintrag hinzufügen"
+
+msgid "Duplicate row"
+msgstr "Zeile duplizieren"
+
+msgid "Remove row"
+msgstr "Eintrag entfernen"
+
+msgid "Current Page"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Startseite"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Beitrags-Seite"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Startseite"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Beitrags-Seite"
+
+msgid "No block types exist"
+msgstr "Keine Blocktypen vorhanden"
+
+msgid "No options pages exist"
+msgstr "Keine Options-Seiten vorhanden"
+
+msgid "Deactivate License"
+msgstr "Lizenz deaktivieren"
+
+msgid "Activate License"
+msgstr "Lizenz aktivieren"
+
+msgid "License Information"
+msgstr "Lizenzinformation"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Um die Aktualisierungsfähigkeit freizuschalten gib bitte unten Deinen Lizenzschlüssel ein. Falls Du keinen besitzen solltest informiere Dich bitte hier hinsichtlich <a href=\"%s\" target=\"_blank\">Preisen und aller weiteren Details</a>."
+
+msgid "License Key"
+msgstr "Lizenzschlüssel"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+msgid "Retry Activation"
+msgstr ""
+
+msgid "Update Information"
+msgstr "Aktualisierungsinformationen"
+
+msgid "Current Version"
+msgstr "Installierte Version"
+
+msgid "Latest Version"
+msgstr "Aktuellste Version"
+
+msgid "Update Available"
+msgstr "Aktualisierung verfügbar"
+
+msgid "Upgrade Notice"
+msgstr "Hinweis zum Upgrade"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr ""
+"Bitte gib oben Deinen Lizenzschlüssel ein um die Aktualisierungsfähigkeit freizuschalten"
+
+msgid "Update Plugin"
+msgstr "Plugin aktualisieren"
+
+msgid "Please reactivate your license to unlock updates"
+msgstr ""

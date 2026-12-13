@@ -1,0 +1,1338 @@
+/*
+ * Next Custom Fields admin theme (plugin screens).
+ * Loaded after the original stylesheets and the generated colour layers; everything is
+ * scoped to body.ncf-ui (added by src/Theme/Theme.php). Colours come from --ncf-* tokens.
+ */
+
+/* ------------------------------------------------------------------ Canvas */
+body.ncf-ui,
+body.ncf-ui #wpwrap,
+body.ncf-ui #wpcontent,
+body.ncf-ui #wpbody-content {
+	background: var(--ncf-bg);
+}
+
+body.ncf-ui #wpbody-content > .wrap,
+body.ncf-ui .next-custom-fields-admin-page .wrap {
+	color: var(--ncf-text);
+}
+
+body.ncf-ui #wpfooter {
+	color: var(--ncf-muted-2);
+}
+
+/* ------------------------------------------------------------------ Toolbar */
+body.ncf-ui .next-custom-fields-admin-toolbar {
+	position: relative;
+	top: 0; /* The original "top: 32px" only mattered for a sticky toolbar. */
+	height: 68px;
+	background: var(--ncf-card);
+	color: var(--ncf-text-2);
+	border-bottom: 1px solid var(--ncf-border);
+	box-shadow: 0 1px 0 rgba(21, 26, 48, 0.02);
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -1px;
+	height: 2px;
+	background: linear-gradient(90deg, var(--ncf-accent) 0%, var(--ncf-accent-2) 45%, transparent 100%);
+	opacity: 0.9;
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-admin-toolbar-inner .next-custom-fields-nav-wrap {
+	padding-left: 0;
+	gap: 4px;
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-logo {
+	position: static;
+	margin-right: 10px;
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-logo img {
+	width: 36px;
+	height: 36px;
+	border-radius: 10px;
+	box-shadow: 0 4px 12px rgba(91, 76, 219, 0.35);
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar h2 {
+	display: block;
+	margin: 0 22px 0 0;
+	padding: 0;
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	color: var(--ncf-heading);
+	white-space: nowrap;
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab,
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more .next-custom-fields-more-tab {
+	min-height: 36px;
+	margin-right: 2px;
+	padding: 6px 14px;
+	border: 0;
+	border-radius: 999px;
+	color: var(--ncf-text-2);
+	font-weight: 500;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab i.next-custom-fields-icon,
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more i.next-custom-fields-icon {
+	background-color: currentColor;
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab:hover,
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more:hover .next-custom-fields-more-tab {
+	background-color: var(--ncf-surface-3);
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab.is-active {
+	background-color: var(--ncf-accent-50);
+	color: var(--ncf-accent-600);
+	box-shadow: inset 0 0 0 1px var(--ncf-accent-100);
+}
+
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more ul {
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius);
+	box-shadow: var(--ncf-shadow-lg);
+	overflow: hidden;
+}
+
+/* "+ New" menu (navigation.php). */
+body.ncf-ui .ncf-new-menu {
+	position: relative;
+	margin-left: auto;
+	margin-right: 24px;
+}
+
+body.ncf-ui .ncf-new-menu > summary {
+	list-style: none;
+	cursor: pointer;
+}
+
+body.ncf-ui .ncf-new-menu > summary::-webkit-details-marker {
+	display: none;
+}
+
+body.ncf-ui .ncf-new-menu[open] > summary {
+	filter: brightness(0.95);
+}
+
+body.ncf-ui .ncf-new-menu .ncf-new-menu-items {
+	position: absolute;
+	right: 0;
+	top: calc(100% + 8px);
+	z-index: 1000;
+	min-width: 240px;
+	margin: 0;
+	padding: 6px;
+	background: var(--ncf-card);
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius);
+	box-shadow: var(--ncf-shadow-lg);
+}
+
+body.ncf-ui .ncf-new-menu .ncf-new-menu-items a {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 9px 12px;
+	border-radius: 8px;
+	color: var(--ncf-heading);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+body.ncf-ui .ncf-new-menu .ncf-new-menu-items a small {
+	color: var(--ncf-muted);
+	font-weight: 400;
+	font-size: 12px;
+}
+
+body.ncf-ui .ncf-new-menu .ncf-new-menu-items a:hover,
+body.ncf-ui .ncf-new-menu .ncf-new-menu-items a:focus-visible {
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent-600);
+	outline: none;
+}
+
+/* ------------------------------------------------------------------ Header bar */
+body.ncf-ui .next-custom-fields-headerbar {
+	min-height: 76px;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	/* Sticky bar: translucent page colour so content scrolling under it stays readable. */
+	background: color-mix(in srgb, var(--ncf-bg) 86%, transparent);
+	-webkit-backdrop-filter: saturate(1.4) blur(10px);
+	backdrop-filter: saturate(1.4) blur(10px);
+	border-bottom: 1px solid transparent;
+	box-shadow: none;
+}
+
+body.ncf-ui .next-custom-fields-headerbar .next-custom-fields-page-title,
+body.ncf-ui .next-custom-fields-page-title {
+	font-size: 24px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui .next-custom-fields-headerbar.next-custom-fields-headerbar-field-editor {
+	background: var(--ncf-card);
+	border-bottom: 1px solid var(--ncf-border);
+}
+
+body.ncf-ui .next-custom-fields-headerbar input[type="text"],
+body.ncf-ui .next-custom-fields-headerbar .next-custom-fields-headerbar-title-field {
+	border-radius: 10px;
+	border-color: var(--ncf-border-strong);
+	font-size: 15px;
+	font-weight: 500;
+}
+
+/* ------------------------------------------------------------------ Buttons */
+body.ncf-ui .next-custom-fields-btn {
+	border-radius: 10px;
+	font-weight: 600;
+	letter-spacing: 0.01em;
+	background-image: linear-gradient(135deg, var(--ncf-accent) 0%, var(--ncf-accent-2) 140%);
+	border-color: transparent;
+	box-shadow: 0 1px 2px rgba(21, 26, 48, 0.12), 0 4px 12px rgba(91, 76, 219, 0.22);
+	transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+
+body.ncf-ui .next-custom-fields-btn:hover {
+	filter: brightness(1.06);
+	transform: translateY(-1px);
+	box-shadow: 0 2px 4px rgba(21, 26, 48, 0.12), 0 8px 20px rgba(91, 76, 219, 0.28);
+}
+
+body.ncf-ui .next-custom-fields-btn:active {
+	transform: translateY(0);
+}
+
+body.ncf-ui .next-custom-fields-btn.next-custom-fields-btn-secondary,
+body.ncf-ui .next-custom-fields-btn.next-custom-fields-btn-tertiary {
+	background-image: none;
+	background-color: var(--ncf-card);
+	border: 1px solid var(--ncf-border-strong);
+	color: var(--ncf-accent-600) !important;
+	box-shadow: 0 1px 2px rgba(21, 26, 48, 0.05);
+}
+
+body.ncf-ui .next-custom-fields-btn.next-custom-fields-btn-secondary:hover,
+body.ncf-ui .next-custom-fields-btn.next-custom-fields-btn-tertiary:hover {
+	background-color: var(--ncf-accent-50);
+	border-color: var(--ncf-accent-200);
+	box-shadow: 0 1px 2px rgba(21, 26, 48, 0.05);
+}
+
+body.ncf-ui .next-custom-fields-btn:disabled,
+body.ncf-ui .next-custom-fields-btn.disabled {
+	background-image: none;
+	box-shadow: none;
+	transform: none;
+}
+
+body.ncf-ui .next-custom-fields-btn .next-custom-fields-icon {
+	background-color: currentColor;
+}
+
+body.ncf-ui .button:not(.button-primary):not(.next-custom-fields-btn) {
+	border-radius: 8px;
+}
+
+/* Leftover upsell UI from the original plugin: never shown. */
+body.ncf-ui .next-custom-fields-btn-pro,
+body.ncf-ui .field-type-upgrade-to-unlock,
+body.ncf-ui .field-type-requires-pro,
+body.ncf-ui .next-custom-fields-pro-label,
+body.ncf-ui .next-custom-fields-pro-label-field-type,
+body.ncf-ui .next-custom-fields-admin-toolbar-upgrade-btn {
+	display: none !important;
+}
+
+/* ------------------------------------------------------------------ Cards (postboxes) */
+body.ncf-ui .postbox,
+body.ncf-ui .next-custom-fields-box {
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius);
+	box-shadow: var(--ncf-shadow);
+	background: var(--ncf-card);
+	overflow: visible;
+}
+
+body.ncf-ui .postbox > .postbox-header {
+	border-bottom: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius) var(--ncf-radius) 0 0;
+	background: var(--ncf-card);
+}
+
+body.ncf-ui .postbox > .postbox-header h2,
+body.ncf-ui .postbox > .postbox-header .hndle {
+	font-size: 15px;
+	font-weight: 700;
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui .postbox > .postbox-header .next-custom-fields-icon,
+body.ncf-ui .postbox > .postbox-header h2 i {
+	background-color: var(--ncf-accent);
+}
+
+/* ------------------------------------------------------------------ Field list */
+body.ncf-ui #next-custom-fields-field-group-fields .next-custom-fields-field-list-wrap {
+	border: 0;
+}
+
+body.ncf-ui .next-custom-fields-thead,
+body.ncf-ui #next-custom-fields-field-group-fields .next-custom-fields-thead {
+	background: var(--ncf-surface-2);
+	border-bottom: 1px solid var(--ncf-border);
+}
+
+body.ncf-ui .next-custom-fields-thead li {
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--ncf-muted);
+}
+
+body.ncf-ui .next-custom-fields-field-list {
+	padding: 10px 12px 2px;
+}
+
+body.ncf-ui .next-custom-fields-field-list .next-custom-fields-field-object {
+	margin: 0 0 8px;
+	border: 1px solid var(--ncf-border);
+	border-radius: 10px;
+	background: var(--ncf-card);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+body.ncf-ui .next-custom-fields-field-list .next-custom-fields-field-object:hover {
+	border-color: var(--ncf-accent-200);
+	box-shadow: 0 2px 10px rgba(91, 76, 219, 0.08);
+}
+
+body.ncf-ui .next-custom-fields-field-list .next-custom-fields-field-object.open {
+	border-color: var(--ncf-accent-200);
+	box-shadow: 0 6px 24px rgba(91, 76, 219, 0.12);
+}
+
+body.ncf-ui .next-custom-fields-field-list .next-custom-fields-field-object > .handle {
+	border-radius: 10px;
+	background: transparent;
+}
+
+body.ncf-ui .next-custom-fields-field-list .next-custom-fields-field-object.open > .handle {
+	border-radius: 10px 10px 0 0;
+	background: linear-gradient(90deg, var(--ncf-accent-50), var(--ncf-card));
+	border-bottom: 1px solid var(--ncf-accent-100);
+}
+
+body.ncf-ui .next-custom-fields-field-object .handle li.li-field-label a.edit-field,
+body.ncf-ui .next-custom-fields-field-object .handle li.li-field-label strong a {
+	color: var(--ncf-heading);
+	font-weight: 600;
+}
+
+body.ncf-ui .next-custom-fields-field-object .handle .row-options a {
+	color: var(--ncf-muted);
+}
+
+body.ncf-ui .next-custom-fields-field-object .handle .row-options a:hover {
+	color: var(--ncf-accent-600);
+}
+
+body.ncf-ui .next-custom-fields-field-object .handle .row-options a.delete-field:hover {
+	color: var(--ncf-danger) !important;
+}
+
+body.ncf-ui .next-custom-fields-field-object .handle li.li-field-name .copyable,
+body.ncf-ui .next-custom-fields-field-object .handle li.li-field-key .copyable {
+	padding: 2px 8px;
+	border-radius: 6px;
+	background: var(--ncf-surface-3);
+	color: var(--ncf-text-2);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12px;
+}
+
+body.ncf-ui .next-custom-fields-field-object .settings {
+	border-radius: 0 0 10px 10px;
+	border-left: 0;
+}
+
+body.ncf-ui .next-custom-fields-field-object .next-custom-fields-field-editor {
+	background: var(--ncf-card);
+}
+
+/* Footer of the field list ("Add Field"). */
+body.ncf-ui #next-custom-fields-field-group-fields .next-custom-fields-tfoot {
+	background: var(--ncf-card);
+	border-top: 0;
+	border-radius: 0 0 var(--ncf-radius) var(--ncf-radius);
+}
+
+/* ------------------------------------------------------------------ Field type chips */
+body.ncf-ui .field-type-icon,
+body.ncf-inputs .field-type-icon {
+	--ncf-chip: var(--ncf-accent);
+	border-radius: 7px;
+	background-color: color-mix(in srgb, var(--ncf-chip) 12%, var(--ncf-card));
+	border-color: color-mix(in srgb, var(--ncf-chip) 28%, var(--ncf-card));
+}
+
+body.ncf-ui .field-type-icon:before,
+body.ncf-ui .field-type-icon::before,
+body.ncf-inputs .field-type-icon:before {
+	background-color: var(--ncf-chip);
+}
+
+body.ncf-ui .next-custom-fields-field-object .handle li.li-field-type .field-type-icon {
+	width: 28px;
+	height: 28px;
+	margin-right: 8px;
+}
+
+/* Categories: basic (indigo), content (pink), choice (amber), relational (teal), advanced (sky), layout (violet). */
+body.ncf-ui .field-type-icon-text, body.ncf-ui .field-type-icon-textarea, body.ncf-ui .field-type-icon-number,
+body.ncf-ui .field-type-icon-range, body.ncf-ui .field-type-icon-email, body.ncf-ui .field-type-icon-url,
+body.ncf-ui .field-type-icon-password { --ncf-chip: #5b4cdb; }
+
+body.ncf-ui .field-type-icon-image, body.ncf-ui .field-type-icon-file, body.ncf-ui .field-type-icon-wysiwyg,
+body.ncf-ui .field-type-icon-oembed, body.ncf-ui .field-type-icon-gallery { --ncf-chip: #db2777; }
+
+body.ncf-ui .field-type-icon-select, body.ncf-ui .field-type-icon-checkbox, body.ncf-ui .field-type-icon-radio,
+body.ncf-ui .field-type-icon-button-group, body.ncf-ui .field-type-icon-true-false { --ncf-chip: #d97706; }
+
+body.ncf-ui .field-type-icon-link, body.ncf-ui .field-type-icon-post-object, body.ncf-ui .field-type-icon-page-link,
+body.ncf-ui .field-type-icon-relationship, body.ncf-ui .field-type-icon-taxonomy, body.ncf-ui .field-type-icon-user { --ncf-chip: #0d9488; }
+
+body.ncf-ui .field-type-icon-google-map, body.ncf-ui .field-type-icon-date-picker, body.ncf-ui .field-type-icon-date-time-picker,
+body.ncf-ui .field-type-icon-time-picker, body.ncf-ui .field-type-icon-color-picker, body.ncf-ui .field-type-icon-icon-picker { --ncf-chip: #0284c7; }
+
+body.ncf-ui .field-type-icon-message, body.ncf-ui .field-type-icon-accordion, body.ncf-ui .field-type-icon-tab,
+body.ncf-ui .field-type-icon-group, body.ncf-ui .field-type-icon-repeater, body.ncf-ui .field-type-icon-flexible-content,
+body.ncf-ui .field-type-icon-clone, body.ncf-ui .field-type-icon-separator, body.ncf-ui .field-type-icon-output { --ncf-chip: #9333ea; }
+
+/* ------------------------------------------------------------------ Settings tabs (segmented control) */
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-field-settings-tab-bar,
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-tab-wrap .next-custom-fields-tab-group,
+body.ncf-ui.next-custom-fields-internal-post-type .next-custom-fields-tab-wrap .next-custom-fields-tab-group {
+	display: inline-flex;
+	gap: 2px;
+	width: auto;
+	margin: 14px 0 6px 24px;
+	padding: 4px;
+	border: 0;
+	border-radius: 12px;
+	background: var(--ncf-surface-3);
+}
+
+body.ncf-ui #next-custom-fields-field-group-fields .next-custom-fields-field-object .next-custom-fields-field-settings-tab-bar {
+	padding: 4px; /* Original: 72px left padding to line up with the old row layout. */
+}
+
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-field-settings-tab-bar li,
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-tab-wrap .next-custom-fields-tab-group li,
+body.ncf-ui.next-custom-fields-internal-post-type .next-custom-fields-tab-wrap .next-custom-fields-tab-group li {
+	margin: 0;
+}
+
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-field-settings-tab-bar li a,
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-tab-wrap .next-custom-fields-tab-group li a,
+body.ncf-ui.next-custom-fields-internal-post-type .next-custom-fields-tab-wrap .next-custom-fields-tab-group li a {
+	min-height: 32px;
+	padding: 6px 14px;
+	border: 0;
+	border-radius: 9px;
+	color: var(--ncf-text-2);
+	font-weight: 500;
+}
+
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-field-settings-tab-bar li a:hover,
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-tab-wrap .next-custom-fields-tab-group li a:hover,
+body.ncf-ui.next-custom-fields-internal-post-type .next-custom-fields-tab-wrap .next-custom-fields-tab-group li a:hover {
+	background: rgba(255, 255, 255, 0.6);
+	color: var(--ncf-heading);
+	border: 0;
+}
+
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-field-settings-tab-bar li.active a,
+body.ncf-ui .next-custom-fields-fields .next-custom-fields-tab-wrap .next-custom-fields-tab-group li.active a,
+body.ncf-ui.next-custom-fields-internal-post-type .next-custom-fields-tab-wrap .next-custom-fields-tab-group li.active a {
+	background: var(--ncf-card);
+	color: var(--ncf-accent-600);
+	border: 0;
+	box-shadow: 0 1px 3px rgba(21, 26, 48, 0.12);
+}
+
+body.ncf-ui .conditional-logic-badge.is-enabled {
+	background: var(--ncf-success);
+}
+
+/* ------------------------------------------------------------------ Checkbox / radio checked marks (accent via mask) */
+body.ncf-ui.next-custom-fields-admin-page input[type="checkbox"]:checked:before,
+body.ncf-ui.next-custom-fields-admin-page input[type="checkbox"]:focus:before {
+	background-image: none;
+	background-color: var(--ncf-accent);
+	-webkit-mask: url("../images/field-states/checkbox-active.svg") center / 100% 100% no-repeat;
+	mask: url("../images/field-states/checkbox-active.svg") center / 100% 100% no-repeat;
+}
+
+body.ncf-ui.next-custom-fields-admin-page input[type="radio"]:checked:before,
+body.ncf-ui.next-custom-fields-admin-page input[type="radio"]:focus:before {
+	background-image: none;
+	background-color: var(--ncf-accent);
+	-webkit-mask: url("../images/field-states/radio-active.svg") center / 100% 100% no-repeat;
+	mask: url("../images/field-states/radio-active.svg") center / 100% 100% no-repeat;
+}
+
+/* ------------------------------------------------------------------ Field type picker (modal) */
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal {
+	border-radius: 18px;
+	overflow: hidden;
+	box-shadow: var(--ncf-shadow-lg);
+}
+
+body.ncf-ui .next-custom-fields-modal-backdrop {
+	background: rgba(21, 18, 48, 0.45);
+	backdrop-filter: blur(2px);
+}
+
+body.ncf-ui .next-custom-fields-browse-fields-modal .next-custom-fields-search-field-types-wrap input {
+	height: 44px;
+	border-radius: 12px;
+	font-size: 15px;
+}
+
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-picker .next-custom-fields-modal-content .next-custom-fields-field-types-tab .next-custom-fields-field-type,
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-picker .next-custom-fields-modal-content .next-custom-fields-field-type-search-results .next-custom-fields-field-type {
+	border: 1px solid var(--ncf-border);
+	border-radius: 14px;
+	background: var(--ncf-card);
+	transition: border-color 0.12s ease, box-shadow 0.12s ease, transform 0.12s ease;
+}
+
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-picker .next-custom-fields-modal-content .next-custom-fields-field-types-tab .next-custom-fields-field-type:hover,
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-picker .next-custom-fields-modal-content .next-custom-fields-field-type-search-results .next-custom-fields-field-type:hover {
+	border-color: var(--ncf-accent-200);
+	box-shadow: 0 6px 18px rgba(91, 76, 219, 0.14);
+	transform: translateY(-1px);
+}
+
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-picker .next-custom-fields-modal-content .next-custom-fields-field-type.selected {
+	border-color: var(--ncf-accent);
+	box-shadow: 0 0 0 3px var(--ncf-accent-100);
+	background: var(--ncf-accent-50);
+}
+
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-picker .next-custom-fields-modal-content .next-custom-fields-field-type .field-type-icon {
+	width: 40px;
+	height: 40px;
+	border-radius: 12px;
+}
+
+body.ncf-ui .next-custom-fields-modal.next-custom-fields-browse-fields-modal .next-custom-fields-field-type-preview {
+	background: var(--ncf-surface-2);
+	border-left: 1px solid var(--ncf-border);
+}
+
+/* ------------------------------------------------------------------ List tables */
+body.ncf-ui .wp-list-table {
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius);
+	box-shadow: var(--ncf-shadow);
+	overflow: hidden;
+	background: var(--ncf-card);
+}
+
+body.ncf-ui .wp-list-table thead th,
+body.ncf-ui .wp-list-table tfoot th,
+body.ncf-ui .wp-list-table thead td,
+body.ncf-ui .wp-list-table tfoot td {
+	background: var(--ncf-surface-2);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--ncf-muted);
+}
+
+body.ncf-ui .wp-list-table tbody tr:hover td,
+body.ncf-ui .wp-list-table tbody tr:hover th {
+	background: var(--ncf-accent-50);
+}
+
+body.ncf-ui .wp-list-table .row-title {
+	color: var(--ncf-heading);
+	font-weight: 600;
+}
+
+body.ncf-ui .subsubsub a .count {
+	color: var(--ncf-muted-2);
+}
+
+body.ncf-ui .subsubsub a.current {
+	color: var(--ncf-accent-600);
+}
+
+/* Status / count pills used in list columns. */
+body.ncf-ui .ncf-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 20px;
+	background: var(--ncf-surface-3);
+	color: var(--ncf-text-2);
+}
+
+body.ncf-ui .ncf-pill.is-accent {
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent-600);
+}
+
+body.ncf-ui .ncf-pill.is-success {
+	background: color-mix(in srgb, var(--ncf-success) 12%, var(--ncf-card));
+	color: var(--ncf-success);
+}
+
+body.ncf-ui .ncf-pill.is-muted {
+	background: var(--ncf-surface-3);
+	color: var(--ncf-muted);
+}
+
+/* Summary strip above the field groups list. */
+body.ncf-ui .ncf-summary {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin: 8px 0 18px;
+}
+
+body.ncf-ui .ncf-summary .ncf-stat {
+	position: relative;
+	padding: 16px 18px;
+	background: var(--ncf-card);
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius);
+	box-shadow: var(--ncf-shadow);
+	overflow: hidden;
+}
+
+body.ncf-ui .ncf-summary .ncf-stat::before {
+	content: "";
+	position: absolute;
+	inset: 0 auto 0 0;
+	width: 4px;
+	background: linear-gradient(180deg, var(--ncf-accent), var(--ncf-accent-2));
+}
+
+body.ncf-ui .ncf-summary .ncf-stat strong {
+	display: block;
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -0.02em;
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui .ncf-summary .ncf-stat span {
+	color: var(--ncf-muted);
+	font-size: 13px;
+}
+
+@media (max-width: 960px) {
+	body.ncf-ui .ncf-summary {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* ------------------------------------------------------------------ Empty states */
+body.ncf-ui .next-custom-fields-no-field-groups-wrapper .next-custom-fields-no-field-groups-inner,
+body.ncf-ui .next-custom-fields-no-post-types-wrapper .next-custom-fields-no-post-types-inner,
+body.ncf-ui .next-custom-fields-no-taxonomies-wrapper .next-custom-fields-no-taxonomies-inner {
+	padding: 56px 24px;
+}
+
+body.ncf-ui .next-custom-fields-no-field-groups-wrapper h2,
+body.ncf-ui .next-custom-fields-no-post-types-wrapper h2,
+body.ncf-ui .next-custom-fields-no-taxonomies-wrapper h2 {
+	font-size: 22px;
+	font-weight: 700;
+	color: var(--ncf-heading);
+}
+
+/* ------------------------------------------------------------------ Tooltips & popovers */
+body.ncf-ui .next-custom-fields-tooltip {
+	border-radius: 8px;
+	background: var(--ncf-heading);
+	box-shadow: var(--ncf-shadow-lg);
+}
+
+/* ------------------------------------------------------------------ Responsive */
+@media (max-width: 1100px) {
+	body.ncf-ui .next-custom-fields-admin-toolbar h2 {
+		display: none;
+	}
+}
+
+@media (max-width: 782px) {
+	body.ncf-ui .ncf-new-menu {
+		margin-right: 12px;
+	}
+
+	body.ncf-ui .ncf-new-menu > summary .ncf-new-label {
+		display: none;
+	}
+}
+
+/* ------------------------------------------------------------------ Location presets */
+body.ncf-ui .ncf-location-presets {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 14px;
+}
+
+body.ncf-ui .ncf-location-presets-label {
+	margin-right: 4px;
+	color: var(--ncf-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+body.ncf-ui .ncf-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 30px;
+	padding: 4px 12px 4px 9px;
+	border: 1px solid var(--ncf-border-strong);
+	border-radius: 999px;
+	background: var(--ncf-card);
+	color: var(--ncf-text-2);
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+body.ncf-ui .ncf-chip .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	color: var(--ncf-muted-2);
+}
+
+body.ncf-ui .ncf-chip:hover,
+body.ncf-ui .ncf-chip:focus-visible {
+	border-color: var(--ncf-accent-200);
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent-600);
+	outline: none;
+}
+
+body.ncf-ui .ncf-chip.is-active {
+	border-color: var(--ncf-accent);
+	background: var(--ncf-accent);
+	color: #fff;
+}
+
+body.ncf-ui .ncf-chip:hover .dashicons,
+body.ncf-ui .ncf-chip.is-active .dashicons {
+	color: inherit;
+}
+
+/* "Code" row action. */
+body.ncf-ui .next-custom-fields-field-object .handle .row-options a.ncf-code-field,
+body.ncf-ui .row-actions a.ncf-options-code,
+body.ncf-ui a.button.ncf-options-code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--ncf-accent-600);
+}
+
+/* ------------------------------------------------------------------ Template gallery dialog (code dialog: theme-input.css) */
+body.ncf-ui .ncf-templates {
+	position: fixed;
+	inset: 0;
+	z-index: 100100;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+body.ncf-ui .ncf-templates[hidden] {
+	display: none;
+}
+
+body.ncf-ui .ncf-templates-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(21, 18, 48, 0.5);
+	backdrop-filter: blur(3px);
+}
+
+body.ncf-ui .ncf-templates-dialog {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	width: min(760px, 100%);
+	max-height: calc(100vh - 48px);
+	background: var(--ncf-card);
+	border-radius: 18px;
+	box-shadow: var(--ncf-shadow-lg);
+	overflow: hidden;
+}
+
+body.ncf-ui .ncf-templates-dialog {
+	width: min(1080px, 100%);
+}
+
+body.ncf-ui .ncf-templates-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 20px 22px 14px;
+	border-bottom: 1px solid var(--ncf-border);
+}
+
+body.ncf-ui .ncf-templates-header h2 {
+	margin: 2px 0 0;
+	padding: 0;
+	font-size: 19px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui .ncf-templates-header p {
+	margin: 6px 0 0;
+	color: var(--ncf-muted);
+	font-size: 14px;
+}
+
+body.ncf-ui .ncf-templates-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+	gap: 14px;
+	padding: 18px 22px 22px;
+	overflow: auto;
+	background: var(--ncf-bg);
+}
+
+body.ncf-ui .ncf-template-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+	margin: 0;
+	padding: 16px;
+	border: 1px solid var(--ncf-border);
+	border-radius: 14px;
+	background: var(--ncf-card);
+	color: var(--ncf-text);
+	text-decoration: none;
+	transition: border-color 0.12s ease, box-shadow 0.12s ease, transform 0.12s ease;
+}
+
+body.ncf-ui .ncf-template-card:hover,
+body.ncf-ui .ncf-template-card:focus-within,
+body.ncf-ui a.ncf-template-card:focus-visible {
+	border-color: var(--ncf-accent-200);
+	box-shadow: 0 8px 24px rgba(91, 76, 219, 0.14);
+	transform: translateY(-2px);
+	outline: none;
+}
+
+body.ncf-ui .ncf-template-card strong {
+	font-size: 15px;
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui .ncf-template-desc {
+	color: var(--ncf-muted);
+	font-size: 13px;
+	line-height: 1.45;
+}
+
+body.ncf-ui .ncf-template-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 12px;
+	background: linear-gradient(135deg, var(--ncf-accent-50), var(--ncf-accent-100));
+	color: var(--ncf-accent-600);
+}
+
+body.ncf-ui .ncf-template-blank {
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	border-style: dashed;
+	border-width: 2px;
+	border-color: var(--ncf-border-strong);
+	background: transparent;
+}
+
+body.ncf-ui .ncf-template-blank .ncf-template-icon {
+	background: var(--ncf-card);
+	border: 1px solid var(--ncf-border);
+}
+
+body.ncf-ui .ncf-template-fields {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 2px 0 4px;
+}
+
+body.ncf-ui .ncf-template-field,
+body.ncf-ui .ncf-template-more {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 2px 8px 2px 3px;
+	border-radius: 999px;
+	background: var(--ncf-surface-2);
+	border: 1px solid var(--ncf-border);
+	color: var(--ncf-text-2);
+	font-size: 12px;
+}
+
+body.ncf-ui .ncf-template-more {
+	padding-left: 8px;
+	color: var(--ncf-muted);
+}
+
+body.ncf-ui .ncf-template-field .field-type-icon {
+	top: 0;
+	width: 18px;
+	height: 18px;
+	border-radius: 999px;
+}
+
+body.ncf-ui .ncf-template-field .field-type-icon:before {
+	width: 10px;
+	height: 10px;
+}
+
+body.ncf-ui .ncf-template-card .next-custom-fields-btn {
+	margin-top: auto;
+}
+
+/* ------------------------------------------------------------------ Misc */
+body.ncf-ui .ncf-empty-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 10px;
+	margin-top: 8px;
+}
+
+body.ncf-ui .next-custom-fields-btn .dashicons {
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+	line-height: 1;
+}
+
+body.ncf-ui .next-custom-fields-headerbar .next-custom-fields-btn + .next-custom-fields-btn {
+	margin-left: 8px;
+}
+
+/* Options Pages tab icon (tab added to the main navigation). */
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab.next-custom-fields-header-tab-next-fields-opt-page i.next-custom-fields-icon {
+	display: inline-flex;
+	-webkit-mask-image: url("../images/icons/icon-sliders.svg");
+	mask-image: url("../images/icons/icon-sliders.svg");
+}
+
+/* Same tab icon size on every plugin screen (the original only sized it on internal post type screens). */
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab i.next-custom-fields-icon,
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more i.next-custom-fields-icon {
+	width: 20px;
+	height: 20px;
+	-webkit-mask-size: 20px 20px;
+	mask-size: 20px 20px;
+	-webkit-mask-position: center;
+	mask-position: center;
+	-webkit-mask-repeat: no-repeat;
+	mask-repeat: no-repeat;
+}
+
+/* ------------------------------------------------------------------ Screen Options / Help in the toolbar */
+/* Hidden in their original spot (below the header) until ux.js moves them into the toolbar.
+   Not on small screens, where the toolbar itself is hidden and the toggles stay put. */
+@media (min-width: 601px) {
+	body.ncf-ui.js:has(.next-custom-fields-admin-toolbar) #wpbody-content > #screen-meta-links {
+		visibility: hidden;
+		height: 0;
+		overflow: hidden;
+	}
+}
+
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 10px 0 auto;
+	float: none;
+}
+
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links + .ncf-new-menu {
+	margin-left: 0;
+}
+
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links .screen-meta-toggle {
+	position: static;
+	float: none;
+	margin: 0;
+	height: auto;
+	background: transparent;
+	border: 0;
+}
+
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings {
+	display: inline-flex;
+	align-items: center;
+	min-height: 34px;
+	padding: 4px 12px;
+	border: 1px solid var(--ncf-border);
+	border-radius: 999px;
+	background: var(--ncf-card);
+	color: var(--ncf-text-2);
+	font-size: 13px;
+	font-weight: 500;
+	box-shadow: none;
+}
+
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings:hover,
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings:focus,
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings.screen-meta-active {
+	border-color: var(--ncf-accent-200);
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent-600);
+	outline: none;
+	box-shadow: none;
+}
+
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings::after {
+	position: static;
+	margin-left: 4px;
+	color: currentColor;
+}
+
+/* The opened panel: a card under the header. */
+body.ncf-ui #screen-meta {
+	margin: 16px 32px 0;
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius);
+	box-shadow: var(--ncf-shadow);
+	background: var(--ncf-card);
+}
+
+@media (max-width: 782px) {
+	body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings {
+		padding: 4px 10px;
+	}
+
+	body.ncf-ui #screen-meta {
+		margin: 12px 10px 0;
+	}
+}
+
+/* Toolbar items never wrap their labels; the product name gives way first on smaller screens. */
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab,
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more,
+body.ncf-ui #screen-meta-links.ncf-screen-meta-links,
+body.ncf-ui .ncf-new-menu {
+	flex-shrink: 0;
+	white-space: nowrap;
+}
+
+@media (max-width: 1480px) {
+	body.ncf-ui .next-custom-fields-admin-toolbar h2 {
+		display: none;
+	}
+}
+
+/* Compact toolbar toggles on medium screens (must come after the base toggle styles). */
+@media (max-width: 960px) {
+	body.ncf-ui #screen-meta-links.ncf-screen-meta-links {
+		gap: 4px;
+		margin-right: 6px;
+	}
+
+	body.ncf-ui #screen-meta-links.ncf-screen-meta-links .show-settings {
+		padding: 4px 9px;
+		font-size: 12px;
+	}
+
+	body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-tab,
+	body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more .next-custom-fields-more-tab {
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+}
+
+/* Options Pages tab: in the bar on wide screens, inside "More" on narrow ones (like Post Types / Taxonomies). */
+body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more ul li .next-custom-fields-header-tab-next-fields-opt-page {
+	display: none;
+}
+
+@media (max-width: 780px) {
+	body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-admin-toolbar-inner .next-custom-fields-nav-wrap > .next-custom-fields-header-tab-next-fields-opt-page {
+		display: none;
+	}
+
+	body.ncf-ui .next-custom-fields-admin-toolbar .next-custom-fields-more ul li .next-custom-fields-header-tab-next-fields-opt-page {
+		display: flex;
+	}
+}
+
+/* ------------------------------------------------------------------ Field group settings: compact layout */
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-section {
+	padding: 22px 24px;
+	border-top: 1px solid var(--ncf-border);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-heading {
+	grid-column: 1 / -1;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 4px 10px;
+	margin: 0 0 14px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--ncf-heading);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-heading span {
+	font-size: 12.5px;
+	font-weight: 400;
+	color: var(--ncf-muted);
+}
+
+/* Display: one column of sections instead of the original two-column split. */
+body.ncf-ui #next-custom-fields-field-group-options .field-group-setting-split-container.ncf-gs-section {
+	display: block;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .field-group-setting-split-container .field-group-setting-split {
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+/* Two settings per row. */
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px 24px;
+	align-items: start;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-grid > .next-custom-fields-field,
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-grid > .next-custom-fields-field-group-settings-footer {
+	grid-column: 1 / -1;
+	margin: 0;
+	padding: 0;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-grid > .next-custom-fields-field.ncf-gs:not(.ncf-gs-hide-on-screen) {
+	grid-column: auto;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs > .next-custom-fields-label {
+	margin: 0 0 6px;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs > .next-custom-fields-label label {
+	font-size: 13px;
+	font-weight: 600;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs p.description {
+	margin-top: 4px;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+/* Smaller segmented controls. */
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs .next-custom-fields-button-group {
+	display: inline-flex;
+	flex-wrap: wrap;
+	max-width: 100%;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs .next-custom-fields-button-group label {
+	padding: 6px 12px;
+	font-size: 12.5px;
+	line-height: 1.4;
+}
+
+/* Order: a short number box with its hint beside it. */
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-order .next-custom-fields-input {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-order input[type="number"] {
+	width: 90px;
+	min-height: 34px;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-order p.description {
+	margin: 0;
+}
+
+/* Hide on screen: a collapsible row (see ux.js) with the choices in columns. */
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide {
+	margin-top: 18px !important;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen {
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius-sm);
+	background: var(--ncf-surface-2);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen > .next-custom-fields-label {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	padding: 10px 14px;
+	cursor: pointer;
+	user-select: none;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen > .next-custom-fields-label label {
+	cursor: pointer;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen > .next-custom-fields-label p.description {
+	display: none;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-hide-count {
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: var(--ncf-surface-3);
+	color: var(--ncf-muted);
+	font-size: 11.5px;
+	font-weight: 600;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-hide-count.has-items {
+	background: var(--ncf-accent-50);
+	color: var(--ncf-accent);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-hide-chevron {
+	margin-left: auto;
+	color: var(--ncf-muted);
+	transition: transform 0.15s ease;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen.is-open .ncf-hide-chevron {
+	transform: rotate(180deg);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen.ncf-collapsible:not(.is-open) > .next-custom-fields-input {
+	display: none;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen > .next-custom-fields-input {
+	padding: 4px 14px 14px;
+	border-top: 1px solid var(--ncf-border);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-hide-help {
+	margin: 10px 0 8px;
+	font-size: 12px;
+	color: var(--ncf-muted);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen ul.next-custom-fields-checkbox-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+	gap: 2px 16px;
+	margin: 0;
+	padding: 0;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen ul.next-custom-fields-checkbox-list li {
+	margin: 0;
+	padding: 4px 0;
+	font-size: 13px;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen ul.next-custom-fields-checkbox-list::before,
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen ul.next-custom-fields-checkbox-list::after {
+	display: none;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-hide-on-screen ul.next-custom-fields-checkbox-list li:has(.next-custom-fields-checkbox-toggle) {
+	grid-column: 1 / -1;
+	padding-bottom: 6px;
+	font-weight: 600;
+}
+
+/* Group settings: the two switches side by side as small cards. */
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-toggle {
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	padding: 10px 14px !important;
+	border: 1px solid var(--ncf-border);
+	border-radius: var(--ncf-radius-sm);
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-toggle > .next-custom-fields-label {
+	margin: 0;
+}
+
+body.ncf-ui #next-custom-fields-field-group-options .next-custom-fields-field-group-settings-footer {
+	margin-top: 6px !important;
+	padding-top: 16px !important;
+	border-top: 1px solid var(--ncf-border);
+}
+
+@media (max-width: 782px) {
+	body.ncf-ui #next-custom-fields-field-group-options .ncf-gs-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

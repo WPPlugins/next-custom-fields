@@ -1,0 +1,6019 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: nl_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr "Afbeelding verwijderen"
+
+msgid "Edit image"
+msgstr "Afbeelding bewerken"
+
+msgid "Selected image. Press tab to access image options."
+msgstr "Afbeelding geselecteerd. Druk op tab om de afbeeldingopties te openen."
+
+msgid "Remove file"
+msgstr "Bestand verwijderen"
+
+msgid "Edit file"
+msgstr "Bestand bewerken"
+
+msgid "Selected file. Press tab to access file options."
+msgstr "Selecteer een bestand. Druk op tab om de bestandsopties te openen."
+
+msgid "Show Color Wheel"
+msgstr "Kleurenwiel tonen"
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+"Gebruik een aangepast kleurenpalet door komma gescheiden hex of rgba waarden in te voeren"
+
+msgid "Custom Palette"
+msgstr "Aangepast palet"
+
+msgid "Use colors from theme.json"
+msgstr "Gebruik kleuren uit theme.json"
+
+msgid "Specify custom colors"
+msgstr "Aangepaste kleuren opgeven"
+
+msgid "Custom Palette Source"
+msgstr "Aangepast palet bron"
+
+msgid "Show Custom Palette"
+msgstr "Aangepast palet tonen"
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+"Titel weergegeven op het bewerkingsscherm voor het metabox van de veldgroep om te gebruiken in plaats van de titel van de veldgroep"
+
+msgid "Display Title"
+msgstr "Toon titel"
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+"JSON importeren die veldgroepen, berichttypes of taxonomieën bevat (alleen vertrouwde bronnen)"
+
+msgid "Select JSON File"
+msgstr "Selecteren JSON bestand"
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+"Kies een Next Fields JSON bestand om te importeren. Gebruik alleen bestanden van betrouwbare bronnen en klik op Importeren."
+
+msgid "Use the current date as the default value for this field."
+msgstr "Gebruik de huidige datum als standaardwaarde voor dit veld."
+
+msgid "Default to the current date"
+msgstr "Standaard naar de huidige datum"
+
+msgid "Toggle panel"
+msgstr "Paneel aan-/uitzetten"
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"%1$s We hebben gedetecteerd dat deze website is geconfigureerd om v3 van de Select2 jQuery bibliotheek te gebruiken, die is verouderd ten gunste van v4 en zal worden verwijderd in een toekomstige versie van Next Fields. <a href=\"%2$s\" target=\"_blank\">Lees verder</a>."
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+"Gemaakte opslaan opties terug naar de instelling \"Keuzes\" in de velddefinitie."
+
+msgid "Save Options"
+msgstr "Opties opslaan"
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+"Laat inhoud redacteuren nieuwe opties maken door te typen in de selecteer invoer. Er kunnen meerdere opties worden gemaakt van een door komma's gescheiden string."
+
+msgid "Create Options"
+msgstr "Maak opties"
+
+msgid "Edit Next Fields Field Groups"
+msgstr "Next Fields veldgroepen bewerken"
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr "Ontvang 4 maanden gratis op elk WP Engine plan"
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr "Aantal veldgroepen met blokken en andere locaties"
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr "Aantal veldgroepen met meerdere bloklocaties"
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr "Aantal veldgroepen met een enkele bloklocatie"
+
+msgid "All Location Rules"
+msgstr "Alle locatie regels"
+
+msgid "Learn more"
+msgstr "Leer meer"
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+"Next Fields kon geen validatie uitvoeren omdat de verstrekte nonce niet geverifieerd kon worden."
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr ""
+"Next Fields kon geen validatie uitvoeren omdat de server geen nonce heeft ontvangen."
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr "worden ontwikkeld en onderhouden door"
+
+msgid "Update Source"
+msgstr "Bron bijwerken"
+
+msgid "By default only admin users can edit this setting."
+msgstr "Standaard kunnen alleen beheer gebruikers deze instelling bewerken."
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+"Standaard kunnen alleen super beheer gebruikers deze instelling bewerken."
+
+msgid "Close and Add Field"
+msgstr "Sluiten en veld toevoegen"
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Een PHP functienaam die moet worden aangeroepen om de inhoud van een metabox op je taxonomie te verwerken. Voor de veiligheid wordt deze callback uitgevoerd in een speciale context zonder toegang tot superglobals zoals $_POST of $_GET."
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Een PHP functienaam die wordt aangeroepen bij het instellen van de meta vakken voor het bewerk scherm. Voor de veiligheid wordt deze callback uitgevoerd in een speciale context zonder toegang tot superglobals zoals $_POST of $_GET."
+
+msgid "wordpress.org"
+msgstr "wordpress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr "Toegang tot waarde toestaan in UI van editor"
+
+msgid "Learn more."
+msgstr "Leer meer."
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+"Toestaan dat inhoud editors de veldwaarde openen en tonen in de editor UI met behulp van blok bindings of de Next Fields shortcode. %s"
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+"Het aangevraagde Next Fields veldtype ondersteunt geen uitvoer in blok bindingen of de Next Fields shortcode."
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Het aangevraagde Next Fields veld uitgevoerd in bindingen of de Next Fields shortcode zijn niet toegestaan."
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Het aangevraagde Next Fields veldtype ondersteunt geen uitvoer in bindingen of de Next Fields shortcode."
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr "[De Next Fields shortcode kan geen velden van niet-openbare berichten tonen]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[De Next Fields shortcode is uitgeschakeld op deze website]"
+
+msgid "Businessman Icon"
+msgstr "Zakeman icoon"
+
+msgid "Forums Icon"
+msgstr "Forums icoon"
+
+msgid "YouTube Icon"
+msgstr "YouTube icoon"
+
+msgid "Yes (alt) Icon"
+msgstr "Ja (alt) icoon"
+
+msgid "Xing Icon"
+msgstr "Xing icoon"
+
+msgid "WordPress (alt) Icon"
+msgstr "WordPress (alt) icoon"
+
+msgid "WhatsApp Icon"
+msgstr "WhatsApp icoon"
+
+msgid "Write Blog Icon"
+msgstr "Schrijf blog icoon"
+
+msgid "Widgets Menus Icon"
+msgstr "Widgets menu's icoon"
+
+msgid "View Site Icon"
+msgstr "Website bekijken icoon"
+
+msgid "Learn More Icon"
+msgstr "Leer meer icoon"
+
+msgid "Add Page Icon"
+msgstr "Pagina toevoegen icoon"
+
+msgid "Video (alt3) Icon"
+msgstr "Video (alt3) icoon"
+
+msgid "Video (alt2) Icon"
+msgstr "Video (alt2) icoon"
+
+msgid "Video (alt) Icon"
+msgstr "Video (alt) icoon"
+
+msgid "Update (alt) Icon"
+msgstr "Bijwerken (alt) icoon"
+
+msgid "Universal Access (alt) Icon"
+msgstr "Universele toegang (alt) icoon"
+
+msgid "Twitter (alt) Icon"
+msgstr "Twitter (alt) icoon"
+
+msgid "Twitch Icon"
+msgstr "Twitch icoon"
+
+msgid "Tide Icon"
+msgstr "Tide icoon"
+
+msgid "Tickets (alt) Icon"
+msgstr "Tickets (alt) icoon"
+
+msgid "Text Page Icon"
+msgstr "Tekst pagina icoon"
+
+msgid "Table Row Delete Icon"
+msgstr "Tabel rij verwijderen icoon"
+
+msgid "Table Row Before Icon"
+msgstr "Tabel rij voor icoon"
+
+msgid "Table Row After Icon"
+msgstr "Tabel rij na icoon"
+
+msgid "Table Col Delete Icon"
+msgstr "Tabel kolom verwijderen icoon"
+
+msgid "Table Col Before Icon"
+msgstr "Tabel kolom voor icoon"
+
+msgid "Table Col After Icon"
+msgstr "Tabel kolom na icoon"
+
+msgid "Superhero (alt) Icon"
+msgstr "Superheld (alt) icoon"
+
+msgid "Superhero Icon"
+msgstr "Superheld icoon"
+
+msgid "Spotify Icon"
+msgstr "Spotify icoon"
+
+msgid "Shortcode Icon"
+msgstr "Shortcode icoon"
+
+msgid "Shield (alt) Icon"
+msgstr "Schild (alt) icoon"
+
+msgid "Share (alt2) Icon"
+msgstr "Delen (alt2) icoon"
+
+msgid "Share (alt) Icon"
+msgstr "Delen (alt) icoon"
+
+msgid "Saved Icon"
+msgstr "Opgeslagen icoon"
+
+msgid "RSS Icon"
+msgstr "RSS icoon"
+
+msgid "REST API Icon"
+msgstr "REST-API icoon"
+
+msgid "Remove Icon"
+msgstr "Icoon verwijderen"
+
+msgid "Reddit Icon"
+msgstr "Rediit icoon"
+
+msgid "Privacy Icon"
+msgstr "Privacy icoon"
+
+msgid "Printer Icon"
+msgstr "Printer icoon"
+
+msgid "Podio Icon"
+msgstr "Podio icoon"
+
+msgid "Plus (alt2) Icon"
+msgstr "Plus (alt2) icoon"
+
+msgid "Plus (alt) Icon"
+msgstr "Plus (alt) icoon"
+
+msgid "Plugins Checked Icon"
+msgstr "Plugins gecontroleerd icoon"
+
+msgid "Pinterest Icon"
+msgstr "Pinterest icoon"
+
+msgid "Pets Icon"
+msgstr "Huisdieren icoon"
+
+msgid "PDF Icon"
+msgstr "PDF icoon"
+
+msgid "Palm Tree Icon"
+msgstr "Palmboom icoon"
+
+msgid "Open Folder Icon"
+msgstr "Open map icoon"
+
+msgid "No (alt) Icon"
+msgstr "Nee (alt) icoon"
+
+msgid "Money (alt) Icon"
+msgstr "Geld (alt) icoon"
+
+msgid "Menu (alt3) Icon"
+msgstr "Menu (alt3) icoon"
+
+msgid "Menu (alt2) Icon"
+msgstr "Menu (alt2) icoon"
+
+msgid "Menu (alt) Icon"
+msgstr "Menu (alt) icoon"
+
+msgid "Spreadsheet Icon"
+msgstr "Spreadsheet icoon"
+
+msgid "Interactive Icon"
+msgstr "Interactief icoon"
+
+msgid "Document Icon"
+msgstr "Document icoon"
+
+msgid "Default Icon"
+msgstr "Standaard icoon"
+
+msgid "Location (alt) Icon"
+msgstr "Locatie (alt) icoon"
+
+msgid "LinkedIn Icon"
+msgstr "LinkedIn icoon"
+
+msgid "Instagram Icon"
+msgstr "Instagram icoon"
+
+msgid "Insert Before Icon"
+msgstr "Invoegen voor icoon"
+
+msgid "Insert After Icon"
+msgstr "Invoegen na icoon"
+
+msgid "Insert Icon"
+msgstr "Invoeg icoon"
+
+msgid "Info Outline Icon"
+msgstr "Info outline icoon"
+
+msgid "Images (alt2) Icon"
+msgstr "Afbeeldingen (alt2) icoon"
+
+msgid "Images (alt) Icon"
+msgstr "Afbeeldingen (alt) icoon"
+
+msgid "Rotate Right Icon"
+msgstr "Roteer rechts icoon"
+
+msgid "Rotate Left Icon"
+msgstr "Roteer links icoon"
+
+msgid "Rotate Icon"
+msgstr "Roteren icoon"
+
+msgid "Flip Vertical Icon"
+msgstr "Horizontaal verticaal icoon"
+
+msgid "Flip Horizontal Icon"
+msgstr "Horizontaal spiegelen icoon"
+
+msgid "Crop Icon"
+msgstr "Bijsnijden icoon"
+
+msgid "ID (alt) Icon"
+msgstr "ID (alt) icoon"
+
+msgid "HTML Icon"
+msgstr "HTML icoon"
+
+msgid "Hourglass Icon"
+msgstr "Zandloper icoon"
+
+msgid "Heading Icon"
+msgstr "Koptekst icoon"
+
+msgid "Google Icon"
+msgstr "Google icoon"
+
+msgid "Games Icon"
+msgstr "Games icoon"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "Volledig scherm verlaten (alt) icoon"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "Volledig scherm (alt) icoon"
+
+msgid "Status Icon"
+msgstr "Status icoon"
+
+msgid "Image Icon"
+msgstr "Afbeelding icoon"
+
+msgid "Gallery Icon"
+msgstr "Galerij icoon"
+
+msgid "Chat Icon"
+msgstr "Chat icoon"
+
+msgid "Audio Icon"
+msgstr "Audio icoon"
+
+msgid "Aside Icon"
+msgstr "Aside icoon"
+
+msgid "Food Icon"
+msgstr "Voeding icoon"
+
+msgid "Exit Icon"
+msgstr "Verlaten icoon"
+
+msgid "Excerpt View Icon"
+msgstr "Samenvatting bekijken icoon"
+
+msgid "Embed Video Icon"
+msgstr "Video insluiten icoon"
+
+msgid "Embed Post Icon"
+msgstr "Berichten insluiten icoon"
+
+msgid "Embed Photo Icon"
+msgstr "Foto insluiten icoon"
+
+msgid "Embed Generic Icon"
+msgstr "Algemeen insluiten icoon"
+
+msgid "Embed Audio Icon"
+msgstr "Audio insluiten icoon"
+
+msgid "Email (alt2) Icon"
+msgstr "E-mail (alt2) icoon"
+
+msgid "Ellipsis Icon"
+msgstr "Ellips icoon"
+
+msgid "Unordered List Icon"
+msgstr "Ongeordende lijst icoon"
+
+msgid "RTL Icon"
+msgstr "RTL icoon"
+
+msgid "Ordered List RTL Icon"
+msgstr "Geordende lijst RTL icoon"
+
+msgid "Ordered List Icon"
+msgstr "Geordende lijst icoon"
+
+msgid "LTR Icon"
+msgstr "LTR icoon"
+
+msgid "Custom Character Icon"
+msgstr "Aangepast karakter icoon"
+
+msgid "Edit Page Icon"
+msgstr "Pagina bewerken icoon"
+
+msgid "Edit Large Icon"
+msgstr "Groot bewerken icoon"
+
+msgid "Drumstick Icon"
+msgstr "Trommelstok icoon"
+
+msgid "Database View Icon"
+msgstr "Database bekijken icoon"
+
+msgid "Database Remove Icon"
+msgstr "Database verwijderen icoon"
+
+msgid "Database Import Icon"
+msgstr "Database importeren icoon"
+
+msgid "Database Export Icon"
+msgstr "Database exporteren icoon"
+
+msgid "Database Add Icon"
+msgstr "Database toevoegen icoon"
+
+msgid "Database Icon"
+msgstr "Database icoon"
+
+msgid "Cover Image Icon"
+msgstr "Omslagafbeelding icoon"
+
+msgid "Volume On Icon"
+msgstr "Volume aan icoon"
+
+msgid "Volume Off Icon"
+msgstr "Volume uit icoon"
+
+msgid "Skip Forward Icon"
+msgstr "Vooruit springen icoon"
+
+msgid "Skip Back Icon"
+msgstr "Terug overslaan icoon"
+
+msgid "Repeat Icon"
+msgstr "Herhalen icoon"
+
+msgid "Play Icon"
+msgstr "Afspeel icoon"
+
+msgid "Pause Icon"
+msgstr "Pauze icoon"
+
+msgid "Forward Icon"
+msgstr "Vooruit icoon"
+
+msgid "Back Icon"
+msgstr "Terug icoon"
+
+msgid "Columns Icon"
+msgstr "Kolommen icoon"
+
+msgid "Color Picker Icon"
+msgstr "Kleur kiezer icoon"
+
+msgid "Coffee Icon"
+msgstr "Koffie icoon"
+
+msgid "Code Standards Icon"
+msgstr "Code standaarden icoon"
+
+msgid "Cloud Upload Icon"
+msgstr "Cloud upload icoon"
+
+msgid "Cloud Saved Icon"
+msgstr "Cloud opgeslagen icoon"
+
+msgid "Car Icon"
+msgstr "Wagen icoon"
+
+msgid "Camera (alt) Icon"
+msgstr "Camera (alt) icoon"
+
+msgid "Calculator Icon"
+msgstr "Rekenmachine icoon"
+
+msgid "Button Icon"
+msgstr "Knop icoon"
+
+msgid "Businessperson Icon"
+msgstr "Zakelijk persoon icoon"
+
+msgid "Tracking Icon"
+msgstr "Tracking icoon"
+
+msgid "Topics Icon"
+msgstr "Onderwerpen icoon"
+
+msgid "Replies Icon"
+msgstr "Antwoorden icoon"
+
+msgid "PM Icon"
+msgstr "PM icoon"
+
+msgid "Friends Icon"
+msgstr "Vrienden icoon"
+
+msgid "Community Icon"
+msgstr "Gemeenschap icoon"
+
+msgid "BuddyPress Icon"
+msgstr "BuddyPress icoon"
+
+msgid "bbPress Icon"
+msgstr "BBpress icoon"
+
+msgid "Activity Icon"
+msgstr "Activiteit icoon"
+
+msgid "Book (alt) Icon"
+msgstr "Boek (alt) icoon"
+
+msgid "Block Default Icon"
+msgstr "Blok standaard icoon"
+
+msgid "Bell Icon"
+msgstr "Bel icoon"
+
+msgid "Beer Icon"
+msgstr "Bier icoon"
+
+msgid "Bank Icon"
+msgstr "Bank icoon"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "Pijl omhoog (alt2) icoon"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "Pijl omhoog (alt) icoon"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "Pijl rechts (alt2) icoon"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "Pijl rechts (alt) icoon"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "Pijl links (alt2) icoon"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "Pijl links (alt) icoon"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "Pijl omlaag (alt2) icoon"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "Pijl omlaag (alt) icoon"
+
+msgid "Amazon Icon"
+msgstr "Amazon icoon"
+
+msgid "Align Wide Icon"
+msgstr "Uitlijnen breed icoon"
+
+msgid "Align Pull Right Icon"
+msgstr "Uitlijnen trek rechts icoon"
+
+msgid "Align Pull Left Icon"
+msgstr "Uitlijnen trek links icoon"
+
+msgid "Align Full Width Icon"
+msgstr "Uitlijnen volledige breedte icoon"
+
+msgid "Airplane Icon"
+msgstr "Vliegtuig icoon"
+
+msgid "Site (alt3) Icon"
+msgstr "Website (alt3) icoon"
+
+msgid "Site (alt2) Icon"
+msgstr "Website (alt2) icoon"
+
+msgid "Site (alt) Icon"
+msgstr "Website (alt) icoon"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr ""
+"Upgrade naar Next Fields om optiepagina's te maken in slechts een paar klikken"
+
+msgid "Invalid request args."
+msgstr "Ongeldige aanvraag args."
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "Je hebt daar geen toestemming voor."
+
+msgid "Blocks Using Post Meta"
+msgstr "Blokken met behulp van bericht meta"
+
+msgid "Next Fields PRO logo"
+msgstr "Next Fields logo"
+
+msgid "Next Fields PRO Logo"
+msgstr "Next Fields logo"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr ""
+"%s vereist een geldig bijlage ID wanneer type is ingesteld op media_library."
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s is een vereiste eigenschap van Next Fields."
+
+msgid "The value of icon to save."
+msgstr "De waarde van icoon om op te slaan."
+
+msgid "The type of icon to save."
+msgstr "Het type icoon om op te slaan."
+
+msgid "Yes Icon"
+msgstr "Ja icoon"
+
+msgid "WordPress Icon"
+msgstr "WordPress icoon"
+
+msgid "Warning Icon"
+msgstr "Waarschuwingsicoon"
+
+msgid "Visibility Icon"
+msgstr "Zichtbaarheid icoon"
+
+msgid "Vault Icon"
+msgstr "Kluis icoon"
+
+msgid "Upload Icon"
+msgstr "Upload icoon"
+
+msgid "Update Icon"
+msgstr "Bijwerken icoon"
+
+msgid "Unlock Icon"
+msgstr "Ontgrendel icoon"
+
+msgid "Universal Access Icon"
+msgstr "Universeel toegankelijkheid icoon"
+
+msgid "Undo Icon"
+msgstr "Ongedaan maken icoon"
+
+msgid "Twitter Icon"
+msgstr "Twitter icoon"
+
+msgid "Trash Icon"
+msgstr "Prullenbak icoon"
+
+msgid "Translation Icon"
+msgstr "Vertaal icoon"
+
+msgid "Tickets Icon"
+msgstr "Tickets icoon"
+
+msgid "Thumbs Up Icon"
+msgstr "Duim omhoog icoon"
+
+msgid "Thumbs Down Icon"
+msgstr "Duim omlaag icoon"
+
+msgid "Text Icon"
+msgstr "Tekst icoon"
+
+msgid "Testimonial Icon"
+msgstr "Aanbeveling icoon"
+
+msgid "Tagcloud Icon"
+msgstr "Tag cloud icoon"
+
+msgid "Tag Icon"
+msgstr "Tag icoon"
+
+msgid "Tablet Icon"
+msgstr "Tablet icoon"
+
+msgid "Store Icon"
+msgstr "Winkel icoon"
+
+msgid "Sticky Icon"
+msgstr "Sticky icoon"
+
+msgid "Star Half Icon"
+msgstr "Ster half icoon"
+
+msgid "Star Filled Icon"
+msgstr "Ster gevuld icoon"
+
+msgid "Star Empty Icon"
+msgstr "Ster leeg icoon"
+
+msgid "Sos Icon"
+msgstr "Sos icoon"
+
+msgid "Sort Icon"
+msgstr "Sorteer icoon"
+
+msgid "Smiley Icon"
+msgstr "Smiley icoon"
+
+msgid "Smartphone Icon"
+msgstr "Smartphone icoon"
+
+msgid "Slides Icon"
+msgstr "Slides icoon"
+
+msgid "Shield Icon"
+msgstr "Schild icoon"
+
+msgid "Share Icon"
+msgstr "Deel icoon"
+
+msgid "Search Icon"
+msgstr "Zoek icoon"
+
+msgid "Screen Options Icon"
+msgstr "Schermopties icoon"
+
+msgid "Schedule Icon"
+msgstr "Schema icoon"
+
+msgid "Redo Icon"
+msgstr "Opnieuw icoon"
+
+msgid "Randomize Icon"
+msgstr "Willekeurig icoon"
+
+msgid "Products Icon"
+msgstr "Producten icoon"
+
+msgid "Pressthis Icon"
+msgstr "Pressthis icoon"
+
+msgid "Post Status Icon"
+msgstr "Berichtstatus icoon"
+
+msgid "Portfolio Icon"
+msgstr "Portfolio icoon"
+
+msgid "Plus Icon"
+msgstr "Plus icoon"
+
+msgid "Playlist Video Icon"
+msgstr "Afspeellijst video icoon"
+
+msgid "Playlist Audio Icon"
+msgstr "Afspeellijst audio icoon"
+
+msgid "Phone Icon"
+msgstr "Telefoon icoon"
+
+msgid "Performance Icon"
+msgstr "Prestatie icoon"
+
+msgid "Paperclip Icon"
+msgstr "Paperclip icoon"
+
+msgid "No Icon"
+msgstr "Geen icoon"
+
+msgid "Networking Icon"
+msgstr "Netwerk icoon"
+
+msgid "Nametag Icon"
+msgstr "Naamplaat icoon"
+
+msgid "Move Icon"
+msgstr "Verplaats icoon"
+
+msgid "Money Icon"
+msgstr "Geld icoon"
+
+msgid "Minus Icon"
+msgstr "Min icoon"
+
+msgid "Migrate Icon"
+msgstr "Migreer icoon"
+
+msgid "Microphone Icon"
+msgstr "Microfoon icoon"
+
+msgid "Megaphone Icon"
+msgstr "Megafoon icoon"
+
+msgid "Marker Icon"
+msgstr "Marker icoon"
+
+msgid "Lock Icon"
+msgstr "Vergrendel icoon"
+
+msgid "Location Icon"
+msgstr "Locatie icoon"
+
+msgid "List View Icon"
+msgstr "Lijstweergave icoon"
+
+msgid "Lightbulb Icon"
+msgstr "Gloeilamp icoon"
+
+msgid "Left Right Icon"
+msgstr "Linksrechts icoon"
+
+msgid "Layout Icon"
+msgstr "Lay-out icoon"
+
+msgid "Laptop Icon"
+msgstr "Laptop icoon"
+
+msgid "Info Icon"
+msgstr "Info icoon"
+
+msgid "Index Card Icon"
+msgstr "Indexkaart icoon"
+
+msgid "ID Icon"
+msgstr "ID icoon"
+
+msgid "Hidden Icon"
+msgstr "Verborgen icoon"
+
+msgid "Heart Icon"
+msgstr "Hart icoon"
+
+msgid "Hammer Icon"
+msgstr "Hamer icoon"
+
+msgid "Groups Icon"
+msgstr "Groepen icoon"
+
+msgid "Grid View Icon"
+msgstr "Rasterweergave icoon"
+
+msgid "Forms Icon"
+msgstr "Formulieren icoon"
+
+msgid "Flag Icon"
+msgstr "Vlag icoon"
+
+msgid "Filter Icon"
+msgstr "Filter icoon"
+
+msgid "Feedback Icon"
+msgstr "Feedback icoon"
+
+msgid "Facebook (alt) Icon"
+msgstr "Facebook alt icoon"
+
+msgid "Facebook Icon"
+msgstr "Facebook icoon"
+
+msgid "External Icon"
+msgstr "Extern icoon"
+
+msgid "Email (alt) Icon"
+msgstr "E-mail alt icoon"
+
+msgid "Email Icon"
+msgstr "E-mail icoon"
+
+msgid "Video Icon"
+msgstr "Video icoon"
+
+msgid "Unlink Icon"
+msgstr "Link verwijderen icoon"
+
+msgid "Underline Icon"
+msgstr "Onderstreep icoon"
+
+msgid "Text Color Icon"
+msgstr "Tekstkleur icoon"
+
+msgid "Table Icon"
+msgstr "Tabel icoon"
+
+msgid "Strikethrough Icon"
+msgstr "Doorstreep icoon"
+
+msgid "Spellcheck Icon"
+msgstr "Spellingscontrole icoon"
+
+msgid "Remove Formatting Icon"
+msgstr "Verwijder lay-out icoon"
+
+msgid "Quote Icon"
+msgstr "Quote icoon"
+
+msgid "Paste Word Icon"
+msgstr "Plak woord icoon"
+
+msgid "Paste Text Icon"
+msgstr "Plak tekst icoon"
+
+msgid "Paragraph Icon"
+msgstr "Paragraaf icoon"
+
+msgid "Outdent Icon"
+msgstr "Uitspring icoon"
+
+msgid "Kitchen Sink Icon"
+msgstr "Keuken afwasbak icoon"
+
+msgid "Justify Icon"
+msgstr "Uitlijn icoon"
+
+msgid "Italic Icon"
+msgstr "Schuin icoon"
+
+msgid "Insert More Icon"
+msgstr "Voeg meer in icoon"
+
+msgid "Indent Icon"
+msgstr "Inspring icoon"
+
+msgid "Help Icon"
+msgstr "Hulp icoon"
+
+msgid "Expand Icon"
+msgstr "Uitvouw icoon"
+
+msgid "Contract Icon"
+msgstr "Contract icoon"
+
+msgid "Code Icon"
+msgstr "Code icoon"
+
+msgid "Break Icon"
+msgstr "Breek icoon"
+
+msgid "Bold Icon"
+msgstr "Vet icoon"
+
+msgid "Edit Icon"
+msgstr "Bewerken icoon"
+
+msgid "Download Icon"
+msgstr "Download icoon"
+
+msgid "Dismiss Icon"
+msgstr "Verwijder icoon"
+
+msgid "Desktop Icon"
+msgstr "Desktop icoon"
+
+msgid "Dashboard Icon"
+msgstr "Dashboard icoon"
+
+msgid "Cloud Icon"
+msgstr "Cloud icoon"
+
+msgid "Clock Icon"
+msgstr "Klok icoon"
+
+msgid "Clipboard Icon"
+msgstr "Klembord icoon"
+
+msgid "Chart Pie Icon"
+msgstr "Diagram taart icoon"
+
+msgid "Chart Line Icon"
+msgstr "Grafieklijn icoon"
+
+msgid "Chart Bar Icon"
+msgstr "Grafiekbalk icoon"
+
+msgid "Chart Area Icon"
+msgstr "Grafiek gebied icoon"
+
+msgid "Category Icon"
+msgstr "Categorie icoon"
+
+msgid "Cart Icon"
+msgstr "Winkelwagen icoon"
+
+msgid "Carrot Icon"
+msgstr "Wortel icoon"
+
+msgid "Camera Icon"
+msgstr "Camera icoon"
+
+msgid "Calendar (alt) Icon"
+msgstr "Kalender alt icoon"
+
+msgid "Calendar Icon"
+msgstr "Kalender icoon"
+
+msgid "Businesswoman Icon"
+msgstr "Zakenman icoon"
+
+msgid "Building Icon"
+msgstr "Gebouw icoon"
+
+msgid "Book Icon"
+msgstr "Boek icoon"
+
+msgid "Backup Icon"
+msgstr "Back-up icoon"
+
+msgid "Awards Icon"
+msgstr "Prijzen icoon"
+
+msgid "Art Icon"
+msgstr "Kunsticoon"
+
+msgid "Arrow Up Icon"
+msgstr "Pijl omhoog icoon"
+
+msgid "Arrow Right Icon"
+msgstr "Pijl naar rechts icoon"
+
+msgid "Arrow Left Icon"
+msgstr "Pijl naar links icoon"
+
+msgid "Arrow Down Icon"
+msgstr "Pijl omlaag icoon"
+
+msgid "Archive Icon"
+msgstr "Archief icoon"
+
+msgid "Analytics Icon"
+msgstr "Analytics icoon"
+
+msgid "Align Right Icon"
+msgstr "Uitlijnen rechts icoon"
+
+msgid "Align None Icon"
+msgstr "Uitlijnen geen icoon"
+
+msgid "Align Left Icon"
+msgstr "Uitlijnen links icoon"
+
+msgid "Align Center Icon"
+msgstr "Uitlijnen midden icoon"
+
+msgid "Album Icon"
+msgstr "Album icoon"
+
+msgid "Users Icon"
+msgstr "Gebruikers icoon"
+
+msgid "Tools Icon"
+msgstr "Tools icoon"
+
+msgid "Site Icon"
+msgstr "Website icoon"
+
+msgid "Settings Icon"
+msgstr "Instellingen icoon"
+
+msgid "Post Icon"
+msgstr "Bericht icoon"
+
+msgid "Plugins Icon"
+msgstr "Plugins icoon"
+
+msgid "Page Icon"
+msgstr "Pagina icoon"
+
+msgid "Network Icon"
+msgstr "Netwerk icoon"
+
+msgid "Multisite Icon"
+msgstr "Multisite icoon"
+
+msgid "Media Icon"
+msgstr "Media icoon"
+
+msgid "Links Icon"
+msgstr "Links icoon"
+
+msgid "Home Icon"
+msgstr "Home icoon"
+
+msgid "Customizer Icon"
+msgstr "Customizer icoon"
+
+msgid "Comments Icon"
+msgstr "Reacties icoon"
+
+msgid "Collapse Icon"
+msgstr "Samenvouw icoon"
+
+msgid "Appearance Icon"
+msgstr "Weergave icoon"
+
+msgid "Generic Icon"
+msgstr "Generiek icoon"
+
+msgid "Icon picker requires a value."
+msgstr "Icoon kiezer vereist een waarde."
+
+msgid "Icon picker requires an icon type."
+msgstr "Icoon kiezer vereist een icoon type."
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+"De beschikbare iconen die overeenkomen met je zoekopdracht zijn bijgewerkt in de icoon kiezer hieronder."
+
+msgid "No results found for that search term"
+msgstr "Geen resultaten gevonden voor die zoekterm"
+
+msgid "Array"
+msgstr "Array"
+
+msgid "String"
+msgstr "String"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "Specificeer het retourformaat voor het icoon. %s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr "Selecteer waar inhoudseditors het icoon kunnen kiezen."
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr "De URL naar het icoon dat je wil gebruiken, of svg als gegevens URI"
+
+msgid "Browse Media Library"
+msgstr "Blader door mediabibliotheek"
+
+msgid "The currently selected image preview"
+msgstr "De momenteel geselecteerde afbeelding voorbeeld"
+
+msgid "Click to change the icon in the Media Library"
+msgstr "Klik om het icoon in de mediabibliotheek te wijzigen"
+
+msgid "Search icons..."
+msgstr "Zoek iconen..."
+
+msgid "Media Library"
+msgstr "Mediabibliotheek"
+
+msgid "Dashicons"
+msgstr "Dashicons"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+"Een interactieve UI voor het selecteren van een icoon. Selecteer uit Dashicons, de media bibliotheek, of een zelfstandige URL invoer."
+
+msgid "Icon Picker"
+msgstr "Icoon kiezer"
+
+msgid "JSON Load Paths"
+msgstr "JSON laadpaden"
+
+msgid "JSON Save Paths"
+msgstr "JSON opslaan paden"
+
+msgid "Registered Next Fields Forms"
+msgstr "Geregistreerde Next Fields formulieren"
+
+msgid "Shortcode Enabled"
+msgstr "Shortcode ingeschakeld"
+
+msgid "Field Settings Tabs Enabled"
+msgstr "Veldinstellingen tabs ingeschakeld"
+
+msgid "Field Type Modal Enabled"
+msgstr "Veldtype modal ingeschakeld"
+
+msgid "Admin UI Enabled"
+msgstr "Beheer UI ingeschakeld"
+
+msgid "Block Preloading Enabled"
+msgstr "Blok preloading ingeschakeld"
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr "Blokken per Next Fields block versie"
+
+msgid "Blocks Per API Version"
+msgstr "Blokken per API versie"
+
+msgid "Registered Next Fields Blocks"
+msgstr "Geregistreerde Next Fields blokken"
+
+msgid "Light"
+msgstr "Licht"
+
+msgid "Standard"
+msgstr "Standaard"
+
+msgid "REST API Format"
+msgstr "REST-API formaat"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "Geregistreerde opties pagina's (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "Geregistreerde optie pagina's (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "Geregistreerde optie pagina's (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr "Opties pagina's UI ingeschakeld"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "Geregistreerde taxonomieën (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "Geregistreerde taxonomieën (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "Geregistreerde berichttypes (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "Geregistreerde berichttypes (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "Berichttypen en taxonomieën ingeschakeld"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr "Aantal velden van derden per veldtype"
+
+msgid "Number of Fields by Field Type"
+msgstr "Aantal velden per veldtype"
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "Veldgroepen ingeschakeld voor GraphQL"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "Veldgroepen ingeschakeld voor REST-API"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "Geregistreerde veldgroepen (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "Geregistreerde veldgroepen (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "Geregistreerde veldgroepen (UI)"
+
+msgid "Active Plugins"
+msgstr "Actieve plugins"
+
+msgid "Parent Theme"
+msgstr "Hoofdthema"
+
+msgid "Active Theme"
+msgstr "Actief thema"
+
+msgid "Is Multisite"
+msgstr "Is multisite"
+
+msgid "MySQL Version"
+msgstr "MySQL versie"
+
+msgid "WordPress Version"
+msgstr "WordPress versie"
+
+msgid "Subscription Expiry Date"
+msgstr "Vervaldatum abonnement"
+
+msgid "License Status"
+msgstr "Licentiestatus"
+
+msgid "License Type"
+msgstr "Licentietype"
+
+msgid "Licensed URL"
+msgstr "Gelicentieerde URL"
+
+msgid "License Activated"
+msgstr "Licentie geactiveerd"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Plugin Type"
+msgstr "Plugin type"
+
+msgid "Plugin Version"
+msgstr "Plugin versie"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+"Deze sectie bevat debuginformatie over je Next Fields configuratie die nuttig kan zijn om aan ondersteuning te verstrekken."
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr "Een Next Fields blok op deze pagina vereist aandacht voordat je kan opslaan."
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+"Deze gegevens worden gelogd terwijl we waarden detecteren die tijdens de uitvoer zijn gewijzigd. %1$sClear log en sluiten%2$s na het ontsnappen van de waarden in je code. De melding verschijnt opnieuw als we opnieuw gewijzigde waarden detecteren."
+
+msgid "Dismiss permanently"
+msgstr "Permanent negeren"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr ""
+"Instructies voor inhoud editors. Getoond bij het indienen van gegevens."
+
+msgid "Has no term selected"
+msgstr "Heeft geen term geselecteerd"
+
+msgid "Has any term selected"
+msgstr "Heeft een term geselecteerd"
+
+msgid "Terms do not contain"
+msgstr "Voorwaarden bevatten niet"
+
+msgid "Terms contain"
+msgstr "Termen bevatten"
+
+msgid "Term is not equal to"
+msgstr "Term is niet gelijk aan"
+
+msgid "Term is equal to"
+msgstr "Term is gelijk aan"
+
+msgid "Has no user selected"
+msgstr "Heeft geen gebruiker geselecteerd"
+
+msgid "Has any user selected"
+msgstr "Heeft een gebruiker geselecteerd"
+
+msgid "Users do not contain"
+msgstr "Gebruikers bevatten niet"
+
+msgid "Users contain"
+msgstr "Gebruikers bevatten"
+
+msgid "User is not equal to"
+msgstr "Gebruiker is niet gelijk aan"
+
+msgid "User is equal to"
+msgstr "Gebruiker is gelijk aan"
+
+msgid "Has no page selected"
+msgstr "Heeft geen pagina geselecteerd"
+
+msgid "Has any page selected"
+msgstr "Heeft een pagina geselecteerd"
+
+msgid "Pages do not contain"
+msgstr "Pagina's bevatten niet"
+
+msgid "Pages contain"
+msgstr "Pagina's bevatten"
+
+msgid "Page is not equal to"
+msgstr "Pagina is niet gelijk aan"
+
+msgid "Page is equal to"
+msgstr "Pagina is gelijk aan"
+
+msgid "Has no relationship selected"
+msgstr "Heeft geen relatie geselecteerd"
+
+msgid "Has any relationship selected"
+msgstr "Heeft een relatie geselecteerd"
+
+msgid "Has no post selected"
+msgstr "Heeft geen bericht geselecteerd"
+
+msgid "Has any post selected"
+msgstr "Heeft een bericht geselecteerd"
+
+msgid "Posts do not contain"
+msgstr "Berichten bevatten niet"
+
+msgid "Posts contain"
+msgstr "Berichten bevatten"
+
+msgid "Post is not equal to"
+msgstr "Bericht is niet gelijk aan"
+
+msgid "Post is equal to"
+msgstr "Bericht is gelijk aan"
+
+msgid "Relationships do not contain"
+msgstr "Relaties bevatten niet"
+
+msgid "Relationships contain"
+msgstr "Relaties bevatten"
+
+msgid "Relationship is not equal to"
+msgstr "Relatie is niet gelijk aan"
+
+msgid "Relationship is equal to"
+msgstr "Relatie is gelijk aan"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Next Fields velden"
+
+msgid "Next Fields PRO Feature"
+msgstr "Next Fields functie"
+
+msgid "Renew PRO to Unlock"
+msgstr "Vernieuw PRO om te ontgrendelen"
+
+msgid "Renew PRO License"
+msgstr "Vernieuw PRO licentie"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "PRO velden kunnen niet bewerkt worden zonder een actieve licentie."
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Activeer je Next Fields licentie om veldgroepen toegewezen aan een Next Fields blok te bewerken."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr "Activeer je Next Fields licentie om deze optiepagina te bewerken."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"Het teruggeven van geëscaped HTML waarden is alleen mogelijk als format_value ook true is. De veldwaarden zijn niet teruggegeven voor de veiligheid."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"Het teruggeven van een escaped HTML waarde is alleen mogelijk als format_value ook true is. De veldwaarde is niet teruggegeven voor de veiligheid."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+"%1$s Next Fields escapes nu automatisch onveilige HTML wanneer deze wordt weergegeven door <code>the_field</code> of de Next Fields shortcode. We hebben gedetecteerd dat de uitvoer van sommige van je velden is gewijzigd door deze verandering, maar dit is mogelijk geen doorbrekende verandering. %2$s."
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Neem contact op met je websitebeheerder of ontwikkelaar voor meer informatie."
+
+msgid "Learn&nbsp;more"
+msgstr "Leer meer"
+
+msgid "Hide&nbsp;details"
+msgstr "Verberg&nbsp;details"
+
+msgid "Show&nbsp;details"
+msgstr "Toon&nbsp;details"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - getoond via %3$s"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Vernieuw Next Fields licentie"
+
+msgid "Renew License"
+msgstr "Vernieuw licentie"
+
+msgid "Manage License"
+msgstr "Beheer licentie"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "'Hoge' positie wordt niet ondersteund in de blok-editor"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Upgrade naar Next Fields"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+"Next Fields <a href=\"%s\" target=\"_blank\">opties pagina's</a> zijn aangepaste beheerpagina's voor het beheren van globale instellingen via velden. Je kan meerdere pagina's en subpagina's maken."
+
+msgid "Add Options Page"
+msgstr "Opties pagina toevoegen"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "In de editor gebruikt als plaatshouder van de titel."
+
+msgid "Title Placeholder"
+msgstr "Titel plaatshouder"
+
+msgid "4 Months Free"
+msgstr "4 maanden gratis"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(Overgenomen van %s)"
+
+msgid "Select Options Pages"
+msgstr "Opties pagina's selecteren"
+
+msgid "Duplicate taxonomy"
+msgstr "Dupliceer taxonomie"
+
+msgid "Create taxonomy"
+msgstr "Creëer taxonomie"
+
+msgid "Duplicate post type"
+msgstr "Duplicaat berichttype"
+
+msgid "Create post type"
+msgstr "Berichttype maken"
+
+msgid "Link field groups"
+msgstr "Veldgroepen linken"
+
+msgid "Add fields"
+msgstr "Velden toevoegen"
+
+msgid "This Field"
+msgstr "Dit veld"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Support"
+msgstr "Ondersteuning"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "is ontwikkeld en wordt onderhouden door"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr ""
+"Voeg deze %s toe aan de locatieregels van de geselecteerde veldgroepen."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+"Als je de bidirectionele instelling inschakelt, kan je een waarde updaten in de doelvelden voor elke waarde die voor dit veld is geselecteerd, door het bericht ID, taxonomie ID of gebruiker ID van het item dat wordt bijgewerkt toe te voegen of te verwijderen. Lees voor meer informatie de <a href=\"%s\" target=\"_blank\">documentatie</a>."
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"Selecteer veld(en) om de verwijzing terug naar het item dat wordt bijgewerkt op te slaan. Je kan dit veld selecteren. Doelvelden moeten compatibel zijn met waar dit veld wordt getoond. Als dit veld bijvoorbeeld wordt getoond in een taxonomie, dan moet je doelveld van het type taxonomie zijn"
+
+msgid "Target Field"
+msgstr "Doelveld"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr ""
+"Een veld bijwerken met de geselecteerde waarden en verwijs terug naar deze ID"
+
+msgid "Bidirectional"
+msgstr "Bidirectioneel"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "%s veld"
+
+msgid "Select Multiple"
+msgstr "Selecteer meerdere"
+
+msgid "WP Engine logo"
+msgstr "WP Engine logo"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr ""
+"Alleen kleine letters, underscores en streepjes, maximaal 32 karakters."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "De rechten naam voor het toewijzen van termen van deze taxonomie."
+
+msgid "Assign Terms Capability"
+msgstr "Termen rechten toewijzen"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "De rechten naam voor het verwijderen van termen van deze taxonomie."
+
+msgid "Delete Terms Capability"
+msgstr "Termen rechten verwijderen"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "De rechten naam voor het bewerken van termen van deze taxonomie."
+
+msgid "Edit Terms Capability"
+msgstr "Termen rechten bewerken"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "De naam van de rechten voor het beheren van termen van deze taxonomie."
+
+msgid "Manage Terms Capability"
+msgstr "Beheer termen rechten"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Stelt in of berichten moeten worden uitgesloten van zoekresultaten en pagina's van taxonomie archieven."
+
+msgid "More Tools from WP Engine"
+msgstr "Meer tools van WP Engine"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr "Gemaakt voor degenen die bouwen met WordPress, door het team van %s"
+
+msgid "View Pricing & Upgrade"
+msgstr "Bekijk prijzen & upgrade"
+
+msgid "Learn More"
+msgstr "Leer meer"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+"Versnel je workflow en ontwikkel betere websites met functies als Next Fields blokken en optie pagina's, en geavanceerde veldtypes als herhaler, flexibele inhoud, klonen en galerij."
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr "Ontgrendel geavanceerde functies en bouw nog meer met Next Fields"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s velden"
+
+msgid "No terms"
+msgstr "Geen termen"
+
+msgid "No post types"
+msgstr "Geen berichttypes"
+
+msgid "No posts"
+msgstr "Geen berichten"
+
+msgid "No taxonomies"
+msgstr "Geen taxonomieën"
+
+msgid "No field groups"
+msgstr "Geen veld groepen"
+
+msgid "No fields"
+msgstr "Geen velden"
+
+msgid "No description"
+msgstr "Geen beschrijving"
+
+msgid "Any post status"
+msgstr "Elke bericht status"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Deze taxonomie sleutel is al in gebruik door een andere taxonomie die buiten Next Fields is geregistreerd en kan daarom niet worden gebruikt."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Deze taxonomie sleutel is al in gebruik door een andere taxonomie in Next Fields en kan daarom niet worden gebruikt."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"De taxonomie sleutel mag alleen kleine alfanumerieke tekens, underscores of streepjes bevatten."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "De taxonomie sleutel moet minder dan 32 karakters bevatten."
+
+msgid "No Taxonomies found in Trash"
+msgstr "Geen taxonomieën gevonden in prullenbak"
+
+msgid "No Taxonomies found"
+msgstr "Geen taxonomieën gevonden"
+
+msgid "Search Taxonomies"
+msgstr "Taxonomieën zoeken"
+
+msgid "View Taxonomy"
+msgstr "Taxonomie bekijken"
+
+msgid "New Taxonomy"
+msgstr "Nieuwe taxonomie"
+
+msgid "Edit Taxonomy"
+msgstr "Taxonomie bewerken"
+
+msgid "Add New Taxonomy"
+msgstr "Nieuwe taxonomie toevoegen"
+
+msgid "No Post Types found in Trash"
+msgstr "Geen berichttypes gevonden in prullenmand"
+
+msgid "No Post Types found"
+msgstr "Geen berichttypes gevonden"
+
+msgid "Search Post Types"
+msgstr ""
+"Berichttypes\n"
+" zoeken"
+
+msgid "View Post Type"
+msgstr "Berichttype bekijken"
+
+msgid "New Post Type"
+msgstr "Nieuw berichttype"
+
+msgid "Edit Post Type"
+msgstr "Berichttype bewerken"
+
+msgid "Add New Post Type"
+msgstr "Nieuw berichttype toevoegen"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Deze berichttype sleutel is al in gebruik door een ander berichttype dat buiten Next Fields is geregistreerd en kan niet worden gebruikt."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Deze berichttype sleutel is al in gebruik door een ander berichttype in Next Fields en kan niet worden gebruikt."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Dit veld mag geen door WordPress <a href=\"%s\" target=\"_blank\">gereserveerde term</a> zijn."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Het berichttype mag alleen kleine alfanumerieke tekens, underscores of streepjes bevatten."
+
+msgid "The post type key must be under 20 characters."
+msgstr "De berichttype sleutel moet minder dan 20 karakters bevatten."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Wij raden het gebruik van dit veld in Next Fields blokken af."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"Toont de WordPress WYSIWYG editor zoals in berichten en pagina's voor een rijke tekst bewerking ervaring die ook multi media inhoud mogelijk maakt."
+
+msgid "WYSIWYG Editor"
+msgstr "WYSIWYG editor"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Maakt het mogelijk een of meer gebruikers te selecteren die kunnen worden gebruikt om relaties te leggen tussen gegeven objecten."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "Een tekst invoer speciaal ontworpen voor het opslaan van web adressen."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"Een toggle waarmee je een waarde van 1 of 0 kunt kiezen (aan of uit, waar of onwaar, enz.). Kan worden gepresenteerd als een gestileerde schakelaar of selectievakje."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Een interactieve UI voor het kiezen van een tijd. De tijdnotatie kan worden aangepast via de veldinstellingen."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "Een basis tekstgebied voor het opslaan van paragrafen tekst."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr ""
+"Een basis tekstveld, handig voor het opslaan van een enkele string waarde."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Maakt de selectie mogelijk van een of meer taxonomie termen op basis van de criteria en opties die zijn opgegeven in de veldinstellingen."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"Hiermee kan je in het bewerking scherm velden groeperen in secties met tabs. Nuttig om velden georganiseerd en gestructureerd te houden."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "Een dropdown lijst met een selectie van keuzes die je aangeeft."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"Een interface met twee kolommen om een of meer berichten, pagina's of aangepast berichttype items te selecteren om een relatie te leggen met het item dat je nu aan het bewerken bent. Inclusief opties om te zoeken en te filteren."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"Een veld voor het selecteren van een numerieke waarde binnen een gespecificeerd bereik met behulp van een bereik slider element."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"Een groep keuzerondjes waarmee de gebruiker één keuze kan maken uit waarden die je opgeeft."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Een interactieve en aanpasbare UI voor het kiezen van één of meerdere berichten, pagina's of berichttype items met de optie om te zoeken. "
+
+msgid "An input for providing a password using a masked field."
+msgstr ""
+"Een invoer voor het verstrekken van een wachtwoord via een afgeschermd veld."
+
+msgid "Filter by Post Status"
+msgstr "Filter op berichtstatus"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"Een interactieve dropdown om een of meer berichten, pagina's, extra berichttype items of archief URL's te selecteren, met de optie om te zoeken."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"Een interactieve component voor het insluiten van video's, afbeeldingen, tweets, audio en andere inhoud door gebruik te maken van de standaard WordPress oEmbed functionaliteit."
+
+msgid "An input limited to numerical values."
+msgstr "Een invoer die beperkt is tot numerieke waarden."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"Gebruikt om een bericht te tonen aan editors naast andere velden. Nuttig om extra context of instructies te geven rond je velden."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"Hiermee kun je een link en zijn eigenschappen zoals titel en doel specificeren met behulp van de WordPress native link picker."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr ""
+"Gebruikt de standaard WordPress mediakiezer om afbeeldingen te uploaden of te kiezen."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Biedt een manier om velden te structureren in groepen om de gegevens en het bewerking scherm beter te organiseren."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Een interactieve UI voor het selecteren van een locatie met Google Maps. Vereist een Google Maps API-sleutel en aanvullende instellingen om correct te worden getoond."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr ""
+"Gebruikt de standaard WordPress mediakiezer om bestanden te uploaden of te kiezen."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr ""
+"Een tekstinvoer speciaal ontworpen voor het opslaan van e-mailadressen."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Een interactieve UI voor het kiezen van een datum en tijd. Het datum retour formaat en tijd kunnen worden aangepast via de veldinstellingen."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Een interactieve UI voor het kiezen van een datum. Het formaat van de datum kan worden aangepast via de veldinstellingen."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr ""
+"Een interactieve UI voor het selecteren van een kleur, of het opgeven van een hex waarde."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"Een groep selectievakjes waarmee de gebruiker één of meerdere waarden kan selecteren die je opgeeft."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"Een groep knoppen met waarden die je opgeeft, gebruikers kunnen één optie kiezen uit de opgegeven waarden."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"Hiermee kan je aangepaste velden groeperen en organiseren in inklapbare panelen die worden getoond tijdens het bewerken van inhoud. Handig om grote datasets netjes te houden."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"Dit biedt een oplossing voor het herhalen van inhoud zoals slides, teamleden en Call to Action tegels, door te fungeren als een hoofd voor een string sub velden die steeds opnieuw kunnen worden herhaald."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"Dit biedt een interactieve interface voor het beheerder van een verzameling bijlagen. De meeste instellingen zijn vergelijkbaar met die van het veld type afbeelding. Met extra instellingen kan je aangeven waar nieuwe bijlagen in de galerij worden toegevoegd en het minimum/maximum aantal toegestane bijlagen."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"Dit biedt een eenvoudige, gestructureerde, op lay-out gebaseerde editor. Met het veld flexibele inhoud kan je inhoud definiëren, creëren en beheren met volledige controle door lay-outs en sub velden te gebruiken om de beschikbare blokken vorm te geven."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"Hiermee kan je bestaande velden selecteren en tonen. Het dupliceert geen velden in de database, maar laadt en toont de geselecteerde velden bij run time. Het kloon veld kan zichzelf vervangen door de geselecteerde velden of de geselecteerde velden tonen als een groep sub velden."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Kloon"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Geavanceerd"
+
+msgid "JSON (newer)"
+msgstr "JSON (nieuwer)"
+
+msgid "Original"
+msgstr "Origineel"
+
+msgid "Invalid post ID."
+msgstr "Ongeldig bericht ID."
+
+msgid "Invalid post type selected for review."
+msgstr "Ongeldig berichttype geselecteerd voor beoordeling."
+
+msgid "More"
+msgstr "Meer"
+
+msgid "Tutorial"
+msgstr "Tutorial"
+
+msgid "Select Field"
+msgstr "Selecteer veld"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Probeer een andere zoekterm of blader door %s"
+
+msgid "Popular fields"
+msgstr "Populaire velden"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "Geen zoekresultaten voor '%s'"
+
+msgid "Search fields..."
+msgstr "Velden zoeken..."
+
+msgid "Select Field Type"
+msgstr "Selecteer veldtype"
+
+msgid "Popular"
+msgstr "Populair"
+
+msgid "Add Taxonomy"
+msgstr "Taxonomie toevoegen"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr ""
+"Maak aangepaste taxonomieën aan om de berichttype inhoud te classificeren"
+
+msgid "Add Your First Taxonomy"
+msgstr "Voeg je eerste taxonomie toe"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr ""
+"Hiërarchische taxonomieën kunnen afstammelingen hebben (zoals categorieën)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr ""
+"Maakt een taxonomie zichtbaar op de voorkant en in de beheerder dashboard."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr ""
+"Eén of vele berichttypes die met deze taxonomie kunnen worden ingedeeld."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "genre"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Genre"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Genres"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"Optionele aangepaste controller om te gebruiken in plaats van `WP_REST_Terms_Controller `."
+
+msgid "Expose this post type in the REST API."
+msgstr "Stel dit berichttype bloot in de REST-API."
+
+msgid "Customize the query variable name"
+msgstr "De naam van de query variabele aanpassen"
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Termen zijn toegankelijk via de niet pretty permalink, bijvoorbeeld {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Hoofd sub termen in URL's voor hiërarchische taxonomieën."
+
+msgid "Customize the slug used in the URL"
+msgstr "Pas de slug in de URL aan"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Permalinks voor deze taxonomie zijn uitgeschakeld."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+"Herschrijf de URL met de taxonomie sleutel als slug. Je permalinkstructuur zal zijn"
+
+msgid "Taxonomy Key"
+msgstr "Taxonomie sleutel"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "Selecteer het type permalink dat je voor deze taxonomie wil gebruiken."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr ""
+"Toon een kolom voor de taxonomie op de schermen voor het tonen van berichttypes."
+
+msgid "Show Admin Column"
+msgstr "Toon beheerder kolom"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Toon de taxonomie in het snel/bulk bewerken paneel."
+
+msgid "Quick Edit"
+msgstr "Snel bewerken"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "Vermeld de taxonomie in de tag cloud widget besturing elementen."
+
+msgid "Tag Cloud"
+msgstr "Tag cloud"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"Een PHP functienaam die moet worden aangeroepen om taxonomie gegevens opgeslagen in een metabox te zuiveren."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Metabox sanitatie callback"
+
+msgid "Register Meta Box Callback"
+msgstr "Metabox callback registreren"
+
+msgid "No Meta Box"
+msgstr "Geen metabox"
+
+msgid "Custom Meta Box"
+msgstr "Aangepaste metabox"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"Bepaalt het metabox op het inhoud editor scherm. Standaard wordt het categorie metabox getoond voor hiërarchische taxonomieën, en het tags metabox voor niet hiërarchische taxonomieën."
+
+msgid "Meta Box"
+msgstr "Metabox"
+
+msgid "Categories Meta Box"
+msgstr "Categorieën metabox"
+
+msgid "Tags Meta Box"
+msgstr "Tags metabox"
+
+msgid "A link to a tag"
+msgstr "Een link naar een tag"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+"Beschrijft een navigatie link blok variatie gebruikt in de blok-editor."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "Een link naar een %s"
+
+msgid "Tag Link"
+msgstr "Tag link"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+"Wijst een titel toe aan de navigatie link blok variatie gebruikt in de blok-editor."
+
+msgid "← Go to tags"
+msgstr "← Ga naar tags"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"Wijst de tekst toe die wordt gebruikt om terug te linken naar de hoofd index na het bijwerken van een term."
+
+msgid "Back To Items"
+msgstr "Terug naar items"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← Ga naar %s"
+
+msgid "Tags list"
+msgstr "Tags lijst"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "Wijst tekst toe aan de tabel verborgen koptekst."
+
+msgid "Tags list navigation"
+msgstr "Tags lijst navigatie"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "Wijst tekst toe aan de tabel paginering verborgen koptekst."
+
+msgid "Filter by category"
+msgstr "Filter op categorie"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "Wijst tekst toe aan de filterknop in de berichten lijsten tabel."
+
+msgid "Filter By Item"
+msgstr "Filter op item"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "Filter op %s"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"De beschrijving is standaard niet prominent aanwezig; sommige thema's kunnen hem echter wel tonen."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "Beschrijft het veld beschrijving in het scherm bewerken tags."
+
+msgid "Description Field Description"
+msgstr "Beschrijving veld beschrijving"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"Wijs een hoofdterm toe om een hiërarchie te creëren. De term jazz is bijvoorbeeld het hoofd van Bebop en Big Band"
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "Beschrijft het hoofd veld op het bewerken tags scherm."
+
+msgid "Parent Field Description"
+msgstr "Hoofdveld beschrijving"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"De \"slug\" is de URL vriendelijke versie van de naam. Het zijn meestal allemaal kleine letters en bevat alleen letters, cijfers en koppeltekens."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Beschrijft het slug veld op het bewerken tags scherm."
+
+msgid "Slug Field Description"
+msgstr "Slug veld beschrijving"
+
+msgid "The name is how it appears on your site"
+msgstr "De naam is zoals hij op je website staat"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Beschrijft het naamveld op het tags bewerken scherm."
+
+msgid "Name Field Description"
+msgstr "Naamveld beschrijving"
+
+msgid "No tags"
+msgstr "Geen tags"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"Wijst de tekst toe die wordt weergegeven in de tabellen met berichten en media lijsten als er geen tags of categorieën beschikbaar zijn."
+
+msgid "No Terms"
+msgstr "Geen termen"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "Geen %s"
+
+msgid "No tags found"
+msgstr "Geen tags gevonden"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"Wijst de tekst toe die wordt weergegeven wanneer je klikt op de 'kies uit meest gebruikte' tekst in de taxonomie metabox wanneer er geen tags beschikbaar zijn, en wijst de tekst toe die wordt gebruikt in de termen lijst tabel wanneer er geen items zijn voor een taxonomie."
+
+msgid "Not Found"
+msgstr "Niet gevonden"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "Wijst tekst toe aan het titelveld van de tab meest gebruikt."
+
+msgid "Most Used"
+msgstr "Meest gebruikt"
+
+msgid "Choose from the most used tags"
+msgstr "Kies uit de meest gebruikte tags"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"Wijst de 'kies uit meest gebruikte' tekst toe die wordt gebruikt in de metabox wanneer JavaScript is uitgeschakeld. Alleen gebruikt op niet hiërarchische taxonomieën."
+
+msgid "Choose From Most Used"
+msgstr "Kies uit de meest gebruikte"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "Kies uit de meest gebruikte %s"
+
+msgid "Add or remove tags"
+msgstr "Tags toevoegen of verwijderen"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"Wijst de tekst voor het toevoegen of verwijderen van items toe die wordt gebruikt in de metabox wanneer JavaScript is uitgeschakeld. Alleen gebruikt op niet hiërarchische taxonomieën"
+
+msgid "Add Or Remove Items"
+msgstr "Items toevoegen of verwijderen"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "Toevoegen of verwijderen %s"
+
+msgid "Separate tags with commas"
+msgstr "Tags scheiden door komma's"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"Wijst de gescheiden item met komma's tekst toe die wordt gebruikt in het taxonomie metabox. Alleen gebruikt op niet hiërarchische taxonomieën."
+
+msgid "Separate Items With Commas"
+msgstr "Scheid items met komma's"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "Scheid %s met komma's"
+
+msgid "Popular Tags"
+msgstr "Populaire tags"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr ""
+"Wijst populaire items tekst toe. Alleen gebruikt voor niet hiërarchische taxonomieën."
+
+msgid "Popular Items"
+msgstr "Populaire items"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "Populaire %s"
+
+msgid "Search Tags"
+msgstr "Tags zoeken"
+
+msgid "Assigns search items text."
+msgstr "Wijst zoek items tekst toe."
+
+msgid "Parent Category:"
+msgstr "Hoofdcategorie:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr ""
+"Wijst hoofd item tekst toe, maar met een dubbele punt (:) toegevoegd aan het einde."
+
+msgid "Parent Item With Colon"
+msgstr "Hoofditem met dubbele punt"
+
+msgid "Parent Category"
+msgstr "Hoofdcategorie"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+"Wijst hoofd item tekst toe. Alleen gebruikt bij hiërarchische taxonomieën."
+
+msgid "Parent Item"
+msgstr "Hoofditem"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "Hoofd %s"
+
+msgid "New Tag Name"
+msgstr "Nieuwe tagnaam"
+
+msgid "Assigns the new item name text."
+msgstr "Wijst de nieuwe item naam tekst toe."
+
+msgid "New Item Name"
+msgstr "Nieuw item naam"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Nieuwe %s naam"
+
+msgid "Add New Tag"
+msgstr "Nieuwe tag toevoegen"
+
+msgid "Assigns the add new item text."
+msgstr "Wijst de tekst van het nieuwe item toe."
+
+msgid "Update Tag"
+msgstr "Tag bijwerken"
+
+msgid "Assigns the update item text."
+msgstr "Wijst de tekst van het update item toe."
+
+msgid "Update Item"
+msgstr "Item bijwerken"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "Bijwerken %s"
+
+msgid "View Tag"
+msgstr "Tag bekijken"
+
+msgid "In the admin bar to view term during editing."
+msgstr "In de administratorbalk om de term te bekijken tijdens het bewerken."
+
+msgid "Edit Tag"
+msgstr "Tag bewerken"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "Aan de bovenkant van het editor scherm bij het bewerken van een term."
+
+msgid "All Tags"
+msgstr "Alle tags"
+
+msgid "Assigns the all items text."
+msgstr "Wijst de tekst van alle items toe."
+
+msgid "Assigns the menu name text."
+msgstr "Wijst de tekst van de menu naam toe."
+
+msgid "Menu Label"
+msgstr "Menulabel"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Actieve taxonomieën zijn ingeschakeld en geregistreerd bij WordPress."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "Een beschrijvende samenvatting van de taxonomie."
+
+msgid "A descriptive summary of the term."
+msgstr "Een beschrijvende samenvatting van de term."
+
+msgid "Term Description"
+msgstr "Term beschrijving"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr "Eén woord, geen spaties. Underscores en streepjes zijn toegestaan."
+
+msgid "Term Slug"
+msgstr "Term slug"
+
+msgid "The name of the default term."
+msgstr "De naam van de standaard term."
+
+msgid "Term Name"
+msgstr "Term naam"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"Maak een term aan voor de taxonomie die niet verwijderd kan worden. Deze zal niet standaard worden geselecteerd voor berichten."
+
+msgid "Default Term"
+msgstr "Standaard term"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"Of termen in deze taxonomie moeten worden gesorteerd in de volgorde waarin ze worden aangeleverd aan `wp_set_object_terms()`."
+
+msgid "Sort Terms"
+msgstr "Termen sorteren"
+
+msgid "Add Post Type"
+msgstr "Berichttype toevoegen"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Breid de functionaliteit van WordPress uit tot meer dan standaard berichten en pagina's met aangepaste berichttypes."
+
+msgid "Add Your First Post Type"
+msgstr "Je eerste berichttype toevoegen"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Ik weet wat ik doe, laat me alle opties zien."
+
+msgid "Advanced Configuration"
+msgstr "Geavanceerde configuratie"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr ""
+"Hiërarchische berichttypes kunnen afstammelingen hebben (zoals pagina's)."
+
+msgid "Hierarchical"
+msgstr "Hiërarchisch"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Zichtbaar op de front-end en in het beheerder dashboard."
+
+msgid "Public"
+msgstr "Publiek"
+
+#. translators: example post type
+msgid "movie"
+msgstr "film"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr ""
+"Alleen kleine letters, underscores en streepjes, maximaal 20 karakters."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Film"
+
+msgid "Singular Label"
+msgstr "Enkelvoudig label"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Films"
+
+msgid "Plural Label"
+msgstr "Meervoud label"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"Optionele aangepaste controller om te gebruiken in plaats van `WP_REST_Posts_Controller`."
+
+msgid "Controller Class"
+msgstr "Controller klasse"
+
+msgid "The namespace part of the REST API URL."
+msgstr "De namespace sectie van de REST-API URL."
+
+msgid "Namespace Route"
+msgstr "Namespace route"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "De basis URL voor de berichttype REST-API URL's."
+
+msgid "Base URL"
+msgstr "Basis URL"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Toont dit berichttype in de REST-API. Vereist om de blok-editor te gebruiken."
+
+msgid "Show In REST API"
+msgstr "In REST-API tonen"
+
+msgid "Customize the query variable name."
+msgstr "Pas de naam van de query variabele aan."
+
+msgid "Query Variable"
+msgstr "Query variabele"
+
+msgid "No Query Variable Support"
+msgstr "Geen ondersteuning voor query variabele"
+
+msgid "Custom Query Variable"
+msgstr "Aangepaste query variabele"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Items zijn toegankelijk via de niet pretty permalink, bijv. {bericht_type}={bericht_slug}."
+
+msgid "Query Variable Support"
+msgstr "Ondersteuning voor query variabelen"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+"URL's voor een item en items kunnen worden benaderd met een query string."
+
+msgid "Publicly Queryable"
+msgstr "Openbaar opvraagbaar"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Aangepaste slug voor het archief URL."
+
+msgid "Archive Slug"
+msgstr "Archief slug"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+"Heeft een item archief dat kan worden aangepast met een archief template bestand in je thema."
+
+msgid "Archive"
+msgstr "Archief"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr "Paginatie ondersteuning voor de items URL's zoals de archieven."
+
+msgid "Pagination"
+msgstr "Paginering"
+
+msgid "RSS feed URL for the post type items."
+msgstr "RSS feed URL voor de items van het berichttype."
+
+msgid "Feed URL"
+msgstr "Feed URL"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+"Wijzigt de permalink structuur om het `WP_Rewrite::$front` voorvoegsel toe te voegen aan URLs."
+
+msgid "Front URL Prefix"
+msgstr "Front URL voorvoegsel"
+
+msgid "Customize the slug used in the URL."
+msgstr "Pas de slug in de URL aan."
+
+msgid "URL Slug"
+msgstr "URL slug"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Permalinks voor dit berichttype zijn uitgeschakeld."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"Herschrijf de URL met behulp van een aangepaste slug, gedefinieerd in de onderstaande invoer. Je permalink structuur zal zijn"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "Geen permalink (voorkom URL herschrijving)"
+
+msgid "Custom Permalink"
+msgstr "Aangepaste permalink"
+
+msgid "Post Type Key"
+msgstr "Berichttype sleutel"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+"Herschrijf de URL met de berichttype sleutel als slug. Je permalink structuur zal zijn"
+
+msgid "Permalink Rewrite"
+msgstr "Permalink herschrijven"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr ""
+"Verwijder items van een gebruiker wanneer die gebruiker wordt verwijderd."
+
+msgid "Delete With User"
+msgstr "Verwijder met gebruiker"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr "Laat het berichttype exporteren via 'Tools' > 'Exporteren'."
+
+msgid "Can Export"
+msgstr "Kan geëxporteerd worden"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr "Geef desgewenst een meervoud dat in rechten moet worden gebruikt."
+
+msgid "Plural Capability Name"
+msgstr "Meervoudige rechten naam"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Kies een ander berichttype om de rechten voor dit berichttype te baseren."
+
+msgid "Singular Capability Name"
+msgstr "Enkelvoudige rechten naam"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"Standaard erven de rechten van het berichttype de namen van de 'Bericht' rechten, bv. edit_post, delete_posts. Inschakelen om berichttype specifieke rechten te gebruiken, bijv. Edit_{singular}, delete_{plural}."
+
+msgid "Rename Capabilities"
+msgstr "Rechten hernoemen"
+
+msgid "Exclude From Search"
+msgstr "Uitsluiten van zoeken"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Sta toe dat items worden toegevoegd aan menu's in het scherm 'Weergave' > 'Menu's'. Moet ingeschakeld zijn in 'Scherminstellingen'."
+
+msgid "Appearance Menus Support"
+msgstr "Weergave menu's ondersteuning"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Verschijnt als een item in het menu \"Nieuw\" in de administratorbalk."
+
+msgid "Show In Admin Bar"
+msgstr "In administratorbalk tonen"
+
+msgid "Custom Meta Box Callback"
+msgstr "Aangepaste metabox callback"
+
+msgid "Menu Icon"
+msgstr "Menu icoon"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "De positie in het zijbalk menu in het beheerder dashboard."
+
+msgid "Menu Position"
+msgstr "Menu positie"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"Standaard krijgt het berichttype een nieuw top niveau item in het beheerder menu. Als een bestaand top niveau item hier wordt aangeleverd, zal het berichttype worden toegevoegd als een submenu item eronder."
+
+msgid "Admin Menu Parent"
+msgstr "Beheerder hoofd menu"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "Beheerder editor navigatie in het zijbalk menu."
+
+msgid "Show In Admin Menu"
+msgstr "Toon in beheerder menu"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "Items kunnen worden bewerkt en beheerd in het beheerder dashboard."
+
+msgid "Show In UI"
+msgstr "In UI tonen"
+
+msgid "A link to a post."
+msgstr "Een link naar een bericht."
+
+msgid "Description for a navigation link block variation."
+msgstr "Beschrijving voor een navigatie link blok variatie."
+
+msgid "Item Link Description"
+msgstr "Item link beschrijving"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "Een link naar een %s."
+
+msgid "Post Link"
+msgstr "Bericht link"
+
+msgid "Title for a navigation link block variation."
+msgstr "Titel voor een navigatie link blok variatie."
+
+msgid "Item Link"
+msgstr "Item link"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "%s link"
+
+msgid "Post updated."
+msgstr "Bericht bijgewerkt."
+
+msgid "In the editor notice after an item is updated."
+msgstr "In de editor melding nadat een item is bijgewerkt."
+
+msgid "Item Updated"
+msgstr "Item bijgewerkt"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s bijgewerkt."
+
+msgid "Post scheduled."
+msgstr "Bericht ingepland."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "In de editor melding na het plannen van een item."
+
+msgid "Item Scheduled"
+msgstr "Item gepland"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s gepland."
+
+msgid "Post reverted to draft."
+msgstr "Bericht teruggezet naar concept."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr "In de editor melding na het terugdraaien van een item naar concept."
+
+msgid "Item Reverted To Draft"
+msgstr "Item teruggezet naar concept"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s teruggezet naar het concept."
+
+msgid "Post published privately."
+msgstr "Bericht privé gepubliceerd."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "In de editor melding na het publiceren van een privé item."
+
+msgid "Item Published Privately"
+msgstr "Item privé gepubliceerd"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s privé gepubliceerd."
+
+msgid "Post published."
+msgstr "Bericht gepubliceerd."
+
+msgid "In the editor notice after publishing an item."
+msgstr "In de editor melding na het publiceren van een item."
+
+msgid "Item Published"
+msgstr "Item gepubliceerd"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s gepubliceerd."
+
+msgid "Posts list"
+msgstr "Berichtenlijst"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"Gebruikt door scherm lezers voor de item lijst op het berichttype lijst scherm."
+
+msgid "Items List"
+msgstr "Items lijst"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "%s lijst"
+
+msgid "Posts list navigation"
+msgstr "Berichten lijst navigatie"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"Gebruikt door scherm lezers voor de paginering van de filter lijst op het berichttype lijst scherm."
+
+msgid "Items List Navigation"
+msgstr "Items lijst navigatie"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "%s lijst navigatie"
+
+msgid "Filter posts by date"
+msgstr "Filter berichten op datum"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"Gebruikt door scherm lezers voor de filter op datum koptekst op het berichttype lijst scherm."
+
+msgid "Filter Items By Date"
+msgstr "Filter items op datum"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "Filter %s op datum"
+
+msgid "Filter posts list"
+msgstr "Filter berichtenlijst"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"Gebruikt door scherm lezers voor de koptekst filter links op het scherm van de berichttypes lijst."
+
+msgid "Filter Items List"
+msgstr "Itemslijst filteren"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "Filter %s lijst"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+"In het media modaal worden alle media getoond die naar dit item zijn geüpload."
+
+msgid "Uploaded To This Item"
+msgstr "Geüpload naar dit item"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "Geüpload naar deze %s"
+
+msgid "Insert into post"
+msgstr "Invoegen in bericht"
+
+msgid "As the button label when adding media to content."
+msgstr "Als knop label bij het toevoegen van media aan inhoud."
+
+msgid "Insert Into Media Button"
+msgstr "Invoegen in media knop"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "Invoegen in %s"
+
+msgid "Use as featured image"
+msgstr "Gebruik als uitgelichte afbeelding"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr ""
+"Als knop label voor het selecteren van een afbeelding als uitgelichte afbeelding."
+
+msgid "Use Featured Image"
+msgstr "Gebruik uitgelichte afbeelding"
+
+msgid "Remove featured image"
+msgstr "Uitgelichte afbeelding verwijderen"
+
+msgid "As the button label when removing the featured image."
+msgstr "Als het knop label bij het verwijderen van de uitgelichte afbeelding."
+
+msgid "Remove Featured Image"
+msgstr "Uitgelichte afbeelding verwijderen"
+
+msgid "Set featured image"
+msgstr "Uitgelichte afbeelding instellen"
+
+msgid "As the button label when setting the featured image."
+msgstr "Als knop label bij het instellen van de uitgelichte afbeelding."
+
+msgid "Set Featured Image"
+msgstr "Uitgelichte afbeelding instellen"
+
+msgid "Featured image"
+msgstr "Uitgelichte afbeelding"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr ""
+"In de editor gebruikt voor de titel van de uitgelichte afbeelding metabox."
+
+msgid "Featured Image Meta Box"
+msgstr "Uitgelichte afbeelding metabox"
+
+msgid "Post Attributes"
+msgstr "Berichtattributen"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr "In de editor gebruikt voor de titel van de bericht attributen metabox."
+
+msgid "Attributes Meta Box"
+msgstr "Attributen metabox"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "%s attributen"
+
+msgid "Post Archives"
+msgstr "Bericht archieven"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Voegt 'Berichttype archief' items met dit label toe aan de lijst van berichten die getoond worden bij het toevoegen van items aan een bestaand menu in een CPT met archieven ingeschakeld. Verschijnt alleen bij het bewerken van menu's in 'Live voorbeeld' modus en wanneer een aangepaste archief slug is opgegeven."
+
+msgid "Archives Nav Menu"
+msgstr "Archief nav menu"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "%s archieven"
+
+msgid "No posts found in Trash"
+msgstr "Geen berichten gevonden in de prullenmand"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+"Aan de bovenkant van het scherm van de berichttype lijst wanneer er geen berichten in de prullenmand zitten."
+
+msgid "No Items Found in Trash"
+msgstr "Geen items gevonden in de prullenmand"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "Geen %s gevonden in de prullenmand"
+
+msgid "No posts found"
+msgstr "Geen berichten gevonden"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"Aan de bovenkant van het scherm van de berichttypes lijst wanneer er geen berichten zijn om te tonen."
+
+msgid "No Items Found"
+msgstr "Geen items gevonden"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "Geen %s gevonden"
+
+msgid "Search Posts"
+msgstr "Berichten zoeken"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "Aan de bovenkant van het items scherm bij het zoeken naar een item."
+
+msgid "Search Items"
+msgstr "Items zoeken"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "Zoek %s"
+
+msgid "Parent Page:"
+msgstr "Hoofdpagina:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "Voor hiërarchische types in het berichttype lijst scherm."
+
+msgid "Parent Item Prefix"
+msgstr "Hoofditem voorvoegsel"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "Hoofd %s:"
+
+msgid "New Post"
+msgstr "Nieuw bericht"
+
+msgid "New Item"
+msgstr "Nieuw item"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "Nieuw %s"
+
+msgid "Add New Post"
+msgstr "Nieuw bericht toevoegen"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr ""
+"Aan de bovenkant van het editor scherm bij het toevoegen van een nieuw item."
+
+msgid "Add New Item"
+msgstr "Nieuw item toevoegen"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Nieuwe %s toevoegen"
+
+msgid "View Posts"
+msgstr "Berichten bekijken"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Verschijnt in de administratorbalk in de weergave 'Alle berichten', als het berichttype archieven ondersteunt en de homepage geen archief is van dat berichttype."
+
+msgid "View Items"
+msgstr "Items bekijken"
+
+msgid "View Post"
+msgstr "Bericht bekijken"
+
+msgid "In the admin bar to view item when editing it."
+msgstr ""
+"In de administratorbalk om het item te bekijken wanneer je het bewerkt."
+
+msgid "View Item"
+msgstr "Item bekijken"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "Bekijk %s"
+
+msgid "Edit Post"
+msgstr "Bericht bewerken"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "Aan de bovenkant van het editor scherm bij het bewerken van een item."
+
+msgid "Edit Item"
+msgstr "Item bewerken"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "Bewerk %s"
+
+msgid "All Posts"
+msgstr "Alle berichten"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "In het sub menu van het berichttype in het beheerder dashboard."
+
+msgid "All Items"
+msgstr "Alle items"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Alle %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Beheerder menu naam voor het berichttype."
+
+msgid "Menu Name"
+msgstr "Menu naam"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr ""
+"Alle labels opnieuw genereren met behulp van de labels voor enkelvoud en meervoud"
+
+msgid "Regenerate"
+msgstr "Regenereren"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "Actieve berichttypes zijn ingeschakeld en geregistreerd bij WordPress."
+
+msgid "A descriptive summary of the post type."
+msgstr "Een beschrijvende samenvatting van het berichttype."
+
+msgid "Add Custom"
+msgstr "Aangepaste toevoegen"
+
+msgid "Enable various features in the content editor."
+msgstr "Verschillende functies in de inhoud editor inschakelen."
+
+msgid "Post Formats"
+msgstr "Berichtformaten"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Trackbacks"
+msgstr "Trackbacks"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr ""
+"Selecteer bestaande taxonomieën om items van het berichttype te classificeren."
+
+msgid "Browse Fields"
+msgstr "Bladeren door velden"
+
+msgid "Nothing to import"
+msgstr "Er is niets om te importeren"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ". De Custom Post Type UI plugin kan worden gedeactiveerd."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "%d item geïmporteerd uit Custom Post Type UI -"
+msgstr[1] "%d items geïmporteerd uit Custom Post Type UI -"
+
+msgid "Failed to import taxonomies."
+msgstr "Kan taxonomieën niet importeren."
+
+msgid "Failed to import post types."
+msgstr "Kan berichttypes niet importeren."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr "Niets van extra berichttype UI plugin geselecteerd voor import."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "1 item geïmporteerd"
+msgstr[1] "%s items geïmporteerd"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"Als je een berichttype of taxonomie importeert met dezelfde sleutel als een reeds bestaand berichttype of taxonomie, worden de instellingen voor het bestaande berichttype of de bestaande taxonomie overschreven met die van de import."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Importeer vanuit Custom Post Type UI"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"De volgende code kan worden gebruikt om een lokale versie van de geselecteerde items te registreren. Het lokaal opslaan van veldgroepen, berichttypen of taxonomieën kan veel voordelen bieden, zoals snellere laadtijden, versiebeheer en dynamische velden/instellingen. Kopieer en plak de volgende code in het functions.php bestand van je thema of neem het op in een extern bestand, en deactiveer of verwijder vervolgens de items uit de Next Fields beheer."
+
+msgid "Export - Generate PHP"
+msgstr "Exporteren - PHP genereren"
+
+msgid "Export"
+msgstr "Exporteren"
+
+msgid "Select Taxonomies"
+msgstr "Taxonomieën selecteren"
+
+msgid "Select Post Types"
+msgstr "Berichttypes selecteren"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "1 item geëxporteerd."
+msgstr[1] "%s items geëxporteerd."
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "Tag"
+msgstr "Tag"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "%s taxonomie aangemaakt"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "%s taxonomie bijgewerkt"
+
+msgid "Taxonomy draft updated."
+msgstr "Taxonomie concept bijgewerkt."
+
+msgid "Taxonomy scheduled for."
+msgstr "Taxonomie ingepland voor."
+
+msgid "Taxonomy submitted."
+msgstr "Taxonomie ingediend."
+
+msgid "Taxonomy saved."
+msgstr "Taxonomie opgeslagen."
+
+msgid "Taxonomy deleted."
+msgstr "Taxonomie verwijderd."
+
+msgid "Taxonomy updated."
+msgstr "Taxonomie bijgewerkt."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Deze taxonomie kon niet worden geregistreerd omdat de sleutel ervan in gebruik is door een andere taxonomie die door een andere plugin of thema is geregistreerd."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Taxonomie gesynchroniseerd."
+msgstr[1] "%s taxonomieën gesynchroniseerd."
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Taxonomie gedupliceerd."
+msgstr[1] "%s taxonomieën gedupliceerd."
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Taxonomie gedeactiveerd."
+msgstr[1] "%s taxonomieën gedeactiveerd."
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Taxonomie geactiveerd."
+msgstr[1] "%s taxonomieën geactiveerd."
+
+msgid "Terms"
+msgstr "Termen"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Berichttype gesynchroniseerd."
+msgstr[1] "%s berichttypes gesynchroniseerd."
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Berichttype gedupliceerd."
+msgstr[1] "%s berichttypes gedupliceerd."
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Berichttype gedeactiveerd."
+msgstr[1] "%s berichttypes gedeactiveerd."
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Berichttype geactiveerd."
+msgstr[1] "%s berichttypes geactiveerd."
+
+msgid "Post Types"
+msgstr "Berichttypes"
+
+msgid "Advanced Settings"
+msgstr "Geavanceerde instellingen"
+
+msgid "Basic Settings"
+msgstr "Basisinstellingen"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Dit berichttype kon niet worden geregistreerd omdat de sleutel ervan in gebruik is door een ander berichttype dat door een andere plugin of een ander thema is geregistreerd."
+
+msgid "Pages"
+msgstr "Pagina's"
+
+msgid "Link Existing Field Groups"
+msgstr "Link bestaande veld groepen"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "%s berichttype aangemaakt"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "Velden toevoegen aan %s"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "%s berichttype bijgewerkt"
+
+msgid "Post type draft updated."
+msgstr "Berichttype concept bijgewerkt."
+
+msgid "Post type scheduled for."
+msgstr "Berichttype ingepland voor."
+
+msgid "Post type submitted."
+msgstr "Berichttype ingediend."
+
+msgid "Post type saved."
+msgstr "Berichttype opgeslagen."
+
+msgid "Post type updated."
+msgstr "Berichttype bijgewerkt."
+
+msgid "Post type deleted."
+msgstr "Berichttype verwijderd."
+
+msgid "Type to search..."
+msgstr "Typ om te zoeken..."
+
+msgid "PRO Only"
+msgstr "Alleen in PRO"
+
+msgid "Field groups linked successfully."
+msgstr "Veldgroepen succesvol gelinkt."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Importeer berichttypes en taxonomieën die zijn geregistreerd met een aangepast berichttype UI en beheerder ze met Next Fields. <a href=\"%s\">Aan de slag</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "taxonomie"
+
+msgid "post type"
+msgstr "berichttype"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "Field Group(s)"
+msgstr "Veld groep(en)"
+
+msgid "Select one or many field groups..."
+msgstr "Selecteer één of meerdere veldgroepen..."
+
+msgid "Please select the field groups to link."
+msgstr "Selecteer de veldgroepen om te linken."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Veldgroep succesvol gelinkt."
+msgstr[1] "Veldgroepen succesvol gelinkt."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Registratie mislukt"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Dit item kon niet worden geregistreerd omdat zijn sleutel in gebruik is door een ander item geregistreerd door een andere plugin of thema."
+
+msgid "REST API"
+msgstr "REST-API"
+
+msgid "Permissions"
+msgstr "Rechten"
+
+msgid "URLs"
+msgstr "URL's"
+
+msgid "Visibility"
+msgstr "Zichtbaarheid"
+
+msgid "Labels"
+msgstr "Labels"
+
+msgid "Field Settings Tabs"
+msgstr "Veld instellingen tabs"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Next Fields shortcode waarde uitgeschakeld voor voorbeeld]"
+
+msgid "Close Modal"
+msgstr "Modal sluiten"
+
+msgid "Field moved to other group"
+msgstr "Veld verplaatst naar andere groep"
+
+msgid "Close modal"
+msgstr "Modal sluiten"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Begin een nieuwe groep van tabs bij dit tab."
+
+msgid "New Tab Group"
+msgstr "Nieuwe tabgroep"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Een gestileerd selectievakje gebruiken met select2"
+
+msgid "Save Other Choice"
+msgstr "Andere keuze opslaan"
+
+msgid "Allow Other Choice"
+msgstr "Andere keuze toestaan"
+
+msgid "Add Toggle All"
+msgstr "Toevoegen toggle alle"
+
+msgid "Save Custom Values"
+msgstr "Aangepaste waarden opslaan"
+
+msgid "Allow Custom Values"
+msgstr "Aangepaste waarden toestaan"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Aangepaste waarden van het selectievakje mogen niet leeg zijn. Vink lege waarden uit."
+
+msgid "Updates"
+msgstr "Updates"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Next Custom Fields logo"
+
+msgid "Save Changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Field Group Title"
+msgstr "Veldgroep titel"
+
+msgid "Add title"
+msgstr "Titel toevoegen"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Ben je nieuw bij Next Fields? Bekijk onze <a href=\"%s\" target=\"_blank\">startersgids</a>."
+
+msgid "Add Field Group"
+msgstr "Veldgroep toevoegen"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields gebruikt <a href=\"%s\" target=\"_blank\">veldgroepen</a> om aangepaste velden te groeperen, en die velden vervolgens te koppelen aan bewerkingsschermen."
+
+msgid "Add Your First Field Group"
+msgstr "Je eerste veldgroep toevoegen"
+
+msgid "Options Pages"
+msgstr "Opties pagina's"
+
+msgid "Next Fields Blocks"
+msgstr "Next Fields blokken"
+
+msgid "Gallery Field"
+msgstr "Galerij veld"
+
+msgid "Flexible Content Field"
+msgstr "Flexibel inhoudsveld"
+
+msgid "Repeater Field"
+msgstr "Herhaler veld"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Ontgrendel extra functies met Next Fields"
+
+msgid "Delete Field Group"
+msgstr "Veldgroep verwijderen"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "Gemaakt op %1$s om %2$s"
+
+msgid "Group Settings"
+msgstr "Groepsinstellingen"
+
+msgid "Location Rules"
+msgstr "Locatieregels"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"Kies uit meer dan 30 veldtypes. <a href=\"%s\" target=\"_blank\">Meer informatie</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Ga aan de slag met het maken van nieuwe aangepaste velden voor je berichten, pagina's, aangepaste berichttypes en andere WordPress inhoud."
+
+msgid "Add Your First Field"
+msgstr "Voeg je eerste veld toe"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Veld toevoegen"
+
+msgid "Presentation"
+msgstr "Presentatie"
+
+msgid "Validation"
+msgstr "Validatie"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Import JSON"
+msgstr "JSON importeren"
+
+msgid "Export As JSON"
+msgstr "Als JSON exporteren"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "Veldgroep gedeactiveerd."
+msgstr[1] "%s veldgroepen gedeactiveerd."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "Veldgroep geactiveerd."
+msgstr[1] "%s veldgroepen geactiveerd."
+
+msgid "Deactivate"
+msgstr "Deactiveren"
+
+msgid "Deactivate this item"
+msgstr "Deactiveer dit item"
+
+msgid "Activate"
+msgstr "Activeren"
+
+msgid "Activate this item"
+msgstr "Activeer dit item"
+
+msgid "Move field group to trash?"
+msgstr "Veldgroep naar prullenmand verplaatsen?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Inactief"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Next Custom Fields en Next Custom Fields kunnen niet tegelijkertijd actief zijn. We hebben Next Custom Fields automatisch gedeactiveerd."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Next Custom Fields en Next Custom Fields kunnen niet tegelijkertijd actief zijn. We hebben Next Custom Fields automatisch gedeactiveerd."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s moet een gebruiker hebben met de rol %2$s."
+msgstr[1] "%1$s moet een gebruiker hebben met een van de volgende rollen %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s moet een geldig gebruikers ID hebben."
+
+msgid "Invalid request."
+msgstr "Ongeldige aanvraag."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s is niet een van %2$s"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] "%1$s moet term %2$s hebben."
+msgstr[1] "%1$s moet een van de volgende termen hebben %2$s"
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] "%1$s moet van het berichttype %2$s zijn."
+msgstr[1] "%1$s moet van een van de volgende berichttypes zijn %2$s"
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s moet een geldig bericht ID hebben."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s vereist een geldig bijlage ID."
+
+msgid "Show in REST API"
+msgstr "In REST-API tonen"
+
+msgid "Enable Transparency"
+msgstr "Transparantie inschakelen"
+
+msgid "RGBA Array"
+msgstr "RGBA array"
+
+msgid "RGBA String"
+msgstr "RGBA string"
+
+msgid "Hex String"
+msgstr "Hex string"
+
+msgid "Upgrade to PRO"
+msgstr "Upgrade naar PRO"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Actief"
+
+msgid "'%s' is not a valid email address"
+msgstr "'%s' is geen geldig e-mailadres"
+
+msgid "Color value"
+msgstr "Kleurwaarde"
+
+msgid "Select default color"
+msgstr "Standaardkleur selecteren"
+
+msgid "Clear color"
+msgstr "Kleur wissen"
+
+msgid "Blocks"
+msgstr "Blokken"
+
+msgid "Options"
+msgstr "Opties"
+
+msgid "Users"
+msgstr "Gebruikers"
+
+msgid "Menu items"
+msgstr "Menu-items"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "Attachments"
+msgstr "Bijlagen"
+
+msgid "Taxonomies"
+msgstr "Taxonomieën"
+
+msgid "Posts"
+msgstr "Berichten"
+
+msgid "Last updated: %s"
+msgstr "Laatst bijgewerkt: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr "Dit bericht is niet beschikbaar voor verschil vergelijking."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Ongeldige veldgroep parameter(s)."
+
+msgid "Awaiting save"
+msgstr "In afwachting van opslaan"
+
+msgid "Saved"
+msgstr "Opgeslagen"
+
+msgid "Import"
+msgstr "Importeren"
+
+msgid "Review changes"
+msgstr "Wijzigingen beoordelen"
+
+msgid "Located in: %s"
+msgstr "Bevindt zich in: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Bevindt zich in plugin: %s"
+
+msgid "Located in theme: %s"
+msgstr "Bevindt zich in thema: %s"
+
+msgid "Various"
+msgstr "Diverse"
+
+msgid "Sync changes"
+msgstr "Synchroniseer wijzigingen"
+
+msgid "Loading diff"
+msgstr "Diff laden"
+
+msgid "Review local JSON changes"
+msgstr "Lokale JSON wijzigingen beoordelen"
+
+msgid "Visit website"
+msgstr "Website bezoeken"
+
+msgid "View details"
+msgstr "Details bekijken"
+
+msgid "Version %s"
+msgstr "Versie %s"
+
+msgid "Information"
+msgstr "Informatie"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Helpdesk</a>. De ondersteuning professionals op onze helpdesk zullen je helpen met meer diepgaande, technische uitdagingen."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Discussies</a>. We hebben een actieve en vriendelijke community op onze community forums die je misschien kunnen helpen met de 'how-tos' van de Next Fields wereld."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Documentatie</a>. Onze uitgebreide documentatie bevat referenties en handleidingen voor de meeste situaties die je kan tegenkomen."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Wij zijn fanatiek in ondersteuning en willen dat je met Next Fields het beste uit je website haalt. Als je problemen ondervindt, zijn er verschillende plaatsen waar je hulp kan vinden:"
+
+msgid "Help & Support"
+msgstr "Hulp & ondersteuning"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"Gebruik de tab hulp & ondersteuning om contact op te nemen als je hulp nodig hebt."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"Voordat je je eerste veldgroep maakt, raden we je aan om eerst onze <a href=\"%s\" target=\"_blank\">Aan de slag</a> gids te lezen om je vertrouwd te maken met de filosofie en best practices van de plugin."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"De Next Custom Fields plugin biedt een visuele formulierbouwer om WordPress bewerkingsschermen aan te passen met extra velden, en een intuïtieve API om aangepaste veldwaarden weer te geven in elk thema template bestand."
+
+msgid "Overview"
+msgstr "Overzicht"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "Locatietype \"%s\" is al geregistreerd."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "Klasse \"%s\" bestaat niet."
+
+msgid "Invalid nonce."
+msgstr "Ongeldige nonce."
+
+msgid "Error loading field."
+msgstr "Fout tijdens laden van veld."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Fout</strong>: %s"
+
+msgid "Widget"
+msgstr "Widget"
+
+msgid "User Role"
+msgstr "Gebruikersrol"
+
+msgid "Comment"
+msgstr "Reactie"
+
+msgid "Post Format"
+msgstr "Berichtformaat"
+
+msgid "Menu Item"
+msgstr "Menu-item"
+
+msgid "Post Status"
+msgstr "Berichtstatus"
+
+msgid "Menus"
+msgstr "Menu's"
+
+msgid "Menu Locations"
+msgstr "Menulocaties"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Post Taxonomy"
+msgstr "Bericht taxonomie"
+
+msgid "Child Page (has parent)"
+msgstr "Subpagina (heeft hoofdpagina)"
+
+msgid "Parent Page (has children)"
+msgstr "Hoofdpagina (heeft subpagina's)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Bovenste level pagina (geen hoofdpagina)"
+
+msgid "Posts Page"
+msgstr "Berichtenpagina"
+
+msgid "Front Page"
+msgstr "Startpagina"
+
+msgid "Page Type"
+msgstr "Paginatype"
+
+msgid "Viewing back end"
+msgstr "Back-end aan het bekijken"
+
+msgid "Viewing front end"
+msgstr "Front-end aan het bekijken"
+
+msgid "Logged in"
+msgstr "Ingelogd"
+
+msgid "Current User"
+msgstr "Huidige gebruiker"
+
+msgid "Page Template"
+msgstr "Pagina template"
+
+msgid "Register"
+msgstr "Registreren"
+
+msgid "Add / Edit"
+msgstr "Toevoegen / bewerken"
+
+msgid "User Form"
+msgstr "Gebruikersformulier"
+
+msgid "Page Parent"
+msgstr "Hoofdpagina"
+
+msgid "Super Admin"
+msgstr "Superbeheerder"
+
+msgid "Current User Role"
+msgstr "Huidige gebruikersrol"
+
+msgid "Default Template"
+msgstr "Standaard template"
+
+msgid "Post Template"
+msgstr "Bericht template"
+
+msgid "Post Category"
+msgstr "Berichtcategorie"
+
+msgid "All %s formats"
+msgstr "Alle %s formaten"
+
+msgid "Attachment"
+msgstr "Bijlage"
+
+msgid "%s value is required"
+msgstr "%s waarde is verplicht"
+
+msgid "Show this field if"
+msgstr "Toon dit veld als"
+
+msgid "Conditional Logic"
+msgstr "Voorwaardelijke logica"
+
+msgid "and"
+msgstr "en"
+
+msgid "Local JSON"
+msgstr "Lokale JSON"
+
+msgid "Clone Field"
+msgstr "Veld dupliceren"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Controleer ook of alle premium add-ons (%s) zijn bijgewerkt naar de nieuwste versie."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr ""
+"Deze versie bevat verbeteringen voor je database en vereist een upgrade."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Bedankt voor het bijwerken naar %1$s v%2$s!"
+
+msgid "Database Upgrade Required"
+msgstr "Database upgrade vereist"
+
+msgid "Options Page"
+msgstr "Opties pagina"
+
+msgid "Gallery"
+msgstr "Galerij"
+
+msgid "Flexible Content"
+msgstr "Flexibele inhoud"
+
+msgid "Repeater"
+msgstr "Herhaler"
+
+msgid "Back to all tools"
+msgstr "Terug naar alle tools"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Als er meerdere veldgroepen op een bewerkingsscherm verschijnen, worden de opties van de eerste veldgroep gebruikt (degene met het laagste volgnummer)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr ""
+"<b>Selecteer</b> items om ze te <b>verbergen</b> in het bewerkingsscherm."
+
+msgid "Hide on screen"
+msgstr "Verberg op scherm"
+
+msgid "Send Trackbacks"
+msgstr "Trackbacks verzenden"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "Categories"
+msgstr "Categorieën"
+
+msgid "Page Attributes"
+msgstr "Pagina attributen"
+
+msgid "Format"
+msgstr "Formaat"
+
+msgid "Author"
+msgstr "Auteur"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Revisions"
+msgstr "Revisies"
+
+msgid "Comments"
+msgstr "Reacties"
+
+msgid "Discussion"
+msgstr "Discussie"
+
+msgid "Excerpt"
+msgstr "Samenvatting"
+
+msgid "Content Editor"
+msgstr "Inhoud editor"
+
+msgid "Permalink"
+msgstr "Permalink"
+
+msgid "Shown in field group list"
+msgstr "Getoond in de veldgroep lijst"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Veldgroepen met een lagere volgorde verschijnen als eerste"
+
+msgid "Order No."
+msgstr "Volgorde nr."
+
+msgid "Below fields"
+msgstr "Onder velden"
+
+msgid "Below labels"
+msgstr "Onder labels"
+
+msgid "Instruction Placement"
+msgstr "Instructie plaatsing"
+
+msgid "Label Placement"
+msgstr "Label plaatsing"
+
+msgid "Side"
+msgstr "Zijkant"
+
+msgid "Normal (after content)"
+msgstr "Normaal (na inhoud)"
+
+msgid "High (after title)"
+msgstr "Hoog (na titel)"
+
+msgid "Position"
+msgstr "Positie"
+
+msgid "Seamless (no metabox)"
+msgstr "Naadloos (geen metabox)"
+
+msgid "Standard (WP metabox)"
+msgstr "Standaard (met metabox)"
+
+msgid "Style"
+msgstr "Stijl"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Key"
+msgstr "Sleutel"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Volgorde"
+
+msgid "Close Field"
+msgstr "Veld sluiten"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "klasse"
+
+msgid "width"
+msgstr "breedte"
+
+msgid "Wrapper Attributes"
+msgstr "Wrapper attributen"
+
+msgid "Required"
+msgstr "Vereist"
+
+msgid "Instructions"
+msgstr "Instructies"
+
+msgid "Field Type"
+msgstr "Veldtype"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr "Eén woord, geen spaties. Underscores en verbindingsstrepen toegestaan"
+
+msgid "Field Name"
+msgstr "Veldnaam"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Dit is de naam die op de BEWERK pagina zal verschijnen"
+
+msgid "Field Label"
+msgstr "Veldlabel"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Delete field"
+msgstr "Veld verwijderen"
+
+msgid "Move"
+msgstr "Verplaatsen"
+
+msgid "Move field to another group"
+msgstr "Veld naar een andere groep verplaatsen"
+
+msgid "Duplicate field"
+msgstr "Veld dupliceren"
+
+msgid "Edit field"
+msgstr "Veld bewerken"
+
+msgid "Drag to reorder"
+msgstr "Sleep om te herschikken"
+
+msgid "Show this field group if"
+msgstr "Deze veldgroep tonen als"
+
+msgid "No updates available."
+msgstr "Er zijn geen updates beschikbaar."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr "Database upgrade afgerond. <a href=\"%s\">Bekijk wat er nieuw is</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "Upgrade taken aan het lezen..."
+
+msgid "Upgrade failed."
+msgstr "Upgrade mislukt."
+
+msgid "Upgrade complete."
+msgstr "Upgrade voltooid."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "Gegevens upgraden naar versie %s"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"Het is sterk aan te raden om eerst een back-up van de database te maken voordat je de update uitvoert. Weet je zeker dat je de update nu wilt uitvoeren?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Selecteer minstens één website om te upgraden."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr ""
+"Database upgrade voltooid. <a href=\"%s\">Terug naar netwerk dashboard</a>"
+
+msgid "Site is up to date"
+msgstr "Website is up-to-date"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "Website vereist database upgrade van %1$s naar %2$s"
+
+msgid "Site"
+msgstr "Website"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Websites upgraden"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"De volgende sites vereisen een upgrade van de database. Selecteer de websites die je wilt bijwerken en klik vervolgens op %s."
+
+msgid "Add rule group"
+msgstr "Regelgroep toevoegen"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Maak een set met regels aan om te bepalen welke aangepaste schermen deze extra velden zullen gebruiken"
+
+msgid "Rules"
+msgstr "Regels"
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Copy to clipboard"
+msgstr "Kopieer naar klembord"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Selecteer de items die je wilt exporteren en selecteer dan je export methode. Exporteer als JSON om te exporteren naar een .json bestand dat je vervolgens kunt importeren in een andere Next Fields installatie. Genereer PHP om te exporteren naar PHP code die je in je thema kan plaatsen."
+
+msgid "Select Field Groups"
+msgstr "Veldgroepen selecteren"
+
+msgid "No field groups selected"
+msgstr "Geen veldgroepen geselecteerd"
+
+msgid "Generate PHP"
+msgstr "PHP genereren"
+
+msgid "Export Field Groups"
+msgstr "Veldgroepen exporteren"
+
+msgid "Import file empty"
+msgstr "Importbestand is leeg"
+
+msgid "Incorrect file type"
+msgstr "Onjuist bestandstype"
+
+msgid "Error uploading file. Please try again"
+msgstr "Fout bij uploaden van bestand. Probeer het opnieuw"
+
+msgid "Import Field Groups"
+msgstr "Veldgroepen importeren"
+
+msgid "Sync"
+msgstr "Sync"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "Selecteer %s"
+
+msgid "Duplicate"
+msgstr "Dupliceren"
+
+msgid "Duplicate this item"
+msgstr "Dit item dupliceren"
+
+msgid "Supports"
+msgstr "Ondersteunt"
+
+msgid "Documentation"
+msgstr "Documentatie"
+
+msgid "Description"
+msgstr "Beschrijving"
+
+msgid "Sync available"
+msgstr "Synchronisatie beschikbaar"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "Veldgroep gesynchroniseerd."
+msgstr[1] "%s veldgroepen gesynchroniseerd."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "Veldgroep gedupliceerd."
+msgstr[1] "%s veldgroepen gedupliceerd."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Actief <span class=\"count\">(%s)</span>"
+msgstr[1] "Actief <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Beoordeel websites & upgrade"
+
+msgid "Upgrade Database"
+msgstr "Database upgraden"
+
+msgid "Custom Fields"
+msgstr "Aangepaste velden"
+
+msgid "Move Field"
+msgstr "Veld verplaatsen"
+
+msgid "Please select the destination for this field"
+msgstr "Selecteer de bestemming voor dit veld"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "Het %1$s veld is nu te vinden in de %2$s veldgroep"
+
+msgid "Move Complete."
+msgstr "Verplaatsen voltooid."
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Field Keys"
+msgstr "Veldsleutels"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Location"
+msgstr "Locatie"
+
+msgid "Null"
+msgstr "Null"
+
+msgid "copy"
+msgstr "kopie"
+
+msgid "(this field)"
+msgstr "(dit veld)"
+
+msgid "Checked"
+msgstr "Aangevinkt"
+
+msgid "Move Custom Field"
+msgstr "Aangepast veld verplaatsen"
+
+msgid "No toggle fields available"
+msgstr "Geen toggle velden beschikbaar"
+
+msgid "Field group title is required"
+msgstr "Veldgroep titel is vereist"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr ""
+"Dit veld kan niet worden verplaatst totdat de wijzigingen zijn opgeslagen"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "De string \"field_\" mag niet voor de veld naam staan"
+
+msgid "Field group draft updated."
+msgstr "Concept veldgroep bijgewerkt."
+
+msgid "Field group scheduled for."
+msgstr "Veldgroep gepland voor."
+
+msgid "Field group submitted."
+msgstr "Veldgroep ingediend."
+
+msgid "Field group saved."
+msgstr "Veldgroep opgeslagen."
+
+msgid "Field group published."
+msgstr "Veldgroep gepubliceerd."
+
+msgid "Field group deleted."
+msgstr "Veldgroep verwijderd."
+
+msgid "Field group updated."
+msgstr "Veldgroep bijgewerkt."
+
+msgid "Tools"
+msgstr "Tools"
+
+msgid "is not equal to"
+msgstr "is niet gelijk aan"
+
+msgid "is equal to"
+msgstr "is gelijk aan"
+
+msgid "Forms"
+msgstr "Formulieren"
+
+msgid "Page"
+msgstr "Pagina"
+
+msgid "Post"
+msgstr "Bericht"
+
+msgid "Relational"
+msgstr "Relationeel"
+
+msgid "Choice"
+msgstr "Keuze"
+
+msgid "Basic"
+msgstr "Basis"
+
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgid "Field type does not exist"
+msgstr "Veldtype bestaat niet"
+
+msgid "Spam Detected"
+msgstr "Spam gevonden"
+
+msgid "Post updated"
+msgstr "Bericht bijgewerkt"
+
+msgid "Update"
+msgstr "Bijwerken"
+
+msgid "Validate Email"
+msgstr "E-mail valideren"
+
+msgid "Content"
+msgstr "Inhoud"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Edit field group"
+msgstr "Veldgroep bewerken"
+
+msgid "Selection is less than"
+msgstr "Selectie is minder dan"
+
+msgid "Selection is greater than"
+msgstr "Selectie is groter dan"
+
+msgid "Value is less than"
+msgstr "Waarde is minder dan"
+
+msgid "Value is greater than"
+msgstr "Waarde is groter dan"
+
+msgid "Value contains"
+msgstr "Waarde bevat"
+
+msgid "Value matches pattern"
+msgstr "Waarde komt overeen met patroon"
+
+msgid "Value is not equal to"
+msgstr "Waarde is niet gelijk aan"
+
+msgid "Value is equal to"
+msgstr "Waarde is gelijk aan"
+
+msgid "Has no value"
+msgstr "Heeft geen waarde"
+
+msgid "Has any value"
+msgstr "Heeft een waarde"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Are you sure?"
+msgstr "Weet je het zeker?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d velden vereisen aandacht"
+
+msgid "1 field requires attention"
+msgstr "1 veld vereist aandacht"
+
+msgid "Validation failed"
+msgstr "Validatie mislukt"
+
+msgid "Validation successful"
+msgstr "Validatie geslaagd"
+
+msgid "Restricted"
+msgstr "Beperkt"
+
+msgid "Collapse Details"
+msgstr "Details dichtklappen"
+
+msgid "Expand Details"
+msgstr "Details uitvouwen"
+
+msgid "Uploaded to this post"
+msgstr "Geüpload naar dit bericht"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Bijwerken"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr "De aangebrachte wijzigingen gaan verloren als je deze pagina verlaat"
+
+msgid "File type must be %s."
+msgstr "Het bestandstype moet %s zijn."
+
+msgid "or"
+msgstr "of"
+
+msgid "File size must not exceed %s."
+msgstr "Bestandsgrootte mag %s niet overschrijden."
+
+msgid "File size must be at least %s."
+msgstr "De bestandsgrootte moet minimaal %s zijn."
+
+msgid "Image height must not exceed %dpx."
+msgstr "De hoogte van de afbeelding mag niet hoger zijn dan %dpx."
+
+msgid "Image height must be at least %dpx."
+msgstr "De hoogte van de afbeelding moet minstens %dpx zijn."
+
+msgid "Image width must not exceed %dpx."
+msgstr "De breedte van de afbeelding mag niet groter zijn dan %dpx."
+
+msgid "Image width must be at least %dpx."
+msgstr "De breedte van de afbeelding moet ten minste %dpx zijn."
+
+msgid "(no title)"
+msgstr "(geen titel)"
+
+msgid "Full Size"
+msgstr "Volledige grootte"
+
+msgid "Large"
+msgstr "Groot"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "Thumbnail"
+msgstr "Thumbnail"
+
+msgid "(no label)"
+msgstr "(geen label)"
+
+msgid "Sets the textarea height"
+msgstr "Bepaalt de hoogte van het tekstgebied"
+
+msgid "Rows"
+msgstr "Rijen"
+
+msgid "Text Area"
+msgstr "Tekstgebied"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr ""
+"Voeg ervoor een extra selectievakje toe om alle keuzes aan/uit te zetten"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "'Aangepaste' waarden opslaan in de keuzes van het veld"
+
+msgid "Allow 'custom' values to be added"
+msgstr "Toestaan dat 'aangepaste' waarden worden toegevoegd"
+
+msgid "Add new choice"
+msgstr "Nieuwe keuze toevoegen"
+
+msgid "Toggle All"
+msgstr "Alles aan-/uitzetten"
+
+msgid "Allow Archives URLs"
+msgstr "Archieven URL's toestaan"
+
+msgid "Archives"
+msgstr "Archieven"
+
+msgid "Page Link"
+msgstr "Pagina link"
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "%s added"
+msgstr "%s toegevoegd"
+
+msgid "%s already exists"
+msgstr "%s bestaat al"
+
+msgid "User unable to add new %s"
+msgstr "Gebruiker kan geen nieuwe %s toevoegen"
+
+msgid "Term ID"
+msgstr "Term ID"
+
+msgid "Term Object"
+msgstr "Term object"
+
+msgid "Load value from posts terms"
+msgstr "Laadwaarde van berichttermen"
+
+msgid "Load Terms"
+msgstr "Termen laden"
+
+msgid "Connect selected terms to the post"
+msgstr "Geselecteerde termen aan het bericht koppelen"
+
+msgid "Save Terms"
+msgstr "Termen opslaan"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Toestaan dat nieuwe termen worden gemaakt tijdens het bewerken"
+
+msgid "Create Terms"
+msgstr "Termen maken"
+
+msgid "Radio Buttons"
+msgstr "Radioknoppen"
+
+msgid "Single Value"
+msgstr "Eén waarde"
+
+msgid "Multi Select"
+msgstr "Multi selecteren"
+
+msgid "Checkbox"
+msgstr "Selectievak"
+
+msgid "Multiple Values"
+msgstr "Meerdere waarden"
+
+msgid "Select the appearance of this field"
+msgstr "Selecteer de weergave van dit veld"
+
+msgid "Appearance"
+msgstr "Weergave"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Selecteer de taxonomie die moet worden getoond"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "Geen %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "De waarde moet gelijk zijn aan of lager zijn dan %d"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "De waarde moet gelijk zijn aan of hoger zijn dan %d"
+
+msgid "Value must be a number"
+msgstr "Waarde moet een getal zijn"
+
+msgid "Number"
+msgstr "Nummer"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "'Andere' waarden opslaan in de keuzes van het veld"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "De keuze 'overig' toevoegen om aangepaste waarden toe te staan"
+
+msgid "Other"
+msgstr "Ander"
+
+msgid "Radio Button"
+msgstr "Radio knop"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Definieer een endpoint waar de vorige accordeon moet stoppen. Deze accordeon is niet zichtbaar."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Toestaan dat deze accordeon geopend wordt zonder anderen te sluiten."
+
+msgid "Multi-Expand"
+msgstr "Multi uitvouwen"
+
+msgid "Display this accordion as open on page load."
+msgstr "Geef deze accordeon weer als geopend bij het laden van de pagina."
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Accordion"
+msgstr "Accordeon"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Beperken welke bestanden kunnen worden geüpload"
+
+msgid "File ID"
+msgstr "Bestand ID"
+
+msgid "File URL"
+msgstr "Bestand URL"
+
+msgid "File Array"
+msgstr "Bestand array"
+
+msgid "Add File"
+msgstr "Bestand toevoegen"
+
+msgid "No file selected"
+msgstr "Geen bestand geselecteerd"
+
+msgid "File name"
+msgstr "Bestandsnaam"
+
+msgid "Update File"
+msgstr "Bestand bijwerken"
+
+msgid "Edit File"
+msgstr "Bestand bewerken"
+
+msgid "Select File"
+msgstr "Bestand selecteren"
+
+msgid "File"
+msgstr "Bestand"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Specify the value returned"
+msgstr "Geef de geretourneerde waarde op"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "AJAX gebruiken om keuzes te lazy-loaden?"
+
+msgid "Enter each default value on a new line"
+msgstr "Zet elke standaard waarde op een nieuwe regel"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Selecteren"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "Laden mislukt"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "Zoeken&hellip;"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "Meer resultaten laden&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Je kan slechts %d items selecteren"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Je kan slechts 1 item selecteren"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Verwijder %d tekens"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Verwijder 1 teken"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Voer %d of meer tekens in"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Voer 1 of meer tekens in"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "Geen overeenkomsten gevonden"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr ""
+"%d resultaten zijn beschikbaar, gebruik de pijltoetsen omhoog en omlaag om te navigeren."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Er is één resultaat beschikbaar, druk op enter om het te selecteren."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Selecteer"
+
+msgid "User ID"
+msgstr "Gebruiker ID"
+
+msgid "User Object"
+msgstr "Gebruikersobject"
+
+msgid "User Array"
+msgstr "Gebruiker array"
+
+msgid "All user roles"
+msgstr "Alle gebruikersrollen"
+
+msgid "Filter by Role"
+msgstr "Filter op rol"
+
+msgid "User"
+msgstr "Gebruiker"
+
+msgid "Separator"
+msgstr "Scheidingsteken"
+
+msgid "Select Color"
+msgstr "Selecteer kleur"
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "Clear"
+msgstr "Leegmaken"
+
+msgid "Color Picker"
+msgstr "Kleurkiezer"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "PM"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "AM"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Selecteer"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Gedaan"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Nu"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Tijdzone"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Microseconde"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Milliseconde"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "Seconde"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Minuut"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Uur"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Tijd"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Kies tijd"
+
+msgid "Date Time Picker"
+msgstr "Datum tijd kiezer"
+
+msgid "Endpoint"
+msgstr "Endpoint"
+
+msgid "Left aligned"
+msgstr "Links uitgelijnd"
+
+msgid "Top aligned"
+msgstr "Boven uitgelijnd"
+
+msgid "Placement"
+msgstr "Plaatsing"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Value must be a valid URL"
+msgstr "Waarde moet een geldige URL zijn"
+
+msgid "Link URL"
+msgstr "Link URL"
+
+msgid "Link Array"
+msgstr "Link array"
+
+msgid "Opens in a new window/tab"
+msgstr "Opent in een nieuw venster/tab"
+
+msgid "Select Link"
+msgstr "Link selecteren"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Step Size"
+msgstr "Stapgrootte"
+
+msgid "Maximum Value"
+msgstr "Maximale waarde"
+
+msgid "Minimum Value"
+msgstr "Minimum waarde"
+
+msgid "Range"
+msgstr "Bereik"
+
+msgid "Both (Array)"
+msgstr "Beide (array)"
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Value"
+msgstr "Waarde"
+
+msgid "Vertical"
+msgstr "Verticaal"
+
+msgid "Horizontal"
+msgstr "Horizontaal"
+
+msgid "red : Red"
+msgstr "rood : Rood"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"Voor meer controle kan je zowel een waarde als een label als volgt specificeren:"
+
+msgid "Enter each choice on a new line."
+msgstr "Voer elke keuze in op een nieuwe regel."
+
+msgid "Choices"
+msgstr "Keuzes"
+
+msgid "Button Group"
+msgstr "Knop groep"
+
+msgid "Allow Null"
+msgstr "Null toestaan"
+
+msgid "Parent"
+msgstr "Hoofd"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "TinyMCE wordt niet geïnitialiseerd totdat er op het veld wordt geklikt"
+
+msgid "Delay Initialization"
+msgstr "Initialisatie uitstellen"
+
+msgid "Show Media Upload Buttons"
+msgstr "Media uploadknoppen tonen"
+
+msgid "Toolbar"
+msgstr "Werkbalk"
+
+msgid "Text Only"
+msgstr "Alleen tekst"
+
+msgid "Visual Only"
+msgstr "Alleen visueel"
+
+msgid "Visual & Text"
+msgstr "Visueel & tekst"
+
+msgid "Tabs"
+msgstr "Tabs"
+
+msgid "Click to initialize TinyMCE"
+msgstr "Klik om TinyMCE te initialiseren"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Visual"
+msgstr "Visueel"
+
+msgid "Value must not exceed %d characters"
+msgstr "De waarde mag niet langer zijn dan %d karakters"
+
+msgid "Leave blank for no limit"
+msgstr "Laat leeg voor geen limiet"
+
+msgid "Character Limit"
+msgstr "Karakterlimiet"
+
+msgid "Appears after the input"
+msgstr "Verschijnt na de invoer"
+
+msgid "Append"
+msgstr "Toevoegen"
+
+msgid "Appears before the input"
+msgstr "Verschijnt vóór de invoer"
+
+msgid "Prepend"
+msgstr "Voorvoegen"
+
+msgid "Appears within the input"
+msgstr "Verschijnt in de invoer"
+
+msgid "Placeholder Text"
+msgstr "Plaatshouder tekst"
+
+msgid "Appears when creating a new post"
+msgstr "Wordt getoond bij het maken van een nieuw bericht"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s vereist minimaal %2$s selectie"
+msgstr[1] "%1$s vereist minimaal %2$s selecties"
+
+msgid "Post ID"
+msgstr "Bericht ID"
+
+msgid "Post Object"
+msgstr "Bericht object"
+
+msgid "Maximum Posts"
+msgstr "Maximum aantal berichten"
+
+msgid "Minimum Posts"
+msgstr "Minimum aantal berichten"
+
+msgid "Featured Image"
+msgstr "Uitgelichte afbeelding"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Geselecteerde elementen worden weergegeven in elk resultaat"
+
+msgid "Elements"
+msgstr "Elementen"
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Post Type"
+msgstr "Berichttype"
+
+msgid "Filters"
+msgstr "Filters"
+
+msgid "All taxonomies"
+msgstr "Alle taxonomieën"
+
+msgid "Filter by Taxonomy"
+msgstr "Filter op taxonomie"
+
+msgid "All post types"
+msgstr "Alle berichttypen"
+
+msgid "Filter by Post Type"
+msgstr "Filter op berichttype"
+
+msgid "Search..."
+msgstr "Zoeken..."
+
+msgid "Select taxonomy"
+msgstr "Taxonomie selecteren"
+
+msgid "Select post type"
+msgstr "Selecteer berichttype"
+
+msgid "No matches found"
+msgstr "Geen overeenkomsten gevonden"
+
+msgid "Loading"
+msgstr "Aan het laden"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "Maximale waarden bereikt ({max} waarden)"
+
+msgid "Relationship"
+msgstr "Relatie"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Lijst met door komma's gescheiden. Leeg laten voor alle typen"
+
+msgid "Allowed File Types"
+msgstr "Toegestane bestandstypen"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "File size"
+msgstr "Bestandsgrootte"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Beperken welke afbeeldingen kunnen worden geüpload"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Uploaded to post"
+msgstr "Geüpload naar bericht"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Limit the media library choice"
+msgstr "Beperk de keuze van de mediabibliotheek"
+
+msgid "Library"
+msgstr "Bibliotheek"
+
+msgid "Preview Size"
+msgstr "Voorbeeld grootte"
+
+msgid "Image ID"
+msgstr "Afbeelding ID"
+
+msgid "Image URL"
+msgstr "Afbeelding URL"
+
+msgid "Image Array"
+msgstr "Afbeelding array"
+
+msgid "Specify the returned value on front end"
+msgstr "De geretourneerde waarde op de front-end opgeven"
+
+msgid "Return Value"
+msgstr "Retour waarde"
+
+msgid "Add Image"
+msgstr "Afbeelding toevoegen"
+
+msgid "No image selected"
+msgstr "Geen afbeelding geselecteerd"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "All images"
+msgstr "Alle afbeeldingen"
+
+msgid "Update Image"
+msgstr "Afbeelding bijwerken"
+
+msgid "Edit Image"
+msgstr "Afbeelding bewerken"
+
+msgid "Select Image"
+msgstr "Afbeelding selecteren"
+
+msgid "Image"
+msgstr "Afbeelding"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr ""
+"Toestaan dat HTML markeringen worden weergegeven als zichtbare tekst in plaats van als weergave"
+
+msgid "Escape HTML"
+msgstr "HTML escapen"
+
+msgid "No Formatting"
+msgstr "Geen opmaak"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Automatisch &lt;br&gt; toevoegen"
+
+msgid "Automatically add paragraphs"
+msgstr "Automatisch paragrafen toevoegen"
+
+msgid "Controls how new lines are rendered"
+msgstr "Bepaalt hoe nieuwe regels worden weergegeven"
+
+msgid "New Lines"
+msgstr "Nieuwe lijnen"
+
+msgid "Week Starts On"
+msgstr "Week begint op"
+
+msgid "The format used when saving a value"
+msgstr "Het formaat dat wordt gebruikt bij het opslaan van een waarde"
+
+msgid "Save Format"
+msgstr "Formaat opslaan"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Wk"
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Vorige"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Volgende"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "Vandaag"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Klaar"
+
+msgid "Date Picker"
+msgstr "Datumkiezer"
+
+msgid "Width"
+msgstr "Breedte"
+
+msgid "Embed Size"
+msgstr "Insluit grootte"
+
+msgid "Enter URL"
+msgstr "URL invoeren"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "Tekst getoond indien inactief"
+
+msgid "Off Text"
+msgstr "Uit tekst"
+
+msgid "Text shown when active"
+msgstr "Tekst getoond indien actief"
+
+msgid "On Text"
+msgstr "Aan tekst"
+
+msgid "Stylized UI"
+msgstr "Gestileerde UI"
+
+msgid "Default Value"
+msgstr "Standaardwaarde"
+
+msgid "Displays text alongside the checkbox"
+msgstr "Toont tekst naast het selectievakje"
+
+msgid "Message"
+msgstr "Bericht"
+
+msgid "No"
+msgstr "Nee"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "True / False"
+msgstr "Waar / Niet waar"
+
+msgid "Row"
+msgstr "Rij"
+
+msgid "Table"
+msgstr "Tabel"
+
+msgid "Block"
+msgstr "Blok"
+
+msgid "Specify the style used to render the selected fields"
+msgstr ""
+"Geef de stijl op die wordt gebruikt om de geselecteerde velden weer te geven"
+
+msgid "Layout"
+msgstr "Lay-out"
+
+msgid "Sub Fields"
+msgstr "Subvelden"
+
+msgid "Group"
+msgstr "Groep"
+
+msgid "Customize the map height"
+msgstr "De kaarthoogte aanpassen"
+
+msgid "Height"
+msgstr "Hoogte"
+
+msgid "Set the initial zoom level"
+msgstr "Het initiële zoomniveau instellen"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "Center the initial map"
+msgstr "De eerste kaart centreren"
+
+msgid "Center"
+msgstr "Midden"
+
+msgid "Search for address..."
+msgstr "Zoek naar adres..."
+
+msgid "Find current location"
+msgstr "Huidige locatie opzoeken"
+
+msgid "Clear location"
+msgstr "Locatie wissen"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Deze browser ondersteunt geen geolocatie"
+
+msgid "Google Map"
+msgstr "Google Map"
+
+msgid "The format returned via template functions"
+msgstr "Het formaat dat wordt geretourneerd via templatefuncties"
+
+msgid "Return Format"
+msgstr "Retour formaat"
+
+msgid "Custom:"
+msgstr "Aangepast:"
+
+msgid "The format displayed when editing a post"
+msgstr "Het formaat dat wordt getoond bij het bewerken van een bericht"
+
+msgid "Display Format"
+msgstr "Weergaveformaat"
+
+msgid "Time Picker"
+msgstr "Tijdkiezer"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "Inactief <span class=\"count\">(%s)</span>"
+msgstr[1] "Inactief <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "Geen velden gevonden in de prullenmand"
+
+msgid "No Fields found"
+msgstr "Geen velden gevonden"
+
+msgid "Search Fields"
+msgstr "Velden zoeken"
+
+msgid "View Field"
+msgstr "Veld bekijken"
+
+msgid "New Field"
+msgstr "Nieuw veld"
+
+msgid "Edit Field"
+msgstr "Veld bewerken"
+
+msgid "Add New Field"
+msgstr "Nieuw veld toevoegen"
+
+msgid "Field"
+msgstr "Veld"
+
+msgid "Fields"
+msgstr "Velden"
+
+msgid "No Field Groups found in Trash"
+msgstr "Geen veldgroepen gevonden in prullenmand"
+
+msgid "No Field Groups found"
+msgstr "Geen veldgroepen gevonden"
+
+msgid "Search Field Groups"
+msgstr "Veldgroepen zoeken"
+
+msgid "View Field Group"
+msgstr "Veldgroep bekijken"
+
+msgid "New Field Group"
+msgstr "Nieuwe veldgroep"
+
+msgid "Edit Field Group"
+msgstr "Veldgroep bewerken"
+
+msgid "Add New Field Group"
+msgstr "Nieuwe veldgroep toevoegen"
+
+msgid "Add New"
+msgstr "Nieuwe toevoegen"
+
+msgid "Field Group"
+msgstr "Veldgroep"
+
+msgid "Field Groups"
+msgstr "Veldgroepen"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr "Pas WordPress aan met krachtige, professionele en intuïtieve velden."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+msgid "Block type name is required."
+msgstr ""
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr ""
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "Opties bijgewerkt"
+
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr ""
+
+msgid "Check Again"
+msgstr "Controleer op updates"
+
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr ""
+
+msgid "Publish"
+msgstr "Publiceer"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Er zijn geen groepen gevonden voor deze optie pagina. <a href=\"%s\">Maak een extra velden groep</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Fout</b>. Kan niet verbinden met de update server"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Selecteer een of meer velden om te klonen"
+
+msgid "Display"
+msgstr "Toon"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Kies de gebruikte stijl bij het renderen van het gekloonde veld"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "Groep (toont geselecteerde velden in een groep binnen dit veld)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Naadloos (vervangt dit veld met de geselecteerde velden)"
+
+msgid "Labels will be displayed as %s"
+msgstr "Labels worden getoond als %s"
+
+msgid "Prefix Field Labels"
+msgstr "Prefix veld labels"
+
+msgid "Values will be saved as %s"
+msgstr "Waarden worden opgeslagen als %s"
+
+msgid "Prefix Field Names"
+msgstr "Prefix veld namen"
+
+msgid "Unknown field"
+msgstr "Onbekend veld"
+
+msgid "Unknown field group"
+msgstr "Onbekend groep"
+
+msgid "All fields from %s field group"
+msgstr "Alle velden van %s veld groep"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Nieuwe regel"
+
+#, fuzzy
+#| msgid "layout"
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "layout"
+msgstr[1] "layout"
+
+msgid "layouts"
+msgstr "layouts"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Dit veld vereist op zijn minst {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr ""
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} beschikbaar (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} verplicht (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Flexibele content vereist minimaal 1 layout"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Klik op de \"%s\" button om een nieuwe lay-out te maken"
+
+msgid "Add layout"
+msgstr "Layout toevoegen"
+
+msgid "Duplicate layout"
+msgstr ""
+
+msgid "Remove layout"
+msgstr "Verwijder layout"
+
+msgid "Click to toggle"
+msgstr "Klik om in/uit te klappen"
+
+msgid "Delete Layout"
+msgstr "Verwijder layout"
+
+msgid "Duplicate Layout"
+msgstr "Dupliceer layout"
+
+msgid "Add New Layout"
+msgstr "Nieuwe layout"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Layout toevoegen"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Minimum Layouts"
+msgstr "Minimale layouts"
+
+msgid "Maximum Layouts"
+msgstr "Maximale layouts"
+
+msgid "Button Label"
+msgstr "Button label"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Voeg afbeelding toe aan galerij"
+
+msgid "Maximum selection reached"
+msgstr "Maximale selectie bereikt"
+
+msgid "Length"
+msgstr "Lengte"
+
+msgid "Caption"
+msgstr "Onderschrift"
+
+msgid "Alt Text"
+msgstr "Alt tekst"
+
+msgid "Add to gallery"
+msgstr "Afbeelding(en) toevoegen"
+
+msgid "Bulk actions"
+msgstr "Acties"
+
+msgid "Sort by date uploaded"
+msgstr "Sorteer op datum geüpload"
+
+msgid "Sort by date modified"
+msgstr "Sorteer op datum aangepast"
+
+msgid "Sort by title"
+msgstr "Sorteer op titel"
+
+msgid "Reverse current order"
+msgstr "Keer volgorde om"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Minimum Selection"
+msgstr "Minimale selectie"
+
+msgid "Maximum Selection"
+msgstr "Maximale selectie"
+
+msgid "Allowed file types"
+msgstr "Toegestane bestandstypen"
+
+msgid "Insert"
+msgstr "Invoegen"
+
+msgid "Specify where new attachments are added"
+msgstr "Geef aan waar nieuwe bijlagen worden toegevoegd"
+
+msgid "Append to the end"
+msgstr "Toevoegen aan het einde"
+
+msgid "Prepend to the beginning"
+msgstr "Toevoegen aan het begin"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Minimum aantal rijen bereikt ({max} rijen)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Maximum aantal rijen bereikt ({max} rijen)"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+msgid "Rows Per Page"
+msgstr ""
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "Minimum aantal rijen"
+
+msgid "Maximum Rows"
+msgstr "Maximum aantal rijen"
+
+msgid "Collapsed"
+msgstr "Ingeklapt"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Selecteer een sub-veld om te tonen wanneer rij dichtgeklapt is"
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Sleep om te sorteren"
+
+msgid "Add row"
+msgstr "Nieuwe regel"
+
+msgid "Duplicate row"
+msgstr ""
+
+msgid "Remove row"
+msgstr "Verwijder regel"
+
+msgid "Current Page"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Hoofdpagina"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Berichten pagina"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Hoofdpagina"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Berichten pagina"
+
+msgid "No block types exist"
+msgstr ""
+
+msgid "No options pages exist"
+msgstr "Er zijn nog geen optie pagina's"
+
+msgid "Deactivate License"
+msgstr "Licentiecode deactiveren"
+
+msgid "Activate License"
+msgstr "Activeer licentiecode"
+
+msgid "License Information"
+msgstr "Licentie informatie"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Om updates te ontvangen vul je hieronder je licentiecode in. Nog geen licentiecode? Bekijk <a href=\"%s\" target=\"_blank\">details & prijzen</a>."
+
+msgid "License Key"
+msgstr "Licentiecode"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+msgid "Retry Activation"
+msgstr ""
+
+msgid "Update Information"
+msgstr "Update informatie"
+
+msgid "Current Version"
+msgstr "Huidige versie"
+
+msgid "Latest Version"
+msgstr "Nieuwste versie"
+
+msgid "Update Available"
+msgstr "Update beschikbaar"
+
+msgid "Upgrade Notice"
+msgstr "Upgrade opmerking"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Vul uw licentiecode hierboven in om updates te ontvangen"
+
+msgid "Update Plugin"
+msgstr "Update plugin"
+
+msgid "Please reactivate your license to unlock updates"
+msgstr ""

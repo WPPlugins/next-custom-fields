@@ -1,0 +1,6053 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Remove image"
+msgstr ""
+
+msgid "Edit image"
+msgstr ""
+
+msgid "Selected image. Press tab to access image options."
+msgstr ""
+
+msgid "Remove file"
+msgstr ""
+
+msgid "Edit file"
+msgstr ""
+
+msgid "Selected file. Press tab to access file options."
+msgstr ""
+
+msgid "Show Color Wheel"
+msgstr ""
+
+msgid ""
+"Use a custom color palette by entering comma separated hex or rgba values"
+msgstr ""
+
+msgid "Custom Palette"
+msgstr ""
+
+msgid "Use colors from theme.json"
+msgstr ""
+
+msgid "Specify custom colors"
+msgstr ""
+
+msgid "Custom Palette Source"
+msgstr ""
+
+msgid "Show Custom Palette"
+msgstr ""
+
+msgid ""
+"Title shown on the edit screen for the field group meta box to use instead "
+"of the field group title"
+msgstr ""
+
+msgid "Display Title"
+msgstr ""
+
+msgid ""
+"Import JSON containing field groups, post types, or taxonomies (trusted "
+"sources only)"
+msgstr ""
+
+msgid "Select JSON File"
+msgstr ""
+
+msgid ""
+"Choose a Next Fields JSON file to import. Use only files from trusted sources, then "
+"click Import."
+msgstr ""
+
+msgid "Use the current date as the default value for this field."
+msgstr ""
+
+msgid "Default to the current date"
+msgstr ""
+
+msgid "Toggle panel"
+msgstr ""
+
+#. translators: %1$s - Plugin name, %2$s URL to documentation
+msgid ""
+"%1$s We have detected that this website is configured to use v3 of the "
+"Select2 jQuery library, which has been deprecated in favor of v4 and will be "
+"removed in a future version of Next Fields. <a href=\"%2$s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+
+msgid ""
+"Save created options back to the \"Choices\" setting in the field definition."
+msgstr ""
+
+msgid "Save Options"
+msgstr ""
+
+msgid ""
+"Allow content editors to create new options by typing in the Select input. "
+"Multiple options can be created from a comma separated string."
+msgstr ""
+
+msgid "Create Options"
+msgstr ""
+
+msgid "Edit Next Fields Field Groups"
+msgstr ""
+
+msgid "Get 4 months free on any WP Engine plan"
+msgstr ""
+
+msgid "Number of Field Groups with Blocks and Other Locations"
+msgstr ""
+"Количество групп полей с правилами размещения как для блоков, так и для других типов."
+
+msgid "Number of Field Groups with Multiple Block Locations"
+msgstr ""
+"Количество групп полей, у которых несколько правил размещения для блоков."
+
+msgid "Number of Field Groups with a Single Block Location"
+msgstr ""
+"Количество групп полей с единственным правилом размещения типа \"Блок\"."
+
+msgid "All Location Rules"
+msgstr "Все правила местонахождения"
+
+msgid "Learn more"
+msgstr "Подробнее"
+
+msgid ""
+"Next Fields was unable to perform validation because the provided nonce failed "
+"verification."
+msgstr ""
+"Next Fields не смог выполнить проверку, потому что переданный nonce не прошёл верификацию."
+
+msgid ""
+"Next Fields was unable to perform validation because no nonce was received by the "
+"server."
+msgstr "Next Fields не смог выполнить проверку, потому что сервер не получил nonce."
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "are developed and maintained by"
+msgstr "разработано и обслуживается"
+
+msgid "Update Source"
+msgstr "Обновить источник"
+
+msgid "By default only admin users can edit this setting."
+msgstr "По умолчанию этот параметр могут редактировать только администраторы."
+
+msgid "By default only super admin users can edit this setting."
+msgstr ""
+"По умолчанию этот параметр могут редактировать только суперадминистраторы."
+
+msgid "Close and Add Field"
+msgstr "Закрыть и добавить поле"
+
+msgid ""
+"A PHP function name to be called to handle the content of a meta box on your "
+"taxonomy. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Имя PHP функции, которая будет вызвана для обработки содержимого мета-блока в вашей таксономии. Для безопасности этот обратный вызов будет выполняться в специальном контексте без доступа к каким-либо суперглобальным переменным, таким как $_POST или $_GET."
+
+msgid ""
+"A PHP function name to be called when setting up the meta boxes for the edit "
+"screen. For security, this callback will be executed in a special context "
+"without access to any superglobals like $_POST or $_GET."
+msgstr ""
+"Имя PHP-функции, которая будет вызвана при настройке мета-боксов для экрана редактирования. Для безопасности этот обратный вызов будет выполняться в специальном контексте без доступа к каким-либо суперглобальным переменным, таким как $_POST или $_GET."
+
+msgid "wordpress.org"
+msgstr "wordpress.org"
+
+msgid "Allow Access to Value in Editor UI"
+msgstr "Разрешить доступ к значению в пользовательском интерфейсе редактора"
+
+msgid "Learn more."
+msgstr "Узнать больше."
+
+#. translators: %s A "Learn More" link to documentation explaining the setting
+#. further.
+msgid ""
+"Allow content editors to access and display the field value in the editor UI "
+"using Block Bindings or the Next Fields Shortcode. %s"
+msgstr ""
+"Откройте доступ редакторам содержимого к отображению значения поля в интерфейсе редактора с помощью привязки к блоку или шорткода Next Fields. %s"
+
+msgid ""
+"The requested Next Fields field type does not support output in Block Bindings or "
+"the Next Fields shortcode."
+msgstr ""
+
+msgid ""
+"The requested Next Fields field is not allowed to be output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Запрашиваемое поле Next Fields не разрешено для вывода в связке блока или шорткоде Next Fields."
+
+msgid ""
+"The requested Next Fields field type does not support output in bindings or the Next Fields "
+"Shortcode."
+msgstr ""
+"Запрашиваемый тип поля Next Fields не поддерживает вывод в связках или шорткоде Next Fields."
+
+msgid "[The Next Fields shortcode cannot display fields from non-public posts]"
+msgstr "[Шорткод Next Fields не может отображать поля из непубличных записей]"
+
+msgid "[The Next Fields shortcode is disabled on this site]"
+msgstr "[Шорткод Next Fields отключен на этом сайте]"
+
+msgid "Businessman Icon"
+msgstr "Иконка Бизнесмен"
+
+msgid "Forums Icon"
+msgstr "Иконка Форумы"
+
+msgid "YouTube Icon"
+msgstr "Иконка YouTube"
+
+msgid "Yes (alt) Icon"
+msgstr "Иконка Да (alt)"
+
+msgid "Xing Icon"
+msgstr "Иконка Xing"
+
+msgid "WordPress (alt) Icon"
+msgstr "Иконка WordPress (alt)"
+
+msgid "WhatsApp Icon"
+msgstr "Иконка WhatsApp"
+
+msgid "Write Blog Icon"
+msgstr ""
+
+msgid "Widgets Menus Icon"
+msgstr ""
+
+msgid "View Site Icon"
+msgstr "Иконка Показать сайт"
+
+msgid "Learn More Icon"
+msgstr "Иконка Узнать больше"
+
+msgid "Add Page Icon"
+msgstr "Иконка Добавить страницу"
+
+msgid "Video (alt3) Icon"
+msgstr "Иконка Видео (alt3)"
+
+msgid "Video (alt2) Icon"
+msgstr "Иконка Видео (alt2)"
+
+msgid "Video (alt) Icon"
+msgstr "Иконка Видео (alt)"
+
+msgid "Update (alt) Icon"
+msgstr "Иконка Обновить (alt)"
+
+msgid "Universal Access (alt) Icon"
+msgstr "Иконка Универсальный доступ (alt)"
+
+msgid "Twitter (alt) Icon"
+msgstr "Иконка Twitter (alt)"
+
+msgid "Twitch Icon"
+msgstr "Иконка Twitch"
+
+msgid "Tide Icon"
+msgstr "Иконка Tide"
+
+msgid "Tickets (alt) Icon"
+msgstr "Иконка Билеты (alt)"
+
+msgid "Text Page Icon"
+msgstr "Иконка Текстовая страница"
+
+msgid "Table Row Delete Icon"
+msgstr "Иконка Удалить строку таблицы"
+
+msgid "Table Row Before Icon"
+msgstr "Иконка Перед строкой таблицы"
+
+msgid "Table Row After Icon"
+msgstr "Иконка После строки таблицы"
+
+msgid "Table Col Delete Icon"
+msgstr "Иконка Удалить колонку таблицы"
+
+msgid "Table Col Before Icon"
+msgstr "Иконка Перед колонкой таблицы"
+
+msgid "Table Col After Icon"
+msgstr "Иконка После колонки таблицы"
+
+msgid "Superhero (alt) Icon"
+msgstr "Иконка Супергерой (alt)"
+
+msgid "Superhero Icon"
+msgstr "Иконка Супергерой"
+
+msgid "Spotify Icon"
+msgstr "Иконка Spotify"
+
+msgid "Shortcode Icon"
+msgstr "Иконка Шорткод"
+
+msgid "Shield (alt) Icon"
+msgstr "Иконка Щит (alt)"
+
+msgid "Share (alt2) Icon"
+msgstr "Иконка Поделиться (alt2)"
+
+msgid "Share (alt) Icon"
+msgstr "Иконка Поделиться (alt)"
+
+msgid "Saved Icon"
+msgstr "Иконка Сохранено"
+
+msgid "RSS Icon"
+msgstr "Иконка RSS"
+
+msgid "REST API Icon"
+msgstr "Иконка REST API"
+
+msgid "Remove Icon"
+msgstr "Иконка Удалить"
+
+msgid "Reddit Icon"
+msgstr "Значок Reddit"
+
+msgid "Privacy Icon"
+msgstr "Иконка Приватность"
+
+msgid "Printer Icon"
+msgstr "Иконка Принтер"
+
+msgid "Podio Icon"
+msgstr "Иконка Радио"
+
+msgid "Plus (alt2) Icon"
+msgstr "Иконка Плюс (alt2)"
+
+msgid "Plus (alt) Icon"
+msgstr "Иконка Плюс (alt)"
+
+msgid "Plugins Checked Icon"
+msgstr "Значок: Плагины проверены"
+
+msgid "Pinterest Icon"
+msgstr "Иконка Pinterest"
+
+msgid "Pets Icon"
+msgstr "Иконка Питомцы"
+
+msgid "PDF Icon"
+msgstr "Иконка PDF"
+
+msgid "Palm Tree Icon"
+msgstr "Иконка Пальмовое дерево"
+
+msgid "Open Folder Icon"
+msgstr "Иконка Открыть папку"
+
+msgid "No (alt) Icon"
+msgstr "Иконка Нет (alt)"
+
+msgid "Money (alt) Icon"
+msgstr "Иконка Деньги (alt)"
+
+msgid "Menu (alt3) Icon"
+msgstr "Иконка Меню (alt3)"
+
+msgid "Menu (alt2) Icon"
+msgstr "Иконка Меню (alt2)"
+
+msgid "Menu (alt) Icon"
+msgstr "Иконка Меню (alt)"
+
+msgid "Spreadsheet Icon"
+msgstr "Значок: Электронная таблица"
+
+msgid "Interactive Icon"
+msgstr "Значок: Интерактивный"
+
+msgid "Document Icon"
+msgstr "Иконка Документ"
+
+msgid "Default Icon"
+msgstr "Иконка По умолчанию"
+
+msgid "Location (alt) Icon"
+msgstr "Иконка Местоположение (alt)"
+
+msgid "LinkedIn Icon"
+msgstr "Иконка LinkedIn"
+
+msgid "Instagram Icon"
+msgstr "Иконка Instagram"
+
+msgid "Insert Before Icon"
+msgstr "Иконка Вставить перед"
+
+msgid "Insert After Icon"
+msgstr "Иконка Вставить после"
+
+msgid "Insert Icon"
+msgstr "Иконка Вставить"
+
+msgid "Info Outline Icon"
+msgstr "Значок: Инфо (обведен)"
+
+msgid "Images (alt2) Icon"
+msgstr "Иконка Изображения (alt2)"
+
+msgid "Images (alt) Icon"
+msgstr "Иконка Изображения (alt)"
+
+msgid "Rotate Right Icon"
+msgstr "Иконка Повернуть вправо"
+
+msgid "Rotate Left Icon"
+msgstr "Иконка Повернуть влево"
+
+msgid "Rotate Icon"
+msgstr "Иконка Повернуть"
+
+msgid "Flip Vertical Icon"
+msgstr "Иконка Отразить по вертикали"
+
+msgid "Flip Horizontal Icon"
+msgstr "Иконка Отразить по горизонтали"
+
+msgid "Crop Icon"
+msgstr "Иконка Обрезать"
+
+msgid "ID (alt) Icon"
+msgstr "Иконка ID (alt)"
+
+msgid "HTML Icon"
+msgstr "Иконка HTML"
+
+msgid "Hourglass Icon"
+msgstr "Значок: песочные часы"
+
+msgid "Heading Icon"
+msgstr "Значок заголовка"
+
+msgid "Google Icon"
+msgstr "Иконка Google"
+
+msgid "Games Icon"
+msgstr "Иконка Игры"
+
+msgid "Fullscreen Exit (alt) Icon"
+msgstr "Иконка Выйти из полноэкранного режима"
+
+msgid "Fullscreen (alt) Icon"
+msgstr "Иконка Полноэкранный режим (alt)"
+
+msgid "Status Icon"
+msgstr "Иконка Статус"
+
+msgid "Image Icon"
+msgstr "Иконка Изображение"
+
+msgid "Gallery Icon"
+msgstr "Иконка Галерея"
+
+msgid "Chat Icon"
+msgstr "Иконка Чат"
+
+msgid "Audio Icon"
+msgstr "Иконка Аудио"
+
+msgid "Aside Icon"
+msgstr "Иконка Сайдбар"
+
+msgid "Food Icon"
+msgstr "Иконка Еда"
+
+msgid "Exit Icon"
+msgstr "Иконка Выйти"
+
+msgid "Excerpt View Icon"
+msgstr "Иконка Отрывок"
+
+msgid "Embed Video Icon"
+msgstr "Иконка Встроенное видео"
+
+msgid "Embed Post Icon"
+msgstr "Иконка Встроенная запись"
+
+msgid "Embed Photo Icon"
+msgstr "Иконка Встроенное фото"
+
+msgid "Embed Generic Icon"
+msgstr "Значок: Встроеное общее содержимое"
+
+msgid "Embed Audio Icon"
+msgstr "Иконка Встроенное аудио"
+
+msgid "Email (alt2) Icon"
+msgstr "Иконка Email (alt2)"
+
+msgid "Ellipsis Icon"
+msgstr "Значок: Многоточие"
+
+msgid "Unordered List Icon"
+msgstr "Значок: Неупорядоченный список"
+
+msgid "RTL Icon"
+msgstr "Значок: RTL"
+
+msgid "Ordered List RTL Icon"
+msgstr "Значок: Упорядоченный список RTL"
+
+msgid "Ordered List Icon"
+msgstr "Значок: Сортированный список"
+
+msgid "LTR Icon"
+msgstr "Значок: LTR"
+
+msgid "Custom Character Icon"
+msgstr "Значок: Спецсимвол"
+
+msgid "Edit Page Icon"
+msgstr "Иконка Редактировать страницу"
+
+msgid "Edit Large Icon"
+msgstr "Значок: Редактировать (большой)"
+
+msgid "Drumstick Icon"
+msgstr "Иконка Барабанная палочка"
+
+msgid "Database View Icon"
+msgstr "Иконка Отобразить базу данных"
+
+msgid "Database Remove Icon"
+msgstr "Иконка Удалить базу данных"
+
+msgid "Database Import Icon"
+msgstr "Иконка Импорт базы данных"
+
+msgid "Database Export Icon"
+msgstr "Иконка Экспорт базы данных"
+
+msgid "Database Add Icon"
+msgstr "Иконка Добавить базу данных"
+
+msgid "Database Icon"
+msgstr "Иконка База данных"
+
+msgid "Cover Image Icon"
+msgstr "Значок: Изображение-обложка"
+
+msgid "Volume On Icon"
+msgstr "Иконка Включить звук"
+
+msgid "Volume Off Icon"
+msgstr "Иконка Выключить звук"
+
+msgid "Skip Forward Icon"
+msgstr "Значок: Перемотать вперёд"
+
+msgid "Skip Back Icon"
+msgstr "Значок: Перемотать назад"
+
+msgid "Repeat Icon"
+msgstr "Иконка Повторить"
+
+msgid "Play Icon"
+msgstr "Иконка Воспроизвести"
+
+msgid "Pause Icon"
+msgstr "Иконка Пауза"
+
+msgid "Forward Icon"
+msgstr "Иконка Вперед"
+
+msgid "Back Icon"
+msgstr "Иконка Назад"
+
+msgid "Columns Icon"
+msgstr "Иконка Колонки"
+
+msgid "Color Picker Icon"
+msgstr "Иконка Подборщик цвета"
+
+msgid "Coffee Icon"
+msgstr "Иконка Кофе"
+
+msgid "Code Standards Icon"
+msgstr "Иконка Стандарты кода"
+
+msgid "Cloud Upload Icon"
+msgstr "Иконка Загрузить в облако"
+
+msgid "Cloud Saved Icon"
+msgstr "Иконка Сохранено в облаке"
+
+msgid "Car Icon"
+msgstr "Иконка Машина"
+
+msgid "Camera (alt) Icon"
+msgstr "Иконка Камера (alt)"
+
+msgid "Calculator Icon"
+msgstr "Иконка Калькулятор"
+
+msgid "Button Icon"
+msgstr "Иконка Кнопка"
+
+msgid "Businessperson Icon"
+msgstr "Значок: Бизнесмен"
+
+msgid "Tracking Icon"
+msgstr "Значок: Отслеживание"
+
+msgid "Topics Icon"
+msgstr "Иконка Темы"
+
+msgid "Replies Icon"
+msgstr "Значок: Ответы"
+
+msgid "PM Icon"
+msgstr "Иконка PM"
+
+msgid "Friends Icon"
+msgstr "Иконка Друзья"
+
+msgid "Community Icon"
+msgstr "Иконка Сообщество"
+
+msgid "BuddyPress Icon"
+msgstr "Иконка BuddyPress"
+
+msgid "bbPress Icon"
+msgstr "Иконка bbPress"
+
+msgid "Activity Icon"
+msgstr "Иконка Активность"
+
+msgid "Book (alt) Icon"
+msgstr "Иконка Книга (alt)"
+
+msgid "Block Default Icon"
+msgstr "Значок: Блок по умолчанию"
+
+msgid "Bell Icon"
+msgstr "Иконка Колокол"
+
+msgid "Beer Icon"
+msgstr "Иконка Пиво"
+
+msgid "Bank Icon"
+msgstr "Иконка Банк"
+
+msgid "Arrow Up (alt2) Icon"
+msgstr "Значок: Стрелка вверх (alt2)"
+
+msgid "Arrow Up (alt) Icon"
+msgstr "Значок: Стрелка вверх (alt)"
+
+msgid "Arrow Right (alt2) Icon"
+msgstr "Значок: Стрелка вправо (alt2)"
+
+msgid "Arrow Right (alt) Icon"
+msgstr "Значок: Стрелка вправо (alt)"
+
+msgid "Arrow Left (alt2) Icon"
+msgstr "Значок: Стрелка влево (alt2)"
+
+msgid "Arrow Left (alt) Icon"
+msgstr "Значок: Стрелка влево (alt)"
+
+msgid "Arrow Down (alt2) Icon"
+msgstr "Значок: Стрелка вниз (alt2)"
+
+msgid "Arrow Down (alt) Icon"
+msgstr "Значок: Стрелка вниз (alt)"
+
+msgid "Amazon Icon"
+msgstr "Иконка Amazon"
+
+msgid "Align Wide Icon"
+msgstr "Значок: Выравнивание по ширине"
+
+msgid "Align Pull Right Icon"
+msgstr "Значок: Выравнивание по правому краю"
+
+msgid "Align Pull Left Icon"
+msgstr "Значок: Выравнивание по левому краю"
+
+msgid "Align Full Width Icon"
+msgstr "Значок: Выравнивание по всей ширине"
+
+msgid "Airplane Icon"
+msgstr "Иконка Самолет"
+
+msgid "Site (alt3) Icon"
+msgstr "Иконка Сайт (alt3)"
+
+msgid "Site (alt2) Icon"
+msgstr "Иконка Сайт (alt2)"
+
+msgid "Site (alt) Icon"
+msgstr "Иконка Сайт (alt)"
+
+msgid "Upgrade to Next Fields PRO to create options pages in just a few clicks"
+msgstr "Обновитесь до Next Fields чтобы создавать страницы настроек в пару кликов"
+
+msgid "Invalid request args."
+msgstr "Неверные аргументы запроса."
+
+msgid "Sorry, you do not have permission to do that."
+msgstr "Извините, у вас нет разрешения чтобы делать это."
+
+msgid "Blocks Using Post Meta"
+msgstr "Блоки, использующие мета данные записей"
+
+msgid "Next Fields PRO logo"
+msgstr "Логотип Next Fields"
+
+msgid "Next Fields PRO Logo"
+msgstr "Логотип Next Fields"
+
+#. translators: %s - field/param name
+msgid "%s requires a valid attachment ID when type is set to media_library."
+msgstr "%s требует валидный ID вложения когда установлен тип media_library."
+
+#. translators: %s - field name
+msgid "%s is a required property of nextcf."
+msgstr "%s является обязательным свойством nextcf."
+
+msgid "The value of icon to save."
+msgstr "Значение иконки для сохранения."
+
+msgid "The type of icon to save."
+msgstr "Тип иконки для сохранения."
+
+msgid "Yes Icon"
+msgstr "Иконка Да"
+
+msgid "WordPress Icon"
+msgstr "Иконка WordPress"
+
+msgid "Warning Icon"
+msgstr "Иконка Предупреждение"
+
+msgid "Visibility Icon"
+msgstr "Иконка Видимость"
+
+msgid "Vault Icon"
+msgstr "Иконка Хранилище"
+
+msgid "Upload Icon"
+msgstr "Иконка Загрузить"
+
+msgid "Update Icon"
+msgstr "Иконка Обновить"
+
+msgid "Unlock Icon"
+msgstr "Иконка Разблокировать"
+
+msgid "Universal Access Icon"
+msgstr "Иконка Универсальный доступ"
+
+msgid "Undo Icon"
+msgstr "Иконка Отменить"
+
+msgid "Twitter Icon"
+msgstr "Иконка Twitter"
+
+msgid "Trash Icon"
+msgstr "Иконка Мусорка"
+
+msgid "Translation Icon"
+msgstr "Иконка Перевод"
+
+msgid "Tickets Icon"
+msgstr "Иконка Билеты"
+
+msgid "Thumbs Up Icon"
+msgstr "Значок: Палец вверх"
+
+msgid "Thumbs Down Icon"
+msgstr "Значок: Палец вниз"
+
+msgid "Text Icon"
+msgstr "Иконка Текст"
+
+msgid "Testimonial Icon"
+msgstr "Значок: Отзыв"
+
+msgid "Tagcloud Icon"
+msgstr "Иконка Облако меток"
+
+msgid "Tag Icon"
+msgstr "Иконка Метка"
+
+msgid "Tablet Icon"
+msgstr "Иконка Планшет"
+
+msgid "Store Icon"
+msgstr "Иконка Магазин"
+
+msgid "Sticky Icon"
+msgstr "Значок: Закрепленный"
+
+msgid "Star Half Icon"
+msgstr "Иконка Звезда половина"
+
+msgid "Star Filled Icon"
+msgstr "Иконка Звезда заполненная"
+
+msgid "Star Empty Icon"
+msgstr "Иконка Звезда пустая"
+
+msgid "Sos Icon"
+msgstr "Значок: SOS"
+
+msgid "Sort Icon"
+msgstr "Иконка Сортировать"
+
+msgid "Smiley Icon"
+msgstr "Значок: Смайлик"
+
+msgid "Smartphone Icon"
+msgstr "Иконка Смартфон"
+
+msgid "Slides Icon"
+msgstr "Иконка Слайды"
+
+msgid "Shield Icon"
+msgstr "Иконка Щит"
+
+msgid "Share Icon"
+msgstr "Иконка Поделиться"
+
+msgid "Search Icon"
+msgstr "Иконка Поиск"
+
+msgid "Screen Options Icon"
+msgstr "Значок: Настройки экрана"
+
+msgid "Schedule Icon"
+msgstr "Иконка Расписание"
+
+msgid "Redo Icon"
+msgstr "Иконка Повторить"
+
+msgid "Randomize Icon"
+msgstr "Значок: Перемешать"
+
+msgid "Products Icon"
+msgstr "Иконка Товары"
+
+msgid "Pressthis Icon"
+msgstr "Значок: Опубликовать"
+
+msgid "Post Status Icon"
+msgstr "Иконка Статус записи"
+
+msgid "Portfolio Icon"
+msgstr "Иконка Портфолио"
+
+msgid "Plus Icon"
+msgstr "Иконка Плюс"
+
+msgid "Playlist Video Icon"
+msgstr "Иконка Видео плейлист"
+
+msgid "Playlist Audio Icon"
+msgstr "Иконка Аудио плейлист"
+
+msgid "Phone Icon"
+msgstr "Иконка Телефон"
+
+msgid "Performance Icon"
+msgstr "Значок: Производительность"
+
+msgid "Paperclip Icon"
+msgstr "Значок: Скрепка"
+
+msgid "No Icon"
+msgstr "Иконка Нет"
+
+msgid "Networking Icon"
+msgstr "Значок: Сеть"
+
+msgid "Nametag Icon"
+msgstr "Значок: Бейдж"
+
+msgid "Move Icon"
+msgstr "Иконка Переместить"
+
+msgid "Money Icon"
+msgstr "Иконка Деньги"
+
+msgid "Minus Icon"
+msgstr "Иконка Минус"
+
+msgid "Migrate Icon"
+msgstr "Иконка Перенос"
+
+msgid "Microphone Icon"
+msgstr "Иконка Микрофон"
+
+msgid "Megaphone Icon"
+msgstr "Иконка Мегафон"
+
+msgid "Marker Icon"
+msgstr "Иконка Маркер"
+
+msgid "Lock Icon"
+msgstr "Иконка Закрыть"
+
+msgid "Location Icon"
+msgstr "Иконка Местоположение"
+
+msgid "List View Icon"
+msgstr "Значок: Просмотр списка"
+
+msgid "Lightbulb Icon"
+msgstr "Иконка Лампочка"
+
+msgid "Left Right Icon"
+msgstr "Значок: Слева направо"
+
+msgid "Layout Icon"
+msgstr "Значок: Макет"
+
+msgid "Laptop Icon"
+msgstr "Иконка Ноутбук"
+
+msgid "Info Icon"
+msgstr "Иконка Инфо"
+
+msgid "Index Card Icon"
+msgstr "Значок: Картотека"
+
+msgid "ID Icon"
+msgstr "Иконка ID"
+
+msgid "Hidden Icon"
+msgstr "Значок: Скрытый"
+
+msgid "Heart Icon"
+msgstr "Иконка Сердце"
+
+msgid "Hammer Icon"
+msgstr "Иконка Молот"
+
+msgid "Groups Icon"
+msgstr "Иконка Группы"
+
+msgid "Grid View Icon"
+msgstr "Значок: Просмотр сеткой"
+
+msgid "Forms Icon"
+msgstr "Иконка Формы"
+
+msgid "Flag Icon"
+msgstr "Иконка Флаг"
+
+msgid "Filter Icon"
+msgstr "Иконка Фильтр"
+
+msgid "Feedback Icon"
+msgstr "Иконка Обратная связь"
+
+msgid "Facebook (alt) Icon"
+msgstr "Иконка Facebook (alt)"
+
+msgid "Facebook Icon"
+msgstr "Иконка Facebook"
+
+msgid "External Icon"
+msgstr "Значок: Внешний"
+
+msgid "Email (alt) Icon"
+msgstr "Иконка Email (alt)"
+
+msgid "Email Icon"
+msgstr "Иконка Email"
+
+msgid "Video Icon"
+msgstr "Иконка Видео"
+
+msgid "Unlink Icon"
+msgstr "Значок: Отвязать ссылку"
+
+msgid "Underline Icon"
+msgstr "Значок: Подчеркнутый"
+
+msgid "Text Color Icon"
+msgstr "Значок: Цвет текста"
+
+msgid "Table Icon"
+msgstr "Иконка Таблица"
+
+msgid "Strikethrough Icon"
+msgstr "Значок: Зачеркнуто"
+
+msgid "Spellcheck Icon"
+msgstr "Значок: Проверка правописания"
+
+msgid "Remove Formatting Icon"
+msgstr "Значок: Удалить форматирование"
+
+msgid "Quote Icon"
+msgstr "Иконка Цитата"
+
+msgid "Paste Word Icon"
+msgstr "Иконка Вставить слово"
+
+msgid "Paste Text Icon"
+msgstr "Иконка Вставить текст"
+
+msgid "Paragraph Icon"
+msgstr "Иконка Параграф"
+
+msgid "Outdent Icon"
+msgstr "Значок: Отступ слева"
+
+msgid "Kitchen Sink Icon"
+msgstr "Значок: Кухонная раковина"
+
+msgid "Justify Icon"
+msgstr "Значок: Выравнивание"
+
+msgid "Italic Icon"
+msgstr "Иконка Курсив"
+
+msgid "Insert More Icon"
+msgstr "Значок: Вставить больше"
+
+msgid "Indent Icon"
+msgstr "Значок: Отступ справа"
+
+msgid "Help Icon"
+msgstr "Иконка Помощь"
+
+msgid "Expand Icon"
+msgstr "Иконка Развернуть"
+
+msgid "Contract Icon"
+msgstr "Значок: Сжать"
+
+msgid "Code Icon"
+msgstr "Иконка Код"
+
+msgid "Break Icon"
+msgstr "Значок: Разбить"
+
+msgid "Bold Icon"
+msgstr "Иконка Жирный"
+
+msgid "Edit Icon"
+msgstr "Иконка Редактировать"
+
+msgid "Download Icon"
+msgstr "Значок: Скачать"
+
+msgid "Dismiss Icon"
+msgstr "Значок: отклонить"
+
+msgid "Desktop Icon"
+msgstr "Значок: рабочий стол"
+
+msgid "Dashboard Icon"
+msgstr "Значок: консоль"
+
+msgid "Cloud Icon"
+msgstr "Иконка Облако"
+
+msgid "Clock Icon"
+msgstr "Значок: Часы"
+
+msgid "Clipboard Icon"
+msgstr "Значок: буфер обмена"
+
+msgid "Chart Pie Icon"
+msgstr "Значок: Круговая диаграмма"
+
+msgid "Chart Line Icon"
+msgstr "Значок: Линейный график"
+
+msgid "Chart Bar Icon"
+msgstr "Значок: Гистограмма"
+
+msgid "Chart Area Icon"
+msgstr "Значок: Диаграмма площади"
+
+msgid "Category Icon"
+msgstr "Значок: рубрика"
+
+msgid "Cart Icon"
+msgstr "Иконка Корзина"
+
+msgid "Carrot Icon"
+msgstr "Иконка Морковка"
+
+msgid "Camera Icon"
+msgstr "Иконка Камера"
+
+msgid "Calendar (alt) Icon"
+msgstr "Значок: Календарь (alt)"
+
+msgid "Calendar Icon"
+msgstr "Значок: календарь"
+
+msgid "Businesswoman Icon"
+msgstr "Значок: Бизнесвумен"
+
+msgid "Building Icon"
+msgstr "Значок: Здание"
+
+msgid "Book Icon"
+msgstr "Иконка Книга"
+
+msgid "Backup Icon"
+msgstr "Иконка Резервная копия"
+
+msgid "Awards Icon"
+msgstr "Иконка Награды"
+
+msgid "Art Icon"
+msgstr "Значок: арт объект"
+
+msgid "Arrow Up Icon"
+msgstr "Значок: стрелка вверх"
+
+msgid "Arrow Right Icon"
+msgstr "Значок: Стрелка вправо"
+
+msgid "Arrow Left Icon"
+msgstr "Значок: Стрелка влево"
+
+msgid "Arrow Down Icon"
+msgstr "Значок: стрелка вниз"
+
+msgid "Archive Icon"
+msgstr "Значок: Архив"
+
+msgid "Analytics Icon"
+msgstr "Значок: Аналитика"
+
+msgid "Align Right Icon"
+msgstr "Значок: Выравнивание по правому краю"
+
+msgid "Align None Icon"
+msgstr "Значок: Без выравнивания"
+
+msgid "Align Left Icon"
+msgstr "Значок: Выравнивание по левому краю"
+
+msgid "Align Center Icon"
+msgstr "Значок: Выравнивание по центру"
+
+msgid "Album Icon"
+msgstr "Иконка Альбом"
+
+msgid "Users Icon"
+msgstr "Иконка Пользователи"
+
+msgid "Tools Icon"
+msgstr "Иконка Инструменты"
+
+msgid "Site Icon"
+msgstr "Иконка Сайт"
+
+msgid "Settings Icon"
+msgstr "Иконка Настройки"
+
+msgid "Post Icon"
+msgstr "Иконка Запись"
+
+msgid "Plugins Icon"
+msgstr "Иконка Плагины"
+
+msgid "Page Icon"
+msgstr "Иконка Страница"
+
+msgid "Network Icon"
+msgstr "Иконка Сеть"
+
+msgid "Multisite Icon"
+msgstr "Иконка Мультисайт"
+
+msgid "Media Icon"
+msgstr "Иконка Медиа"
+
+msgid "Links Icon"
+msgstr "Иконка Ссылки"
+
+msgid "Home Icon"
+msgstr "Иконка Дом"
+
+msgid "Customizer Icon"
+msgstr "Значок: персонализация"
+
+msgid "Comments Icon"
+msgstr "Иконка Комментарии"
+
+msgid "Collapse Icon"
+msgstr "Иконка Свернуть"
+
+msgid "Appearance Icon"
+msgstr "Иконка Внешний вид"
+
+msgid "Generic Icon"
+msgstr "Значок: общий"
+
+msgid "Icon picker requires a value."
+msgstr "Подборщик иконки требует значение."
+
+msgid "Icon picker requires an icon type."
+msgstr "Подборщик иконки требует тип иконки."
+
+msgid ""
+"The available icons matching your search query have been updated in the icon "
+"picker below."
+msgstr ""
+"Доступные иконки, соответствующие вашему поисковому запросу, были обновлены в подборщике иконки ниже."
+
+msgid "No results found for that search term"
+msgstr "Не найдено результатов по этому поисковому запросу"
+
+msgid "Array"
+msgstr "Массив"
+
+msgid "String"
+msgstr "Строка"
+
+#. translators: %s - link to documentation
+msgid "Specify the return format for the icon. %s"
+msgstr "Укажите формат возвращаемого значения для иконки. %s"
+
+msgid "Select where content editors can choose the icon from."
+msgstr "Укажите откуда редакторы содержимого могут выбирать иконку."
+
+msgid "The URL to the icon you'd like to use, or svg as Data URI"
+msgstr ""
+"URLиконки, которую вы хотите использовать или svg в качестве URI данных"
+
+msgid "Browse Media Library"
+msgstr "Открыть библиотеку файлов"
+
+msgid "The currently selected image preview"
+msgstr "Предпросмотр выбранного изображения"
+
+msgid "Click to change the icon in the Media Library"
+msgstr "Нажмите чтобы сменить иконку в библиотеке файлов"
+
+msgid "Search icons..."
+msgstr "Искать иконки..."
+
+msgid "Media Library"
+msgstr "Медиафайлы"
+
+msgid "Dashicons"
+msgstr "Dashicons"
+
+msgid ""
+"An interactive UI for selecting an icon. Select from Dashicons, the media "
+"library, or a standalone URL input."
+msgstr ""
+"Интерактивный интерфейс для подбора иконки. Выбирайте среди Dashicons, из библиотеки файлов или используйте автономный ввод URL."
+
+msgid "Icon Picker"
+msgstr "Подборщик иконки"
+
+msgid "JSON Load Paths"
+msgstr "Пути загрузки JSON"
+
+msgid "JSON Save Paths"
+msgstr "Пути сохранения JSON"
+
+msgid "Registered Next Fields Forms"
+msgstr "Зарегистрированные Next Fields формы"
+
+msgid "Shortcode Enabled"
+msgstr "Шорткод включен"
+
+msgid "Field Settings Tabs Enabled"
+msgstr "Вкладки настроек поля включены"
+
+msgid "Field Type Modal Enabled"
+msgstr "Окно типа поля включено"
+
+msgid "Admin UI Enabled"
+msgstr "Интерфейс администратора включен"
+
+msgid "Block Preloading Enabled"
+msgstr "Предварительная загрузка блока включена"
+
+msgid "Blocks Per Next Fields Block Version"
+msgstr ""
+
+msgid "Blocks Per API Version"
+msgstr "Блоки по версии API"
+
+msgid "Registered Next Fields Blocks"
+msgstr "Зарегистрированные Next Fields блоки"
+
+msgid "Light"
+msgstr "Светлый"
+
+msgid "Standard"
+msgstr "Стадартный"
+
+msgid "REST API Format"
+msgstr "Формат REST API"
+
+msgid "Registered Options Pages (PHP)"
+msgstr "Зарегистрированные страницы настроек (PHP)"
+
+msgid "Registered Options Pages (JSON)"
+msgstr "Зарегистрированные страницы настроек (JSON)"
+
+msgid "Registered Options Pages (UI)"
+msgstr "Зарегистрированные страницы настроек (UI)"
+
+msgid "Options Pages UI Enabled"
+msgstr "Интерфейс страниц настроек включен"
+
+msgid "Registered Taxonomies (JSON)"
+msgstr "Зарегистрированные таксономии (JSON)"
+
+msgid "Registered Taxonomies (UI)"
+msgstr "Зарегистрированные таксономии (UI)"
+
+msgid "Registered Post Types (JSON)"
+msgstr "Зарегистрированные типы записей (JSON)"
+
+msgid "Registered Post Types (UI)"
+msgstr "Зарегистрированные типы записей (UI)"
+
+msgid "Post Types and Taxonomies Enabled"
+msgstr "Типы записей и таксономии включены"
+
+msgid "Number of Third Party Fields by Field Type"
+msgstr "Кол-во сторонних полей по типу поля"
+
+msgid "Number of Fields by Field Type"
+msgstr "Кол-во полей по типу поля"
+
+msgid "Field Groups Enabled for GraphQL"
+msgstr "Группы полей включены для GraphQL"
+
+msgid "Field Groups Enabled for REST API"
+msgstr "Группы полей включены для REST API"
+
+msgid "Registered Field Groups (JSON)"
+msgstr "Зарегистрированные группы полей (JSON)"
+
+msgid "Registered Field Groups (PHP)"
+msgstr "Зарегистрированные группы полей (PHP)"
+
+msgid "Registered Field Groups (UI)"
+msgstr "Зарегистрированные группы полей (UI)"
+
+msgid "Active Plugins"
+msgstr "Активные плагины"
+
+msgid "Parent Theme"
+msgstr "Родительская тема"
+
+msgid "Active Theme"
+msgstr "Активная тема"
+
+msgid "Is Multisite"
+msgstr "Является мультисайтом"
+
+msgid "MySQL Version"
+msgstr "Версия MySQL"
+
+msgid "WordPress Version"
+msgstr "Версия WordPress"
+
+msgid "Subscription Expiry Date"
+msgstr "Дата окончания подписки"
+
+msgid "License Status"
+msgstr "Статус лицензии"
+
+msgid "License Type"
+msgstr "Тип лицензии"
+
+msgid "Licensed URL"
+msgstr "URL лицензии"
+
+msgid "License Activated"
+msgstr "Лицензия активирована"
+
+msgid "Free"
+msgstr "Бесплатный"
+
+msgid "Plugin Type"
+msgstr "Тип плагина"
+
+msgid "Plugin Version"
+msgstr "Версия плагина"
+
+msgid ""
+"This section contains debug information about your Next Fields configuration which "
+"can be useful to provide to support."
+msgstr ""
+"В этом разделе содержится отладочная информация о конфигурации Next Fields, которая может быть полезна для предоставления в службу поддержки."
+
+msgid "A Next Fields Block on this page requires attention before you can save."
+msgstr ""
+"Блок Next Fields на этой странице требует внимания, прежде чем вы сможете сохранить."
+
+#. translators: %s - The clear log button opening HTML tag. %s - The closing
+#. HTML tag.
+msgid ""
+"This data is logged as we detect values that have been changed during "
+"output. %1$sClear log and dismiss%2$s after escaping the values in your "
+"code. The notice will reappear if we detect changed values again."
+msgstr ""
+"Эти данные записываются в журнал, когда мы обнаруживаем значения, которые были изменены во время вывода. %1$sОчистите журнал и закройте уведомление%2$s после экранирования значений в вашем коде. Уведомление появится снова, если мы снова обнаружим измененные значения."
+
+msgid "Dismiss permanently"
+msgstr "Отклонить навсегда"
+
+msgid "Instructions for content editors. Shown when submitting data."
+msgstr "Инструкции для редакторов. Отображается при отправке данных."
+
+msgid "Has no term selected"
+msgstr "Нет выбранных терминов"
+
+msgid "Has any term selected"
+msgstr "Имеет выбранный термин"
+
+msgid "Terms do not contain"
+msgstr "Термин не содержит"
+
+msgid "Terms contain"
+msgstr "Термины содержат"
+
+msgid "Term is not equal to"
+msgstr "Термин не равен"
+
+msgid "Term is equal to"
+msgstr "Термин равен"
+
+msgid "Has no user selected"
+msgstr "Нет выбранных пользователей"
+
+msgid "Has any user selected"
+msgstr "Имеет выбранного пользователя"
+
+msgid "Users do not contain"
+msgstr "Пользователь не содержит"
+
+msgid "Users contain"
+msgstr "Пользователи содержат"
+
+msgid "User is not equal to"
+msgstr "Пользователь не равен"
+
+msgid "User is equal to"
+msgstr "Пользователь равен"
+
+msgid "Has no page selected"
+msgstr "Нет выбранных страниц"
+
+msgid "Has any page selected"
+msgstr "Имеет выбранную страницу"
+
+msgid "Pages do not contain"
+msgstr "Страница не содержит"
+
+msgid "Pages contain"
+msgstr "Страницы содержат"
+
+msgid "Page is not equal to"
+msgstr "Запись не равно"
+
+msgid "Page is equal to"
+msgstr "Запись не равна"
+
+msgid "Has no relationship selected"
+msgstr "Не выбрана ни одна взаимосвязь"
+
+msgid "Has any relationship selected"
+msgstr "Имеет выбранную взаимосвязь"
+
+msgid "Has no post selected"
+msgstr "Нет выбранных записей"
+
+msgid "Has any post selected"
+msgstr "Имеет выбранную запись"
+
+msgid "Posts do not contain"
+msgstr "Запись не содержит"
+
+msgid "Posts contain"
+msgstr "Записи содержат"
+
+msgid "Post is not equal to"
+msgstr "Запись не равна"
+
+msgid "Post is equal to"
+msgstr "Запись равна"
+
+msgid "Relationships do not contain"
+msgstr "Взаимосвязь не содержит"
+
+msgid "Relationships contain"
+msgstr "Взаимосвязь содержит"
+
+msgid "Relationship is not equal to"
+msgstr "Взаимосвязь не равна"
+
+msgid "Relationship is equal to"
+msgstr "Взаимосвязь равна"
+
+msgctxt "The core Next Fields block binding source name for fields on the current page"
+msgid "Next Fields"
+msgstr "Поля Next Fields"
+
+msgid "Next Fields PRO Feature"
+msgstr "Функция Next Fields"
+
+msgid "Renew PRO to Unlock"
+msgstr "Возобновить PRO чтобы разблокировать"
+
+msgid "Renew PRO License"
+msgstr "Возобновить лицензию PRO"
+
+msgid "PRO fields cannot be edited without an active license."
+msgstr "PRO-поля не могут быть отредактированы без активной лицензии"
+
+msgid ""
+"Please activate your Next Fields PRO license to edit field groups assigned to a Next Fields "
+"Block."
+msgstr ""
+"Пожалуйста, активируйте лицензию Next Fields чтобы редактировать группы полей которые привязаны к Next Fields-блокам."
+
+msgid "Please activate your Next Fields PRO license to edit this options page."
+msgstr ""
+"Пожалуйста, активируйте вашу лицензию Next Fields чтобы редактировать эту страницу настроек."
+
+msgid ""
+"Returning escaped HTML values is only possible when format_value is also "
+"true. The field values have not been returned for security."
+msgstr ""
+"Возврат экранированных значений HTML возможен только если \"format_value\" также равен \"true\". Значение поля не будет возвращено в целях безопасности."
+
+msgid ""
+"Returning an escaped HTML value is only possible when format_value is also "
+"true. The field value has not been returned for security."
+msgstr ""
+"Возврат экранированного значения HTML возможен только если \"format_value\" также равен \"true\". Значение поля не будет возвращено в целях безопасности."
+
+#. translators: %1$s - name of the Next Fields plugin. %2$s - Link to documentation.
+msgid ""
+"%1$s Next Fields now automatically escapes unsafe HTML when rendered by "
+"<code>the_field</code> or the Next Fields shortcode. We've detected the output of "
+"some of your fields has been modified by this change, but this may not be a "
+"breaking change. %2$s."
+msgstr ""
+
+msgid "Please contact your site administrator or developer for more details."
+msgstr ""
+"Пожалуйста, свяжитесь с вашим администратором сайта или разработчиком чтобы узнать подробности."
+
+msgid "Learn&nbsp;more"
+msgstr "Узнать&nbsp;больше"
+
+msgid "Hide&nbsp;details"
+msgstr "Скрыть&nbsp;подробности"
+
+msgid "Show&nbsp;details"
+msgstr "Показать&nbsp;подробности"
+
+#. translators: %1$s - The selector used  %2$s The field name  3%$s The parent
+#. function name
+msgid "%1$s (%2$s) - rendered via %3$s"
+msgstr "%1$s (%2$s) - отрисовано через %3$s"
+
+msgid "Renew Next Fields PRO License"
+msgstr "Возобновить лицензию Next Fields"
+
+msgid "Renew License"
+msgstr "Продлить лицензию"
+
+msgid "Manage License"
+msgstr "Управление лицензией"
+
+msgid "'High' position not supported in the Block Editor"
+msgstr "Расположение 'Сверху' не поддерживается в редакторе блоков"
+
+msgid "Upgrade to Next Fields PRO"
+msgstr "Обновить до Next Fields"
+
+#. translators: %s URL to Next Fields options pages documentation
+msgid ""
+"Next Fields <a href=\"%s\" target=\"_blank\">options pages</a> are custom admin "
+"pages for managing global settings via fields. You can create multiple pages "
+"and sub-pages."
+msgstr ""
+
+msgid "Add Options Page"
+msgstr "Добавить страницу настроек"
+
+msgid "In the editor used as the placeholder of the title."
+msgstr "Используется как текст-заполнитель заголовка в редакторе."
+
+msgid "Title Placeholder"
+msgstr "Текст-заполнитель заголовка"
+
+msgid "4 Months Free"
+msgstr "4 месяца бесплатно"
+
+#. translators: %s - A singular label for a post type or taxonomy.
+msgid "(Duplicated from %s)"
+msgstr "(Скопировано из %s)"
+
+msgid "Select Options Pages"
+msgstr "Выберите страницы настроек"
+
+msgid "Duplicate taxonomy"
+msgstr "Скопировать таксономию"
+
+msgid "Create taxonomy"
+msgstr "Создать таксономию"
+
+msgid "Duplicate post type"
+msgstr "Скопировать тип записи"
+
+msgid "Create post type"
+msgstr "Создать тип записи"
+
+msgid "Link field groups"
+msgstr "Привязать группы полей"
+
+msgid "Add fields"
+msgstr "Добавить поля"
+
+msgid "This Field"
+msgstr "Это поле"
+
+msgid "Next Fields PRO"
+msgstr "Next Fields (PRO)"
+
+msgid "Feedback"
+msgstr "Обратная связь"
+
+msgid "Support"
+msgstr "Поддержка"
+
+#. translators: This text is prepended by a link to Next Fields's website, and appended
+#. by a link to WP Engine's website.
+msgid "is developed and maintained by"
+msgstr "разработан и поддерживается"
+
+#. translators: %s - either "post type" or "taxonomy"
+msgid "Add this %s to the location rules of the selected field groups."
+msgstr "Добавьте %s в правила местонахождения выбранных групп полей."
+
+#. translators: %s the URL to Next Fields's bidirectional relationship documentation
+msgid ""
+"Enabling the bidirectional setting allows you to update a value in the "
+"target fields for each value selected for this field, adding or removing the "
+"Post ID, Taxonomy ID or User ID of the item being updated. For more "
+"information, please read the <a href=\"%s\" target=\"_blank\">documentation</"
+"a>."
+msgstr ""
+
+msgid ""
+"Select field(s) to store the reference back to the item being updated. You "
+"may select this field. Target fields must be compatible with where this "
+"field is being displayed. For example, if this field is displayed on a "
+"Taxonomy, your target field should be of type Taxonomy"
+msgstr ""
+"Выберите поле(-я) для хранения ссылки на обновляемый элемент. Вы можете выбрать это поле. Целевые поля должны быть совместимы с тем, где отображается это поле. Например, если это поле отображается в таксономии, целевое поле должно иметь тип Таксономия"
+
+msgid "Target Field"
+msgstr "Целевое поле"
+
+msgid "Update a field on the selected values, referencing back to this ID"
+msgstr "Обновлять поле по выбранным значениям, ссылаясь на этот ID"
+
+msgid "Bidirectional"
+msgstr "Двунаправленный"
+
+#. translators: %s A field type name, such as "Relationship"
+msgid "%s Field"
+msgstr "%s поле"
+
+msgid "Select Multiple"
+msgstr "Выбор нескольких пунктов"
+
+msgid "WP Engine logo"
+msgstr "Логотип WP Engine"
+
+msgid "Lower case letters, underscores and dashes only, Max 32 characters."
+msgstr ""
+"Только буквы нижнего регистра, подчеркивания и дефисы. Максимум 32 символа."
+
+msgid "The capability name for assigning terms of this taxonomy."
+msgstr "Названия прав доступа для присвоения терминов к этой таксономии."
+
+msgid "Assign Terms Capability"
+msgstr "Права для присвоения терминов"
+
+msgid "The capability name for deleting terms of this taxonomy."
+msgstr "Названия прав доступа для удаления терминов этой таксономии."
+
+msgid "Delete Terms Capability"
+msgstr "Права для удаления терминов"
+
+msgid "The capability name for editing terms of this taxonomy."
+msgstr "Названия прав доступа для редактирования терминов этой таксономии."
+
+msgid "Edit Terms Capability"
+msgstr "Права для редактирования терминов"
+
+msgid "The capability name for managing terms of this taxonomy."
+msgstr "Название прав доступа для управления терминами этой таксономии."
+
+msgid "Manage Terms Capability"
+msgstr "Возможность управления терминами"
+
+msgid ""
+"Sets whether posts should be excluded from search results and taxonomy "
+"archive pages."
+msgstr ""
+"Устанавливает, должны ли записи быть исключены из результатов поиска и страниц архива таксономии."
+
+msgid "More Tools from WP Engine"
+msgstr "Больше инструментов от WP Engine"
+
+#. translators: %s - WP Engine logo
+msgid "Built for those that build with WordPress, by the team at %s"
+msgstr ""
+
+msgid "View Pricing & Upgrade"
+msgstr "Просмотр цен и обновление"
+
+msgid "Learn More"
+msgstr "Читать больше"
+
+msgid ""
+"Speed up your workflow and develop better websites with features like Next Fields "
+"Blocks and Options Pages, and sophisticated field types like Repeater, "
+"Flexible Content, Clone, and Gallery."
+msgstr ""
+
+msgid "Unlock Advanced Features and Build Even More with Next Fields PRO"
+msgstr "Разблокируйте дополнительные функции и сделайте больше с Next Fields"
+
+#. translators: %s - singular label of post type/taxonomy, i.e. "Movie"/"Genre"
+msgid "%s fields"
+msgstr "%s поля"
+
+msgid "No terms"
+msgstr "Нет терминов"
+
+msgid "No post types"
+msgstr "Нет типов записей"
+
+msgid "No posts"
+msgstr "Нет записей"
+
+msgid "No taxonomies"
+msgstr "Нет таксономий"
+
+msgid "No field groups"
+msgstr "Нет групп полей"
+
+msgid "No fields"
+msgstr "Нет полей"
+
+msgid "No description"
+msgstr "Нет описания"
+
+msgid "Any post status"
+msgstr "Любой статус записи"
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Указанный ключ таксономии уже используется другой таксономией, зарегистрированной вне Next Fields, и не может быть использован."
+
+msgid ""
+"This taxonomy key is already in use by another taxonomy in Next Fields and cannot be "
+"used."
+msgstr ""
+"Указанный ключ таксономии уже используется другой таксономией в Next Fields и не может быть использован."
+
+msgid ""
+"The taxonomy key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Ключ таксономии должен содержать только буквенно-цифровые символы в нижнем регистре, знак подчеркивания или тире."
+
+msgid "The taxonomy key must be under 32 characters."
+msgstr "Ключ таксономии должен содержать не более 32 символов."
+
+msgid "No Taxonomies found in Trash"
+msgstr "В корзине не найдено ни одной таксономии"
+
+msgid "No Taxonomies found"
+msgstr "Таксономии не найдены"
+
+msgid "Search Taxonomies"
+msgstr "Найти таксономии"
+
+msgid "View Taxonomy"
+msgstr "Смотреть таксономию"
+
+msgid "New Taxonomy"
+msgstr "Новая таксономия"
+
+msgid "Edit Taxonomy"
+msgstr "Править таксономию"
+
+msgid "Add New Taxonomy"
+msgstr "Добавить новую таксономию"
+
+msgid "No Post Types found in Trash"
+msgstr "В корзине не найдено ни одного типа записей"
+
+msgid "No Post Types found"
+msgstr "Типы записей не найдены"
+
+msgid "Search Post Types"
+msgstr "Найти типы записей"
+
+msgid "View Post Type"
+msgstr "Смотреть тип записи"
+
+msgid "New Post Type"
+msgstr "Новый тип записи"
+
+msgid "Edit Post Type"
+msgstr "Изменить тип записи"
+
+msgid "Add New Post Type"
+msgstr "Добавить новый тип записи"
+
+msgid ""
+"This post type key is already in use by another post type registered outside "
+"of Next Fields and cannot be used."
+msgstr ""
+"Указанный ключ типа записи уже используется другим типом записи, зарегистрированным вне Next Fields, и не может быть использован."
+
+msgid ""
+"This post type key is already in use by another post type in Next Fields and cannot "
+"be used."
+msgstr ""
+"Указанный ключ типа записи уже используется другим типом записи в Next Fields и не может быть использован."
+
+#. translators: %s a link to WordPress.org's Reserved Terms page
+msgid ""
+"This field must not be a WordPress <a href=\"%s\" target=\"_blank\">reserved "
+"term</a>."
+msgstr ""
+"Это поле является <a href=\"%s\" target=\"_blank\">зарезервированным термином</a> WordPress."
+
+msgid ""
+"The post type key must only contain lower case alphanumeric characters, "
+"underscores or dashes."
+msgstr ""
+"Ключ типа записи должен содержать только буквенно-цифровые символы в нижнем регистре, знак подчеркивания или тире."
+
+msgid "The post type key must be under 20 characters."
+msgstr "Ключ типа записи должен содержать не более 20 символов."
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr "Мы не рекомендуем использовать это поле в блоках Next Fields."
+
+msgid ""
+"Displays the WordPress WYSIWYG editor as seen in Posts and Pages allowing "
+"for a rich text-editing experience that also allows for multimedia content."
+msgstr ""
+"Показывает WordPress WYSIWYG редактор такой же, как в Записях или Страницах и позволяет редактировать текст, а также мультимедийное содержимое."
+
+msgid "WYSIWYG Editor"
+msgstr "WYSIWYG редактор"
+
+msgid ""
+"Allows the selection of one or more users which can be used to create "
+"relationships between data objects."
+msgstr ""
+"Позволяет выбрать одного или нескольких пользователей, которые могут быть использованы для создания взаимосвязей между объектами данных."
+
+msgid "A text input specifically designed for storing web addresses."
+msgstr "Текстовый поле, специально разработанное для хранения веб-адресов."
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"A toggle that allows you to pick a value of 1 or 0 (on or off, true or "
+"false, etc). Can be presented as a stylized switch or checkbox."
+msgstr ""
+"Переключатель, позволяющий выбрать значение 1 или 0 (включено или выключено, истинно или ложно и т.д.). Может быть представлен в виде стилизованного переключателя или флажка."
+
+msgid ""
+"An interactive UI for picking a time. The time format can be customized "
+"using the field settings."
+msgstr ""
+"Интерактивный пользовательский интерфейс для выбора времени. Формат времени можно настроить с помощью параметров поля."
+
+msgid "A basic textarea input for storing paragraphs of text."
+msgstr "Простая текстовая область для хранения абзацев текста."
+
+msgid "A basic text input, useful for storing single string values."
+msgstr ""
+"Простое текстовое поле, предназначенное для хранения однострочных значений."
+
+msgid ""
+"Allows the selection of one or more taxonomy terms based on the criteria and "
+"options specified in the fields settings."
+msgstr ""
+"Позволяет выбрать один или несколько терминов таксономии на основе критериев и параметров, указанных в настройках полей."
+
+msgid ""
+"Allows you to group fields into tabbed sections in the edit screen. Useful "
+"for keeping fields organized and structured."
+msgstr ""
+"Позволяет группировать поля в разделы с вкладками на экране редактирования. Полезно для упорядочивания и структурирования полей."
+
+msgid "A dropdown list with a selection of choices that you specify."
+msgstr "Выпадающий список с заданными вариантами выбора."
+
+msgid ""
+"A dual-column interface to select one or more posts, pages, or custom post "
+"type items to create a relationship with the item that you're currently "
+"editing. Includes options to search and filter."
+msgstr ""
+"Двухколоночный интерфейс для выбора одной или нескольких записей, страниц или элементов пользовательских типов записей, чтобы создать связь с элементом, который вы сейчас редактируете. Включает опции поиска и фильтрации."
+
+msgid ""
+"An input for selecting a numerical value within a specified range using a "
+"range slider element."
+msgstr ""
+"Поле выбора числового значения в заданном диапазоне с помощью ползунка диапазона."
+
+msgid ""
+"A group of radio button inputs that allows the user to make a single "
+"selection from values that you specify."
+msgstr ""
+"Группа радиокнопок, позволяющих пользователю выбрать одно из заданных вами значений."
+
+msgid ""
+"An interactive and customizable UI for picking one or many posts, pages or "
+"post type items with the option to search. "
+msgstr ""
+"Интерактивный и настраиваемый интерфейс для выбора одной или нескольких записей, страниц или типов записей с возможностью поиска. "
+
+msgid "An input for providing a password using a masked field."
+msgstr "Ввод пароля с помощью замаскированного поля."
+
+msgid "Filter by Post Status"
+msgstr "Фильтр по статусу записи"
+
+msgid ""
+"An interactive dropdown to select one or more posts, pages, custom post type "
+"items or archive URLs, with the option to search."
+msgstr ""
+"Интерактивный выпадающий список для выбора одного или нескольких записей, страниц, записей пользовательского типа или URL-адресов архивов с возможностью поиска."
+
+msgid ""
+"An interactive component for embedding videos, images, tweets, audio and "
+"other content by making use of the native WordPress oEmbed functionality."
+msgstr ""
+"Интерактивный компонент для вставки видео, изображений, твитов, аудио и другого контента с использованием встроенной в WordPress функциональности oEmbed."
+
+msgid "An input limited to numerical values."
+msgstr "Ввод ограничен числовыми значениями."
+
+msgid ""
+"Used to display a message to editors alongside other fields. Useful for "
+"providing additional context or instructions around your fields."
+msgstr ""
+"Используется для отображения сообщения для редакторов рядом с другими полями. Полезно для предоставления дополнительного контекста или инструкций по работе с полями."
+
+msgid ""
+"Allows you to specify a link and its properties such as title and target "
+"using the WordPress native link picker."
+msgstr ""
+"Позволяет указать ссылку и ее свойства, такие как заголовок и цель, используя встроенный в WordPress подборщик ссылок."
+
+msgid "Uses the native WordPress media picker to upload, or choose images."
+msgstr ""
+"Использует встроенный в WordPress подборщик медиа для загрузки или выбора изображений."
+
+msgid ""
+"Provides a way to structure fields into groups to better organize the data "
+"and the edit screen."
+msgstr ""
+"Предоставляет возможность структурировать поля по группам, чтобы лучше организовать данные и экран редактирования."
+
+msgid ""
+"An interactive UI for selecting a location using Google Maps. Requires a "
+"Google Maps API key and additional configuration to display correctly."
+msgstr ""
+"Интерактивный интерфейс для выбора местоположения с помощью Google Maps. Требуется ключ Google Maps API и дополнительная настройка для корректного отображения."
+
+msgid "Uses the native WordPress media picker to upload, or choose files."
+msgstr ""
+"Использует встроенный в WordPress медиа подборщик чтобы загружать или выбирать файлы."
+
+msgid "A text input specifically designed for storing email addresses."
+msgstr ""
+"Текстовый ввод, специально предназначенный для хранения адресов электронной почты."
+
+msgid ""
+"An interactive UI for picking a date and time. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Интерактивный интерфейс для выбора времени. Формат времени можно настроить с помощью параметров поля."
+
+msgid ""
+"An interactive UI for picking a date. The date return format can be "
+"customized using the field settings."
+msgstr ""
+"Интерактивный интерфейс для выбора даты. Возвращаемый формат даты можно настроить с помощью параметров поля."
+
+msgid "An interactive UI for selecting a color, or specifying a Hex value."
+msgstr "Интерактивный интерфейс для выбора цвета или указания Hex значения."
+
+msgid ""
+"A group of checkbox inputs that allow the user to select one, or multiple "
+"values that you specify."
+msgstr ""
+"Группа полей с флажками, которые позволяют пользователю выбрать одно или несколько из заданных вами значений."
+
+msgid ""
+"A group of buttons with values that you specify, users can choose one option "
+"from the values provided."
+msgstr ""
+"Группа кнопок с указанными вами значениями, пользователи могут выбрать одну опцию из представленных значений."
+
+msgid ""
+"Allows you to group and organize custom fields into collapsable panels that "
+"are shown while editing content. Useful for keeping large datasets tidy."
+msgstr ""
+"Позволяет ваш группировать и организовывать пользовательские поля в сворачиваемые панели, которые отображаются при редактировании содержимого. Полезно для поддержания порядка в больших наборах данных."
+
+msgid ""
+"This provides a solution for repeating content such as slides, team members, "
+"and call-to-action tiles, by acting as a parent to a set of subfields which "
+"can be repeated again and again."
+msgstr ""
+"Обеспечивает решение для повторения содержимого, такого как слайды, члены команды и плитки с призывами к действию, выступая в качестве родителя для набора вложенных полей, которые можно повторять снова и снова."
+
+msgid ""
+"This provides an interactive interface for managing a collection of "
+"attachments. Most settings are similar to the Image field type. Additional "
+"settings allow you to specify where new attachments are added in the gallery "
+"and the minimum/maximum number of attachments allowed."
+msgstr ""
+"Интерактивный интерфейс для управления коллекцией вложений. Большинство настроек аналогично типу поля «Изображение». Дополнительные настройки позволяют указать место добавления новых вложений в галерею и мин/макс количество вложений."
+
+msgid ""
+"This provides a simple, structured, layout-based editor. The Flexible "
+"Content field allows you to define, create and manage content with total "
+"control by using layouts and subfields to design the available blocks."
+msgstr ""
+"Обеспечивает простой, структурированный редактор на основе макетов. Поле «Гибкое содержимое» позволяет создавать и управлять содержимым с полным контролем, используя макеты и вложенные поля для оформления доступных блоков."
+
+msgid ""
+"This allows you to select and display existing fields. It does not duplicate "
+"any fields in the database, but loads and displays the selected fields at "
+"run-time. The Clone field can either replace itself with the selected fields "
+"or display the selected fields as a group of subfields."
+msgstr ""
+"Позволяет выбирать и отображать существующие поля. Он не дублирует поля в базе данных, а загружает и отображает выбранные поля во время выполнения программы. Поле Дубликатор может либо заменять собой выбранные поля, либо отображать выбранные поля в виде группы вложенных полей."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Клонировать"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgid "JSON (newer)"
+msgstr "JSON (более новая версия)"
+
+msgid "Original"
+msgstr "Оригинальный"
+
+msgid "Invalid post ID."
+msgstr "Неверный ID записи."
+
+msgid "Invalid post type selected for review."
+msgstr "Для просмотра выбран неверный тип записи."
+
+msgid "More"
+msgstr "Читать далее"
+
+msgid "Tutorial"
+msgstr "Руководство"
+
+msgid "Select Field"
+msgstr "Выбрать поля"
+
+#. translators: %s: A link to the popular fields used in Next Fields
+msgid "Try a different search term or browse %s"
+msgstr "Попробуйте другой поисковый запрос или просмотрите %s"
+
+msgid "Popular fields"
+msgstr "Популярные поля"
+
+#. translators: %s: The invalid search term
+msgid "No search results for '%s'"
+msgstr "Нет результатов поиска для '%s'"
+
+msgid "Search fields..."
+msgstr "Поля поиска..."
+
+msgid "Select Field Type"
+msgstr "Выбрать тип поля"
+
+msgid "Popular"
+msgstr "Популярные"
+
+msgid "Add Taxonomy"
+msgstr "Добавить таксономию"
+
+msgid "Create custom taxonomies to classify post type content"
+msgstr ""
+"Создание пользовательских таксономий для классификации содержимого типов записей"
+
+msgid "Add Your First Taxonomy"
+msgstr "Добавьте свою первую таксономию"
+
+msgid "Hierarchical taxonomies can have descendants (like categories)."
+msgstr "Иерархические таксономии могут иметь потомков (например, категории)."
+
+msgid "Makes a taxonomy visible on the frontend and in the admin dashboard."
+msgstr "Сделать видимой таксономию на фронтенде и в админпанели."
+
+msgid "One or many post types that can be classified with this taxonomy."
+msgstr ""
+"Один или несколько типов записей, которые можно классифицировать с помощью данной таксономии."
+
+#. translators: example taxonomy
+msgid "genre"
+msgstr "жанр"
+
+#. translators: example taxonomy
+msgid "Genre"
+msgstr "Жанр"
+
+#. translators: example taxonomy
+msgid "Genres"
+msgstr "Жанры"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Terms_Controller `."
+msgstr ""
+"Пользовательский контроллер для использования вместо `WP_REST_Terms_Controller`."
+
+msgid "Expose this post type in the REST API."
+msgstr "Представить этот тип записей в REST API."
+
+msgid "Customize the query variable name"
+msgstr "Настройте значение переменной запроса."
+
+msgid ""
+"Terms can be accessed using the non-pretty permalink, e.g., {query_var}"
+"={term_slug}."
+msgstr ""
+"Доступ к терминам можно получить, используя некрасивую постоянную ссылку, например {query_var}={term_slug}."
+
+msgid "Parent-child terms in URLs for hierarchical taxonomies."
+msgstr "Термины «родитель-ребенок» в URL для древовидных таксономий."
+
+msgid "Customize the slug used in the URL"
+msgstr "Настроить слаг, используемое в URL"
+
+msgid "Permalinks for this taxonomy are disabled."
+msgstr "Постоянные ссылки для этой таксономии отключены."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the taxonomy key as the slug. Your permalink structure "
+"will be"
+msgstr ""
+"Перепишите URL, используя ключ таксономии в качестве слага. Ваша структура постоянных ссылок будет выглядеть следующим образом"
+
+msgid "Taxonomy Key"
+msgstr "Ключ таксономии"
+
+msgid "Select the type of permalink to use for this taxonomy."
+msgstr "Выберите тип постоянной ссылки для этой таксономии."
+
+msgid "Display a column for the taxonomy on post type listing screens."
+msgstr "Отображать колонку таксономии на страницах списков типа записей."
+
+msgid "Show Admin Column"
+msgstr "Отображать столбец админа"
+
+msgid "Show the taxonomy in the quick/bulk edit panel."
+msgstr "Отображать таксономию в панели быстрого/массового редактирования."
+
+msgid "Quick Edit"
+msgstr "Быстрое редактирование"
+
+msgid "List the taxonomy in the Tag Cloud Widget controls."
+msgstr "Выводит таксономию в управлении виджета Облака меток."
+
+msgid "Tag Cloud"
+msgstr "Облако меток"
+
+msgid ""
+"A PHP function name to be called for sanitizing taxonomy data saved from a "
+"meta box."
+msgstr ""
+"Название PHP-функции, вызываемой для санации данных таксономии, сохраненных из мета-бокса."
+
+msgid "Meta Box Sanitization Callback"
+msgstr "Колбэк-функция очистки данных метабокса"
+
+msgid "Register Meta Box Callback"
+msgstr "Регистрация обратного вызова метабокса"
+
+msgid "No Meta Box"
+msgstr "Отсутствует метабокс"
+
+msgid "Custom Meta Box"
+msgstr "Произвольный метабокс"
+
+msgid ""
+"Controls the meta box on the content editor screen. By default, the "
+"Categories meta box is shown for hierarchical taxonomies, and the Tags meta "
+"box is shown for non-hierarchical taxonomies."
+msgstr ""
+"Управляет метабоксом на странице редактирования. По умолчанию для древовидных таксономий отображается метабокс Рубрики, а для недревовидных - метабокс Метки."
+
+msgid "Meta Box"
+msgstr "Блок метаданных"
+
+msgid "Categories Meta Box"
+msgstr "Категории метабокса"
+
+msgid "Tags Meta Box"
+msgstr "Теги метабокса"
+
+msgid "A link to a tag"
+msgstr "Ссылка на метку"
+
+msgid "Describes a navigation link block variation used in the block editor."
+msgstr ""
+"Описывает вариацию блока навигационных ссылок, используемому в редакторе блоков."
+
+#. translators: %s Singular form of taxonomy name
+msgid "A link to a %s"
+msgstr "Ссылка на %s"
+
+msgid "Tag Link"
+msgstr "Ссылка метки"
+
+msgid ""
+"Assigns a title for navigation link block variation used in the block editor."
+msgstr ""
+"Назначает заголовок вариации блока навигационных ссылок, используемому в редакторе блоков."
+
+msgid "← Go to tags"
+msgstr "← Перейти к меткам"
+
+msgid ""
+"Assigns the text used to link back to the main index after updating a term."
+msgstr ""
+"Назначает текст, используемый для обратной ссылки на основной индекс после обновления термина."
+
+msgid "Back To Items"
+msgstr "Вернуться к элементам"
+
+#. translators: %s Plural form of taxonomy name
+msgid "← Go to %s"
+msgstr "← Перейти к %s"
+
+msgid "Tags list"
+msgstr "Список меток"
+
+msgid "Assigns text to the table hidden heading."
+msgstr "Присваивает текст скрытому заголовку таблицы."
+
+msgid "Tags list navigation"
+msgstr "Навигация по списку меток"
+
+msgid "Assigns text to the table pagination hidden heading."
+msgstr "Присваивает текст скрытому заголовку таблицы пагинации."
+
+msgid "Filter by category"
+msgstr "Фильтр по рубрике"
+
+msgid "Assigns text to the filter button in the posts lists table."
+msgstr "Назначает текст для кнопки фильтрации в таблице списков записей."
+
+msgid "Filter By Item"
+msgstr "Фильтр по элементу"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Filter by %s"
+msgstr "Фильтр по %s"
+
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Описание по умолчанию не отображается, однако некоторые темы могут его показывать."
+
+msgid "Describes the Description field on the Edit Tags screen."
+msgstr "Описывает поле «Описание» на странице редактирования меток."
+
+msgid "Description Field Description"
+msgstr "Описание поля описания"
+
+msgid ""
+"Assign a parent term to create a hierarchy. The term Jazz, for example, "
+"would be the parent of Bebop and Big Band"
+msgstr ""
+"Назначьте родительский термин для создания иерархии. Термин \"Джаз\", например, будет родителем для \"Бибопа\" и \"Биг-бэнда\"."
+
+msgid "Describes the Parent field on the Edit Tags screen."
+msgstr "Описывает поле «Родитель» на странице редактирования меток."
+
+msgid "Parent Field Description"
+msgstr "Описание родительского поля"
+
+msgid ""
+"The \"slug\" is the URL-friendly version of the name. It is usually all "
+"lower case and contains only letters, numbers, and hyphens."
+msgstr ""
+"«Ярлык» — это вариант названия, подходящий для URL. Обычно содержит только латинские буквы в нижнем регистре, цифры и дефисы."
+
+msgid "Describes the Slug field on the Edit Tags screen."
+msgstr "Описывает поле «Ярлык» на странице редактирования меток."
+
+msgid "Slug Field Description"
+msgstr "Описание поля слага"
+
+msgid "The name is how it appears on your site"
+msgstr "Название определяет, как элемент будет отображаться на вашем сайте"
+
+msgid "Describes the Name field on the Edit Tags screen."
+msgstr "Описывает поле «Название» на странице редактирования меток."
+
+msgid "Name Field Description"
+msgstr "Описание имени слага"
+
+msgid "No tags"
+msgstr "Меток нет"
+
+msgid ""
+"Assigns the text displayed in the posts and media list tables when no tags "
+"or categories are available."
+msgstr ""
+"Назначает текст, отображаемый в таблицах постов и списка медиафайлов при отсутствии тегов и категорий."
+
+msgid "No Terms"
+msgstr "Нет терминов"
+
+#. translators: %s Plural form of taxonomy name
+msgid "No %s"
+msgstr "Нет %s"
+
+msgid "No tags found"
+msgstr "Метки не найдены"
+
+msgid ""
+"Assigns the text displayed when clicking the 'choose from most used' text in "
+"the taxonomy meta box when no tags are available, and assigns the text used "
+"in the terms list table when there are no items for a taxonomy."
+msgstr ""
+"Назначает текст, отображаемый при нажатии на кнопку «выбрать из часто используемых» в метабоксе таксономии, если метки отсутствуют, и назначает текст, используемый в таблице списка терминов, если для таксономии нет элементов."
+
+msgid "Not Found"
+msgstr "Не найдено"
+
+msgid "Assigns text to the Title field of the Most Used tab."
+msgstr "Назначает текст поля \"Заголовок\" вкладки \"Часто используемые\"."
+
+msgid "Most Used"
+msgstr "Часто используемое"
+
+msgid "Choose from the most used tags"
+msgstr "Выбрать из часто используемых меток"
+
+msgid ""
+"Assigns the 'choose from most used' text used in the meta box when "
+"JavaScript is disabled. Only used on non-hierarchical taxonomies."
+msgstr ""
+"Назначает текст «выбрать из наиболее используемых», используемый в метабоксе, когда JavaScript отключен. Используется только для неиерархических таксономий."
+
+msgid "Choose From Most Used"
+msgstr "Выберите из наиболее часто используемых"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Choose from the most used %s"
+msgstr "Выберите из наиболее часто используемых %s"
+
+msgid "Add or remove tags"
+msgstr "Добавить или удалить метки"
+
+msgid ""
+"Assigns the add or remove items text used in the meta box when JavaScript is "
+"disabled. Only used on non-hierarchical taxonomies"
+msgstr ""
+"Назначает текст добавления или удаления элементов, используемый в метабоксе, когда JavaScript отключен. Используется только для неиерархических таксономий"
+
+msgid "Add Or Remove Items"
+msgstr "Добавить или удалить элементы"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Add or remove %s"
+msgstr "Добавить или удалить %s"
+
+msgid "Separate tags with commas"
+msgstr "Метки разделяются запятыми"
+
+msgid ""
+"Assigns the separate item with commas text used in the taxonomy meta box. "
+"Only used on non-hierarchical taxonomies."
+msgstr ""
+"Назначает текст разделителя через запятую, используемый в метабоксе таксономии. Используется только для неиерархических таксономий."
+
+msgid "Separate Items With Commas"
+msgstr "Разделять элементы запятыми"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Separate %s with commas"
+msgstr "Разделять %s запятыми"
+
+msgid "Popular Tags"
+msgstr "Популярные метки"
+
+msgid "Assigns popular items text. Only used for non-hierarchical taxonomies."
+msgstr "Назначает текст популярных элементов."
+
+msgid "Popular Items"
+msgstr "Популярные элементы"
+
+#. translators: %s Plural form of taxonomy name
+msgid "Popular %s"
+msgstr "Популярные %s"
+
+msgid "Search Tags"
+msgstr "Поиск меток"
+
+msgid "Assigns search items text."
+msgstr "Назначает текст элементов поиска."
+
+msgid "Parent Category:"
+msgstr "Родительская рубрика:"
+
+msgid "Assigns parent item text, but with a colon (:) added to the end."
+msgstr "Назначает текст родительского элемента, но с двоеточием (:) на конце."
+
+msgid "Parent Item With Colon"
+msgstr "Родительский элемент через двоеточие"
+
+msgid "Parent Category"
+msgstr "Родительская рубрика"
+
+msgid "Assigns parent item text. Only used on hierarchical taxonomies."
+msgstr ""
+"Назначает текст родительского элемента. Используется только для древовидных таксономий."
+
+msgid "Parent Item"
+msgstr "Родительский элемент"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s"
+msgstr "Родитель %s"
+
+msgid "New Tag Name"
+msgstr "Название новой метки"
+
+msgid "Assigns the new item name text."
+msgstr "Присваивает новый текст названия элемента."
+
+msgid "New Item Name"
+msgstr "Название нового элемента"
+
+#. translators: %s Singular form of taxonomy name
+msgid "New %s Name"
+msgstr "Новое %s название"
+
+msgid "Add New Tag"
+msgstr "Добавить новую метку"
+
+msgid "Assigns the add new item text."
+msgstr "Назначает текст добавления элемента."
+
+msgid "Update Tag"
+msgstr "Обновить метку"
+
+msgid "Assigns the update item text."
+msgstr "Назначает текст обновления элемента."
+
+msgid "Update Item"
+msgstr "Обновить элемент"
+
+#. translators: %s Singular form of taxonomy name
+msgid "Update %s"
+msgstr "Обновить %s"
+
+msgid "View Tag"
+msgstr "Просмотреть метку"
+
+msgid "In the admin bar to view term during editing."
+msgstr "В панели администратора для просмотра термина при его редактировании."
+
+msgid "Edit Tag"
+msgstr "Изменить метку"
+
+msgid "At the top of the editor screen when editing a term."
+msgstr "Сверху страницы редактирования при изменении термина."
+
+msgid "All Tags"
+msgstr "Все метки"
+
+msgid "Assigns the all items text."
+msgstr "Назначает всем элементам текст."
+
+msgid "Assigns the menu name text."
+msgstr "Назначает текст названия меню."
+
+msgid "Menu Label"
+msgstr "Этикетка меню"
+
+msgid "Active taxonomies are enabled and registered with WordPress."
+msgstr "Активные таксономии включены и регистрируются в WordPress."
+
+msgid "A descriptive summary of the taxonomy."
+msgstr "Описание таксономии."
+
+msgid "A descriptive summary of the term."
+msgstr "Описание термина."
+
+msgid "Term Description"
+msgstr "Описание термина"
+
+msgid "Single word, no spaces. Underscores and dashes allowed."
+msgstr "Одно слово, без пробелов. Подчеркивания и тире разрешены."
+
+msgid "Term Slug"
+msgstr "Ярлык термина"
+
+msgid "The name of the default term."
+msgstr "Название термина по умолчанию."
+
+msgid "Term Name"
+msgstr "Название термина"
+
+msgid ""
+"Create a term for the taxonomy that cannot be deleted. It will not be "
+"selected for posts by default."
+msgstr ""
+"Создайте термин для таксономии, который не может быть удален. По умолчанию он не будет выбран для записей."
+
+msgid "Default Term"
+msgstr "Термин по умолчанию"
+
+msgid ""
+"Whether terms in this taxonomy should be sorted in the order they are "
+"provided to `wp_set_object_terms()`."
+msgstr ""
+"Должны ли термины в этой таксономии сортироваться в том порядке, в котором они представлены в `wp_set_object_terms()`."
+
+msgid "Sort Terms"
+msgstr "Сортировать термины"
+
+msgid "Add Post Type"
+msgstr "Добавить тип записи"
+
+msgid ""
+"Expand the functionality of WordPress beyond standard posts and pages with "
+"custom post types."
+msgstr ""
+"Расширьте функциональность WordPress за пределы стандартных записей и страниц с помощью пользовательских типов постов."
+
+msgid "Add Your First Post Type"
+msgstr "Добавьте свой первый тип записи"
+
+msgid "I know what I'm doing, show me all the options."
+msgstr "Я знаю, что делаю, покажи мне все варианты."
+
+msgid "Advanced Configuration"
+msgstr "Расширенная конфигурация"
+
+msgid "Hierarchical post types can have descendants (like pages)."
+msgstr "Иерархические типы записей могут иметь потомков (например, страницы)."
+
+msgid "Hierarchical"
+msgstr "Иерархическая"
+
+msgid "Visible on the frontend and in the admin dashboard."
+msgstr "Отображается на сайте и в панели администратора."
+
+msgid "Public"
+msgstr "Открыто"
+
+#. translators: example post type
+msgid "movie"
+msgstr "фильм"
+
+msgid "Lower case letters, underscores and dashes only, Max 20 characters."
+msgstr ""
+"Только буквы нижнего регистра, подчеркивания и дефисы. Максимум 20 символов."
+
+#. translators: example post type
+msgid "Movie"
+msgstr "Фильм"
+
+msgid "Singular Label"
+msgstr "Одиночная этикетка"
+
+#. translators: example post type
+msgid "Movies"
+msgstr "Фильмы"
+
+msgid "Plural Label"
+msgstr "Подпись множественного числа"
+
+msgid ""
+"Optional custom controller to use instead of `WP_REST_Posts_Controller`."
+msgstr ""
+"Опциональный произвольный контроллер, который будет использоваться вместо `WP_REST_Posts_Controller`."
+
+msgid "Controller Class"
+msgstr "Класс контроллера"
+
+msgid "The namespace part of the REST API URL."
+msgstr "Часть пространства имен в URL-адресе REST API."
+
+msgid "Namespace Route"
+msgstr "Пространство имен маршрута"
+
+msgid "The base URL for the post type REST API URLs."
+msgstr "Базовый URL-адрес для URL-адресов REST API типа записей."
+
+msgid "Base URL"
+msgstr "Базовый URL"
+
+msgid ""
+"Exposes this post type in the REST API. Required to use the block editor."
+msgstr ""
+"Передает этот тип записей в REST API. Требуется для использования редактора блоков."
+
+msgid "Show In REST API"
+msgstr "Показывать в REST API"
+
+msgid "Customize the query variable name."
+msgstr "Настройте имя переменной запроса."
+
+msgid "Query Variable"
+msgstr "Переменная запроса"
+
+msgid "No Query Variable Support"
+msgstr "Нет поддержки переменных запросов"
+
+msgid "Custom Query Variable"
+msgstr "Пользовательская переменная запроса"
+
+msgid ""
+"Items can be accessed using the non-pretty permalink, eg. {post_type}"
+"={post_slug}."
+msgstr ""
+"Доступ к элементам можно получить, используя некрасивую постоянную ссылку, например {post_type}={post_slug}."
+
+msgid "Query Variable Support"
+msgstr "Поддержка переменных запроса"
+
+msgid "URLs for an item and items can be accessed with a query string."
+msgstr ""
+"Доступ к URL-адресам элемента и элементов можно получить с помощью строки запроса."
+
+msgid "Publicly Queryable"
+msgstr "Публично запрашиваемый"
+
+msgid "Custom slug for the Archive URL."
+msgstr "Пользовательский ярлык для URL-адреса архива."
+
+msgid "Archive Slug"
+msgstr "Ярлык архива"
+
+msgid ""
+"Has an item archive that can be customized with an archive template file in "
+"your theme."
+msgstr ""
+"Имеет архив записей, который может быть настроен с помощью файла шаблона архива вашей темы."
+
+msgid "Archive"
+msgstr "Архив"
+
+msgid "Pagination support for the items URLs such as the archives."
+msgstr "Поддержка пагинации для URL элементов, таких как архивы."
+
+msgid "Pagination"
+msgstr "Разделение на страницы"
+
+msgid "RSS feed URL for the post type items."
+msgstr "URL-адрес RSS-канала для элементов типа записей."
+
+msgid "Feed URL"
+msgstr "URL фида"
+
+msgid ""
+"Alters the permalink structure to add the `WP_Rewrite::$front` prefix to "
+"URLs."
+msgstr ""
+"Изменяет структуру постоянных ссылок для добавления префикса `WP_Rewrite::$front` к URL-адресам."
+
+msgid "Front URL Prefix"
+msgstr "Префикс URL-адреса"
+
+msgid "Customize the slug used in the URL."
+msgstr "Настройте ярлык, используемый в URL."
+
+msgid "URL Slug"
+msgstr "Ярлык URL"
+
+msgid "Permalinks for this post type are disabled."
+msgstr "Постоянные ссылки для этого типа записей отключены."
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using a custom slug defined in the input below. Your "
+"permalink structure will be"
+msgstr ""
+"Перепишите URL, используя пользовательский ярлык, заданный в поле ниже. Ваша структура постоянных ссылок будет выглядеть следующим образом"
+
+msgid "No Permalink (prevent URL rewriting)"
+msgstr "Без постоянный ссылки (предотвращает перезапись URL)"
+
+msgid "Custom Permalink"
+msgstr "Произвольная постоянная ссылка"
+
+msgid "Post Type Key"
+msgstr "Ключ типа записи"
+
+#. translators: this string will be appended with the new permalink structure.
+msgid ""
+"Rewrite the URL using the post type key as the slug. Your permalink "
+"structure will be"
+msgstr ""
+"Перезаписывать URL, используя ключ типа записей в качестве ярлыка. Структура вашей постоянной ссылки будет"
+
+msgid "Permalink Rewrite"
+msgstr "Переписать постоянную ссылку"
+
+msgid "Delete items by a user when that user is deleted."
+msgstr ""
+"Удаление элементов, созданных пользователем, при удалении этого пользователя."
+
+msgid "Delete With User"
+msgstr "Удалить вместе с пользователем"
+
+msgid "Allow the post type to be exported from 'Tools' > 'Export'."
+msgstr "Разрешить экспорт типа сообщения из «Инструменты»> «Экспорт»."
+
+msgid "Can Export"
+msgstr "Можно экспортировать"
+
+msgid "Optionally provide a plural to be used in capabilities."
+msgstr ""
+"При необходимости укажите множественное число, которое будет использоваться в правах доступа."
+
+msgid "Plural Capability Name"
+msgstr "Название прав доступа во множественном числе"
+
+msgid "Choose another post type to base the capabilities for this post type."
+msgstr ""
+"Выберите другой тип записи, чтобы использовать возможности этого типа записи."
+
+msgid "Singular Capability Name"
+msgstr "Название прав доступа в единственном числе"
+
+msgid ""
+"By default the capabilities of the post type will inherit the 'Post' "
+"capability names, eg. edit_post, delete_posts. Enable to use post type "
+"specific capabilities, eg. edit_{singular}, delete_{plural}."
+msgstr ""
+"По умолчанию права доступа типа записей наследуют названия прав доступа у \"Запись\", например, edit_post, delete_posts. Включите, чтобы использовать характерные названия для типа записей, например edit_{ед_число}, delete_{множ_число}."
+
+msgid "Rename Capabilities"
+msgstr "Переименование возможностей"
+
+msgid "Exclude From Search"
+msgstr "Исключить из поиска"
+
+msgid ""
+"Allow items to be added to menus in the 'Appearance' > 'Menus' screen. Must "
+"be turned on in 'Screen options'."
+msgstr ""
+"Разрешить добавлять элементы в меню «Внешний вид» > «Меню». Должно быть включено в «Настройках экрана»."
+
+msgid "Appearance Menus Support"
+msgstr "Поддержка меню внешнего вида"
+
+msgid "Appears as an item in the 'New' menu in the admin bar."
+msgstr "Появится как пункт в меню 'Добавить' на панели администратора."
+
+msgid "Show In Admin Bar"
+msgstr "Показать на панели админа"
+
+msgid "Custom Meta Box Callback"
+msgstr "Пользовательская колбэк-функция метабокса"
+
+msgid "Menu Icon"
+msgstr "Значок меню"
+
+msgid "The position in the sidebar menu in the admin dashboard."
+msgstr "Позиция в меню боковой панели в панели администратора."
+
+msgid "Menu Position"
+msgstr "Позиция меню"
+
+msgid ""
+"By default the post type will get a new top level item in the admin menu. If "
+"an existing top level item is supplied here, the post type will be added as "
+"a submenu item under it."
+msgstr ""
+"По умолчанию тип записи является пунктом админ-меню верхнего уровня. Если указать здесь существующий пункт верхнего уровня, то тип записи будет добавлен в качестве его подпункта."
+
+msgid "Admin Menu Parent"
+msgstr "Родительское меню администратора"
+
+msgid "Admin editor navigation in the sidebar menu."
+msgstr "Навигация по редактору администратора в боковом меню."
+
+msgid "Show In Admin Menu"
+msgstr "Показывать в меню админа"
+
+msgid "Items can be edited and managed in the admin dashboard."
+msgstr "Управлять элементами и изменять их можно в консоли администратора."
+
+msgid "Show In UI"
+msgstr "Показывать в интерфейсе"
+
+msgid "A link to a post."
+msgstr "Ссылка на запись."
+
+msgid "Description for a navigation link block variation."
+msgstr "Описание для вариации блока навигационных ссылок."
+
+msgid "Item Link Description"
+msgstr "Описание ссылки на элемент"
+
+#. translators: %s Singular form of post type name
+msgid "A link to a %s."
+msgstr "Ссылка на %s."
+
+msgid "Post Link"
+msgstr "Ссылка записи"
+
+msgid "Title for a navigation link block variation."
+msgstr "Заголовок для вариации блока навигационных ссылок."
+
+msgid "Item Link"
+msgstr "Ссылка элемента"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "%s Link"
+msgstr "Cсылка на %s"
+
+msgid "Post updated."
+msgstr "Запись обновлена."
+
+msgid "In the editor notice after an item is updated."
+msgstr "В уведомлении редактора после обновления элемента."
+
+msgid "Item Updated"
+msgstr "Элемент обновлен"
+
+#. translators: %s Singular form of post type name
+msgid "%s updated."
+msgstr "%s обновлён."
+
+msgid "Post scheduled."
+msgstr "Запись запланирована к публикации."
+
+msgid "In the editor notice after scheduling an item."
+msgstr "В уведомлении редактора после планирования публикации элемента."
+
+msgid "Item Scheduled"
+msgstr "Элемент запланирован"
+
+#. translators: %s Singular form of post type name
+msgid "%s scheduled."
+msgstr "%s запланировано."
+
+msgid "Post reverted to draft."
+msgstr "Запись возвращена в черновики."
+
+msgid "In the editor notice after reverting an item to draft."
+msgstr "В уведомлении редактора после возврата элемента в черновики."
+
+msgid "Item Reverted To Draft"
+msgstr "Элемент возвращён к черновику"
+
+#. translators: %s Singular form of post type name
+msgid "%s reverted to draft."
+msgstr "%s преобразован в черновик."
+
+msgid "Post published privately."
+msgstr "Запись опубликована как личная."
+
+msgid "In the editor notice after publishing a private item."
+msgstr "В уведомлении редактора после публикации личного элемента."
+
+msgid "Item Published Privately"
+msgstr "Элемент опубликован приватно"
+
+#. translators: %s Singular form of post type name
+msgid "%s published privately."
+msgstr "%s опубликована приватно."
+
+msgid "Post published."
+msgstr "Запись опубликована."
+
+msgid "In the editor notice after publishing an item."
+msgstr "В уведомлении редактора после публикации элемента."
+
+msgid "Item Published"
+msgstr "Элемент опубликован"
+
+#. translators: %s Singular form of post type name
+msgid "%s published."
+msgstr "%s опубликовано."
+
+msgid "Posts list"
+msgstr "Список записей"
+
+msgid "Used by screen readers for the items list on the post type list screen."
+msgstr ""
+"Используется скринридерами для списка элементов на странице списка типа записей."
+
+msgid "Items List"
+msgstr "Список элементов"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list"
+msgstr "%s список"
+
+msgid "Posts list navigation"
+msgstr "Навигация по списку записей"
+
+msgid ""
+"Used by screen readers for the filter list pagination on the post type list "
+"screen."
+msgstr ""
+"Используется скринридерами для заголовка фильтра пагинации на странице списка типа записей."
+
+msgid "Items List Navigation"
+msgstr "Навигация по списку элементов"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "%s list navigation"
+msgstr "%s навигация по списку"
+
+msgid "Filter posts by date"
+msgstr "Фильтровать записи по дате"
+
+msgid ""
+"Used by screen readers for the filter by date heading on the post type list "
+"screen."
+msgstr ""
+"Используется скринридерами для заголовка фильтра даты на странице списка типа записей."
+
+msgid "Filter Items By Date"
+msgstr "Фильтровать элементы по дате"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s by date"
+msgstr "Фильтр %s по дате"
+
+msgid "Filter posts list"
+msgstr "Фильтровать список записей"
+
+msgid ""
+"Used by screen readers for the filter links heading on the post type list "
+"screen."
+msgstr ""
+"Используется скринридерами для фильтра заголовков ссылок на экране списка типа записей."
+
+msgid "Filter Items List"
+msgstr "Фильтр списка элементов"
+
+#. translators: %s Plural form of post type name
+msgid "Filter %s list"
+msgstr "Фильтровать список %s"
+
+msgid "In the media modal showing all media uploaded to this item."
+msgstr ""
+"В модальном окне медиафайлов отображает все файлы, загруженные для этого элемента."
+
+msgid "Uploaded To This Item"
+msgstr "Загружено в этот элемент"
+
+#. translators: %s Singular form of post type name
+msgid "Uploaded to this %s"
+msgstr "Загружено в это %s"
+
+msgid "Insert into post"
+msgstr "Вставить в запись"
+
+msgid "As the button label when adding media to content."
+msgstr "В качестве текста кнопки для добавлении медиафайлов в содержание."
+
+msgid "Insert Into Media Button"
+msgstr "Кнопка вставки медиа"
+
+#. translators: %s Singular form of post type name
+msgid "Insert into %s"
+msgstr "Вставить в %s"
+
+msgid "Use as featured image"
+msgstr "Использовать как изображение записи"
+
+msgid ""
+"As the button label for selecting to use an image as the featured image."
+msgstr ""
+"В качестве текста кнопки для установки изображения в роли изображения записи."
+
+msgid "Use Featured Image"
+msgstr "Использовать изображение записи"
+
+msgid "Remove featured image"
+msgstr "Удалить изображение записи"
+
+msgid "As the button label when removing the featured image."
+msgstr "В качестве текста кнопки для удаления изображения записи."
+
+msgid "Remove Featured Image"
+msgstr "Удалить изображение записи"
+
+msgid "Set featured image"
+msgstr "Задать изображение"
+
+msgid "As the button label when setting the featured image."
+msgstr "В качестве текста кнопки для установки изображения записи."
+
+msgid "Set Featured Image"
+msgstr "Задать изображение записи"
+
+msgid "Featured image"
+msgstr "Изображение записи"
+
+msgid "In the editor used for the title of the featured image meta box."
+msgstr "Используется для заголовка метабокса изображения записи в редакторе."
+
+msgid "Featured Image Meta Box"
+msgstr "Метабокс изображения записи"
+
+msgid "Post Attributes"
+msgstr "Свойства записи"
+
+msgid "In the editor used for the title of the post attributes meta box."
+msgstr "Используется для заголовка метабокса свойств записи в редакторе."
+
+msgid "Attributes Meta Box"
+msgstr "Метабокс свойств"
+
+#. translators: %s Singular form of post type name
+msgid "%s Attributes"
+msgstr "Атрибуты %s"
+
+msgid "Post Archives"
+msgstr "Архивы записей"
+
+msgid ""
+"Adds 'Post Type Archive' items with this label to the list of posts shown "
+"when adding items to an existing menu in a CPT with archives enabled. Only "
+"appears when editing menus in 'Live Preview' mode and a custom archive slug "
+"has been provided."
+msgstr ""
+"Добавляет элементы с меткой 'Архив элементов' в список записей, отображаемый при добавлении элементов в существующее меню в CPT с включенными архивами. Появляется только при редактировании меню в режиме 'Live Preview', если был задан пользовательский ярлык архива."
+
+msgid "Archives Nav Menu"
+msgstr "Навигационное меню архивов"
+
+#. translators: %s Singular form of post type name
+msgid "%s Archives"
+msgstr "Архивы %s"
+
+msgid "No posts found in Trash"
+msgstr "Записей в корзине не найдено"
+
+msgid ""
+"At the top of the post type list screen when there are no posts in the trash."
+msgstr ""
+"В верхней части экрана списка типа записей, когда нет записей в корзине."
+
+msgid "No Items Found in Trash"
+msgstr "Элементы не найдены в корзине"
+
+#. translators: %s Plural form of post type name
+msgid "No %s found in Trash"
+msgstr "В корзине не найдено %s"
+
+msgid "No posts found"
+msgstr "Записей не найдено"
+
+msgid ""
+"At the top of the post type list screen when there are no posts to display."
+msgstr ""
+"В верхней части экрана списка типа записей, когда нет записей для отображения."
+
+msgid "No Items Found"
+msgstr "Элементов не найдено"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "No %s found"
+msgstr "Не найдено %s"
+
+msgid "Search Posts"
+msgstr "Поиск записей"
+
+msgid "At the top of the items screen when searching for an item."
+msgstr "В верхней части экрана элементов при поиске элемента."
+
+msgid "Search Items"
+msgstr "Поиск элементов"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "Search %s"
+msgstr "Поиск %s"
+
+msgid "Parent Page:"
+msgstr "Родительская страница:"
+
+msgid "For hierarchical types in the post type list screen."
+msgstr "Для древовидных типов на экране со списком типов записей."
+
+msgid "Parent Item Prefix"
+msgstr "Префикс родительского элемента"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Parent %s:"
+msgstr "Родитель %s:"
+
+msgid "New Post"
+msgstr "Новая запись"
+
+msgid "New Item"
+msgstr "Новый элемент"
+
+#. translators: %s Singular form of post type name
+msgid "New %s"
+msgstr "Новый %s"
+
+msgid "Add New Post"
+msgstr "Добавить запись"
+
+msgid "At the top of the editor screen when adding a new item."
+msgstr "В верхней части экрана редактора при добавлении нового элемента."
+
+msgid "Add New Item"
+msgstr "Добавить новый элемент"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Add New %s"
+msgstr "Добавить новое %s"
+
+msgid "View Posts"
+msgstr "Просмотр записей"
+
+msgid ""
+"Appears in the admin bar in the 'All Posts' view, provided the post type "
+"supports archives and the home page is not an archive of that post type."
+msgstr ""
+"Отображается в панели администратора в представлении «Все записи», если тип записи поддерживает архивы и главная страница не является архивом этого типа записи."
+
+msgid "View Items"
+msgstr "Просмотр элементов"
+
+msgid "View Post"
+msgstr "Просмотреть запись"
+
+msgid "In the admin bar to view item when editing it."
+msgstr "В панели администратора для просмотра элемента при его редактировании."
+
+msgid "View Item"
+msgstr "Просмотреть элемент"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Plural form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "View %s"
+msgstr "Посмотреть %s"
+
+msgid "Edit Post"
+msgstr "Редактировать запись"
+
+msgid "At the top of the editor screen when editing an item."
+msgstr "В верхней части экрана редактора при редактировании элемента."
+
+msgid "Edit Item"
+msgstr "Изменить элемент"
+
+#. translators: %s Singular form of post type name
+#. translators: %s Singular form of taxonomy name
+msgid "Edit %s"
+msgstr "Изменить %s"
+
+msgid "All Posts"
+msgstr "Все записи"
+
+msgid "In the post type submenu in the admin dashboard."
+msgstr "В подменю типа записи на административной консоли."
+
+msgid "All Items"
+msgstr "Все элементы"
+
+#. translators: %s Plural form of post type name
+#. translators: %s Plural form of taxonomy name
+msgid "All %s"
+msgstr "Все %s"
+
+msgid "Admin menu name for the post type."
+msgstr "Название в админ-меню для типа записей."
+
+msgid "Menu Name"
+msgstr "Название меню"
+
+msgid "Regenerate all labels using the Singular and Plural labels"
+msgstr ""
+"Пересоздать все метки, используя метки единственного и множественного числа"
+
+msgid "Regenerate"
+msgstr "Регенерировать"
+
+msgid "Active post types are enabled and registered with WordPress."
+msgstr "Активные типы записей включены и регистрируются в WordPress."
+
+msgid "A descriptive summary of the post type."
+msgstr "Описательная сводка типа поста."
+
+msgid "Add Custom"
+msgstr "Добавить пользовательский"
+
+msgid "Enable various features in the content editor."
+msgstr "Включить различные функции в редакторе содержимого."
+
+msgid "Post Formats"
+msgstr "Форматы записей"
+
+msgid "Editor"
+msgstr "Редактор"
+
+msgid "Trackbacks"
+msgstr "Обратные ссылки"
+
+msgid "Select existing taxonomies to classify items of the post type."
+msgstr ""
+"Выберите существующие таксономии, чтобы классифицировать элементы типа записи."
+
+msgid "Browse Fields"
+msgstr "Выбрать поле"
+
+msgid "Nothing to import"
+msgstr "Импортировать нечего"
+
+msgid ". The Custom Post Type UI plugin can be deactivated."
+msgstr ". Плагин Custom Post Type UI можно деактивировать."
+
+#. translators: %d - number of items imported from CPTUI
+msgid "Imported %d item from Custom Post Type UI -"
+msgid_plural "Imported %d items from Custom Post Type UI -"
+msgstr[0] "Импортировано %d запись из Custom Post Type UI -"
+msgstr[1] "Импортировано %d записи из Custom Post Type UI -"
+msgstr[2] "Импортировано %d записей из Custom Post Type UI -"
+
+msgid "Failed to import taxonomies."
+msgstr "Не удалось импортировать таксономии."
+
+msgid "Failed to import post types."
+msgstr "Не удалось импортировать типы записи."
+
+msgid "Nothing from Custom Post Type UI plugin selected for import."
+msgstr "Ничего из плагина Custom Post Type UI не выбрано для импорта."
+
+msgid "Imported 1 item"
+msgid_plural "Imported %s items"
+msgstr[0] "Импортирован 1 элемент"
+msgstr[1] "Импортировано %s элемента"
+msgstr[2] "Импортировано %s элементов"
+
+msgid ""
+"Importing a Post Type or Taxonomy with the same key as one that already "
+"exists will overwrite the settings for the existing Post Type or Taxonomy "
+"with those of the import."
+msgstr ""
+"Импорт типа записей или таксономии с уже существующим ключом приведет к перезаписи параметров существующего типа записей или таксономии параметрами из импорта."
+
+msgid "Import from Custom Post Type UI"
+msgstr "Импорт из Custom Post Type UI"
+
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the Next Fields admin."
+msgstr ""
+"Следующий код можно использовать для регистрации локальной версии выбранных элементов. Локальное хранение групп полей, типов записей или таксономий дает множество преимуществ, таких как ускоренная загрузка, контроль версий и динамические поля/настройки. Просто скопируйте и вставьте следующий код в файл functions.php вашей темы или включите его во внешний файл, а затем деактивируйте или удалите элементы из админки Next Fields."
+
+msgid "Export - Generate PHP"
+msgstr "Экспорт - Генерация PHP"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "Select Taxonomies"
+msgstr "Выбрать таксономии"
+
+msgid "Select Post Types"
+msgstr "Выбрать типы записи"
+
+msgid "Exported 1 item."
+msgid_plural "Exported %s items."
+msgstr[0] "Экспортирован 1 элемент."
+msgstr[1] "Экспортировано %s элемента."
+msgstr[2] "Экспортировано %s элементов."
+
+msgid "Category"
+msgstr "Рубрика"
+
+msgid "Tag"
+msgstr "Метка"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy created"
+msgstr "Таксономия %s создана"
+
+#. translators: %s taxonomy name
+msgid "%s taxonomy updated"
+msgstr "Таксономия %s обновлена"
+
+msgid "Taxonomy draft updated."
+msgstr "Черновик таксономии обновлен."
+
+msgid "Taxonomy scheduled for."
+msgstr "Таксономия запланирована на."
+
+msgid "Taxonomy submitted."
+msgstr "Таксономия отправлена."
+
+msgid "Taxonomy saved."
+msgstr "Таксономия сохранена."
+
+msgid "Taxonomy deleted."
+msgstr "Таксономия удалена."
+
+msgid "Taxonomy updated."
+msgstr "Таксономия обновлена."
+
+msgid ""
+"This taxonomy could not be registered because its key is in use by another "
+"taxonomy registered by another plugin or theme."
+msgstr ""
+"Эта таксономия не может быть зарегистрирована, так как ее ключ используется другой таксономией, зарегистрированной другим плагином или темой."
+
+#. translators: %s number of taxonomies synchronized
+msgid "Taxonomy synchronized."
+msgid_plural "%s taxonomies synchronized."
+msgstr[0] "Таксономия синхронизирована"
+msgstr[1] "%s таксономии синхронизированы"
+msgstr[2] "%s таксономий синхронизировано"
+
+#. translators: %s number of taxonomies duplicated
+msgid "Taxonomy duplicated."
+msgid_plural "%s taxonomies duplicated."
+msgstr[0] "Таксономия дублирована"
+msgstr[1] "%s таксономии дублированы"
+msgstr[2] "%s таксономий дублировано"
+
+#. translators: %s number of taxonomies deactivated
+msgid "Taxonomy deactivated."
+msgid_plural "%s taxonomies deactivated."
+msgstr[0] "Таксономия деактивирована"
+msgstr[1] "%s таксономии деактивированы"
+msgstr[2] "%s таксономий деактивировано"
+
+#. translators: %s number of taxonomies activated
+msgid "Taxonomy activated."
+msgid_plural "%s taxonomies activated."
+msgstr[0] "Таксономия активирована"
+msgstr[1] "%s таксономии активированы"
+msgstr[2] "%s таксономий активировано"
+
+msgid "Terms"
+msgstr "Термины"
+
+#. translators: %s number of post types synchronized
+msgid "Post type synchronized."
+msgid_plural "%s post types synchronized."
+msgstr[0] "Тип записей синхронизирован"
+msgstr[1] "%s типа записей синхронизированы"
+msgstr[2] "%s типов записей синхронизировано"
+
+#. translators: %s number of post types duplicated
+msgid "Post type duplicated."
+msgid_plural "%s post types duplicated."
+msgstr[0] "Тип записей дублирован"
+msgstr[1] "%s типа записей дублированы"
+msgstr[2] "%s типов записей дублировано"
+
+#. translators: %s number of post types deactivated
+msgid "Post type deactivated."
+msgid_plural "%s post types deactivated."
+msgstr[0] "Тип записей деактивирован"
+msgstr[1] "%s типа записей деактивированы"
+msgstr[2] "%s типов записей деактивировано"
+
+#. translators: %s number of post types activated
+msgid "Post type activated."
+msgid_plural "%s post types activated."
+msgstr[0] "Тип записей активирован"
+msgstr[1] "%s тип записей активированы"
+msgstr[2] "%s типов записей активировано"
+
+msgid "Post Types"
+msgstr "Типы записей"
+
+msgid "Advanced Settings"
+msgstr "Расширенные настройки"
+
+msgid "Basic Settings"
+msgstr "Базовые настройки"
+
+msgid ""
+"This post type could not be registered because its key is in use by another "
+"post type registered by another plugin or theme."
+msgstr ""
+"Тип записей не может быть зарегистрирован, так как его ключ уже зарегистрирован другим плагином или темой."
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "Link Existing Field Groups"
+msgstr "Связать существующие группы полей"
+
+#. translators: %s post type name
+msgid "%s post type created"
+msgstr "Тип записи %s создан"
+
+#. translators: %s taxonomy name
+msgid "Add fields to %s"
+msgstr "Добавить поля в %s"
+
+#. translators: %s post type name
+msgid "%s post type updated"
+msgstr "Тип записи %s обновлен"
+
+msgid "Post type draft updated."
+msgstr "Черновик типа записей обновлен."
+
+msgid "Post type scheduled for."
+msgstr "Тип записей запланирован к публикации."
+
+msgid "Post type submitted."
+msgstr "Тип записей отправлен."
+
+msgid "Post type saved."
+msgstr "Тип записи сохранён."
+
+msgid "Post type updated."
+msgstr "Тип записей обновлен."
+
+msgid "Post type deleted."
+msgstr "Тип записей удален."
+
+msgid "Type to search..."
+msgstr "Введите текст для поиска..."
+
+msgid "PRO Only"
+msgstr "Только для Про"
+
+msgid "Field groups linked successfully."
+msgstr "Группы полей связаны успешно."
+
+#. translators: %s - URL to Next Fields tools page.
+msgid ""
+"Import Post Types and Taxonomies registered with Custom Post Type UI and "
+"manage them with Next Fields. <a href=\"%s\">Get Started</a>."
+msgstr ""
+"Импортировать типы записей и таксономии, зарегистрированные через Custom Post Type UI, и управлять ими с помощью Next Fields. <a href=\"%s\">Начать</a>."
+
+msgid "Next Fields"
+msgstr "Next Fields"
+
+msgid "taxonomy"
+msgstr "таксономия"
+
+msgid "post type"
+msgstr "тип записи"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Field Group(s)"
+msgstr "Группа(ы) полей"
+
+msgid "Select one or many field groups..."
+msgstr "Выберите одну или несколько групп полей..."
+
+msgid "Please select the field groups to link."
+msgstr "Пожалуйста, выберете группы полей, чтобы связать."
+
+msgid "Field group linked successfully."
+msgid_plural "Field groups linked successfully."
+msgstr[0] "Группа полей связана успешно."
+msgstr[1] "Группы полей связаны успешно."
+msgstr[2] "Группы полей связаны успешно."
+
+msgctxt "post status"
+msgid "Registration Failed"
+msgstr "Регистрация не удалась"
+
+msgid ""
+"This item could not be registered because its key is in use by another item "
+"registered by another plugin or theme."
+msgstr ""
+"Этот элемент не может быть зарегистрирован, так как его ключ используется другим элементом, зарегистрированным другим плагином или темой."
+
+msgid "REST API"
+msgstr "Rest API"
+
+msgid "Permissions"
+msgstr "Разрешения"
+
+msgid "URLs"
+msgstr "URL-адреса"
+
+msgid "Visibility"
+msgstr "Видимость"
+
+msgid "Labels"
+msgstr "Этикетки"
+
+msgid "Field Settings Tabs"
+msgstr "Вкладки настроек полей"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpengine.com/?"
+"utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+msgstr ""
+"https://wpengine.com/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=plugin_directory&utm_content=advanced_custom_fields"
+
+msgid "[Next Fields shortcode value disabled for preview]"
+msgstr "[Значение шорткода Next Fields отключено для предварительного просмотра]"
+
+msgid "Close Modal"
+msgstr "Закрыть модальное окно"
+
+msgid "Field moved to other group"
+msgstr "Поле перемещено в другую группу"
+
+msgid "Close modal"
+msgstr "Закрыть модальное окно"
+
+msgid "Start a new group of tabs at this tab."
+msgstr "Начать новую группу вкладок с этой вкладки."
+
+msgid "New Tab Group"
+msgstr "Новая группа вкладок"
+
+msgid "Use a stylized checkbox using select2"
+msgstr "Используйте стилизованный флажок, используя select2"
+
+msgid "Save Other Choice"
+msgstr "Сохранить другой выбор"
+
+msgid "Allow Other Choice"
+msgstr "Разрешить другой выбор"
+
+msgid "Add Toggle All"
+msgstr "Добавить Переключить все"
+
+msgid "Save Custom Values"
+msgstr "Сохранить пользовательские значения"
+
+msgid "Allow Custom Values"
+msgstr "Разрешить пользовательские значения"
+
+msgid "Checkbox custom values cannot be empty. Uncheck any empty values."
+msgstr ""
+"Пользовательские значения флажка не могут быть пустыми. Снимите флажки с пустых значений."
+
+msgid "Updates"
+msgstr "Обновления"
+
+msgid "Advanced Custom Fields logo"
+msgstr "Логотип дополнительных настраиваемых полей"
+
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+msgid "Field Group Title"
+msgstr "Название группы полей"
+
+msgid "Add title"
+msgstr "Добавить заголовок"
+
+#. translators: %s url to getting started guide
+msgid ""
+"New to Next Fields? Take a look at our <a href=\"%s\" target=\"_blank\">getting "
+"started guide</a>."
+msgstr ""
+"Вы впервые в Next Fields? Ознакомьтесь с нашим <a href=\"%s\" target=\"_blank\">руководством по началу работы</a>."
+
+msgid "Add Field Group"
+msgstr "Добавить группу полей"
+
+#. translators: %s url to creating a field group page
+msgid ""
+"Next Fields uses <a href=\"%s\" target=\"_blank\">field groups</a> to group custom "
+"fields together, and then attach those fields to edit screens."
+msgstr ""
+"Next Fields использует <a href=\"%s\" target=\"_blank\">группы полей</a> для группировки произвольных полей вместе, а затем присоединяет эти поля к экранным формам редактирования."
+
+msgid "Add Your First Field Group"
+msgstr "Добавьте первую группу полей"
+
+msgid "Options Pages"
+msgstr "Страницы настроек"
+
+msgid "Next Fields Blocks"
+msgstr "Блоки Next Fields"
+
+msgid "Gallery Field"
+msgstr "Поле галереи"
+
+msgid "Flexible Content Field"
+msgstr "Гибкое поле содержимого"
+
+msgid "Repeater Field"
+msgstr "Повторяющееся поле"
+
+msgid "Unlock Extra Features with Next Fields PRO"
+msgstr "Разблокируйте дополнительные возможности с помощью Next Fields"
+
+msgid "Delete Field Group"
+msgstr "Удалить группу полей"
+
+#. translators: 1: Post creation date 2: Post creation time
+msgid "Created on %1$s at %2$s"
+msgstr "Создано %1$s в %2$s"
+
+msgid "Group Settings"
+msgstr "Настройки группы"
+
+msgid "Location Rules"
+msgstr "Правила местонахождения"
+
+#. translators: %s url to field types list
+msgid ""
+"Choose from over 30 field types. <a href=\"%s\" target=\"_blank\">Learn "
+"more</a>."
+msgstr ""
+"Выбирайте из более чем 30 типов полей. <a href=\"%s\" target=\"_blank\">Подробнее</a>."
+
+msgid ""
+"Get started creating new custom fields for your posts, pages, custom post "
+"types and other WordPress content."
+msgstr ""
+"Начните создавать новые пользовательские поля для ваших записей, страниц, пользовательских типов записей и другого содержимого WordPress."
+
+msgid "Add Your First Field"
+msgstr "Добавить первое поле"
+
+#. translators: A symbol (or text, if not available in your locale) meaning
+#. "Order Number", in terms of positional placement.
+msgid "#"
+msgstr "#"
+
+msgid "Add Field"
+msgstr "Добавить поле"
+
+msgid "Presentation"
+msgstr "Презентация"
+
+msgid "Validation"
+msgstr "Валидация"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Import JSON"
+msgstr "Импорт JSON"
+
+msgid "Export As JSON"
+msgstr "Экспорт в формате JSON"
+
+#. translators: %s number of field groups deactivated
+msgid "Field group deactivated."
+msgid_plural "%s field groups deactivated."
+msgstr[0] "%s группа полей деактивирована."
+msgstr[1] "%s группы полей деактивировано."
+msgstr[2] "%s групп полей деактивировано."
+
+#. translators: %s number of field groups activated
+msgid "Field group activated."
+msgid_plural "%s field groups activated."
+msgstr[0] "%s группа полей активирована."
+msgstr[1] "%s группы полей активировано."
+msgstr[2] "%s групп полей активировано."
+
+msgid "Deactivate"
+msgstr "Деактивировать"
+
+msgid "Deactivate this item"
+msgstr "Деактивировать этот элемент"
+
+msgid "Activate"
+msgstr "Активировать"
+
+msgid "Activate this item"
+msgstr "Активировать этот элемент"
+
+msgid "Move field group to trash?"
+msgstr "Переместить группу полей в корзину?"
+
+msgctxt "post status"
+msgid "Inactive"
+msgstr "Неактивна"
+
+#. Author of the plugin
+msgid "WP Engine"
+msgstr "WP Engine"
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields PRO."
+msgstr ""
+"Продвинутые пользовательские поля и Продвинутые пользовательские поля PRO не должны быть активны одновременно. Мы автоматически деактивировали Продвинутые пользовательские поля PRO."
+
+msgid ""
+"Advanced Custom Fields and Advanced Custom Fields PRO should not be active "
+"at the same time. We've automatically deactivated Advanced Custom Fields."
+msgstr ""
+"Продвинутые пользовательские поля и Продвинутые пользовательские поля PRO не должны быть активны одновременно. Мы автоматически деактивировали Продвинутые пользовательские поля."
+
+msgid "%1$s must have a user with the %2$s role."
+msgid_plural "%1$s must have a user with one of the following roles: %2$s"
+msgstr[0] "%1$s должно содержать пользователя со следующими ролью: %2$s"
+msgstr[1] "%1$s должно содержать пользователя со следующими ролями: %2$s"
+msgstr[2] "%1$s должно содержать пользователя со следующими ролями: %2$s"
+
+msgid "%1$s must have a valid user ID."
+msgstr "%1$s должен иметь действительный ID пользователя."
+
+msgid "Invalid request."
+msgstr "Неверный запрос."
+
+msgid "%1$s is not one of %2$s"
+msgstr "%1$s не является одним из %2$s"
+
+msgid "%1$s must have term %2$s."
+msgid_plural "%1$s must have one of the following terms: %2$s"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "%1$s must be of post type %2$s."
+msgid_plural "%1$s must be of one of the following post types: %2$s"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "%1$s must have a valid post ID."
+msgstr "%1$s должен иметь действительный ID записи."
+
+msgid "%s requires a valid attachment ID."
+msgstr "%s требуется действительный ID вложения."
+
+msgid "Show in REST API"
+msgstr "Показывать в REST API"
+
+msgid "Enable Transparency"
+msgstr "Включить прозрачность"
+
+msgid "RGBA Array"
+msgstr "Массив RGBA"
+
+msgid "RGBA String"
+msgstr "Строка RGBA"
+
+msgid "Hex String"
+msgstr "Cтрока hex"
+
+msgid "Upgrade to PRO"
+msgstr "Обновить до PRO"
+
+msgctxt "post status"
+msgid "Active"
+msgstr "Активен"
+
+msgid "'%s' is not a valid email address"
+msgstr "«%s» не является корректным адресом электропочты"
+
+msgid "Color value"
+msgstr "Значение цвета"
+
+msgid "Select default color"
+msgstr "Выбрать стандартный цвет"
+
+msgid "Clear color"
+msgstr "Очистить цвет"
+
+msgid "Blocks"
+msgstr "Блоки"
+
+msgid "Options"
+msgstr "Настройки"
+
+msgid "Users"
+msgstr "Пользователи"
+
+msgid "Menu items"
+msgstr "Пункты меню"
+
+msgid "Widgets"
+msgstr "Виджеты"
+
+msgid "Attachments"
+msgstr "Вложения"
+
+msgid "Taxonomies"
+msgstr "Таксономии"
+
+msgid "Posts"
+msgstr "Записи"
+
+msgid "Last updated: %s"
+msgstr "Последнее изменение: %s"
+
+msgid "Sorry, this post is unavailable for diff comparison."
+msgstr "Данная группа полей не доступна для сравнения отличий."
+
+msgid "Invalid field group parameter(s)."
+msgstr "Неверный параметр(ы) группы полей."
+
+msgid "Awaiting save"
+msgstr "Ожидает сохранения"
+
+msgid "Saved"
+msgstr "Сохранено"
+
+msgid "Import"
+msgstr "Импорт"
+
+msgid "Review changes"
+msgstr "Просмотр изменений"
+
+msgid "Located in: %s"
+msgstr "Находится в: %s"
+
+msgid "Located in plugin: %s"
+msgstr "Находится в плагине: %s"
+
+msgid "Located in theme: %s"
+msgstr "Находится в теме: %s"
+
+msgid "Various"
+msgstr "Различные"
+
+msgid "Sync changes"
+msgstr "Синхронизировать изменения"
+
+msgid "Loading diff"
+msgstr "Загрузка diff"
+
+msgid "Review local JSON changes"
+msgstr "Обзор локальных изменений JSON"
+
+msgid "Visit website"
+msgstr "Перейти на сайт"
+
+msgid "View details"
+msgstr "Подробности"
+
+msgid "Version %s"
+msgstr "Версия %s"
+
+msgid "Information"
+msgstr "Информация"
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Help Desk</a>. The support professionals on "
+"our Help Desk will assist with your more in depth, technical challenges."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Служба поддержки</a>. Специалисты нашей службы поддержки помогут решить ваши технические проблемы."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Discussions</a>. We have an active and "
+"friendly community on our Community Forums who may be able to help you "
+"figure out the 'how-tos' of the Next Fields world."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Обсуждения</a>. У нас есть активное и дружелюбное сообщество на наших форумах сообщества, которое может помочь вам разобраться в практических приемах мира Next Fields."
+
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Documentation</a>. Our extensive "
+"documentation contains references and guides for most situations you may "
+"encounter."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Документация</a>. Наша подробная документация содержит ссылки и руководства для большинства ситуаций, с которыми вы можете столкнуться."
+
+msgid ""
+"We are fanatical about support, and want you to get the best out of your "
+"website with Next Fields. If you run into any difficulties, there are several places "
+"you can find help:"
+msgstr ""
+"Мы фанатично относимся к поддержке и хотим, чтобы вы извлекали максимум из своего веб-сайта с помощью Next Fields. Если вы столкнетесь с какими-либо трудностями, есть несколько мест, где вы можете найти помощь:"
+
+msgid "Help & Support"
+msgstr "Помощь и поддержка"
+
+msgid ""
+"Please use the Help & Support tab to get in touch should you find yourself "
+"requiring assistance."
+msgstr ""
+"Воспользуйтесь вкладкой «Справка и поддержка», чтобы связаться с нами, если вам потребуется помощь."
+
+msgid ""
+"Before creating your first Field Group, we recommend first reading our <a "
+"href=\"%s\" target=\"_blank\">Getting started</a> guide to familiarize "
+"yourself with the plugin's philosophy and best practises."
+msgstr ""
+"Перед созданием вашей первой группы полей мы рекомендуем сначала прочитать наше <a href=\"%s\" target=\"_blank\">руководство по началу работы</a>, чтобы ознакомиться с философией и передовыми практиками плагина."
+
+msgid ""
+"The Advanced Custom Fields plugin provides a visual form builder to "
+"customize WordPress edit screens with extra fields, and an intuitive API to "
+"display custom field values in any theme template file."
+msgstr ""
+"Плагин Next Custom Fields предоставляет визуальный конструктор форм для настройки экранов редактирования WordPress с дополнительными полями и интуитивно понятный API для отображения значений произвольных полей в любом файле шаблона темы."
+
+msgid "Overview"
+msgstr "Обзор"
+
+#. translators: %s the name of the location type
+msgid "Location type \"%s\" is already registered."
+msgstr "Тип местоположения \"%s\" уже зарегистрирован."
+
+#. translators: %s class name for a location that could not be found
+msgid "Class \"%s\" does not exist."
+msgstr "Класса \"%s\" не существует."
+
+msgid "Invalid nonce."
+msgstr "Неверный одноразовый номер."
+
+msgid "Error loading field."
+msgstr "Ошибка загрузки поля."
+
+msgid "<strong>Error</strong>: %s"
+msgstr "<strong>Ошибка</strong>: %s"
+
+msgid "Widget"
+msgstr "Виджет"
+
+msgid "User Role"
+msgstr "Роль пользователя"
+
+msgid "Comment"
+msgstr "Комментарий"
+
+msgid "Post Format"
+msgstr "Формат записи"
+
+msgid "Menu Item"
+msgstr "Элемент меню"
+
+msgid "Post Status"
+msgstr "Статус записи"
+
+msgid "Menus"
+msgstr "Меню"
+
+msgid "Menu Locations"
+msgstr "Области для меню"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Post Taxonomy"
+msgstr "Таксономия записи"
+
+msgid "Child Page (has parent)"
+msgstr "Дочерняя страница (имеет родителя)"
+
+msgid "Parent Page (has children)"
+msgstr "Родительская страница (имеет дочерние)"
+
+msgid "Top Level Page (no parent)"
+msgstr "Страница верхнего уровня (без родителей)"
+
+msgid "Posts Page"
+msgstr "Страница записей"
+
+msgid "Front Page"
+msgstr "Главная страница"
+
+msgid "Page Type"
+msgstr "Тип страницы"
+
+msgid "Viewing back end"
+msgstr "Просмотр админки"
+
+msgid "Viewing front end"
+msgstr "Просмотр фронтэнда"
+
+msgid "Logged in"
+msgstr "Авторизован"
+
+msgid "Current User"
+msgstr "Текущий пользователь"
+
+msgid "Page Template"
+msgstr "Шаблон страницы"
+
+msgid "Register"
+msgstr "Регистрация"
+
+msgid "Add / Edit"
+msgstr "Добавить / изменить"
+
+msgid "User Form"
+msgstr "Форма пользователя"
+
+msgid "Page Parent"
+msgstr "Родительская страница"
+
+msgid "Super Admin"
+msgstr "Супер администратор"
+
+msgid "Current User Role"
+msgstr "Текущая роль пользователя"
+
+msgid "Default Template"
+msgstr "Шаблон по умолчанию"
+
+msgid "Post Template"
+msgstr "Шаблон записи"
+
+msgid "Post Category"
+msgstr "Рубрика записи"
+
+msgid "All %s formats"
+msgstr "Все %s форматы"
+
+msgid "Attachment"
+msgstr "Вложение"
+
+msgid "%s value is required"
+msgstr "%s значение требуется"
+
+msgid "Show this field if"
+msgstr "Показывать это поле, если"
+
+msgid "Conditional Logic"
+msgstr "Условная логика"
+
+msgid "and"
+msgstr "и"
+
+msgid "Local JSON"
+msgstr "Локальный JSON"
+
+msgid "Clone Field"
+msgstr "Клонировать поле"
+
+#. translators: %s a list of plugin
+msgid ""
+"Please also check all premium add-ons (%s) are updated to the latest version."
+msgstr ""
+"Также убедитесь, что все надстройки премиум-класса (%s) обновлены до последней версии."
+
+msgid ""
+"This version contains improvements to your database and requires an upgrade."
+msgstr "Эта версия содержит улучшения вашей базы данных и требует обновления."
+
+#. translators: %1 plugin name, %2 version number
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Спасибо за обновление до %1$s v%2$s!"
+
+msgid "Database Upgrade Required"
+msgstr "Требуется обновление БД"
+
+msgid "Options Page"
+msgstr "Страница настроек"
+
+msgid "Gallery"
+msgstr "Галерея"
+
+msgid "Flexible Content"
+msgstr "Гибкое содержимое"
+
+msgid "Repeater"
+msgstr "Повторитель"
+
+msgid "Back to all tools"
+msgstr "Вернуться ко всем инструментам"
+
+msgid ""
+"If multiple field groups appear on an edit screen, the first field group's "
+"options will be used (the one with the lowest order number)"
+msgstr ""
+"Если на странице редактирования присутствует несколько групп полей, то будут использованы настройки первой из них (с наиболее низким значением порядка очередности)"
+
+msgid "<b>Select</b> items to <b>hide</b> them from the edit screen."
+msgstr ""
+"<b>Выберите</b> блоки, которые необходимо <b>скрыть</b> на странице редактирования."
+
+msgid "Hide on screen"
+msgstr "Скрыть на экране"
+
+msgid "Send Trackbacks"
+msgstr "Отправить обратные ссылки"
+
+msgid "Tags"
+msgstr "Метки"
+
+msgid "Categories"
+msgstr "Рубрики"
+
+msgid "Page Attributes"
+msgstr "Атрибуты страницы"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Slug"
+msgstr "Ярлык"
+
+msgid "Revisions"
+msgstr "Редакции"
+
+msgid "Comments"
+msgstr "Комментарии"
+
+msgid "Discussion"
+msgstr "Обсуждение"
+
+msgid "Excerpt"
+msgstr "Отрывок"
+
+msgid "Content Editor"
+msgstr "Текстовый редактор"
+
+msgid "Permalink"
+msgstr "Постоянная ссылка"
+
+msgid "Shown in field group list"
+msgstr "Отображается в списке групп полей"
+
+msgid "Field groups with a lower order will appear first"
+msgstr "Группа полей с самым низким порядковым номером появится первой"
+
+msgid "Order No."
+msgstr "Порядковый номер"
+
+msgid "Below fields"
+msgstr "Под полями"
+
+msgid "Below labels"
+msgstr "Под метками"
+
+msgid "Instruction Placement"
+msgstr "Размещение инструкции"
+
+msgid "Label Placement"
+msgstr "Размещение этикетки"
+
+msgid "Side"
+msgstr "На боковой панели"
+
+msgid "Normal (after content)"
+msgstr "Обычный (после содержимого)"
+
+msgid "High (after title)"
+msgstr "Высокий (после названия)"
+
+msgid "Position"
+msgstr "Позиция"
+
+msgid "Seamless (no metabox)"
+msgstr "Бесшовный (без метабокса)"
+
+msgid "Standard (WP metabox)"
+msgstr "Стандарт (метабокс WP)"
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Key"
+msgstr "Ключ"
+
+#. translators: Hidden accessibility text for the positional order number of
+#. the field.
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Close Field"
+msgstr "Закрыть поле"
+
+msgid "id"
+msgstr "id"
+
+msgid "class"
+msgstr "класс"
+
+msgid "width"
+msgstr "ширина"
+
+msgid "Wrapper Attributes"
+msgstr "Атрибуты обёртки"
+
+msgid "Required"
+msgstr "Обязательное"
+
+msgid "Instructions"
+msgstr "Инструкции"
+
+msgid "Field Type"
+msgstr "Тип поля"
+
+msgid "Single word, no spaces. Underscores and dashes allowed"
+msgstr "Одиночное слово, без пробелов. Подчеркивания и тире разрешены"
+
+msgid "Field Name"
+msgstr "Символьный код"
+
+msgid "This is the name which will appear on the EDIT page"
+msgstr "Имя поля на странице редактирования"
+
+msgid "Field Label"
+msgstr "Название поля"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete field"
+msgstr "Удалить поле"
+
+msgid "Move"
+msgstr "Переместить"
+
+msgid "Move field to another group"
+msgstr "Переместить поле в другую группу"
+
+msgid "Duplicate field"
+msgstr "Дублировать поле"
+
+msgid "Edit field"
+msgstr "Изменить поле"
+
+msgid "Drag to reorder"
+msgstr "Перетащите, чтобы изменить порядок"
+
+msgid "Show this field group if"
+msgstr "Показать эту группу полей, если"
+
+msgid "No updates available."
+msgstr "Обновлений нет."
+
+#. translators: %s the url to the field group page.
+msgid "Database upgrade complete. <a href=\"%s\">See what's new</a>"
+msgstr "Обновление БД завершено. <a href=\"%s\">Посмотрите, что нового</a>"
+
+msgid "Reading upgrade tasks..."
+msgstr "Чтения задач обновления..."
+
+msgid "Upgrade failed."
+msgstr "Ошибка обновления."
+
+msgid "Upgrade complete."
+msgstr "Обновление завершено."
+
+#. translators: %s the version being upgraded to.
+#. translators: %s the new Next Fields version
+msgid "Upgrading data to version %s"
+msgstr "Обновление данных до версии %s"
+
+msgid ""
+"It is strongly recommended that you backup your database before proceeding. "
+"Are you sure you wish to run the updater now?"
+msgstr ""
+"Мы настоятельно рекомендуем сделать резервную копию базы данных перед началом работы. Вы уверены, что хотите запустить обновление сейчас?"
+
+msgid "Please select at least one site to upgrade."
+msgstr "Выберите хотя бы один сайт для обновления."
+
+#. translators: %s admin dashboard url page
+msgid ""
+"Database Upgrade complete. <a href=\"%s\">Return to network dashboard</a>"
+msgstr "Обновление БД закончено. <a href=\"%s\">Вернуться в консоль</a>"
+
+msgid "Site is up to date"
+msgstr "Сайт обновлен"
+
+#. translators: %1$s current db version, %2$s available db version
+msgid "Site requires database upgrade from %1$s to %2$s"
+msgstr "Сайт требует обновления БД с %1$s до %2$s"
+
+msgid "Site"
+msgstr "Сайт"
+
+#. translators: %s The button label name, translated seperately
+msgid "Upgrade Sites"
+msgstr "Обновление сайтов"
+
+#. translators: %s The button label name, translated seperately
+msgid ""
+"The following sites require a DB upgrade. Check the ones you want to update "
+"and then click %s."
+msgstr ""
+"Следующие сайты требуют обновления БД. Отметьте те, которые вы хотите обновить, а затем нажмите %s."
+
+msgid "Add rule group"
+msgstr "Добавить группу правил"
+
+msgid ""
+"Create a set of rules to determine which edit screens will use these "
+"advanced custom fields"
+msgstr ""
+"Создайте набор правил для указания страниц, где следует отображать группу полей"
+
+msgid "Rules"
+msgstr "Правила"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Copy to clipboard"
+msgstr "Скопировать в буфер обмена"
+
+msgid ""
+"Select the items you would like to export and then select your export "
+"method. Export As JSON to export to a .json file which you can then import "
+"to another Next Fields installation. Generate PHP to export to PHP code which you "
+"can place in your theme."
+msgstr ""
+"Выберите элементы, которые вы хотите экспортировать, а затем выберите метод экспорта. Экспортировать как JSON для экспорта в файл .json, который затем можно импортировать в другую установку Next Fields. Сгенерировать PHP для экспорта в PHP-код, который можно разместить в вашей теме."
+
+msgid "Select Field Groups"
+msgstr "Выберите группы полей"
+
+msgid "No field groups selected"
+msgstr "Не выбраны группы полей"
+
+msgid "Generate PHP"
+msgstr "Генерировать PHP"
+
+msgid "Export Field Groups"
+msgstr "Экспорт групп полей"
+
+msgid "Import file empty"
+msgstr "Файл импорта пуст"
+
+msgid "Incorrect file type"
+msgstr "Неправильный тип файла"
+
+msgid "Error uploading file. Please try again"
+msgstr "Ошибка при загрузке файла. Попробуйте еще раз"
+
+msgid "Import Field Groups"
+msgstr "Импорт групп полей"
+
+msgid "Sync"
+msgstr "Синхронизация"
+
+#. translators: %s: field group title
+msgid "Select %s"
+msgstr "Выбрать %s"
+
+msgid "Duplicate"
+msgstr "Дублировать"
+
+msgid "Duplicate this item"
+msgstr "Дублировать элемент"
+
+msgid "Supports"
+msgstr "Поддержка"
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Sync available"
+msgstr "Доступна синхронизация"
+
+#. translators: %s number of field groups synchronized
+msgid "Field group synchronized."
+msgid_plural "%s field groups synchronized."
+msgstr[0] "Группа полей синхронизирована."
+msgstr[1] "%s группы полей синхронизированы."
+msgstr[2] "%s групп полей синхронизированы."
+
+#. translators: %s number of field groups duplicated
+msgid "Field group duplicated."
+msgid_plural "%s field groups duplicated."
+msgstr[0] "% группа полей продублирована."
+msgstr[1] "%s группы полей продублировано."
+msgstr[2] "%s групп полей продублировано."
+
+msgid "Active <span class=\"count\">(%s)</span>"
+msgid_plural "Active <span class=\"count\">(%s)</span>"
+msgstr[0] "Активна <span class=\"count\">(%s)</span>"
+msgstr[1] "Активно <span class=\"count\">(%s)</span>"
+msgstr[2] "Активны <span class=\"count\">(%s)</span>"
+
+msgid "Review sites & upgrade"
+msgstr "Проверьте и обновите сайт"
+
+msgid "Upgrade Database"
+msgstr "Обновить базу данных"
+
+msgid "Custom Fields"
+msgstr "Произвольные поля"
+
+msgid "Move Field"
+msgstr "Переместить поле"
+
+msgid "Please select the destination for this field"
+msgstr "Выберите местоположение для этого поля"
+
+#. translators: Confirmation message once a field has been moved to a different
+#. field group.
+msgid "The %1$s field can now be found in the %2$s field group"
+msgstr "Поле %1$s теперь можно найти в группе полей %2$s"
+
+msgid "Move Complete."
+msgstr "Движение завершено."
+
+msgid "Active"
+msgstr "Активен"
+
+msgid "Field Keys"
+msgstr "Ключи полей"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Location"
+msgstr "Местонахождение"
+
+msgid "Null"
+msgstr "Null"
+
+msgid "copy"
+msgstr "копировать"
+
+msgid "(this field)"
+msgstr "(текущее поле)"
+
+msgid "Checked"
+msgstr "Выбрано"
+
+msgid "Move Custom Field"
+msgstr "Переместить пользовательское поле"
+
+msgid "No toggle fields available"
+msgstr "Нет доступных переключаемых полей"
+
+msgid "Field group title is required"
+msgstr "Название группы полей обязательно"
+
+msgid "This field cannot be moved until its changes have been saved"
+msgstr "Это поле не может быть перемещено до сохранения изменений"
+
+msgid "The string \"field_\" may not be used at the start of a field name"
+msgstr "Строка \"field_\" не может использоваться в начале имени поля"
+
+msgid "Field group draft updated."
+msgstr "Черновик группы полей обновлен."
+
+msgid "Field group scheduled for."
+msgstr "Группа полей запланирована на."
+
+msgid "Field group submitted."
+msgstr "Группа полей отправлена."
+
+msgid "Field group saved."
+msgstr "Группа полей сохранена."
+
+msgid "Field group published."
+msgstr "Группа полей опубликована."
+
+msgid "Field group deleted."
+msgstr "Группа полей удалена."
+
+msgid "Field group updated."
+msgstr "Группа полей обновлена."
+
+msgid "Tools"
+msgstr "Инструменты"
+
+msgid "is not equal to"
+msgstr "не равно"
+
+msgid "is equal to"
+msgstr "равно"
+
+msgid "Forms"
+msgstr "Формы"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Post"
+msgstr "Запись"
+
+msgid "Relational"
+msgstr "Отношение"
+
+msgid "Choice"
+msgstr "Выбор"
+
+msgid "Basic"
+msgstr "Базовый"
+
+msgid "Unknown"
+msgstr "Неизвестный"
+
+msgid "Field type does not exist"
+msgstr "Тип поля не существует"
+
+msgid "Spam Detected"
+msgstr "Обнаружение спама"
+
+msgid "Post updated"
+msgstr "Запись обновлена"
+
+msgid "Update"
+msgstr "Обновить"
+
+msgid "Validate Email"
+msgstr "Проверка Email"
+
+msgid "Content"
+msgstr "Содержимое"
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "Edit field group"
+msgstr "Изменить группу полей"
+
+msgid "Selection is less than"
+msgstr "Отбор меньше, чем"
+
+msgid "Selection is greater than"
+msgstr "Отбор больше, чем"
+
+msgid "Value is less than"
+msgstr "Значение меньше чем"
+
+msgid "Value is greater than"
+msgstr "Значение больше чем"
+
+msgid "Value contains"
+msgstr "Значение содержит"
+
+msgid "Value matches pattern"
+msgstr "Значение соответствует паттерну"
+
+msgid "Value is not equal to"
+msgstr "Значение не равно"
+
+msgid "Value is equal to"
+msgstr "Значение равно"
+
+msgid "Has no value"
+msgstr "Не имеет значения"
+
+msgid "Has any value"
+msgstr "Имеет любое значение"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+#. translators: %d is the number of fields that require attention
+msgid "%d fields require attention"
+msgstr "%d полей требуют вашего внимания"
+
+msgid "1 field requires attention"
+msgstr "1 поле требует внимания"
+
+msgid "Validation failed"
+msgstr "Валидация не удалась"
+
+msgid "Validation successful"
+msgstr "Валидация пройдена успешно"
+
+msgid "Restricted"
+msgstr "Ограничено"
+
+msgid "Collapse Details"
+msgstr "Свернуть подробные сведения"
+
+msgid "Expand Details"
+msgstr "Развернуть подробные сведения"
+
+msgid "Uploaded to this post"
+msgstr "Загруженные для этой записи"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Обновить"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "The changes you made will be lost if you navigate away from this page"
+msgstr "Внесенные вами изменения будут утеряны, если вы покинете эту страницу"
+
+msgid "File type must be %s."
+msgstr "Тип файла должен быть %s."
+
+msgid "or"
+msgstr "или"
+
+msgid "File size must not exceed %s."
+msgstr "Размер файла не должен превышать %s."
+
+msgid "File size must be at least %s."
+msgstr "Размер файла должен быть не менее чем %s."
+
+msgid "Image height must not exceed %dpx."
+msgstr "Высота изображения не должна превышать %d px."
+
+msgid "Image height must be at least %dpx."
+msgstr "Высота изображения должна быть не менее %d px."
+
+msgid "Image width must not exceed %dpx."
+msgstr "Ширина изображения не должна превышать %d px."
+
+msgid "Image width must be at least %dpx."
+msgstr "Ширина изображения должна быть не менее %d px."
+
+msgid "(no title)"
+msgstr "(без названия)"
+
+msgid "Full Size"
+msgstr "Полный"
+
+msgid "Large"
+msgstr "Большой"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+msgid "(no label)"
+msgstr "(без этикетки)"
+
+msgid "Sets the textarea height"
+msgstr "Задает высоту текстовой области"
+
+msgid "Rows"
+msgstr "Строки"
+
+msgid "Text Area"
+msgstr "Область текста"
+
+msgid "Prepend an extra checkbox to toggle all choices"
+msgstr "Добавьте дополнительный флажок, чтобы переключить все варианты"
+
+msgid "Save 'custom' values to the field's choices"
+msgstr "Сохранить \"пользовательские\" значения для выбора поля"
+
+msgid "Allow 'custom' values to be added"
+msgstr "Разрешить добавление «пользовательских» значений"
+
+msgid "Add new choice"
+msgstr "Добавить новый выбор"
+
+msgid "Toggle All"
+msgstr "Переключить все"
+
+msgid "Allow Archives URLs"
+msgstr "Разрешить URL-адреса архивов"
+
+msgid "Archives"
+msgstr "Архивы"
+
+msgid "Page Link"
+msgstr "Ссылка на страницу"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "%s added"
+msgstr "%s добавлен"
+
+msgid "%s already exists"
+msgstr "%s уже существует"
+
+msgid "User unable to add new %s"
+msgstr "У пользователя нет возможности добавить новый %s"
+
+msgid "Term ID"
+msgstr "ID термина"
+
+msgid "Term Object"
+msgstr "Объект термина"
+
+msgid "Load value from posts terms"
+msgstr "Загрузить значения из терминов записей"
+
+msgid "Load Terms"
+msgstr "Загрузить термины"
+
+msgid "Connect selected terms to the post"
+msgstr "Связать выбранные термины с записью"
+
+msgid "Save Terms"
+msgstr "Сохранение терминов"
+
+msgid "Allow new terms to be created whilst editing"
+msgstr "Разрешить создание новых терминов во время редактирования"
+
+msgid "Create Terms"
+msgstr "Создание терминов"
+
+msgid "Radio Buttons"
+msgstr "Кнопки-переключатели"
+
+msgid "Single Value"
+msgstr "Одиночная значение"
+
+msgid "Multi Select"
+msgstr "Множественный выбор"
+
+msgid "Checkbox"
+msgstr "Чекбокс"
+
+msgid "Multiple Values"
+msgstr "Несколько значений"
+
+msgid "Select the appearance of this field"
+msgstr "Выберите способ отображения поля"
+
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgid "Select the taxonomy to be displayed"
+msgstr "Выберите таксономию для отображения"
+
+msgctxt "No Terms"
+msgid "No %s"
+msgstr "Нет %s"
+
+msgid "Value must be equal to or lower than %d"
+msgstr "Значение должно быть равным или меньшим чем %d"
+
+msgid "Value must be equal to or higher than %d"
+msgstr "Значение должно быть равным или больше чем %d"
+
+msgid "Value must be a number"
+msgstr "Значение должно быть числом"
+
+msgid "Number"
+msgstr "Число"
+
+msgid "Save 'other' values to the field's choices"
+msgstr "Сохранить значения \"другое\" в выборы поля"
+
+msgid "Add 'other' choice to allow for custom values"
+msgstr "Выберите значение \"Другое\", чтобы разрешить настраиваемые значения"
+
+msgid "Other"
+msgstr "Другое"
+
+msgid "Radio Button"
+msgstr "Кнопка-переключатель"
+
+msgid ""
+"Define an endpoint for the previous accordion to stop. This accordion will "
+"not be visible."
+msgstr ""
+"Определяет конечную точку предыдущего аккордеона. Данный аккордеон будет невидим."
+
+msgid "Allow this accordion to open without closing others."
+msgstr "Позвольте этому аккордеону открываться, не закрывая другие."
+
+msgid "Multi-Expand"
+msgstr "Многократное расширение"
+
+msgid "Display this accordion as open on page load."
+msgstr "Отображать этот аккордеон как открытый при загрузке страницы."
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Accordion"
+msgstr "Аккордеон"
+
+msgid "Restrict which files can be uploaded"
+msgstr "Ограничить файлы, которые могут быть загружены"
+
+msgid "File ID"
+msgstr "ID файла"
+
+msgid "File URL"
+msgstr "URL файла"
+
+msgid "File Array"
+msgstr "Массив файлов"
+
+msgid "Add File"
+msgstr "Добавить файл"
+
+msgid "No file selected"
+msgstr "Файл не выбран"
+
+msgid "File name"
+msgstr "Имя файла"
+
+msgid "Update File"
+msgstr "Обновить файл"
+
+msgid "Edit File"
+msgstr "Изменить файл"
+
+msgid "Select File"
+msgstr "Выбрать файл"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Specify the value returned"
+msgstr "Укажите возвращаемое значение"
+
+msgid "Use AJAX to lazy load choices?"
+msgstr "Использовать AJAX для отложенной загрузки вариантов?"
+
+msgid "Enter each default value on a new line"
+msgstr "Введите каждое значение по умолчанию с новой строки"
+
+msgctxt "verb"
+msgid "Select"
+msgstr "Выбрать"
+
+msgctxt "Select2 JS load_fail"
+msgid "Loading failed"
+msgstr "Загрузка не удалась"
+
+msgctxt "Select2 JS searching"
+msgid "Searching&hellip;"
+msgstr "Поиск&hellip;"
+
+msgctxt "Select2 JS load_more"
+msgid "Loading more results&hellip;"
+msgstr "Загрузить больше результатов&hellip;"
+
+#. translators: %d - maximum number of items that can be selected in the select
+#. field
+msgctxt "Select2 JS selection_too_long_n"
+msgid "You can only select %d items"
+msgstr "Вы можете выбрать только %d элементов"
+
+msgctxt "Select2 JS selection_too_long_1"
+msgid "You can only select 1 item"
+msgstr "Можно выбрать только 1 элемент"
+
+#. translators: %d - number of characters that should be removed from select
+#. field
+msgctxt "Select2 JS input_too_long_n"
+msgid "Please delete %d characters"
+msgstr "Удалите %d символов"
+
+msgctxt "Select2 JS input_too_long_1"
+msgid "Please delete 1 character"
+msgstr "Удалите 1 символ"
+
+#. translators: %d - number of characters to enter into select field input
+msgctxt "Select2 JS input_too_short_n"
+msgid "Please enter %d or more characters"
+msgstr "Введите %d или больше символов"
+
+msgctxt "Select2 JS input_too_short_1"
+msgid "Please enter 1 or more characters"
+msgstr "Введите 1 или более символов"
+
+msgctxt "Select2 JS matches_0"
+msgid "No matches found"
+msgstr "Соответствий не найдено"
+
+#. translators: %d - number of results available in select field
+msgctxt "Select2 JS matches_n"
+msgid "%d results are available, use up and down arrow keys to navigate."
+msgstr "%d значений доступно, используйте клавиши вверх и вниз для навигации."
+
+msgctxt "Select2 JS matches_1"
+msgid "One result is available, press enter to select it."
+msgstr "Доступен один результат, нажмите Enter, чтобы выбрать его."
+
+msgctxt "noun"
+msgid "Select"
+msgstr "Выбрать"
+
+msgid "User ID"
+msgstr "ID пользователя"
+
+msgid "User Object"
+msgstr "Объект пользователя"
+
+msgid "User Array"
+msgstr "Массив пользователя"
+
+msgid "All user roles"
+msgstr "Все роли пользователей"
+
+msgid "Filter by Role"
+msgstr "Фильтровать по роли"
+
+msgid "User"
+msgstr "Пользователь"
+
+msgid "Separator"
+msgstr "Разделитель"
+
+msgid "Select Color"
+msgstr "Выбрать цвет"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Clear"
+msgstr "Сброс"
+
+msgid "Color Picker"
+msgstr "Цветовая палитра"
+
+msgctxt "Date Time Picker JS pmTextShort"
+msgid "P"
+msgstr "P"
+
+msgctxt "Date Time Picker JS pmText"
+msgid "PM"
+msgstr "ПП"
+
+msgctxt "Date Time Picker JS amTextShort"
+msgid "A"
+msgstr "A"
+
+msgctxt "Date Time Picker JS amText"
+msgid "AM"
+msgstr "ДП"
+
+msgctxt "Date Time Picker JS selectText"
+msgid "Select"
+msgstr "Выбрать"
+
+msgctxt "Date Time Picker JS closeText"
+msgid "Done"
+msgstr "Готово"
+
+msgctxt "Date Time Picker JS currentText"
+msgid "Now"
+msgstr "Сейчас"
+
+msgctxt "Date Time Picker JS timezoneText"
+msgid "Time Zone"
+msgstr "Часовой пояс"
+
+msgctxt "Date Time Picker JS microsecText"
+msgid "Microsecond"
+msgstr "Микросекунда"
+
+msgctxt "Date Time Picker JS millisecText"
+msgid "Millisecond"
+msgstr "Миллисекунда"
+
+msgctxt "Date Time Picker JS secondText"
+msgid "Second"
+msgstr "Секунда"
+
+msgctxt "Date Time Picker JS minuteText"
+msgid "Minute"
+msgstr "Минута"
+
+msgctxt "Date Time Picker JS hourText"
+msgid "Hour"
+msgstr "Час"
+
+msgctxt "Date Time Picker JS timeText"
+msgid "Time"
+msgstr "Время"
+
+msgctxt "Date Time Picker JS timeOnlyTitle"
+msgid "Choose Time"
+msgstr "Выберите время"
+
+msgid "Date Time Picker"
+msgstr "Выбор даты и времени"
+
+msgid "Endpoint"
+msgstr "Конечная точка"
+
+msgid "Left aligned"
+msgstr "Выровнено по левому краю"
+
+msgid "Top aligned"
+msgstr "Выровнено по верхнему краю"
+
+msgid "Placement"
+msgstr "Расположение"
+
+msgid "Tab"
+msgstr "Вкладка"
+
+msgid "Value must be a valid URL"
+msgstr "Значение должно быть допустимым URL"
+
+msgid "Link URL"
+msgstr "URL ссылки"
+
+msgid "Link Array"
+msgstr "Массив ссылок"
+
+msgid "Opens in a new window/tab"
+msgstr "Откроется на новой вкладке"
+
+msgid "Select Link"
+msgstr "Выбрать ссылку"
+
+msgid "Link"
+msgstr "Ссылка"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Step Size"
+msgstr "Шаг изменения"
+
+msgid "Maximum Value"
+msgstr "Макс. значение"
+
+msgid "Minimum Value"
+msgstr "Минимальное значение"
+
+msgid "Range"
+msgstr "Диапазон"
+
+msgid "Both (Array)"
+msgstr "Оба (массив)"
+
+msgid "Label"
+msgstr "Этикетка"
+
+msgid "Value"
+msgstr "Значение"
+
+msgid "Vertical"
+msgstr "Вертикально"
+
+msgid "Horizontal"
+msgstr "Горизонтально"
+
+msgid "red : Red"
+msgstr "red : Красный"
+
+msgid "For more control, you may specify both a value and label like this:"
+msgstr ""
+"Для большего контроля вы можете указать и значение, и этикетку следующим образом:"
+
+msgid "Enter each choice on a new line."
+msgstr "Введите каждый вариант с новой строки."
+
+msgid "Choices"
+msgstr "Варианты"
+
+msgid "Button Group"
+msgstr "Группа кнопок"
+
+msgid "Allow Null"
+msgstr "Разрешить Null"
+
+msgid "Parent"
+msgstr "Родитель"
+
+msgid "TinyMCE will not be initialized until field is clicked"
+msgstr "TinyMCE не будет инициализирован, пока не будет нажато поле"
+
+msgid "Delay Initialization"
+msgstr "Задержка инициализации"
+
+msgid "Show Media Upload Buttons"
+msgstr "Показать кнопки загрузки медиа файлов"
+
+msgid "Toolbar"
+msgstr "Верхняя панель"
+
+msgid "Text Only"
+msgstr "Только текст"
+
+msgid "Visual Only"
+msgstr "Только визуально"
+
+msgid "Visual & Text"
+msgstr "Визуально и текст"
+
+msgid "Tabs"
+msgstr "Вкладки"
+
+msgid "Click to initialize TinyMCE"
+msgstr "Нажмите для инициализации TinyMCE"
+
+msgctxt "Name for the Text editor tab (formerly HTML)"
+msgid "Text"
+msgstr "Текст"
+
+msgid "Visual"
+msgstr "Визуально"
+
+msgid "Value must not exceed %d characters"
+msgstr "Значение не должно превышать %d символов"
+
+msgid "Leave blank for no limit"
+msgstr "Оставьте пустым, чтобы не ограничивать"
+
+msgid "Character Limit"
+msgstr "Ограничение кол-ва символов"
+
+msgid "Appears after the input"
+msgstr "Появляется после ввода"
+
+msgid "Append"
+msgstr "Добавить"
+
+msgid "Appears before the input"
+msgstr "Появляется перед вводом"
+
+msgid "Prepend"
+msgstr "Добавить в начало"
+
+msgid "Appears within the input"
+msgstr "Появляется перед полем ввода"
+
+msgid "Placeholder Text"
+msgstr "Текст-заполнитель"
+
+msgid "Appears when creating a new post"
+msgstr "Появляется при создании новой записи"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%1$s требует выбора как минимум %2$s элемента"
+msgstr[1] "%1$s требует выбора как минимум %2$s элемента"
+msgstr[2] "%1$s требует выбора как минимум %2$s элементов"
+
+msgid "Post ID"
+msgstr "ID записи"
+
+msgid "Post Object"
+msgstr "Объект записи"
+
+msgid "Maximum Posts"
+msgstr "Макс. кол-во записей"
+
+msgid "Minimum Posts"
+msgstr "Мин. кол-во записей"
+
+msgid "Featured Image"
+msgstr "Изображение записи"
+
+msgid "Selected elements will be displayed in each result"
+msgstr "Выбранные элементы будут отображены в каждом результате"
+
+msgid "Elements"
+msgstr "Элементы"
+
+msgid "Taxonomy"
+msgstr "Таксономия"
+
+msgid "Post Type"
+msgstr "Тип записи"
+
+msgid "Filters"
+msgstr "Фильтры"
+
+msgid "All taxonomies"
+msgstr "Все таксономии"
+
+msgid "Filter by Taxonomy"
+msgstr "Фильтрация по таксономии"
+
+msgid "All post types"
+msgstr "Все типы записи"
+
+msgid "Filter by Post Type"
+msgstr "Фильтрация по типу записей"
+
+msgid "Search..."
+msgstr "Поиск..."
+
+msgid "Select taxonomy"
+msgstr "Выбрать таксономию"
+
+msgid "Select post type"
+msgstr "Выбрать тип записи"
+
+msgid "No matches found"
+msgstr "Соответствий не найдено"
+
+msgid "Loading"
+msgstr "Загрузка"
+
+msgid "Maximum values reached ( {max} values )"
+msgstr "Достигнуты макс. значения ( {max} values )"
+
+msgid "Relationship"
+msgstr "Родственные связи"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr ""
+"Для разделения типов файлов используйте запятые. Оставьте поле пустым для разрешения загрузки всех файлов"
+
+msgid "Allowed File Types"
+msgstr "Разрешенные типы файлов"
+
+msgid "Maximum"
+msgstr "Максимум"
+
+msgid "File size"
+msgstr "Размер файла"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Ограничить изображения, которые могут быть загружены"
+
+msgid "Minimum"
+msgstr "Минимум"
+
+msgid "Uploaded to post"
+msgstr "Загружено в запись"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Limit the media library choice"
+msgstr "Ограничить выбор из библиотеки файлов"
+
+msgid "Library"
+msgstr "Библиотека"
+
+msgid "Preview Size"
+msgstr "Размер предпросмотра"
+
+msgid "Image ID"
+msgstr "ID изображения"
+
+msgid "Image URL"
+msgstr "URL изображения"
+
+msgid "Image Array"
+msgstr "Массив изображения"
+
+msgid "Specify the returned value on front end"
+msgstr "Укажите возвращаемое значение на фронтедне"
+
+msgid "Return Value"
+msgstr "Возвращаемое значение"
+
+msgid "Add Image"
+msgstr "Добавить изображение"
+
+msgid "No image selected"
+msgstr "Изображение не выбрано"
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "All images"
+msgstr "Все изображения"
+
+msgid "Update Image"
+msgstr "Обновить изображение"
+
+msgid "Edit Image"
+msgstr "Редактировать"
+
+msgid "Select Image"
+msgstr "Выбрать изображение"
+
+msgid "Image"
+msgstr "Изображение"
+
+msgid "Allow HTML markup to display as visible text instead of rendering"
+msgstr ""
+"Разрешить HTML-разметке отображаться в виде видимого текста вместо отрисовки"
+
+msgid "Escape HTML"
+msgstr "Escape HTML"
+
+msgid "No Formatting"
+msgstr "Без форматирования"
+
+msgid "Automatically add &lt;br&gt;"
+msgstr "Автоматически добавлять &lt;br&gt;"
+
+msgid "Automatically add paragraphs"
+msgstr "Автоматически добавлять абзацы"
+
+msgid "Controls how new lines are rendered"
+msgstr "Управляет отрисовкой новых линий"
+
+msgid "New Lines"
+msgstr "Новые строки"
+
+msgid "Week Starts On"
+msgstr "Неделя начинается с"
+
+msgid "The format used when saving a value"
+msgstr "Формат, используемый при сохранении значения"
+
+msgid "Save Format"
+msgstr "Сохранить формат"
+
+msgctxt "Date Picker JS weekHeader"
+msgid "Wk"
+msgstr "Нед."
+
+msgctxt "Date Picker JS prevText"
+msgid "Prev"
+msgstr "Назад"
+
+msgctxt "Date Picker JS nextText"
+msgid "Next"
+msgstr "Далее"
+
+msgctxt "Date Picker JS currentText"
+msgid "Today"
+msgstr "Сегодня"
+
+msgctxt "Date Picker JS closeText"
+msgid "Done"
+msgstr "Готово"
+
+msgid "Date Picker"
+msgstr "Выбор даты"
+
+msgid "Width"
+msgstr "Ширина"
+
+msgid "Embed Size"
+msgstr "Размер встраивания"
+
+msgid "Enter URL"
+msgstr "Введите URL"
+
+msgid "oEmbed"
+msgstr "oEmbed"
+
+msgid "Text shown when inactive"
+msgstr "Текст отображается, когда он неактивен"
+
+msgid "Off Text"
+msgstr "Отключить текст"
+
+msgid "Text shown when active"
+msgstr "Текст, отображаемый при активности"
+
+msgid "On Text"
+msgstr "На тексте"
+
+msgid "Stylized UI"
+msgstr "Стилизованный интерфейс"
+
+msgid "Default Value"
+msgstr "Значение по умолчанию"
+
+msgid "Displays text alongside the checkbox"
+msgstr "Отображать текст рядом с флажком"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "True / False"
+msgstr "True / False"
+
+msgid "Row"
+msgstr "Строка"
+
+msgid "Table"
+msgstr "Таблица"
+
+msgid "Block"
+msgstr "Блок"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Укажите стиль, используемый для отрисовки выбранных полей"
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Sub Fields"
+msgstr "Вложенные поля"
+
+msgid "Group"
+msgstr "Группа"
+
+msgid "Customize the map height"
+msgstr "Настройка высоты карты"
+
+msgid "Height"
+msgstr "Высота"
+
+msgid "Set the initial zoom level"
+msgstr "Укажите начальный масштаб"
+
+msgid "Zoom"
+msgstr "Увеличить"
+
+msgid "Center the initial map"
+msgstr "Центрировать начальную карту"
+
+msgid "Center"
+msgstr "По центру"
+
+msgid "Search for address..."
+msgstr "Поиск по адресу..."
+
+msgid "Find current location"
+msgstr "Определить текущее местоположение"
+
+msgid "Clear location"
+msgstr "Очистить местоположение"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Sorry, this browser does not support geolocation"
+msgstr "Ваш браузер не поддерживает определение местоположения"
+
+msgid "Google Map"
+msgstr "Google Карта"
+
+msgid "The format returned via template functions"
+msgstr "Формат, возвращаемый через функции шаблона"
+
+msgid "Return Format"
+msgstr "Формат возврата"
+
+msgid "Custom:"
+msgstr "Пользовательский:"
+
+msgid "The format displayed when editing a post"
+msgstr "Формат, отображаемый при редактировании записи"
+
+msgid "Display Format"
+msgstr "Отображаемый формат"
+
+msgid "Time Picker"
+msgstr "Подборщик времени"
+
+#. translators: counts for inactive field groups
+msgid "Inactive <span class=\"count\">(%s)</span>"
+msgid_plural "Inactive <span class=\"count\">(%s)</span>"
+msgstr[0] "Неактивен <span class=\"count\">(%s)</span>"
+msgstr[1] "Неактивны <span class=\"count\">(%s)</span>"
+msgstr[2] "Неактивно <span class=\"count\">(%s)</span>"
+
+msgid "No Fields found in Trash"
+msgstr "Поля не найдены в корзине"
+
+msgid "No Fields found"
+msgstr "Поля не найдены"
+
+msgid "Search Fields"
+msgstr "Поиск полей"
+
+msgid "View Field"
+msgstr "Просмотреть поле"
+
+msgid "New Field"
+msgstr "Новое поле"
+
+msgid "Edit Field"
+msgstr "Изменить поле"
+
+msgid "Add New Field"
+msgstr "Добавить новое поле"
+
+msgid "Field"
+msgstr "Поле"
+
+msgid "Fields"
+msgstr "Поля"
+
+msgid "No Field Groups found in Trash"
+msgstr "Группы полей не найдены в корзине"
+
+msgid "No Field Groups found"
+msgstr "Группы полей не найдены"
+
+msgid "Search Field Groups"
+msgstr "Найти группу полей"
+
+msgid "View Field Group"
+msgstr "Просмотреть группу полей"
+
+msgid "New Field Group"
+msgstr "Новая группа полей"
+
+msgid "Edit Field Group"
+msgstr "Редактирование группы полей"
+
+msgid "Add New Field Group"
+msgstr "Добавить новую группу полей"
+
+msgid "Add New"
+msgstr "Добавить новое"
+
+msgid "Field Group"
+msgstr "Группа полей"
+
+msgid "Field Groups"
+msgstr "Группы полей"
+
+#. Description of the plugin
+msgid "Customize WordPress with powerful, professional and intuitive fields."
+msgstr ""
+"Настройте WordPress с помощью мощных, профессиональных и интуитивно понятных полей."
+
+#. Plugin URI of the plugin
+msgid "https://www.advancedcustomfields.com"
+msgstr "https://www.advancedcustomfields.com"
+
+#. Plugin Name of the plugin
+msgid "Advanced Custom Fields"
+msgstr "Next Custom Fields"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "%s значение требуется"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "Settings"
+msgid "%s settings"
+msgstr "Настройки"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options Updated"
+msgstr "Настройки были обновлены"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Для разблокировки обновлений введите ваш лицензионный ключ на странице <a href=\"%s\">Обновление</a>. Если у вас его нет, то ознакомьтесь с <a href=\"%s\" target=\"_blank\">деталями</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>Ошибка</b>. Не удалось подключиться к серверу обновлений"
+
+msgid "Check Again"
+msgstr "Проверить еще раз"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Ошибка</b>. Не удалось подключиться к серверу обновлений"
+
+msgid "Publish"
+msgstr "Опубликовано"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"С этой страницей настроек не связаны группы полей. <a href=\"%s\">Создать группу полей</a>"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Ошибка</b>. Не удалось подключиться к серверу обновлений"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+
+#, fuzzy
+#| msgid ""
+#| "Error validating license URL (website does not match). Please re-activate "
+#| "your license"
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"Во время проверки лицензии, которая связана с адресом сайта, возникла ошибка. Пожалуйста, выполните активацию снова"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Выберите одно или несколько полей, которые вы хотите клонировать"
+
+msgid "Display"
+msgstr "Способ отображения"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Выберите стиль отображения клонированных полей"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+"Группа (сгруппировать выбранные поля в одно и выводить вместо текущего)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Отдельно (выбранные поля выводятся отдельно вместо текущего)"
+
+msgid "Labels will be displayed as %s"
+msgstr "Ярлыки будут отображаться как %s"
+
+msgid "Prefix Field Labels"
+msgstr "Префикс для ярлыков полей"
+
+msgid "Values will be saved as %s"
+msgstr "Значения будут сохранены как %s"
+
+msgid "Prefix Field Names"
+msgstr "Префикс для названий полей"
+
+msgid "Unknown field"
+msgstr "Неизвестное поле"
+
+msgid "Unknown field group"
+msgstr "Неизвестная группа полей"
+
+msgid "All fields from %s field group"
+msgstr "Все поля группы %s"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Добавить"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "макет"
+msgstr[1] "макета"
+msgstr[2] "макетов"
+
+msgid "layouts"
+msgstr "макеты"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Это поле требует как минимум {min} {label}  {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Это поле ограничено {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} доступно (максимум {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} требуется (минимум {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Для гибкого содержания требуется как минимум один макет"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Нажмите на кнопку \"%s\" ниже для начала создания собственного макета"
+
+msgid "Add layout"
+msgstr "Добавить макет"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "Дублировать макет"
+
+msgid "Remove layout"
+msgstr "Удалить макет"
+
+msgid "Click to toggle"
+msgstr "Нажмите для переключения"
+
+msgid "Delete Layout"
+msgstr "Удалить макет"
+
+msgid "Duplicate Layout"
+msgstr "Дублировать макет"
+
+msgid "Add New Layout"
+msgstr "Добавить новый макет"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Добавить макет"
+
+msgid "Min"
+msgstr "Минимум"
+
+msgid "Max"
+msgstr "Максимум"
+
+msgid "Minimum Layouts"
+msgstr "Мин. количество блоков"
+
+msgid "Maximum Layouts"
+msgstr "Макс. количество блоков"
+
+msgid "Button Label"
+msgstr "Текст кнопки добавления"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Добавление изображений в галерею"
+
+msgid "Maximum selection reached"
+msgstr "Выбрано максимальное количество изображений"
+
+msgid "Length"
+msgstr "Длина"
+
+msgid "Caption"
+msgstr "Подпись"
+
+msgid "Alt Text"
+msgstr "Текст в ALT"
+
+msgid "Add to gallery"
+msgstr "Добавить изображения"
+
+msgid "Bulk actions"
+msgstr "Сортировка"
+
+msgid "Sort by date uploaded"
+msgstr "По дате загрузки"
+
+msgid "Sort by date modified"
+msgstr "По дате изменения"
+
+msgid "Sort by title"
+msgstr "По названию"
+
+msgid "Reverse current order"
+msgstr "Инвертировать"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Minimum Selection"
+msgstr "Мин. количество изображений"
+
+msgid "Maximum Selection"
+msgstr "Макс. количество изображений"
+
+msgid "Allowed file types"
+msgstr "Допустимые типы файлов"
+
+msgid "Insert"
+msgstr "Добавить"
+
+msgid "Specify where new attachments are added"
+msgstr "Укажите куда добавлять новые вложения"
+
+msgid "Append to the end"
+msgstr "Добавлять в конец"
+
+msgid "Prepend to the beginning"
+msgstr "Добавлять в начало"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Достигнуто минимальное количество ({min} элементов)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Достигнуто максимальное количество ({max} элементов)"
+
+#, fuzzy
+#| msgid "Error loading update"
+msgid "Error loading page"
+msgstr "Возникла ошибка при загрузке обновления"
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Страница записей"
+
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "Выберите таксономию для отображения"
+
+msgid "Minimum Rows"
+msgstr "Мин. количество элементов"
+
+msgid "Maximum Rows"
+msgstr "Макс. количество элементов"
+
+msgid "Collapsed"
+msgstr "Сокращенный заголовок"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr ""
+"Выберите поле, которое будет отображаться в качестве заголовка при сворачивании блока"
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Потяните для изменения порядка"
+
+msgid "Add row"
+msgstr "Добавить"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "Дублировать"
+
+msgid "Remove row"
+msgstr "Удалить"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "Текущий пользователь"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Главная страница"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Страница записей"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Главная страница"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Страница записей"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "Страницы с настройками отсуствуют"
+
+msgid "No options pages exist"
+msgstr "Страницы с настройками отсуствуют"
+
+msgid "Deactivate License"
+msgstr "Деактивировать лицензию"
+
+msgid "Activate License"
+msgstr "Активировать лицензию"
+
+msgid "License Information"
+msgstr "Информация о лицензии"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Для разблокирования обновлений введите лицензионный ключ ниже. Если у вас его нет, то ознакомьтесь с <a href=\"%s\" target=\"_blank\">деталями</a>."
+
+msgid "License Key"
+msgstr "Номер лицензии"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Activation Code"
+msgid "Retry Activation"
+msgstr "Код активации"
+
+msgid "Update Information"
+msgstr "Обновления"
+
+msgid "Current Version"
+msgstr "Текущая версия"
+
+msgid "Latest Version"
+msgstr "Последняя версия"
+
+msgid "Update Available"
+msgstr "Обновления доступны"
+
+msgid "Upgrade Notice"
+msgstr "Замечания по обновлению"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Пожалуйста введите ваш номер лицензии для разблокировки обновлений"
+
+msgid "Update Plugin"
+msgstr "Обновить плагин"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "Пожалуйста введите ваш номер лицензии для разблокировки обновлений"

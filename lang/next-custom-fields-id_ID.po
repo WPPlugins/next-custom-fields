@@ -1,0 +1,608 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+msgid "Block type name is required."
+msgstr "Blok tipe nama diharuskan."
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr "Blok tipe “%s” telah terdaftar."
+
+msgid "Switch to Edit"
+msgstr "Beralih ke Penyuntingan"
+
+msgid "Switch to Preview"
+msgstr "Beralih ke Pratinjau"
+
+msgid "Change content alignment"
+msgstr "Sunting perataan konten"
+
+#. translators: %s: Block type title
+msgid "%s settings"
+msgstr "%s pengaturan"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options"
+msgstr "Pengaturan"
+
+msgid "Update"
+msgstr "Perbarui"
+
+msgid "Options Updated"
+msgstr "Pilihan Diperbarui"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Untuk mengaktifkan update, masukkan kunci lisensi Anda pada halaman <a href=\"%s\">Pembaruan</a>. Jika anda tidak memiliki kunci lisensi, silakan lihat <a href=\"%s\">rincian & harga</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>Kesalahan.</b> Tidak dapat terhubung ke server yang memperbarui"
+
+msgid "Check Again"
+msgstr "Periksa lagi"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Kesalahan.</b> Tidak dapat terhubung ke server yang memperbarui"
+
+msgid "Publish"
+msgstr "Terbitkan"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Tidak ada Grup Bidang Kustom ditemukan untuk halaman pilihan ini. <a href=\"%s\">Buat Grup Bidang Kustom</a>"
+
+msgid "Edit field group"
+msgstr "Sunting Grup Bidang"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Kesalahan.</b> Tidak dapat terhubung ke server yang memperbarui"
+
+msgid "Updates"
+msgstr "Pembaruan"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Terjadi Kesalahan</b>. Tidak dapat mengautentikasi paket pembaruan. Silakan periksa lagi atau nonaktifkan dan aktifkan kembali lisensi Next Fields Anda."
+
+#, fuzzy
+#| msgid ""
+#| "<b>Error</b>. Could not authenticate update package. Please check again "
+#| "or deactivate and reactivate your Next Fields PRO license."
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Terjadi Kesalahan</b>. Tidak dapat mengautentikasi paket pembaruan. Silakan periksa lagi atau nonaktifkan dan aktifkan kembali lisensi Next Fields Anda."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Klon"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Fields"
+msgstr "Bidang"
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Pilih satu atau lebih bidang yang ingin Anda gandakan"
+
+msgid "Display"
+msgstr "Tampilan"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Tentukan gaya yang digunakan untuk merender bidang ganda"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr "Grup (menampilkan bidang yang dipilih dalam grup dalam bidang ini)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Seamless (mengganti bidang ini dengan bidang yang dipilih)"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Tentukan gaya yang digunakan untuk merender bidang yang dipilih"
+
+msgid "Block"
+msgstr "Blok"
+
+msgid "Table"
+msgstr "Tabel"
+
+msgid "Row"
+msgstr "Baris"
+
+msgid "Labels will be displayed as %s"
+msgstr "Label akan ditampilkan sebagai %s"
+
+msgid "Prefix Field Labels"
+msgstr "Awalan Label Bidang"
+
+msgid "Values will be saved as %s"
+msgstr "Nilai akan disimpan sebagai %s"
+
+msgid "Prefix Field Names"
+msgstr "Awalan Nama Bidang"
+
+msgid "Unknown field"
+msgstr "Bidang tidak diketahui"
+
+msgid "(no title)"
+msgstr "(tanpa judul)"
+
+msgid "Unknown field group"
+msgstr "Grup bidang tidak diketahui"
+
+msgid "All fields from %s field group"
+msgstr "Semua bidang dari %s grup bidang"
+
+msgid "Flexible Content"
+msgstr "Konten Fleksibel"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Tambah Baris"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "tata letak"
+
+msgid "layouts"
+msgstr "layout"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Bidang ini membutuhkan setidaknya {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Bidang ini memiliki batas {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} tersedia (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} diperlukan (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Konten fleksibel memerlukan setidaknya 1 layout"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Klik tombol\"%s\" dibawah untuk mulai membuat layout Anda"
+
+msgid "Drag to reorder"
+msgstr "Seret untuk menyusun ulang"
+
+msgid "Add layout"
+msgstr "Tambah Layout"
+
+msgid "Duplicate layout"
+msgstr "Gandakan Layout"
+
+msgid "Remove layout"
+msgstr "Hapus layout"
+
+msgid "Click to toggle"
+msgstr "Klik untuk toggle"
+
+msgid "Delete Layout"
+msgstr "Hapus Layout"
+
+msgid "Duplicate Layout"
+msgstr "Duplikat Layout"
+
+msgid "Add New Layout"
+msgstr "Tambah Layout Baru"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Tambah Layout"
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Maks"
+
+msgid "Minimum Layouts"
+msgstr "Minimum Layouts"
+
+msgid "Maximum Layouts"
+msgstr "Maksimum Layout"
+
+msgid "Button Label"
+msgstr "Label tombol"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Tambahkan Gambar ke Galeri"
+
+msgid "Maximum selection reached"
+msgstr "Batas pilihan maksimum"
+
+msgid "Length"
+msgstr "Panjang"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Remove"
+msgstr "Singkirkan"
+
+msgid "Title"
+msgstr "Judul"
+
+msgid "Caption"
+msgstr "Judul"
+
+msgid "Alt Text"
+msgstr "Alt Teks"
+
+msgid "Description"
+msgstr "Deskripsi"
+
+msgid "Add to gallery"
+msgstr "Tambahkan ke galeri"
+
+msgid "Bulk actions"
+msgstr "Aksi besar"
+
+msgid "Sort by date uploaded"
+msgstr "Urutkan berdasarkan tanggal unggah"
+
+msgid "Sort by date modified"
+msgstr "Urutkan berdasarkan tanggal modifikasi"
+
+msgid "Sort by title"
+msgstr "Urutkan menurut judul"
+
+msgid "Reverse current order"
+msgstr "Balik urutan saat ini"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Return Format"
+msgstr "Kembalikan format"
+
+msgid "Image Array"
+msgstr "Gambar Array"
+
+msgid "Image URL"
+msgstr "URL Gambar"
+
+msgid "Image ID"
+msgstr "ID Gambar"
+
+msgid "Library"
+msgstr "Perpustakaan"
+
+msgid "Limit the media library choice"
+msgstr "Batasi pilihan pustaka media"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "Uploaded to post"
+msgstr "Diunggah ke post"
+
+msgid "Minimum Selection"
+msgstr "Seleksi Minimum"
+
+msgid "Maximum Selection"
+msgstr "Seleksi maksimum"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Restrict which images can be uploaded"
+msgstr "Batasi gambar mana yang dapat diunggah"
+
+msgid "Width"
+msgstr "Lebar"
+
+msgid "Height"
+msgstr "Tinggi"
+
+msgid "File size"
+msgstr "Ukuran Berkas"
+
+msgid "Maximum"
+msgstr "Maksimum"
+
+msgid "Allowed file types"
+msgstr "Jenis berkas yang diperbolehkan"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr "Daftar dipisahkan koma. Kosongkan untuk semua jenis"
+
+msgid "Insert"
+msgstr "Masukkan"
+
+msgid "Specify where new attachments are added"
+msgstr "Tentukan di mana lampiran baru ditambahkan"
+
+msgid "Append to the end"
+msgstr "Tambahkan ke bagian akhir"
+
+msgid "Prepend to the beginning"
+msgstr "Tambahkan ke bagian awal"
+
+msgid "Preview Size"
+msgstr "Ukuran Tinjauan"
+
+#, fuzzy
+#| msgid "%s requires at least %s selection"
+#| msgid_plural "%s requires at least %s selections"
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s diperlukan setidaknya %s pilihan"
+
+msgid "Repeater"
+msgstr "Pengulang"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Baris minimal mencapai ({min} baris)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Baris maksimum mencapai ({max} baris)"
+
+#, fuzzy
+#| msgid "Error loading field."
+msgid "Error loading page"
+msgstr "Kesalahan saat memproses bidang."
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Sub Fields"
+msgstr "Sub Bidang"
+
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "Posisi"
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Laman Post"
+
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "Pilih taksonomi yang akan ditampilkan"
+
+msgid "Minimum Rows"
+msgstr "Minimum Baris"
+
+msgid "Maximum Rows"
+msgstr "Maksimum Baris"
+
+msgid "Collapsed"
+msgstr "Disempitkan"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr "Pilih sub bidang untuk ditampilkan ketika baris disempitkan"
+
+msgid "Invalid nonce."
+msgstr "Nonce tidak valid."
+
+#, fuzzy
+#| msgid "Invalid field group ID."
+msgid "Invalid field key or name."
+msgstr "ID grup bidang tidak valid."
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Seret untuk menyusun ulang"
+
+msgid "Add row"
+msgstr "Tambah Baris"
+
+msgid "Duplicate row"
+msgstr "Gandakan baris"
+
+msgid "Remove row"
+msgstr "Hapus baris"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "Pengguna saat ini"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Laman Depan"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Laman Post"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Laman Depan"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Laman Post"
+
+msgid "No block types exist"
+msgstr "Tidak ada tipe blok tersedia"
+
+msgid "Options Page"
+msgstr "Opsi Laman"
+
+msgid "No options pages exist"
+msgstr "Tidak ada pilihan halaman yang ada"
+
+msgid "Deactivate License"
+msgstr "Nonaktifkan Lisensi"
+
+msgid "Activate License"
+msgstr "Aktifkan Lisensi"
+
+msgid "License Information"
+msgstr "Informasi Lisensi"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Untuk membuka kunci pembaruan, masukkan kunci lisensi Anda di bawah. Jika Anda tidak memiliki kunci lisensi, silakan lihat <a href=\"%s\">rincian & harga</a>."
+
+msgid "License Key"
+msgstr "Kunci lisensi"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "Validasi lebih baik"
+
+msgid "Update Information"
+msgstr "Informasi Pembaruan"
+
+msgid "Current Version"
+msgstr "Versi sekarang"
+
+msgid "Latest Version"
+msgstr "Versi terbaru"
+
+msgid "Update Available"
+msgstr "Pembaruan Tersedia"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "Upgrade Notice"
+msgstr "Pemberitahuan Upgrade"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Masukkan kunci lisensi Anda di atas untuk membuka pembaruan"
+
+msgid "Update Plugin"
+msgstr "Perbarui Plugin"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "Masukkan kunci lisensi Anda di atas untuk membuka pembaruan"

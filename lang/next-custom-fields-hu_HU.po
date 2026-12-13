@@ -1,0 +1,651 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+#, fuzzy
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "%s kitöltése kötelező"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "New Settings"
+msgid "%s settings"
+msgstr "Új beállítások"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options"
+msgstr "Beállítások"
+
+msgid "Update"
+msgstr "Frissítés"
+
+msgid "Options Updated"
+msgstr "Beállítások elmentve"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>"
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"A frissítések engedélyezéséhez adjuk meg a licenckulcsot a <a href=\"%s\">Frissítések</a> oldalon. Ha még nem rendelkezünk licenckulcsal, tekintsük át a licencek <a href=\"%s\">részleteit és árait</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr "<b>Hiba</b>. Nem hozható létre kapcsolat a frissítési szerverrel."
+
+msgid "Check Again"
+msgstr "Ismételt ellenőrzés"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr "<b>Hiba</b>. Nem hozható létre kapcsolat a frissítési szerverrel."
+
+msgid "Publish"
+msgstr "Közzététel"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Nincsenek mezőcsoportok ehhez a beállítás oldalhoz. <a href=\"%s\">Mezőcsoport hozzáadása</a>"
+
+msgid "Edit field group"
+msgstr ""
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr "<b>Hiba</b>. Nem hozható létre kapcsolat a frissítési szerverrel."
+
+msgid "Updates"
+msgstr "Frissítések"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+
+msgctxt "noun"
+msgid "Clone"
+msgstr ""
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Fields"
+msgstr "Mezők"
+
+msgid "Select one or more fields you wish to clone"
+msgstr ""
+
+msgid "Display"
+msgstr "Megjelenítés"
+
+msgid "Specify the style used to render the clone field"
+msgstr ""
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr ""
+
+msgid "Layout"
+msgstr "Tartalom elrendezés"
+
+msgid "Specify the style used to render the selected fields"
+msgstr ""
+
+msgid "Block"
+msgstr "Blokk"
+
+msgid "Table"
+msgstr "Táblázat"
+
+#, fuzzy
+msgid "Row"
+msgstr "Sorok"
+
+#, fuzzy
+#| msgid "Selected elements will be displayed in each result"
+msgid "Labels will be displayed as %s"
+msgstr "A kiválasztott elemek jelennek meg az eredményekben"
+
+#, fuzzy
+#| msgid "Field Label"
+msgid "Prefix Field Labels"
+msgstr "Mezőfelirat"
+
+msgid "Values will be saved as %s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Field Name"
+msgid "Prefix Field Names"
+msgstr "Mezőnév"
+
+#, fuzzy
+#| msgid "Below fields"
+msgid "Unknown field"
+msgstr "Mezők alatt"
+
+#, fuzzy
+msgid "(no title)"
+msgstr "Rendezés cím szerint"
+
+#, fuzzy
+#| msgid "Show this field group if"
+msgid "Unknown field group"
+msgstr "Mezőcsoport megjelenítése, ha"
+
+msgid "All fields from %s field group"
+msgstr ""
+
+msgid "Flexible Content"
+msgstr "Rugalmas tartalom (flexible content)"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Sor hozzáadása"
+
+# Revision suggested
+#, fuzzy
+#| msgid "layout"
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "elrendezés"
+msgstr[1] "elrendezés"
+
+# Revision suggested
+msgid "layouts"
+msgstr "elrendezés"
+
+# Revision suggested
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr ""
+"Ennél a mezőnél legalább {min} {label} {identifier} hozzáadása szükséges"
+
+# Revision suggested
+#, fuzzy
+#| msgid "This field has a limit of {max} {identifier}"
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Ennél a mezőnél legfeljebb {max} {identifier} adható hozzá."
+
+# Revision suggested
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} adható még hozzá (maximum {max})"
+
+# Revision suggested
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} hozzáadása szükséges (minimum {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Rugalmas tartalomnál legalább egy elrendezést definiálni kell."
+
+# Revision suggested
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Kattintsunk lent a \"%s\" gombra egyéni tartalom létrehozásához."
+
+msgid "Drag to reorder"
+msgstr "Átrendezéshez húzzuk a megfelelő helyre"
+
+msgid "Add layout"
+msgstr "Elrendezés hozzáadása"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "Elrendezés duplikálása"
+
+msgid "Remove layout"
+msgstr "Elrendezés eltávolítása"
+
+msgid "Click to toggle"
+msgstr ""
+
+msgid "Delete Layout"
+msgstr "Elrendezés törlése"
+
+msgid "Duplicate Layout"
+msgstr "Elrendezés duplikálása"
+
+msgid "Add New Layout"
+msgstr "Új elrendezés hozzáadása"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Elrendezés hozzáadása"
+
+msgid "Label"
+msgstr "Felirat"
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Min"
+msgstr "Minimum"
+
+msgid "Max"
+msgstr "Maximum"
+
+msgid "Minimum Layouts"
+msgstr "Tartalmak minimális száma"
+
+msgid "Maximum Layouts"
+msgstr "Tartalmak maximális száma"
+
+msgid "Button Label"
+msgstr "Gomb felirata"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Gallery"
+msgstr "Galéria"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Kép hozzáadása a galériához"
+
+msgid "Maximum selection reached"
+msgstr "Elértük a kiválasztható elemek maximális számát"
+
+msgid "Length"
+msgstr ""
+
+msgid "Edit"
+msgstr "Szerkesztés"
+
+msgid "Remove"
+msgstr ""
+
+msgid "Title"
+msgstr "Cím"
+
+#, fuzzy
+#| msgid "Options"
+msgid "Caption"
+msgstr "Beállítások"
+
+#, fuzzy
+#| msgid "Text"
+msgid "Alt Text"
+msgstr "Szöveg (text)"
+
+msgid "Description"
+msgstr ""
+
+msgid "Add to gallery"
+msgstr "Hozzáadás galériához"
+
+msgid "Bulk actions"
+msgstr "Csoportművelet"
+
+msgid "Sort by date uploaded"
+msgstr "Rendezés feltöltési dátum szerint"
+
+msgid "Sort by date modified"
+msgstr "Rendezés módosítási dátum szerint"
+
+msgid "Sort by title"
+msgstr "Rendezés cím szerint"
+
+msgid "Reverse current order"
+msgstr "Fordított sorrend"
+
+msgid "Close"
+msgstr "Bezárás"
+
+msgid "Return Format"
+msgstr "Visszaadott formátum"
+
+msgid "Image Array"
+msgstr "Kép adattömb (array)"
+
+msgid "Image URL"
+msgstr "Kép URL"
+
+msgid "Image ID"
+msgstr "Kép azonosító"
+
+msgid "Library"
+msgstr "Médiatár"
+
+msgid "Limit the media library choice"
+msgstr "Kiválasztható médiatár elemek korlátozása"
+
+msgid "All"
+msgstr "Összes"
+
+msgid "Uploaded to post"
+msgstr "Feltöltve a bejegyzéshez"
+
+msgid "Minimum Selection"
+msgstr "Minimális választás"
+
+msgid "Maximum Selection"
+msgstr "Maximális választás"
+
+msgid "Minimum"
+msgstr ""
+
+msgid "Restrict which images can be uploaded"
+msgstr ""
+
+msgid "Width"
+msgstr ""
+
+msgid "Height"
+msgstr "Magasság"
+
+msgid "File size"
+msgstr ""
+
+msgid "Maximum"
+msgstr ""
+
+msgid "Allowed file types"
+msgstr ""
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr ""
+
+msgid "Insert"
+msgstr ""
+
+msgid "Specify where new attachments are added"
+msgstr ""
+
+#, fuzzy
+#| msgid "Appears after the input"
+msgid "Append to the end"
+msgstr "Beviteli mező után jelenik meg"
+
+msgid "Prepend to the beginning"
+msgstr ""
+
+msgid "Preview Size"
+msgstr "Előnézeti méret"
+
+#, fuzzy
+#| msgid "%s requires at least %s selection"
+#| msgid_plural "%s requires at least %s selections"
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s mező esetében legalább %s értéket ki kell választani"
+msgstr[1] "%s mező esetében legalább %s értéket ki kell választani"
+
+msgid "Repeater"
+msgstr "Ismétlő csoportmező (repeater)"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr ""
+"Nem érjük el a sorok minimális számát (legalább {min} sort hozzá kell adni)"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Elértük a sorok maximális számát (legfeljebb {max} sor adható hozzá)"
+
+msgid "Error loading page"
+msgstr ""
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Sub Fields"
+msgstr "Almezők"
+
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "Pozíció"
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Bejegyzések oldala"
+
+msgid "Set the number of rows to be displayed on a page."
+msgstr ""
+
+msgid "Minimum Rows"
+msgstr "Sorok minimális száma"
+
+msgid "Maximum Rows"
+msgstr "Sorok maximális száma"
+
+#, fuzzy
+#| msgid "Collapse Details"
+msgid "Collapsed"
+msgstr "Részletek bezárása"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr ""
+
+msgid "Invalid nonce."
+msgstr ""
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Átrendezéshez húzzuk a megfelelő helyre"
+
+msgid "Add row"
+msgstr "Sor hozzáadása"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "Duplikálás"
+
+msgid "Remove row"
+msgstr "Sor eltávolítása"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Current Page"
+msgstr "Kezdőoldal"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Kezdőoldal"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Bejegyzések oldala"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Kezdőoldal"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Bejegyzések oldala"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "Nincsenek beállítás oldalak"
+
+msgid "Options Page"
+msgstr "Beállítások oldal"
+
+msgid "No options pages exist"
+msgstr "Nincsenek beállítás oldalak"
+
+msgid "Deactivate License"
+msgstr "Licenc deaktiválása"
+
+msgid "Activate License"
+msgstr "Licenc aktiválása"
+
+#, fuzzy
+#| msgid "Update Information"
+msgid "License Information"
+msgstr "Frissítési információ"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>"
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"A frissítések engedélyezéséhez adjuk meg a licenckulcsot a <a href=\"%s\">Frissítések</a> oldalon. Ha még nem rendelkezünk licenckulcsal, tekintsük át a licencek <a href=\"%s\">részleteit és árait</a>."
+
+msgid "License Key"
+msgstr "Licenckulcs"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "Jobb ellenőrzés és érvényesítés"
+
+msgid "Update Information"
+msgstr "Frissítési információ"
+
+msgid "Current Version"
+msgstr "Jelenlegi verzió"
+
+msgid "Latest Version"
+msgstr "Legújabb verzió"
+
+msgid "Update Available"
+msgstr "Frissítés elérhető"
+
+msgid "No"
+msgstr "Nem"
+
+msgid "Yes"
+msgstr "Igen"
+
+msgid "Upgrade Notice"
+msgstr "Frissítési figyelmeztetés"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr "Adjuk meg a licenckulcsot a frissítések engedélyezéséhez"
+
+msgid "Update Plugin"
+msgstr "Bővítmény frissítése"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr "Adjuk meg a licenckulcsot a frissítések engedélyezéséhez"

@@ -1,0 +1,629 @@
+# Next Custom Fields translations.
+# Based on the Advanced Custom Fields translations (translate.wordpress.org and contributors).
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-02T21:57:34+00:00\n"
+"Language: de_CH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: gettext\n"
+"Project-Id-Version: Next Custom Fields\n"
+"X-Domain: next-custom-fields\n"
+
+msgid "Advanced Custom Fields PRO"
+msgstr "Next Custom Fields"
+
+#, fuzzy
+#| msgid "%s value is required"
+msgid "Block type name is required."
+msgstr "%s Wert ist notwendig"
+
+#. translators: The name of the block type
+msgid "Block type \"%s\" is already registered."
+msgstr ""
+
+msgid "Switch to Edit"
+msgstr ""
+
+msgid "Switch to Preview"
+msgstr ""
+
+msgid "Change content alignment"
+msgstr ""
+
+#. translators: %s: Block type title
+#, fuzzy
+#| msgid "Settings"
+msgid "%s settings"
+msgstr "Einstellungen"
+
+msgid "This block contains no editable fields."
+msgstr ""
+
+#. translators: %s: an admin URL to the field group edit screen
+msgid ""
+"Assign a <a href=\"%s\" target=\"_blank\">field group</a> to add fields to "
+"this block."
+msgstr ""
+
+msgid "Options"
+msgstr "Optionen"
+
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgid "Options Updated"
+msgstr "Optionen aktualisiert"
+
+#, fuzzy
+#| msgid ""
+#| "To enable updates, please enter your license key on the <a "
+#| "href=\"%s\">Updates</a> page. If you don't have a licence key, please see "
+#| "<a href=\"%s\">details & pricing</a>."
+msgid ""
+"To enable updates, please enter your license key on the <a "
+"href=\"%1$s\">Updates</a> page. If you don't have a licence key, please see "
+"<a href=\"%2$s\" target=\"_blank\">details & pricing</a>."
+msgstr ""
+"Bitte gib auf der Seite <a href=\"%s\">Aktualisierungen</a> deinen Lizenzschlüssel ein, um Updates zu aktivieren. Solltest du keinen Lizenzschlüssel haben, findest du hier <a href=\"%s\" target=\"_blank\">Details & Preise</a>."
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when deactivating your old licence"
+msgstr ""
+
+msgid ""
+"<b>Next Fields Activation Error</b>. Your defined license key has changed, but an "
+"error occurred when connecting to activation server"
+msgstr ""
+
+msgid "<b>Next Fields Activation Error</b>"
+msgstr ""
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid ""
+"<b>Next Fields Activation Error</b>. An error occurred when connecting to activation "
+"server"
+msgstr ""
+"<b>Fehler</b>. Verbindung zum Update-Server konnte nicht hergestellt werden"
+
+msgid "Check Again"
+msgstr "Erneut suchen"
+
+#, fuzzy
+#| msgid "<b>Error</b>. Could not connect to update server"
+msgid "<b>Next Fields Activation Error</b>. Could not connect to activation server"
+msgstr ""
+"<b>Fehler</b>. Verbindung zum Update-Server konnte nicht hergestellt werden"
+
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+msgid ""
+"No Custom Field Groups found for this options page. <a href=\"%s\">Create a "
+"Custom Field Group</a>"
+msgstr ""
+"Keine Feld-Gruppen für die Options-Seite gefunden. <a href=\"%s\">Erstelle eine Feld-Gruppe</a>"
+
+msgid "Edit field group"
+msgstr "Feld-Gruppen bearbeiten"
+
+msgid "<b>Error</b>. Could not connect to update server"
+msgstr ""
+"<b>Fehler</b>. Verbindung zum Update-Server konnte nicht hergestellt werden"
+
+msgid "Updates"
+msgstr "Aktualisierungen"
+
+msgid ""
+"<b>Error</b>. Could not authenticate update package. Please check again or "
+"deactivate and reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Fehler</b>. Konnte das Update-Paket nicht authentifizieren. Bitte überprüfen Sie noch einmal oder reaktivieren Sie Ihre Next Fields-Lizenz."
+
+#, fuzzy
+#| msgid ""
+#| "<b>Error</b>. Could not authenticate update package. Please check again "
+#| "or deactivate and reactivate your Next Fields PRO license."
+msgid ""
+"<b>Error</b>. Your license for this site has expired or been deactivated. "
+"Please reactivate your Next Fields PRO license."
+msgstr ""
+"<b>Fehler</b>. Konnte das Update-Paket nicht authentifizieren. Bitte überprüfen Sie noch einmal oder reaktivieren Sie Ihre Next Fields-Lizenz."
+
+msgctxt "noun"
+msgid "Clone"
+msgstr "Klonen"
+
+msgid ""
+"Allows you to select and display existing fields. It does not duplicate any "
+"fields in the database, but loads and displays the selected fields at run-"
+"time. The Clone field can either replace itself with the selected fields or "
+"display the selected fields as a group of subfields."
+msgstr ""
+
+msgid "Fields"
+msgstr "Felder"
+
+msgid "Select one or more fields you wish to clone"
+msgstr "Wähle eines oder mehrere Felder aus, das/die du klonen willst"
+
+msgid "Display"
+msgstr "Anzeige"
+
+msgid "Specify the style used to render the clone field"
+msgstr "Gib an, wie die geklonten Felder ausgegeben werden sollen"
+
+msgid "Group (displays selected fields in a group within this field)"
+msgstr ""
+"Gruppe (zeigt die ausgewählten Felder in einer Gruppe innerhalb dieses Felds an)"
+
+msgid "Seamless (replaces this field with selected fields)"
+msgstr "Nahtlos (ersetzt dieses Feld mit den ausgewählten Feldern)"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Specify the style used to render the selected fields"
+msgstr "Gib an, wie die ausgewählten Felder angezeigt werden sollen"
+
+msgid "Block"
+msgstr "Block"
+
+msgid "Table"
+msgstr "Tabelle"
+
+msgid "Row"
+msgstr "Reihe"
+
+msgid "Labels will be displayed as %s"
+msgstr "Bezeichnungen werden angezeigt als %s"
+
+msgid "Prefix Field Labels"
+msgstr "Präfix für Feld Bezeichnungen"
+
+msgid "Values will be saved as %s"
+msgstr "Werte werden gespeichert als %s"
+
+msgid "Prefix Field Names"
+msgstr "Präfix für Feld Namen"
+
+msgid "Unknown field"
+msgstr "Unbekanntes Feld"
+
+msgid "(no title)"
+msgstr "(ohne Titel)"
+
+msgid "Unknown field group"
+msgstr "Unbekannte Feld-Gruppe"
+
+msgid "All fields from %s field group"
+msgstr "Alle Felder der %s Feld-Gruppe"
+
+msgid "Flexible Content"
+msgstr "Flexible Inhalte"
+
+msgid ""
+"Allows you to define, create and manage content with total control by "
+"creating layouts that contain subfields that content editors can choose from."
+msgstr ""
+
+msgid "We do not recommend using this field in Next Fields Blocks."
+msgstr ""
+
+msgid "Add Row"
+msgstr "Eintrag hinzufügen"
+
+msgid "layout"
+msgid_plural "layouts"
+msgstr[0] "Layout"
+msgstr[1] "Layouts"
+
+msgid "layouts"
+msgstr "Einträge"
+
+msgid "This field requires at least {min} {label} {identifier}"
+msgstr "Dieses Feld erfordert mindestens {min} {label} {identifier}"
+
+msgid "This field has a limit of {max} {label} {identifier}"
+msgstr "Dieses Feld erlaubt höchstens {max} {label} {identifier}"
+
+msgid "{available} {label} {identifier} available (max {max})"
+msgstr "{available} {label} {identifier} möglich (max {max})"
+
+msgid "{required} {label} {identifier} required (min {min})"
+msgstr "{required} {label} {identifier} erforderlich (min {min})"
+
+msgid "Flexible Content requires at least 1 layout"
+msgstr "Flexibler Inhalt benötigt mindestens ein Layout"
+
+msgid "Click the \"%s\" button below to start creating your layout"
+msgstr "Klicke \"%s\" zum Erstellen des Layouts"
+
+msgid "Drag to reorder"
+msgstr "Ziehen zum Sortieren"
+
+msgid "Add layout"
+msgstr "Layout hinzufügen"
+
+#, fuzzy
+#| msgid "Duplicate Layout"
+msgid "Duplicate layout"
+msgstr "Layout duplizieren"
+
+msgid "Remove layout"
+msgstr "Layout entfernen"
+
+msgid "Click to toggle"
+msgstr "Zum Auswählen anklicken"
+
+msgid "Delete Layout"
+msgstr "Layout löschen"
+
+msgid "Duplicate Layout"
+msgstr "Layout duplizieren"
+
+msgid "Add New Layout"
+msgstr "Neues Layout hinzufügen"
+
+#, fuzzy
+#| msgid "Add layout"
+msgid "Add Layout"
+msgstr "Layout hinzufügen"
+
+msgid "Label"
+msgstr "Name"
+
+msgid "Name"
+msgstr "Feld-Name"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Minimum Layouts"
+msgstr "Minimum Layouts"
+
+msgid "Maximum Layouts"
+msgstr "Maximum Layouts"
+
+msgid "Button Label"
+msgstr "Button-Beschriftung"
+
+msgid "%s must be of type array or null."
+msgstr ""
+
+msgid "%1$s must contain at least %2$s %3$s layout."
+msgid_plural "%1$s must contain at least %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$s must contain at most %2$s %3$s layout."
+msgid_plural "%1$s must contain at most %2$s %3$s layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid ""
+"An interactive interface for managing a collection of attachments, such as "
+"images."
+msgstr ""
+
+msgid "Add Image to Gallery"
+msgstr "Bild zur Galerie hinzufügen"
+
+msgid "Maximum selection reached"
+msgstr "Maximale Auswahl erreicht"
+
+msgid "Length"
+msgstr "Länge"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Caption"
+msgstr "Beschriftung"
+
+msgid "Alt Text"
+msgstr "Alt Text"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Add to gallery"
+msgstr "Zur Galerie hinzufügen"
+
+msgid "Bulk actions"
+msgstr "Massenverarbeitung"
+
+msgid "Sort by date uploaded"
+msgstr "Sortiere nach Upload-Datum"
+
+msgid "Sort by date modified"
+msgstr "Sortiere nach Änderungs-Datum"
+
+msgid "Sort by title"
+msgstr "Sortiere nach Titel"
+
+msgid "Reverse current order"
+msgstr "Aktuelle Sortierung umkehren"
+
+msgid "Close"
+msgstr "Schliessen"
+
+msgid "Return Format"
+msgstr "Rückgabewert"
+
+msgid "Image Array"
+msgstr "Bild-Array"
+
+msgid "Image URL"
+msgstr "Bild-URL"
+
+msgid "Image ID"
+msgstr "Bild-ID"
+
+msgid "Library"
+msgstr "Medienübersicht"
+
+msgid "Limit the media library choice"
+msgstr "Beschränkt die Auswahl in der Medienübersicht"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Uploaded to post"
+msgstr "Für den Beitrag hochgeladen"
+
+msgid "Minimum Selection"
+msgstr "Minimale Auswahl"
+
+msgid "Maximum Selection"
+msgstr "Maximale Auswahl"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Restrict which images can be uploaded"
+msgstr ""
+"Erlaubt nur das Hochladen von Bildern, die die angegebenen Eigenschaften erfüllen"
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "Height"
+msgstr "Höhe"
+
+msgid "File size"
+msgstr "Dateigrösse"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "Allowed file types"
+msgstr "Erlaubte Datei-Formate"
+
+msgid "Comma separated list. Leave blank for all types"
+msgstr ""
+"Komma separierte Liste; ein leeres Feld bedeutet alle Dateiformate sind erlaubt"
+
+msgid "Insert"
+msgstr "Einfügen"
+
+msgid "Specify where new attachments are added"
+msgstr "Gib an, wo neue Anhänge eingefügt werden sollen"
+
+msgid "Append to the end"
+msgstr "Am Schluss anhängen"
+
+msgid "Prepend to the beginning"
+msgstr "Vor Beginn einfügen"
+
+msgid "Preview Size"
+msgstr "Masse der Vorschau"
+
+#, fuzzy
+#| msgid "%s requires at least %s selection"
+#| msgid_plural "%s requires at least %s selections"
+msgid "%1$s requires at least %2$s selection"
+msgid_plural "%1$s requires at least %2$s selections"
+msgstr[0] "%s benötigt mindestens %s Selektion"
+msgstr[1] "%s benötigt mindestens %s Selektionen"
+
+msgid "Repeater"
+msgstr "Wiederholung"
+
+#, fuzzy
+#| msgid "Minimum rows reached ({min} rows)"
+msgid "Minimum rows not reached ({min} rows)"
+msgstr "Minimum der Einträge mit ({min} Reihen) erreicht"
+
+msgid "Maximum rows reached ({max} rows)"
+msgstr "Maximum der Einträge mit ({max} Reihen) erreicht"
+
+#, fuzzy
+#| msgid "Error loading update"
+msgid "Error loading page"
+msgstr "Fehler beim Laden des Update"
+
+msgid "Order will be assigned upon save"
+msgstr ""
+
+msgid "Sub Fields"
+msgstr "Wiederholungsfelder"
+
+#, fuzzy
+#| msgid "Position"
+msgid "Pagination"
+msgstr "Position"
+
+msgid "Useful for fields with a large number of rows."
+msgstr ""
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Rows Per Page"
+msgstr "Beitrags-Seite"
+
+#, fuzzy
+#| msgid "Select the taxonomy to be displayed"
+msgid "Set the number of rows to be displayed on a page."
+msgstr "Wähle die Taxonomie, welche angezeigt werden soll"
+
+msgid "Minimum Rows"
+msgstr "Minimum der Einträge"
+
+msgid "Maximum Rows"
+msgstr "Maximum der Einträge"
+
+msgid "Collapsed"
+msgstr "Zugeklappt"
+
+msgid "Select a sub field to show when row is collapsed"
+msgstr ""
+"Wähle welches der Wiederholungsfelder im zugeklappten Zustand angezeigt werden soll"
+
+msgid "Invalid nonce."
+msgstr ""
+
+msgid "Invalid field key or name."
+msgstr ""
+
+msgid "There was an error retrieving the field."
+msgstr ""
+
+#, fuzzy
+#| msgid "Drag to reorder"
+msgid "Click to reorder"
+msgstr "Ziehen zum Sortieren"
+
+msgid "Add row"
+msgstr "Eintrag hinzufügen"
+
+#, fuzzy
+#| msgid "Duplicate"
+msgid "Duplicate row"
+msgstr "Duplizieren"
+
+msgid "Remove row"
+msgstr "Eintrag löschen"
+
+#, fuzzy
+#| msgid "Current User"
+msgid "Current Page"
+msgstr "Aktueller Benutzer"
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "First Page"
+msgstr "Startseite"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Previous Page"
+msgstr "Beitrags-Seite"
+
+#. translators: 1: Current page, 2: Total pages.
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#, fuzzy
+#| msgid "Front Page"
+msgid "Next Page"
+msgstr "Startseite"
+
+#, fuzzy
+#| msgid "Posts Page"
+msgid "Last Page"
+msgstr "Beitrags-Seite"
+
+#, fuzzy
+#| msgid "No options pages exist"
+msgid "No block types exist"
+msgstr "Keine Options-Seiten vorhanden"
+
+msgid "Options Page"
+msgstr "Options-Seite"
+
+msgid "No options pages exist"
+msgstr "Keine Options-Seiten vorhanden"
+
+msgid "Deactivate License"
+msgstr "Lizenz deaktivieren"
+
+msgid "Activate License"
+msgstr "Lizenz aktivieren"
+
+msgid "License Information"
+msgstr "Lizenzinformationen"
+
+msgid ""
+"To unlock updates, please enter your license key below. If you don't have a "
+"licence key, please see <a href=\"%s\" target=\"_blank\">details & pricing</"
+"a>."
+msgstr ""
+"Bitte gib unten deinen Lizenzschlüssel ein, um Updates freizuschalten. Solltest du keinen Lizenzschlüssel haben, findest du hier <a href=\"%s\" target=\"_blank\">Details & Preise</a>."
+
+msgid "License Key"
+msgstr "Lizenzschlüssel"
+
+msgid "Your license key is defined in wp-config.php."
+msgstr ""
+
+#, fuzzy
+#| msgid "Better Validation"
+msgid "Retry Activation"
+msgstr "Bessere Validierung"
+
+msgid "Update Information"
+msgstr "Aktualisierungsinformationen"
+
+msgid "Current Version"
+msgstr "Installierte Version"
+
+msgid "Latest Version"
+msgstr "Aktuellste Version"
+
+msgid "Update Available"
+msgstr "Aktualisierung verfügbar"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Upgrade Notice"
+msgstr "Aktualisierungs-Hinweis"
+
+msgid "Check For Updates"
+msgstr ""
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Enter your license key to unlock updates"
+msgstr ""
+"Bitte gib oben Deinen Lizenzschlüssel ein um die Update-Fähigkeit freizuschalten"
+
+msgid "Update Plugin"
+msgstr "Plugin aktualisieren"
+
+#, fuzzy
+#| msgid "Please enter your license key above to unlock updates"
+msgid "Please reactivate your license to unlock updates"
+msgstr ""
+"Bitte gib oben Deinen Lizenzschlüssel ein um die Update-Fähigkeit freizuschalten"
